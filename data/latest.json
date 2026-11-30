@@ -1,196 +1,188 @@
 {
- "actualizado": "2026-11-30T15:10:33Z",
- "momento": "apertura",
+ "actualizado": "2026-11-30T17:40:05Z",
+ "momento": "mediodia",
  "briefs": {
   "global": {
-   "id": "2026-11-30-apertura-global",
+   "id": "2026-11-30-mediodia-global",
    "fecha": "2026-11-30",
-   "momento": "apertura",
+   "momento": "mediodia",
    "mercado": "global",
-   "hora": "09:08 CDMX",
+   "hora": "11:38 CDMX",
    "es": {
-    "titular": "Wall Street abre noviembre en alza con los chips de memoria (Micron +6.5%); Nvidia baja 1.1% antes de las audiencias de Huang",
+    "titular": "Los chips amplían su rebote (+3.6%) y Nvidia pasa a terreno positivo; el Brent va por una caída de 18% en noviembre",
     "esencial": [
-     "A las 9:07 CDMX el S&P 500 subía 0.39% (7,325.95), el Nasdaq 0.73% y el Dow 0.19%; el índice de semiconductores ganaba 2.56%.",
-     "Micron subía 6.5%, TSMC 4.2% y Dell 4.6%, mientras Nvidia bajaba 1.1%: Morgan Stanley la quitó de su lista de acciones favoritas y puso en su lugar a Broadcom.",
-     "Para supply chain: la demanda de memoria y almacenamiento para IA sigue fuerte; si compras memoria, discos o servidores, asegura volúmenes y precios del primer trimestre."
+     "A las 11:37 CDMX el S&P 500 subía 0.56% (7,338.40), el Nasdaq 1.17% y el Dow 0.10%; el índice de semiconductores ganaba 3.58%.",
+     "Micron subía 7.8%, Broadcom 5.1% y Dell 4.8%; Nvidia pasó de −1.1% en la apertura a +0.7%, después de anunciar nuevos puestos de cumplimiento y seguridad para vigilar sus exportaciones de chips.",
+     "Para supply chain: el Brent va por una caída de 18% en noviembre, pero los rebeldes hutíes atacaron el puerto saudí de Yeda; negocia recargos de combustible indexados y revisa rutas por el Mar Rojo."
     ],
     "bloques": [
      {
-      "t": "Cómo abrió",
-      "x": "Wall Street abrió la última sesión de noviembre en alza. A las 9:07 CDMX el S&P 500 subía 0.39% a 7,325.95, el Nasdaq 0.73% a 24,304.52 y el Dow 0.19% a 50,873.69; el VIX bajaba a 23.26. El índice de semiconductores subía 2.56%, con Micron +6.5%, TSMC +4.2% y Dell +4.6%, pero Nvidia bajaba 1.1%. El Treasury a 10 años estaba en 4.96%, 3 puntos base arriba del viernes."
+      "t": "Lo que se esperaba",
+      "x": "En la apertura, los chips de memoria jalaban al mercado y Nvidia se quedaba atrás antes de las audiencias de su director, Jensen Huang, en el Congreso: mañana a puerta cerrada ante tres comités de la Cámara de Representantes y el jueves en público ante el Senado."
      },
      {
-      "t": "Lo que mueve al mercado",
-      "x": "Las acciones de memoria y almacenamiento suben por segundo día: Micron y SK Hynix ganan más de 6%, y Seagate, Western Digital y Sandisk llegaron a subir 9% en los primeros minutos, según Yahoo Finance. Morgan Stanley nombró a Broadcom su acción favorita en semiconductores en lugar de Nvidia, cuyo director, Jensen Huang, se reúne mañana a puerta cerrada con legisladores y el jueves comparece ante el Comité Bancario del Senado; los legisladores revisarán si chips de Nvidia llegaron a China por intermediarios en el Sudeste Asiático. El fin de semana la OPEP+ mantuvo sus metas del primer trimestre de 2027 y dejó para el 6 de junio las del resto del año. A las 8:57 CDMX el Brent de enero, que vence hoy, estaba en 95.86 dólares (+0.44%), el de febrero en 91.59 y el WTI en 83.98 (+1.08%)."
+      "t": "Cómo va",
+      "x": "A las 11:37 CDMX el S&P 500 subía 0.56% a 7,338.40, el Nasdaq 1.17% a 24,412.33 y el Dow 0.10% a 50,825.84; el VIX bajaba 6.2% a 22.34. El índice de semiconductores subía 3.58%: Micron +7.8%, Broadcom +5.1%, TSMC +3.9% y Dell +4.8%. Nvidia subía 0.7%. El Treasury a 10 años estaba en 4.97%. El Brent de enero, que vence hoy, estaba en 95.82 dólares, el de febrero en 91.44 y el WTI en 83.68 (+0.72%)."
      },
      {
-      "t": "Qué se espera",
-      "x": "Mañana sale el ISM manufacturero de EE. UU. y el viernes el reporte de empleo de noviembre. El mercado da casi por segura un alza de tasas de la Fed el 9 de diciembre. En China, los índices PMI de manufactura y servicios de noviembre quedaron abajo de 50, en contracción."
+      "t": "Lo que sorprendió",
+      "x": "Nvidia pasó a terreno positivo después de anunciar que su nuevo jefe de cumplimiento, un jefe de seguridad y un vicepresidente de seguridad nacional reportarán al director general, como parte de su plan para vigilar sus exportaciones de chips con tecnología de rastreo; analistas citados por Reuters cuestionan esa línea de reporte. En petróleo, el Brent va por una caída de 18% en noviembre, su primera baja mensual desde junio, aunque el fin de semana los rebeldes hutíes de Yemen atacaron el puerto saudí de Yeda y dos instalaciones de gas, según Reuters."
      }
     ],
-    "scm": "La demanda de memoria y almacenamiento para centros de datos sigue fuerte: si compras memoria, discos o servidores, asegura volúmenes y precios del primer trimestre. Desde mañana la referencia del petróleo es el Brent de febrero, cuatro dólares abajo del de enero: úsalo para negociar los recargos de combustible de diciembre."
+    "scm": "Con el Brent abajo 18% en el mes, negocia recargos de combustible indexados y no fijos. Si tus embarques pasan por el Mar Rojo o el puerto de Yeda, confirma con tu naviera rutas alternas y recargos por riesgo. Si compras memoria, almacenamiento o servidores, asegura volúmenes del primer trimestre."
    },
    "en": {
-    "titular": "Wall Street opens the last day of November higher on memory chips (Micron +6.5%); Nvidia falls 1.1% ahead of Huang hearings",
+    "titular": "Chips extend their rebound (+3.6%) and Nvidia turns positive; Brent heads for an 18% drop in November",
     "esencial": [
-     "At 10:07 a.m. ET the S&P 500 was up 0.39% (7,325.95), the Nasdaq 0.73% and the Dow 0.19%; the semiconductor index gained 2.56%.",
-     "Micron rose 6.5%, TSMC 4.2% and Dell 4.6%, while Nvidia fell 1.1%: Morgan Stanley removed it from its top-pick list and replaced it with Broadcom.",
-     "For supply chain: demand for AI memory and storage remains strong; if you buy memory, drives or servers, secure first-quarter volumes and prices."
+     "At 12:37 p.m. ET the S&P 500 was up 0.56% (7,338.40), the Nasdaq 1.17% and the Dow 0.10%; the semiconductor index gained 3.58%.",
+     "Micron rose 7.8%, Broadcom 5.1% and Dell 4.8%; Nvidia went from −1.1% at the open to +0.7%, after announcing new compliance and security roles to monitor its chip exports.",
+     "For supply chain: Brent is heading for an 18% drop in November, but Houthi rebels attacked the Saudi port of Jeddah; negotiate indexed fuel surcharges and review Red Sea routes."
     ],
     "bloques": [
      {
-      "t": "How it opened",
-      "x": "Wall Street opened the last session of November higher. At 10:07 a.m. ET the S&P 500 was up 0.39% at 7,325.95, the Nasdaq 0.73% at 24,304.52 and the Dow 0.19% at 50,873.69; the VIX fell to 23.26. The semiconductor index rose 2.56%, with Micron +6.5%, TSMC +4.2% and Dell +4.6%, but Nvidia fell 1.1%. The 10-year Treasury stood at 4.96%, 3 basis points above Friday."
+      "t": "What was expected",
+      "x": "At the open, memory chips were lifting the market and Nvidia was lagging ahead of its CEO Jensen Huang’s hearings in Congress: tomorrow behind closed doors before three House committees and on Thursday publicly before the Senate."
      },
      {
-      "t": "What is moving the market",
-      "x": "Memory and storage stocks rise for a second day: Micron and SK Hynix gain more than 6%, and Seagate, Western Digital and Sandisk rose as much as 9% in early trading, according to Yahoo Finance. Morgan Stanley named Broadcom its top semiconductor pick in place of Nvidia, whose CEO, Jensen Huang, meets lawmakers behind closed doors tomorrow and appears before the Senate Banking Committee on Thursday; lawmakers will examine whether Nvidia chips reached China through intermediaries in Southeast Asia. Over the weekend OPEC+ kept its first-quarter 2027 targets and left the rest of the year until June 6. At 9:57 a.m. ET January Brent, which expires today, stood at $95.86 (+0.44%), February at $91.59 and WTI at $83.98 (+1.08%)."
+      "t": "How it is going",
+      "x": "At 12:37 p.m. ET the S&P 500 was up 0.56% at 7,338.40, the Nasdaq 1.17% at 24,412.33 and the Dow 0.10% at 50,825.84; the VIX fell 6.2% to 22.34. The semiconductor index rose 3.58%: Micron +7.8%, Broadcom +5.1%, TSMC +3.9% and Dell +4.8%. Nvidia rose 0.7%. The 10-year Treasury stood at 4.97%. January Brent, which expires today, stood at $95.82, February at $91.44 and WTI at $83.68 (+0.72%)."
      },
      {
-      "t": "What to expect",
-      "x": "The US ISM manufacturing index comes out tomorrow and the November jobs report on Friday. The market sees a Fed rate hike on December 9 as almost certain. In China, the November manufacturing and services PMIs came in below 50, in contraction."
+      "t": "What surprised",
+      "x": "Nvidia turned positive after announcing that its new chief compliance officer, a chief security officer and a vice president for national security will report to the CEO, as part of its plan to monitor chip exports with tracking technology; analysts cited by Reuters question that reporting line. In oil, Brent is heading for an 18% drop in November, its first monthly loss since June, even though Yemen’s Houthi rebels attacked Saudi Arabia’s Jeddah port and two gas facilities over the weekend, according to Reuters."
      }
     ],
-    "scm": "Demand for data center memory and storage remains strong: if you buy memory, drives or servers, secure first-quarter volumes and prices. From tomorrow the oil benchmark is February Brent, four dollars below January: use it to negotiate December fuel surcharges."
+    "scm": "With Brent down 18% for the month, negotiate indexed rather than fixed fuel surcharges. If your shipments pass through the Red Sea or the port of Jeddah, confirm alternative routes and risk surcharges with your carrier. If you buy memory, storage or servers, secure first-quarter volumes."
    },
    "pt": {
-    "titular": "Wall Street abre o último dia de novembro em alta com os chips de memória (Micron +6,5%); a Nvidia cai 1,1% antes das audiências de Huang",
+    "titular": "Os chips ampliam o repique (+3,6%) e a Nvidia passa ao positivo; o Brent caminha para queda de 18% em novembro",
     "esencial": [
-     "Às 9h07 (Cidade do México) o S&P 500 subia 0,39% (7.325,95), o Nasdaq 0,73% e o Dow 0,19%; o índice de semicondutores ganhava 2,56%.",
-     "A Micron subia 6,5%, a TSMC 4,2% e a Dell 4,6%, enquanto a Nvidia caía 1,1%: o Morgan Stanley a tirou de sua lista de ações favoritas e colocou a Broadcom no lugar.",
-     "Para supply chain: a demanda por memória e armazenamento para IA segue forte; se você compra memória, discos ou servidores, garanta volumes e preços do primeiro trimestre."
+     "Às 11h37 (Cidade do México) o S&P 500 subia 0,56% (7.338,40), o Nasdaq 1,17% e o Dow 0,10%; o índice de semicondutores ganhava 3,58%.",
+     "A Micron subia 7,8%, a Broadcom 5,1% e a Dell 4,8%; a Nvidia passou de −1,1% na abertura para +0,7%, depois de anunciar novos cargos de compliance e segurança para monitorar suas exportações de chips.",
+     "Para supply chain: o Brent caminha para queda de 18% em novembro, mas os rebeldes houthis atacaram o porto saudita de Jeddah; negocie sobretaxas de combustível indexadas e revise rotas pelo Mar Vermelho."
     ],
     "bloques": [
      {
-      "t": "Como abriu",
-      "x": "Wall Street abriu a última sessão de novembro em alta. Às 9h07 (Cidade do México) o S&P 500 subia 0,39% para 7.325,95, o Nasdaq 0,73% para 24.304,52 e o Dow 0,19% para 50.873,69; o VIX caía para 23,26. O índice de semicondutores subia 2,56%, com Micron +6,5%, TSMC +4,2% e Dell +4,6%, mas a Nvidia caía 1,1%. O Treasury de 10 anos estava em 4,96%, 3 pontos-base acima de sexta."
+      "t": "O que se esperava",
+      "x": "Na abertura, os chips de memória puxavam o mercado e a Nvidia ficava para trás antes das audiências de seu CEO, Jensen Huang, no Congresso: amanhã a portas fechadas diante de três comitês da Câmara e na quinta em público no Senado."
      },
      {
-      "t": "O que move o mercado",
-      "x": "As ações de memória e armazenamento sobem pelo segundo dia: Micron e SK Hynix ganham mais de 6%, e Seagate, Western Digital e Sandisk chegaram a subir 9% nos primeiros minutos, segundo o Yahoo Finance. O Morgan Stanley escolheu a Broadcom como sua ação favorita em semicondutores no lugar da Nvidia, cujo CEO, Jensen Huang, se reúne amanhã a portas fechadas com legisladores e na quinta depõe no Comitê Bancário do Senado; os legisladores vão examinar se chips da Nvidia chegaram à China por intermediários no Sudeste Asiático. No fim de semana a OPEP+ manteve suas metas do primeiro trimestre de 2027 e deixou para 6 de junho as do resto do ano. Às 8h57 o Brent de janeiro, que vence hoje, estava a 95,86 dólares (+0,44%), o de fevereiro a 91,59 e o WTI a 83,98 (+1,08%)."
+      "t": "Como vai",
+      "x": "Às 11h37 (Cidade do México) o S&P 500 subia 0,56% para 7.338,40, o Nasdaq 1,17% para 24.412,33 e o Dow 0,10% para 50.825,84; o VIX caía 6,2% para 22,34. O índice de semicondutores subia 3,58%: Micron +7,8%, Broadcom +5,1%, TSMC +3,9% e Dell +4,8%. A Nvidia subia 0,7%. O Treasury de 10 anos estava em 4,97%. O Brent de janeiro, que vence hoje, estava a 95,82 dólares, o de fevereiro a 91,44 e o WTI a 83,68 (+0,72%)."
      },
      {
-      "t": "O que se espera",
-      "x": "Amanhã sai o ISM industrial dos EUA e na sexta o relatório de emprego de novembro. O mercado dá como quase certa uma alta de juros do Fed em 9 de dezembro. Na China, os PMIs industrial e de serviços de novembro ficaram abaixo de 50, em contração."
+      "t": "O que surpreendeu",
+      "x": "A Nvidia passou ao positivo depois de anunciar que seu novo diretor de compliance, um diretor de segurança e um vice-presidente de segurança nacional vão se reportar ao CEO, como parte do plano para monitorar suas exportações de chips com tecnologia de rastreamento; analistas citados pela Reuters questionam essa linha de reporte. No petróleo, o Brent caminha para queda de 18% em novembro, a primeira perda mensal desde junho, embora no fim de semana os rebeldes houthis do Iêmen tenham atacado o porto saudita de Jeddah e duas instalações de gás, segundo a Reuters."
      }
     ],
-    "scm": "A demanda por memória e armazenamento para data centers segue forte: se você compra memória, discos ou servidores, garanta volumes e preços do primeiro trimestre. A partir de amanhã a referência do petróleo é o Brent de fevereiro, quatro dólares abaixo do de janeiro: use-o para negociar as sobretaxas de combustível de dezembro."
+    "scm": "Com o Brent em queda de 18% no mês, negocie sobretaxas de combustível indexadas e não fixas. Se seus embarques passam pelo Mar Vermelho ou pelo porto de Jeddah, confirme com seu armador rotas alternativas e sobretaxas de risco. Se você compra memória, armazenamento ou servidores, garanta volumes do primeiro trimestre."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: Micron, SK Hynix y Sandisk extienden su alza antes de las audiencias de Huang (30 nov 2026)",
-     "u": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html"
+     "t": "Yahoo Finance: Dow, S&P 500 y Nasdaq suben y buscan extender las ganancias de la semana pasada (30 nov 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"
     },
     {
-     "t": "Investing.com: los futuros suben con el renovado optimismo por la IA; la semana de Huang en el Congreso, en la mira (30 nov 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/futures-rise-amid-renewed-ai-093841231.html"
+     "t": "Reuters: Nvidia pone a su nuevo jefe de cumplimiento bajo el director general, lo que genera dudas de gobierno corporativo (30 nov 2026)",
+     "u": "https://finance.yahoo.com/technology/ai/articles/nvidia-deploy-tracking-tools-curb-140725127.html"
     },
     {
-     "t": "Oilprice.com: la OPEP+ se estanca porque Irak exige una cuota de producción más alta (30 nov 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/opec-deadlocked-iraq-demands-higher-063500817.html"
+     "t": "Reuters: el petróleo sube, pero va por su primera baja mensual desde junio (30 nov 2026)",
+     "u": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
     },
     {
-     "t": "Stocktwits: el petróleo sube; la OPEP+ pospone sus metas de 2027 (30 nov 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-prices-climb-overnight-opec-045340555.html"
-    },
-    {
-     "t": "Investing.com: el dólar sube y va por un noviembre fuerte; el PMI de China sigue abajo de 50 (30 nov 2026)",
-     "u": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-muted-dollar-drifts-044901738.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (30 nov 2026, 09:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (30 nov 2026, 11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-11-30-apertura-latam",
+   "id": "2026-11-30-mediodia-latam",
    "fecha": "2026-11-30",
-   "momento": "apertura",
+   "momento": "mediodia",
    "mercado": "latam",
-   "hora": "09:08 CDMX",
+   "hora": "11:38 CDMX",
    "es": {
-    "titular": "El Ibovespa sube 0.4% y el real se fortalece a 5.52; Chile y Colombia ceden ante el dólar",
+    "titular": "El Ibovespa amplía su alza a 0.6%, pero el real se debilita a 5.57; el peso colombiano cede 0.9%",
     "esencial": [
-     "A las 8:52 CDMX el Ibovespa subía 0.41% a 177,289.90 puntos; el S&P/TSX de Canadá estaba casi sin cambio (+0.01%).",
-     "A las 9:07 CDMX el dólar bajaba 0.60% a 5.52 reales y subía 0.41% a 1,033.84 pesos chilenos y 0.19% a 3,480.04 pesos colombianos.",
-     "Para supply chain: el cobre baja 0.87% a 5.55 dólares por libra; si compras insumos de cobre de Chile o Perú, no hay prisa por cerrar hoy."
+     "A las 11:22 CDMX el Ibovespa subía 0.60% a 177,634.95 puntos y el S&P/TSX de Canadá 0.10%.",
+     "A las 11:37 CDMX el dólar subía 0.27% a 5.57 reales, 0.85% a 3,502.96 pesos colombianos y 0.39% a 1,033.63 pesos chilenos.",
+     "Para supply chain: el real perdió lo que ganó en la mañana (5.52); con el dólar fuerte, escalona los pagos en monedas de la región."
     ],
     "bloques": [
      {
-      "t": "Cómo abrió",
-      "x": "A las 8:52 CDMX el Ibovespa subía 0.41% a 177,289.90 puntos, después de ganar 6.2% la semana pasada, y el S&P/TSX de Canadá estaba casi sin cambio (+0.01%). A las 9:07 CDMX el dólar bajaba 0.60% a 5.52 reales y subía 0.41% a 1,033.84 pesos chilenos y 0.19% a 3,480.04 pesos colombianos."
+      "t": "Lo que se esperaba",
+      "x": "En la apertura, el Ibovespa subía 0.41% y el real se fortalecía a 5.52 por dólar, mientras los pesos chileno y colombiano cedían."
      },
      {
-      "t": "Lo que mueve al mercado",
-      "x": "El dólar se fortalece en el mundo por la expectativa de un alza de tasas de la Fed el 9 de diciembre, según Investing.com. El cobre bajaba 0.87% a 5.55 dólares por libra. La OPEP+ mantuvo sus metas del primer trimestre de 2027 y dejó para junio las del resto del año; hubo reportes de que EE. UU. animó a Irak y a Venezuela a salir de la OPEP, según Oilprice.com."
+      "t": "Cómo va",
+      "x": "A las 11:22 CDMX el Ibovespa subía 0.60% a 177,634.95 puntos y el S&P/TSX de Canadá 0.10%. A las 11:37 CDMX el dólar subía 0.27% a 5.57 reales, 0.85% a 3,502.96 pesos colombianos y 0.39% a 1,033.63 pesos chilenos. El cobre bajaba 0.96% a 5.55 dólares por libra."
      },
      {
-      "t": "Qué se espera",
-      "x": "Mañana sale el ISM manufacturero de EE. UU. y el viernes el reporte de empleo, que mueven a las monedas de la región."
+      "t": "Lo que sorprendió",
+      "x": "El real perdió su avance de la mañana con el dólar fuerte en el mundo: el índice del dólar subía 0.50%. El petróleo sube en el día, pero el Brent va por una caída de 18% en noviembre, según Reuters."
      }
     ],
-    "scm": "Con el cobre a la baja, no hay prisa por cerrar hoy compras de insumos de cobre de Chile o Perú; escalona los pagos en pesos chilenos y colombianos y aprovecha el real más fuerte si tienes pagos pendientes en Brasil."
+    "scm": "Con el dólar fuerte frente a todas las monedas de la región, escalona los pagos en reales, pesos chilenos y colombianos. Con el cobre a la baja, no hay prisa por cerrar compras de insumos de cobre de Chile o Perú."
    },
    "en": {
-    "titular": "The Ibovespa rises 0.4% and the real strengthens to 5.52; Chile and Colombia slip against the dollar",
+    "titular": "The Ibovespa extends its gain to 0.6%, but the real weakens to 5.57; the Colombian peso slips 0.9%",
     "esencial": [
-     "At 9:52 a.m. ET the Ibovespa was up 0.41% at 177,289.90 points; Canada's S&P/TSX was nearly flat (+0.01%).",
-     "At 10:07 a.m. ET the dollar fell 0.60% to 5.52 reais and rose 0.41% to 1,033.84 Chilean pesos and 0.19% to 3,480.04 Colombian pesos.",
-     "For supply chain: copper falls 0.87% to $5.55 per pound; if you buy copper inputs from Chile or Peru, there is no rush to close today."
+     "At 12:22 p.m. ET the Ibovespa was up 0.60% at 177,634.95 points and Canada's S&P/TSX 0.10%.",
+     "At 12:37 p.m. ET the dollar was up 0.27% at 5.57 reais, 0.85% at 3,502.96 Colombian pesos and 0.39% at 1,033.63 Chilean pesos.",
+     "For supply chain: the real gave back its morning gain (5.52); with a strong dollar, stagger payments in regional currencies."
     ],
     "bloques": [
      {
-      "t": "How it opened",
-      "x": "At 9:52 a.m. ET the Ibovespa was up 0.41% at 177,289.90 points, after gaining 6.2% last week, and Canada's S&P/TSX was nearly flat (+0.01%). At 10:07 a.m. ET the dollar fell 0.60% to 5.52 reais and rose 0.41% to 1,033.84 Chilean pesos and 0.19% to 3,480.04 Colombian pesos."
+      "t": "What was expected",
+      "x": "At the open, the Ibovespa was up 0.41% and the real strengthened to 5.52 per dollar, while the Chilean and Colombian pesos slipped."
      },
      {
-      "t": "What is moving the market",
-      "x": "The dollar is strengthening globally on expectations of a Fed rate hike on December 9, according to Investing.com. Copper fell 0.87% to $5.55 per pound. OPEC+ kept its first-quarter 2027 targets and left the rest of the year until June; there were reports that the US encouraged Iraq and Venezuela to leave OPEC, according to Oilprice.com."
+      "t": "How it is going",
+      "x": "At 12:22 p.m. ET the Ibovespa was up 0.60% at 177,634.95 points and Canada's S&P/TSX 0.10%. At 12:37 p.m. ET the dollar was up 0.27% at 5.57 reais, 0.85% at 3,502.96 Colombian pesos and 0.39% at 1,033.63 Chilean pesos. Copper fell 0.96% to $5.55 per pound."
      },
      {
-      "t": "What to expect",
-      "x": "The US ISM manufacturing index comes out tomorrow and the jobs report on Friday, both of which move regional currencies."
+      "t": "What surprised",
+      "x": "The real gave back its morning gain with the dollar strong globally: the dollar index rose 0.50%. Oil is up on the day, but Brent is heading for an 18% drop in November, according to Reuters."
      }
     ],
-    "scm": "With copper falling, there is no rush to close copper input purchases from Chile or Peru today; stagger payments in Chilean and Colombian pesos and take advantage of the stronger real if you have pending payments in Brazil."
+    "scm": "With the dollar strong against all regional currencies, stagger payments in reais and Chilean and Colombian pesos. With copper falling, there is no rush to close copper input purchases from Chile or Peru."
    },
    "pt": {
-    "titular": "O Ibovespa sobe 0,4% e o real se fortalece para 5,52; Chile e Colômbia cedem frente ao dólar",
+    "titular": "O Ibovespa amplia a alta para 0,6%, mas o real se enfraquece para 5,57; o peso colombiano cede 0,9%",
     "esencial": [
-     "Às 8h52 (Cidade do México) o Ibovespa subia 0,41% para 177.289,90 pontos; o S&P/TSX do Canadá estava quase estável (+0,01%).",
-     "Às 9h07 o dólar caía 0,60% para R$ 5,52 e subia 0,41% para 1.033,84 pesos chilenos e 0,19% para 3.480,04 pesos colombianos.",
-     "Para supply chain: o cobre cai 0,87% para 5,55 dólares por libra; se você compra insumos de cobre do Chile ou do Peru, não há pressa para fechar hoje."
+     "Às 11h22 (Cidade do México) o Ibovespa subia 0,60% para 177.634,95 pontos e o S&P/TSX do Canadá 0,10%.",
+     "Às 11h37 o dólar subia 0,27% para R$ 5,57, 0,85% para 3.502,96 pesos colombianos e 0,39% para 1.033,63 pesos chilenos.",
+     "Para supply chain: o real perdeu o que ganhou de manhã (5,52); com o dólar forte, escalone os pagamentos em moedas da região."
     ],
     "bloques": [
      {
-      "t": "Como abriu",
-      "x": "Às 8h52 (Cidade do México) o Ibovespa subia 0,41% para 177.289,90 pontos, depois de ganhar 6,2% na semana passada, e o S&P/TSX do Canadá estava quase estável (+0,01%). Às 9h07 o dólar caía 0,60% para R$ 5,52 e subia 0,41% para 1.033,84 pesos chilenos e 0,19% para 3.480,04 pesos colombianos."
+      "t": "O que se esperava",
+      "x": "Na abertura, o Ibovespa subia 0,41% e o real se fortalecia para 5,52 por dólar, enquanto os pesos chileno e colombiano cediam."
      },
      {
-      "t": "O que move o mercado",
-      "x": "O dólar se fortalece no mundo pela expectativa de uma alta de juros do Fed em 9 de dezembro, segundo a Investing.com. O cobre caía 0,87% para 5,55 dólares por libra. A OPEP+ manteve suas metas do primeiro trimestre de 2027 e deixou para junho as do resto do ano; houve notícias de que os EUA incentivaram o Iraque e a Venezuela a sair da OPEP, segundo a Oilprice.com."
+      "t": "Como vai",
+      "x": "Às 11h22 (Cidade do México) o Ibovespa subia 0,60% para 177.634,95 pontos e o S&P/TSX do Canadá 0,10%. Às 11h37 o dólar subia 0,27% para R$ 5,57, 0,85% para 3.502,96 pesos colombianos e 0,39% para 1.033,63 pesos chilenos. O cobre caía 0,96% para 5,55 dólares por libra."
      },
      {
-      "t": "O que se espera",
-      "x": "Amanhã sai o ISM industrial dos EUA e na sexta o relatório de emprego, que movem as moedas da região."
+      "t": "O que surpreendeu",
+      "x": "O real perdeu o avanço da manhã com o dólar forte no mundo: o índice do dólar subia 0,50%. O petróleo sobe no dia, mas o Brent caminha para queda de 18% em novembro, segundo a Reuters."
      }
     ],
-    "scm": "Com o cobre em queda, não há pressa para fechar hoje compras de insumos de cobre do Chile ou do Peru; escalone os pagamentos em pesos chilenos e colombianos e aproveite o real mais forte se tiver pagamentos pendentes no Brasil."
+    "scm": "Com o dólar forte frente a todas as moedas da região, escalone os pagamentos em reais e pesos chilenos e colombianos. Com o cobre em queda, não há pressa para fechar compras de insumos de cobre do Chile ou do Peru."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (30 nov 2026, 09:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (30 nov 2026, 11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
+    },
+    {
+     "t": "Reuters: el petróleo sube, pero va por su primera baja mensual desde junio (30 nov 2026)",
+     "u": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
     },
     {
      "t": "Investing.com: el dólar sube y va por un noviembre fuerte; el PMI de China sigue abajo de 50 (30 nov 2026)",
      "u": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-muted-dollar-drifts-044901738.html"
-    },
-    {
-     "t": "Oilprice.com: la OPEP+ se estanca porque Irak exige una cuota de producción más alta (30 nov 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/opec-deadlocked-iraq-demands-higher-063500817.html"
     },
     {
      "t": "Mr. Supply Chain México: mapa de calor de América",
@@ -199,79 +191,79 @@
    ]
   },
   "mexico": {
-   "id": "2026-11-30-apertura-mexico",
+   "id": "2026-11-30-mediodia-mexico",
    "fecha": "2026-11-30",
-   "momento": "apertura",
+   "momento": "mediodia",
    "mercado": "mexico",
-   "hora": "09:08 CDMX",
+   "hora": "11:38 CDMX",
    "es": {
-    "titular": "El IPC sube 0.2% y el peso opera en 19.72; hoy rige el FIX de 19.7203 y mañana el de 19.6598",
+    "titular": "El IPC pasa a terreno negativo (−0.2%) con Grupo México y Walmex; el peso se debilita a 19.73",
     "esencial": [
-     "A las 8:47 CDMX el S&P/BMV IPC subía 0.23% a 71,823.82 puntos; a las 9:07 CDMX el peso estaba en 19.72 por dólar (+0.45% el dólar).",
-     "Hoy rige para pagos el FIX de 19.7203; el que Banxico determinó el viernes fue de 19.6598 y rige mañana.",
-     "Para supply chain: con el dólar fuerte en el mundo y datos de EE. UU. esta semana, escalona las compras de dólares y compara el FIX con el tipo de mercado antes de pagar."
+     "A las 11:17 CDMX el S&P/BMV IPC bajaba 0.17% a 71,539.12 puntos, después de subir 0.23% en la apertura.",
+     "Grupo México bajaba 1.67% con el cobre y Walmex 0.96%; a las 11:37 CDMX el peso estaba en 19.73 por dólar (+0.53% el dólar).",
+     "Para supply chain: mañana rige un FIX de 19.6598, más bajo que el tipo de mercado; si el pago puede esperar un día, compáralo antes de pagar."
     ],
     "bloques": [
      {
-      "t": "Cómo abrió",
-      "x": "A las 8:47 CDMX el S&P/BMV IPC subía 0.23% a 71,823.82 puntos, después de ganar 4.3% la semana pasada. Walmex subía 0.09% y Cemex 0.30%, mientras Grupo México bajaba 0.66% con el cobre. A las 9:07 CDMX el peso estaba en 19.72 por dólar (+0.45% el dólar)."
+      "t": "Lo que se esperaba",
+      "x": "En la apertura, el IPC subía 0.23% y el peso estaba en 19.72, con el dólar fuerte en el mundo por la expectativa de un alza de tasas de la Fed el 9 de diciembre."
      },
      {
-      "t": "Lo que mueve al mercado",
-      "x": "El dólar sube en el mundo y va por su mayor alza mensual desde junio, porque el mercado da casi por segura un alza de tasas de la Fed el 9 de diciembre, según Investing.com. Hoy rige para pagos el FIX de 19.7203; el que Banxico determinó el viernes, de 19.6598 (−0.31%), se publica hoy en el DOF y rige mañana. El cobre bajaba 0.87% a 5.55 dólares por libra."
+      "t": "Cómo va",
+      "x": "A las 11:17 CDMX el S&P/BMV IPC bajaba 0.17% a 71,539.12 puntos: Grupo México −1.67%, Walmex −0.96% y Cemex +0.40%. A las 11:37 CDMX el peso estaba en 19.73 por dólar (+0.53% el dólar). Hoy rige para pagos el FIX de 19.7203 y mañana el de 19.6598."
      },
      {
-      "t": "Qué se espera",
-      "x": "Mañana sale el ISM manufacturero de EE. UU. y el viernes el reporte de empleo de noviembre, datos que mueven al peso. El 9 de diciembre la Fed anuncia su decisión de tasas."
+      "t": "Lo que sorprendió",
+      "x": "El IPC no siguió a Wall Street y pasó a terreno negativo, con la baja del cobre (−0.96%, a 5.55 dólares por libra) pesando sobre Grupo México. El índice del dólar subía 0.50% a 104.53."
      }
     ],
-    "scm": "Hoy los pagos en dólares al FIX se liquidan a 19.7203 y mañana a 19.6598: si el pago puede esperar un día, revisa la diferencia. Con el ISM y el empleo de EE. UU. esta semana, escalona tus compras de dólares."
+    "scm": "Con el dólar fuerte, escalona tus compras de dólares esta semana: mañana el FIX baja a 19.6598, pero el mercado opera en 19.73. Con el cobre a la baja, no hay prisa por cerrar compras de cable y conectores."
    },
    "en": {
-    "titular": "The IPC rises 0.2% and the peso trades at 19.72; today the 19.7203 FIX applies and tomorrow the 19.6598 one",
+    "titular": "The IPC turns negative (−0.2%) on Grupo México and Walmex; the peso weakens to 19.73",
     "esencial": [
-     "At 8:47 a.m. Mexico City time the S&P/BMV IPC was up 0.23% at 71,823.82 points; at 9:07 a.m. the peso stood at 19.72 per dollar (dollar +0.45%).",
-     "Today the 19.7203 FIX applies to payments; the one Banxico set on Friday was 19.6598 and applies tomorrow.",
-     "For supply chain: with a strong dollar globally and US data this week, stagger dollar purchases and compare the FIX with the market rate before paying."
+     "At 11:17 a.m. Mexico City time the S&P/BMV IPC was down 0.17% at 71,539.12 points, after rising 0.23% at the open.",
+     "Grupo México fell 1.67% with copper and Walmex 0.96%; at 11:37 a.m. the peso stood at 19.73 per dollar (dollar +0.53%).",
+     "For supply chain: tomorrow a 19.6598 FIX applies, lower than the market rate; if the payment can wait a day, compare before paying."
     ],
     "bloques": [
      {
-      "t": "How it opened",
-      "x": "At 8:47 a.m. Mexico City time the S&P/BMV IPC was up 0.23% at 71,823.82 points, after gaining 4.3% last week. Walmex rose 0.09% and Cemex 0.30%, while Grupo México fell 0.66% with copper. At 9:07 a.m. the peso stood at 19.72 per dollar (dollar +0.45%)."
+      "t": "What was expected",
+      "x": "At the open, the IPC was up 0.23% and the peso stood at 19.72, with the dollar strong globally on expectations of a Fed rate hike on December 9."
      },
      {
-      "t": "What is moving the market",
-      "x": "The dollar is rising globally and heading for its biggest monthly gain since June, as the market sees a Fed rate hike on December 9 as almost certain, according to Investing.com. Today the 19.7203 FIX applies to payments; the one Banxico set on Friday, 19.6598 (−0.31%), is published today in the DOF and applies tomorrow. Copper fell 0.87% to $5.55 per pound."
+      "t": "How it is going",
+      "x": "At 11:17 a.m. Mexico City time the S&P/BMV IPC was down 0.17% at 71,539.12 points: Grupo México −1.67%, Walmex −0.96% and Cemex +0.40%. At 11:37 a.m. the peso stood at 19.73 per dollar (dollar +0.53%). Today the 19.7203 FIX applies to payments and tomorrow the 19.6598 one."
      },
      {
-      "t": "What to expect",
-      "x": "The US ISM manufacturing index comes out tomorrow and the November jobs report on Friday, data that move the peso. On December 9 the Fed announces its rate decision."
+      "t": "What surprised",
+      "x": "The IPC did not follow Wall Street and turned negative, with lower copper (−0.96% to $5.55 per pound) weighing on Grupo México. The dollar index rose 0.50% to 104.53."
      }
     ],
-    "scm": "Today dollar payments at the FIX settle at 19.7203 and tomorrow at 19.6598: if the payment can wait a day, check the difference. With the US ISM and jobs data this week, stagger your dollar purchases."
+    "scm": "With a strong dollar, stagger your dollar purchases this week: tomorrow the FIX drops to 19.6598, but the market trades at 19.73. With copper falling, there is no rush to close cable and connector purchases."
    },
    "pt": {
-    "titular": "O IPC sobe 0,2% e o peso opera em 19,72; hoje vale o FIX de 19,7203 e amanhã o de 19,6598",
+    "titular": "O IPC passa ao negativo (−0,2%) com Grupo México e Walmex; o peso se enfraquece para 19,73",
     "esencial": [
-     "Às 8h47 (Cidade do México) o S&P/BMV IPC subia 0,23% para 71.823,82 pontos; às 9h07 o peso estava em 19,72 por dólar (dólar +0,45%).",
-     "Hoje vale para pagamentos o FIX de 19,7203; o definido na sexta pelo Banxico foi de 19,6598 e vale amanhã.",
-     "Para supply chain: com o dólar forte no mundo e dados dos EUA nesta semana, escalone as compras de dólares e compare o FIX com a taxa de mercado antes de pagar."
+     "Às 11h17 (Cidade do México) o S&P/BMV IPC caía 0,17% para 71.539,12 pontos, depois de subir 0,23% na abertura.",
+     "O Grupo México caía 1,67% com o cobre e a Walmex 0,96%; às 11h37 o peso estava em 19,73 por dólar (dólar +0,53%).",
+     "Para supply chain: amanhã vale um FIX de 19,6598, menor que a taxa de mercado; se o pagamento puder esperar um dia, compare antes de pagar."
     ],
     "bloques": [
      {
-      "t": "Como abriu",
-      "x": "Às 8h47 (Cidade do México) o S&P/BMV IPC subia 0,23% para 71.823,82 pontos, depois de ganhar 4,3% na semana passada. A Walmex subia 0,09% e a Cemex 0,30%, enquanto o Grupo México caía 0,66% com o cobre. Às 9h07 o peso estava em 19,72 por dólar (dólar +0,45%)."
+      "t": "O que se esperava",
+      "x": "Na abertura, o IPC subia 0,23% e o peso estava em 19,72, com o dólar forte no mundo pela expectativa de uma alta de juros do Fed em 9 de dezembro."
      },
      {
-      "t": "O que move o mercado",
-      "x": "O dólar sobe no mundo e caminha para sua maior alta mensal desde junho, porque o mercado dá como quase certa uma alta de juros do Fed em 9 de dezembro, segundo a Investing.com. Hoje vale para pagamentos o FIX de 19,7203; o definido na sexta pelo Banxico, de 19,6598 (−0,31%), é publicado hoje no DOF e vale amanhã. O cobre caía 0,87% para 5,55 dólares por libra."
+      "t": "Como vai",
+      "x": "Às 11h17 (Cidade do México) o S&P/BMV IPC caía 0,17% para 71.539,12 pontos: Grupo México −1,67%, Walmex −0,96% e Cemex +0,40%. Às 11h37 o peso estava em 19,73 por dólar (dólar +0,53%). Hoje vale para pagamentos o FIX de 19,7203 e amanhã o de 19,6598."
      },
      {
-      "t": "O que se espera",
-      "x": "Amanhã sai o ISM industrial dos EUA e na sexta o relatório de emprego de novembro, dados que movem o peso. Em 9 de dezembro o Fed anuncia sua decisão de juros."
+      "t": "O que surpreendeu",
+      "x": "O IPC não acompanhou Wall Street e passou ao negativo, com a queda do cobre (−0,96%, para 5,55 dólares por libra) pesando sobre o Grupo México. O índice do dólar subia 0,50% para 104,53."
      }
     ],
-    "scm": "Hoje os pagamentos em dólares ao FIX se liquidam a 19,7203 e amanhã a 19,6598: se o pagamento puder esperar um dia, verifique a diferença. Com o ISM e o emprego dos EUA nesta semana, escalone suas compras de dólares."
+    "scm": "Com o dólar forte, escalone suas compras de dólares nesta semana: amanhã o FIX cai para 19,6598, mas o mercado opera em 19,73. Com o cobre em queda, não há pressa para fechar compras de cabos e conectores."
    },
    "fuentes": [
     {
@@ -283,11 +275,7 @@
      "u": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp"
     },
     {
-     "t": "Investing.com: el dólar sube y va por un noviembre fuerte; el PMI de China sigue abajo de 50 (30 nov 2026)",
-     "u": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-muted-dollar-drifts-044901738.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (30 nov 2026, 09:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (30 nov 2026, 11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -295,8 +283,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "Los chips de memoria empujan a Wall Street y Nvidia se rezaga antes de las audiencias de Huang; la OPEP+ deja para junio sus cuotas de 2027",
-   "resumen": "El lunes trae tres señales para supply chain. La demanda de memoria y almacenamiento para centros de datos sigue fuerte: Micron sube 6.5% y el índice de semiconductores 2.6%, mientras Nvidia baja antes de que su director comparezca en el Congreso. La OPEP+ no cambia su producción hasta marzo y el Brent de febrero, la nueva referencia, está cuatro dólares abajo del de enero. Y el dólar sigue fuerte: el peso opera en 19.72 y mañana rige un FIX de 19.6598, más bajo que el de hoy.",
+   "titular": "Los chips amplían su rebote y Nvidia pasa a positivo; el IPC y el peso se quedan atrás con el dólar fuerte",
+   "resumen": "A media sesión, el lunes se ve mejor en Wall Street que en la apertura: los semiconductores suben 3.6% con Micron (+7.8%) y Broadcom (+5.1%), y Nvidia pasa a terreno positivo tras anunciar nuevos controles de cumplimiento para sus exportaciones de chips. En México el IPC pasa a −0.2% y el peso se debilita a 19.73 con el dólar fuerte. El Brent va por una caída de 18% en noviembre, aunque los ataques de los hutíes al puerto saudí de Yeda mantienen el riesgo en el Mar Rojo.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -397,8 +385,8 @@
    ]
   },
   "en": {
-   "titular": "Memory chips lift Wall Street and Nvidia lags ahead of Huang hearings; OPEC+ pushes its 2027 quotas to June",
-   "resumen": "Monday brings three signals for supply chain. Demand for data center memory and storage remains strong: Micron rises 6.5% and the semiconductor index 2.6%, while Nvidia falls before its CEO appears before Congress. OPEC+ will not change output until March, and February Brent, the new benchmark, is four dollars below January. And the dollar remains strong: the peso trades at 19.72 and tomorrow a 19.6598 FIX applies, lower than today’s.",
+   "titular": "Chips extend their rebound and Nvidia turns positive; the IPC and peso lag with a strong dollar",
+   "resumen": "At midday, Monday looks better on Wall Street than at the open: semiconductors rise 3.6% on Micron (+7.8%) and Broadcom (+5.1%), and Nvidia turns positive after announcing new compliance controls for its chip exports. In Mexico the IPC turns to −0.2% and the peso weakens to 19.73 with a strong dollar. Brent is heading for an 18% drop in November, though Houthi attacks on the Saudi port of Jeddah keep Red Sea risk high.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -499,8 +487,8 @@
    ]
   },
   "pt": {
-   "titular": "Os chips de memória impulsionam Wall Street e a Nvidia fica para trás antes das audiências de Huang; a OPEP+ deixa para junho suas cotas de 2027",
-   "resumen": "A segunda traz três sinais para supply chain. A demanda por memória e armazenamento para data centers segue forte: a Micron sobe 6,5% e o índice de semicondutores 2,6%, enquanto a Nvidia cai antes de seu CEO depor no Congresso. A OPEP+ não muda a produção até março e o Brent de fevereiro, a nova referência, está quatro dólares abaixo do de janeiro. E o dólar segue forte: o peso opera em 19,72 e amanhã vale um FIX de 19,6598, menor que o de hoje.",
+   "titular": "Os chips ampliam o repique e a Nvidia passa ao positivo; o IPC e o peso ficam para trás com o dólar forte",
+   "resumen": "No meio da sessão, a segunda parece melhor em Wall Street que na abertura: os semicondutores sobem 3,6% com Micron (+7,8%) e Broadcom (+5,1%), e a Nvidia passa ao positivo após anunciar novos controles de compliance para suas exportações de chips. No México o IPC passa a −0,2% e o peso se enfraquece para 19,73 com o dólar forte. O Brent caminha para queda de 18% em novembro, embora os ataques houthis ao porto saudita de Jeddah mantenham o risco no Mar Vermelho.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -606,8 +594,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 71823.82,
-   "cambio": 0.23,
+   "valor": 71539.12,
+   "cambio": -0.17,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -615,8 +603,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7325.95,
-   "cambio": 0.39,
+   "valor": 7338.4,
+   "cambio": 0.56,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -624,8 +612,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 24304.52,
-   "cambio": 0.73,
+   "valor": 24412.33,
+   "cambio": 1.17,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -633,8 +621,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 50873.69,
-   "cambio": 0.19,
+   "valor": 50825.84,
+   "cambio": 0.1,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -642,8 +630,8 @@
    "nombre": "Euro Stoxx 50",
    "name_en": "Euro Stoxx 50",
    "grupo": "bolsa",
-   "valor": 6108.19,
-   "cambio": 0.31,
+   "valor": 6092.09,
+   "cambio": 0.05,
    "unidad": "puntos",
    "name_pt": "Euro Stoxx 50"
   },
@@ -669,8 +657,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.72,
-   "cambio": 0.45,
+   "valor": 19.73,
+   "cambio": 0.53,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -678,8 +666,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0887,
-   "cambio": -0.48,
+   "valor": 1.0874,
+   "cambio": -0.59,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -687,8 +675,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 159.58,
-   "cambio": 0.04,
+   "valor": 159.72,
+   "cambio": 0.13,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -696,8 +684,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 83.98,
-   "cambio": 1.08,
+   "valor": 83.68,
+   "cambio": 0.72,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -705,8 +693,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 95.86,
-   "cambio": 0.44,
+   "valor": 95.82,
+   "cambio": 0.4,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -723,8 +711,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3675.8,
-   "cambio": 0.2,
+   "valor": 3660.8,
+   "cambio": -0.21,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -733,7 +721,7 @@
    "name_en": "Copper",
    "grupo": "materia_prima",
    "valor": 5.55,
-   "cambio": -0.87,
+   "cambio": -0.96,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -741,7 +729,7 @@
    "nombre": "Treasury 10 años",
    "name_en": "10-yr Treasury",
    "grupo": "bono",
-   "valor": 4.96,
+   "valor": 4.97,
    "cambio": 3,
    "unidad": "%",
    "name_pt": "Título do Tesouro 10 anos"
@@ -768,8 +756,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 58840.31,
-   "cambio": -1.86,
+   "valor": 58944.95,
+   "cambio": -1.68,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
