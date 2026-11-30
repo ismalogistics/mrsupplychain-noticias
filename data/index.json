@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-11-30-apertura-global",
+   "fecha": "2026-11-30",
+   "momento": "apertura",
+   "mercado": "global",
+   "titular_es": "Wall Street abre noviembre en alza con los chips de memoria (Micron +6.5%); Nvidia baja 1.1% antes de las audiencias de Huang",
+   "titular_en": "Wall Street opens the last day of November higher on memory chips (Micron +6.5%); Nvidia falls 1.1% ahead of Huang hearings",
+   "titular_pt": "Wall Street abre o último dia de novembro em alta com os chips de memória (Micron +6,5%); a Nvidia cai 1,1% antes das audiências de Huang"
+  },
+  {
+   "id": "2026-11-30-apertura-latam",
+   "fecha": "2026-11-30",
+   "momento": "apertura",
+   "mercado": "latam",
+   "titular_es": "El Ibovespa sube 0.4% y el real se fortalece a 5.52; Chile y Colombia ceden ante el dólar",
+   "titular_en": "The Ibovespa rises 0.4% and the real strengthens to 5.52; Chile and Colombia slip against the dollar",
+   "titular_pt": "O Ibovespa sobe 0,4% e o real se fortalece para 5,52; Chile e Colômbia cedem frente ao dólar"
+  },
+  {
+   "id": "2026-11-30-apertura-mexico",
+   "fecha": "2026-11-30",
+   "momento": "apertura",
+   "mercado": "mexico",
+   "titular_es": "El IPC sube 0.2% y el peso opera en 19.72; hoy rige el FIX de 19.7203 y mañana el de 19.6598",
+   "titular_en": "The IPC rises 0.2% and the peso trades at 19.72; today the 19.7203 FIX applies and tomorrow the 19.6598 one",
+   "titular_pt": "O IPC sobe 0,2% e o peso opera em 19,72; hoje vale o FIX de 19,7203 e amanhã o de 19,6598"
+  },
+  {
    "id": "2026-11-30-premercado-global",
    "fecha": "2026-11-30",
    "momento": "premercado",
@@ -782,33 +809,6 @@
    "titular_es": "El peso recupera terreno a 18.80 tras su desplome; hoy rige para pagos el FIX de 18.4677",
    "titular_en": "The peso regains ground at 18.80 after its slump; the 18.4677 FIX applies to payments today",
    "titular_pt": "O peso recupera terreno em 18,80 depois do tombo; hoje vale para pagamentos o FIX de 18,4677"
-  },
-  {
-   "id": "2026-11-18-cierre-global",
-   "fecha": "2026-11-18",
-   "momento": "cierre",
-   "mercado": "global",
-   "titular_es": "Las minutas de la Fed anticipan más alzas: el Dow cae 1.1%, el oro 3.5% y el cobre 5.2%",
-   "titular_en": "Fed minutes point to more hikes: the Dow falls 1.1%, gold 3.5% and copper 5.2%",
-   "titular_pt": "A ata do Fed antecipa mais altas: o Dow cai 1,1%, o ouro 3,5% e o cobre 5,2%"
-  },
-  {
-   "id": "2026-11-18-cierre-latam",
-   "fecha": "2026-11-18",
-   "momento": "cierre",
-   "mercado": "latam",
-   "titular_es": "Perú cae 4.4% y Canadá 2.1% con el desplome de los metales; las monedas de la región se debilitan",
-   "titular_en": "Peru falls 4.4% and Canada 2.1% as metals plunge; the region's currencies weaken",
-   "titular_pt": "O Peru cai 4,4% e o Canadá 2,1% com o tombo dos metais; as moedas da região se enfraquecem"
-  },
-  {
-   "id": "2026-11-18-cierre-mexico",
-   "fecha": "2026-11-18",
-   "momento": "cierre",
-   "mercado": "mexico",
-   "titular_es": "El peso se desploma 2.7% a 18.90, la moneda más castigada del día; el IPC cae 1.8%",
-   "titular_en": "The peso plunges 2.7% to 18.90, the day's worst-hit currency; the IPC falls 1.8%",
-   "titular_pt": "O peso despenca 2,7% para 18,90, a moeda mais castigada do dia; o IPC cai 1,8%"
   }
  ]
 }
