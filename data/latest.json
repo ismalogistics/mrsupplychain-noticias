@@ -1,229 +1,193 @@
 {
- "actualizado": "2026-11-27T21:19:25Z",
- "momento": "cierre",
+ "actualizado": "2026-11-30T11:11:01Z",
+ "momento": "premercado",
  "briefs": {
   "global": {
-   "id": "2026-11-27-cierre-global",
-   "fecha": "2026-11-27",
-   "momento": "cierre",
+   "id": "2026-11-30-premercado-global",
+   "fecha": "2026-11-30",
+   "momento": "premercado",
    "mercado": "global",
-   "hora": "15:15 CDMX",
-   "fin_de_semana": true,
+   "hora": "05:08 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "Wall Street rebota en la semana: el S&P 500 gana 5.6% y el Nasdaq 6.7% tras su peor semana desde 2025; el Brent sube 3%",
+    "titular": "Asia vuela con la IA (Corea +6.2%, Nikkei arriba de 60,000) y la OPEP+ deja para junio sus cuotas de 2027",
     "esencial": [
-     "El viernes el S&P 500 cerró en 7,297.49 (+1.60%), el Nasdaq en 24,129.50 (+2.31%) y el Dow en 50,774.94 (+1.18%); en la semana ganaron 5.6%, 6.7% y 5.5%.",
-     "El Brent de enero cerró en 95.44 dólares y subió cerca de 3% en la semana, su primera ganancia de noviembre, por los ataques en Ormuz y a refinerías saudíes, según Reuters.",
-     "Para el fin de semana: la OPEP+ decide el domingo; el lunes rige un FIX de 19.7203 y el martes sale el ISM manufacturero de EE. UU."
+     "A las 4:59 CDMX los futuros del Nasdaq 100 subían 1.13%, los del S&P 500 0.59% y los del Dow 0.34%; el KOSPI cerró con +6.21%, Taiwán con +4.61% y el Nikkei con +2.32%, a un récord de 60,070.75.",
+     "El domingo la OPEP+ mantuvo sus metas de producción del primer trimestre de 2027 y dejó para el 6 de junio la decisión del resto del año; el Brent de enero, que vence hoy, estaba en 96.00 dólares y el de febrero en 91.49.",
+     "Para supply chain: es semana de datos de EE. UU. (ISM manufacturero el martes y empleo el viernes); con el petróleo rumbo a su primera baja mensual desde junio, negocia los recargos de combustible de diciembre con referencia al contrato de febrero."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "El viernes, en una sesión corta, el S&P 500 cerró en 7,297.49 (+1.60%), el Nasdaq en 24,129.50 (+2.31%) y el Dow en 50,774.94 (+1.18%); el VIX bajó 11% a 23.8. En la semana, el S&P 500 ganó 5.6%, el Nasdaq 6.7% y el Dow 5.5%, después de su peor semana desde abril de 2025. El índice de semiconductores subió 4.7% el viernes y 9.2% en la semana; Nvidia ganó cerca de 20% en la semana tras el regreso de Jensen Huang, Micron subió 7.6% el viernes y Anthropic 11.0%, a 91.88 dólares. El Treasury a 10 años terminó en 4.94%."
+      "t": "Lo que pasó el fin de semana",
+      "x": "El domingo la OPEP+ mantuvo sin cambio sus metas de producción del primer trimestre de 2027, pero no se puso de acuerdo en las cuotas del resto del año: Irak pide una cuota más alta y la decisión quedó para el 6 de junio, o antes si el mercado lo permite, según Oilprice.com y Stocktwits. Además, hubo reportes de que EE. UU. animó a Irak y a Venezuela a salir de la OPEP. En China, los índices PMI de manufactura y de servicios de noviembre quedaron abajo de 50, en contracción, según Investing.com. Esta semana el director de Nvidia, Jensen Huang, se reúne el martes a puerta cerrada con legisladores de EE. UU. y el jueves comparece en público ante el Comité Bancario del Senado."
      },
      {
-      "t": "Por qué",
-      "x": "La tecnología se recuperó tras la venta de las semanas anteriores, aunque con alta volatilidad: el martes el índice de chips cayó 7.9%. El dato de inflación PCE del miércoles (subyacente de 3.3%) dejó casi segura un alza de la Fed en diciembre, y el Libro Beige reportó presiones de costos sostenidas. EE. UU. propuso aranceles de 15% a 35% a 14 economías de Asia y Europa, que entrarían en 2027 tras consulta pública. El consumo de fin de año arrancó fuerte: Adobe espera un gasto en línea 6.7% mayor y la NRF ventas por más de un billón de dólares."
+      "t": "Asia, Europa y futuros",
+      "x": "Asia cerró con fuertes alzas por el optimismo en la IA: KOSPI +6.21% (5,221.17), Taiwán +4.61%, Nikkei +2.32% (60,070.75, récord), Shanghái +1.89% y Hang Seng +0.92%. A las 4:54 CDMX Europa subía poco: Euro Stoxx 50 +0.36% (6,111.41), FTSE 100 +0.24% y DAX +0.14%. A las 4:59 CDMX los futuros del Nasdaq 100 subían 1.13%, los del S&P 500 0.59% y los del Dow 0.34%; el VIX bajaba a 23.41. El Brent de enero, que vence hoy, estaba en 96.00 dólares (+0.59%) y el de febrero en 91.49; el WTI subía 0.97% a 83.89. El oro subía 0.55% a 3,688.60 dólares y el cobre estaba estable en 5.60 dólares por libra."
      },
      {
-      "t": "Materias primas",
-      "x": "El Brent de enero cerró en 95.44 dólares (−1.13 dólares el viernes) y ganó cerca de 3% en la semana, después de que dos petroleros explotaron con minas en Ormuz y los hutíes atacaron las refinerías saudíes de Ras Tanura y Jazan; el WTI cerró en 83.08 y perdió 0.9% en la semana, según Reuters. El diésel en futuros cerró en 3.68 dólares por galón, 6% abajo que hace una semana. Los metales rebotaron: en la semana el oro subió 4.4% a 3,668.50, la plata 6.5% a 43.70 y el cobre 2.3% a 5.60 dólares por libra."
-     },
-     {
-      "t": "La próxima semana",
-      "x": "El domingo 29 la OPEP+ decide su producción de 2027 y tiene un acuerdo en principio para mantener sus metas en el primer trimestre, aunque Irak pide una cuota más alta, según Reuters. El martes 1 de diciembre sale el ISM manufacturero de EE. UU. Durante la semana salen datos de empleo de EE. UU. y Jensen Huang comparece ante el Congreso, según Yahoo Finance. La Fed decide el 9 de diciembre."
+      "t": "Qué se espera hoy",
+      "x": "Hoy es la última sesión de noviembre. Esta semana salen el ISM manufacturero de EE. UU. (martes 1 de diciembre), el sentimiento del consumidor y, el viernes, el reporte de empleo de noviembre. El mercado da casi por segura un alza de tasas de la Fed el 9 de diciembre."
      }
     ],
-    "scm": "El diésel bajó 6% en la semana, pero el crudo subió por el riesgo en Ormuz: pide recargos de combustible indexados al diésel y espera a la OPEP+ del domingo antes de fijar tarifas de diciembre. Con los metales al alza, cierra el lunes las cotizaciones de cable y conectores del primer trimestre."
+    "scm": "El Brent de febrero, que desde mañana es la referencia, está cinco dólares abajo del de enero: usa ese contrato para negociar los recargos de combustible de diciembre. La OPEP+ no cambia su producción hasta marzo, pero la disputa con Irak y las tensiones en Medio Oriente mantienen la volatilidad; no firmes tarifas fijas de largo plazo esta semana."
    },
    "en": {
-    "titular": "Wall Street rebounds for the week: the S&P 500 gains 5.6% and the Nasdaq 6.7% after its worst week since 2025; Brent rises 3%",
+    "titular": "Asia soars on AI (Korea +6.2%, Nikkei above 60,000) and OPEC+ pushes its 2027 quotas to June",
     "esencial": [
-     "On Friday the S&P 500 closed at 7,297.49 (+1.60%), the Nasdaq at 24,129.50 (+2.31%) and the Dow at 50,774.94 (+1.18%); for the week they gained 5.6%, 6.7% and 5.5%.",
-     "January Brent settled at $95.44 and rose about 3% for the week, its first gain in November, on the Hormuz attacks and strikes on Saudi refineries, according to Reuters.",
-     "For the weekend: OPEC+ decides on Sunday; on Monday a 19.7203 FIX applies and on Tuesday the US ISM manufacturing index comes out."
+     "At 5:59 a.m. ET Nasdaq 100 futures were up 1.13%, S&P 500 futures 0.59% and Dow futures 0.34%; the KOSPI closed +6.21%, Taiwan +4.61% and the Nikkei +2.32%, at a record 60,070.75.",
+     "On Sunday OPEC+ kept its output targets for the first quarter of 2027 and left the decision for the rest of the year until June 6; January Brent, which expires today, stood at $96.00 and February at $91.49.",
+     "For supply chain: it is a week of US data (ISM manufacturing on Tuesday and jobs on Friday); with oil heading for its first monthly drop since June, negotiate December fuel surcharges using the February contract."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "On Friday, in a short session, the S&P 500 closed at 7,297.49 (+1.60%), the Nasdaq at 24,129.50 (+2.31%) and the Dow at 50,774.94 (+1.18%); the VIX fell 11% to 23.8. For the week, the S&P 500 gained 5.6%, the Nasdaq 6.7% and the Dow 5.5%, after their worst week since April 2025. The semiconductor index rose 4.7% on Friday and 9.2% for the week; Nvidia gained about 20% for the week after Jensen Huang’s return, Micron rose 7.6% on Friday and Anthropic 11.0% to $91.88. The 10-year Treasury ended at 4.94%."
+      "t": "What happened over the weekend",
+      "x": "On Sunday OPEC+ kept its output targets for the first quarter of 2027 unchanged but failed to agree on quotas for the rest of the year: Iraq wants a higher quota and the decision was pushed to June 6, or earlier if the market allows, according to Oilprice.com and Stocktwits. There were also reports that the US encouraged Iraq and Venezuela to leave OPEC. In China, the November manufacturing and services PMIs came in below 50, in contraction, according to Investing.com. This week Nvidia CEO Jensen Huang meets US lawmakers behind closed doors on Tuesday and appears publicly before the Senate Banking Committee on Thursday."
      },
      {
-      "t": "Why",
-      "x": "Tech recovered after the selloff of previous weeks, though with high volatility: on Tuesday the chip index fell 7.9%. Wednesday’s PCE inflation data (core at 3.3%) made a December Fed hike nearly certain, and the Beige Book reported sustained cost pressures. The US proposed tariffs of 15% to 35% on 14 economies in Asia and Europe, which would take effect in 2027 after public comment. Holiday consumption started strong: Adobe expects online spending 6.7% higher and the NRF sales above $1 trillion."
+      "t": "Asia, Europe and futures",
+      "x": "Asia closed sharply higher on AI optimism: KOSPI +6.21% (5,221.17), Taiwan +4.61%, Nikkei +2.32% (60,070.75, a record), Shanghai +1.89% and Hang Seng +0.92%. At 5:54 a.m. ET Europe was slightly higher: Euro Stoxx 50 +0.36% (6,111.41), FTSE 100 +0.24% and DAX +0.14%. At 5:59 a.m. ET Nasdaq 100 futures were up 1.13%, S&P 500 futures 0.59% and Dow futures 0.34%; the VIX fell to 23.41. January Brent, which expires today, stood at $96.00 (+0.59%) and February at $91.49; WTI rose 0.97% to $83.89. Gold rose 0.55% to $3,688.60 and copper was flat at $5.60 per pound."
      },
      {
-      "t": "Commodities",
-      "x": "January Brent settled at $95.44 (−$1.13 on Friday) and gained about 3% for the week, after two tankers exploded on mines in Hormuz and the Houthis attacked Saudi Arabia’s Ras Tanura and Jazan refineries; WTI settled at $83.08 and lost 0.9% for the week, according to Reuters. Diesel futures closed at $3.68 a gallon, 6% lower than a week ago. Metals rebounded: for the week gold rose 4.4% to $3,668.50, silver 6.5% to $43.70 and copper 2.3% to $5.60 per pound."
-     },
-     {
-      "t": "Next week",
-      "x": "On Sunday the 29th OPEC+ decides its 2027 output and has an agreement in principle to keep its targets in the first quarter, although Iraq is seeking a higher quota, according to Reuters. The US ISM manufacturing index comes out on Tuesday, December 1. During the week, US jobs data are released and Jensen Huang testifies before Congress, according to Yahoo Finance. The Fed decides on December 9."
+      "t": "What to expect today",
+      "x": "Today is the last session of November. This week brings the US ISM manufacturing index (Tuesday, December 1), consumer sentiment and, on Friday, the November jobs report. The market sees a Fed rate hike on December 9 as almost certain."
      }
     ],
-    "scm": "Diesel fell 6% for the week, but crude rose on Hormuz risk: ask for fuel surcharges indexed to diesel and wait for Sunday’s OPEC+ meeting before setting December rates. With metals rising, close first-quarter cable and connector quotes on Monday."
+    "scm": "February Brent, the benchmark from tomorrow, is five dollars below January: use that contract to negotiate December fuel surcharges. OPEC+ will not change output until March, but the Iraq dispute and Middle East tensions keep volatility high; do not sign long-term fixed rates this week."
    },
    "pt": {
-    "titular": "Wall Street se recupera na semana: o S&P 500 ganha 5,6% e o Nasdaq 6,7% após a pior semana desde 2025; o Brent sobe 3%",
+    "titular": "A Ásia dispara com a IA (Coreia +6,2%, Nikkei acima de 60.000) e a OPEP+ deixa para junho suas cotas de 2027",
     "esencial": [
-     "Na sexta o S&P 500 fechou em 7.297,49 (+1,60%), o Nasdaq em 24.129,50 (+2,31%) e o Dow em 50.774,94 (+1,18%); na semana ganharam 5,6%, 6,7% e 5,5%.",
-     "O Brent de janeiro fechou a 95,44 dólares e subiu cerca de 3% na semana, seu primeiro ganho de novembro, pelos ataques em Ormuz e às refinarias sauditas, segundo a Reuters.",
-     "Para o fim de semana: a OPEP+ decide no domingo; na segunda vale um FIX de 19,7203 e na terça sai o ISM industrial dos EUA."
+     "Às 4h59 (Cidade do México) os futuros do Nasdaq 100 subiam 1,13%, os do S&P 500 0,59% e os do Dow 0,34%; o KOSPI fechou com +6,21%, Taiwan com +4,61% e o Nikkei com +2,32%, num recorde de 60.070,75.",
+     "No domingo a OPEP+ manteve suas metas de produção do primeiro trimestre de 2027 e deixou para 6 de junho a decisão do resto do ano; o Brent de janeiro, que vence hoje, estava a 96,00 dólares e o de fevereiro a 91,49.",
+     "Para supply chain: é semana de dados dos EUA (ISM industrial na terça e emprego na sexta); com o petróleo rumo à primeira queda mensal desde junho, negocie as sobretaxas de combustível de dezembro com referência ao contrato de fevereiro."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "Na sexta, numa sessão curta, o S&P 500 fechou em 7.297,49 (+1,60%), o Nasdaq em 24.129,50 (+2,31%) e o Dow em 50.774,94 (+1,18%); o VIX caiu 11% para 23,8. Na semana, o S&P 500 ganhou 5,6%, o Nasdaq 6,7% e o Dow 5,5%, depois da pior semana desde abril de 2025. O índice de semicondutores subiu 4,7% na sexta e 9,2% na semana; a Nvidia ganhou cerca de 20% na semana após o retorno de Jensen Huang, a Micron subiu 7,6% na sexta e a Anthropic 11,0%, para 91,88 dólares. O Treasury de 10 anos terminou em 4,94%."
+      "t": "O que aconteceu no fim de semana",
+      "x": "No domingo a OPEP+ manteve sem mudança suas metas de produção do primeiro trimestre de 2027, mas não chegou a acordo sobre as cotas do resto do ano: o Iraque pede uma cota maior e a decisão ficou para 6 de junho, ou antes se o mercado permitir, segundo a Oilprice.com e a Stocktwits. Também houve notícias de que os EUA incentivaram o Iraque e a Venezuela a sair da OPEP. Na China, os PMIs industrial e de serviços de novembro ficaram abaixo de 50, em contração, segundo a Investing.com. Nesta semana o CEO da Nvidia, Jensen Huang, se reúne na terça a portas fechadas com legisladores dos EUA e na quinta depõe em público no Comitê Bancário do Senado."
      },
      {
-      "t": "Por quê",
-      "x": "A tecnologia se recuperou após a venda das semanas anteriores, embora com alta volatilidade: na terça o índice de chips caiu 7,9%. O dado de inflação PCE de quarta (núcleo de 3,3%) tornou quase certa uma alta do Fed em dezembro, e o Livro Bege relatou pressões de custos persistentes. Os EUA propuseram tarifas de 15% a 35% para 14 economias da Ásia e da Europa, que entrariam em vigor em 2027 após consulta pública. O consumo de fim de ano começou forte: a Adobe espera gasto online 6,7% maior e a NRF vendas acima de 1 trilhão de dólares."
+      "t": "Ásia, Europa e futuros",
+      "x": "A Ásia fechou em forte alta com o otimismo com a IA: KOSPI +6,21% (5.221,17), Taiwan +4,61%, Nikkei +2,32% (60.070,75, recorde), Xangai +1,89% e Hang Seng +0,92%. Às 4h54 (Cidade do México) a Europa subia pouco: Euro Stoxx 50 +0,36% (6.111,41), FTSE 100 +0,24% e DAX +0,14%. Às 4h59 os futuros do Nasdaq 100 subiam 1,13%, os do S&P 500 0,59% e os do Dow 0,34%; o VIX caía para 23,41. O Brent de janeiro, que vence hoje, estava a 96,00 dólares (+0,59%) e o de fevereiro a 91,49; o WTI subia 0,97% para 83,89. O ouro subia 0,55% para 3.688,60 dólares e o cobre estava estável em 5,60 dólares por libra."
      },
      {
-      "t": "Matérias-primas",
-      "x": "O Brent de janeiro fechou a 95,44 dólares (−1,13 dólar na sexta) e ganhou cerca de 3% na semana, depois que dois petroleiros explodiram com minas em Ormuz e os houthis atacaram as refinarias sauditas de Ras Tanura e Jazan; o WTI fechou a 83,08 e perdeu 0,9% na semana, segundo a Reuters. O diesel em futuros fechou a 3,68 dólares por galão, 6% abaixo de uma semana atrás. Os metais se recuperaram: na semana o ouro subiu 4,4% para 3.668,50, a prata 6,5% para 43,70 e o cobre 2,3% para 5,60 dólares por libra."
-     },
-     {
-      "t": "A próxima semana",
-      "x": "No domingo, dia 29, a OPEP+ decide a produção de 2027 e tem um acordo em princípio para manter suas metas no primeiro trimestre, embora o Iraque peça uma cota maior, segundo a Reuters. Na terça, 1º de dezembro, sai o ISM industrial dos EUA. Durante a semana saem dados de emprego dos EUA e Jensen Huang depõe no Congresso, segundo o Yahoo Finance. O Fed decide em 9 de dezembro."
+      "t": "O que se espera hoje",
+      "x": "Hoje é a última sessão de novembro. Nesta semana saem o ISM industrial dos EUA (terça, 1º de dezembro), o sentimento do consumidor e, na sexta, o relatório de emprego de novembro. O mercado dá como quase certa uma alta de juros do Fed em 9 de dezembro."
      }
     ],
-    "scm": "O diesel caiu 6% na semana, mas o petróleo subiu pelo risco em Ormuz: peça sobretaxas de combustível indexadas ao diesel e espere a OPEP+ de domingo antes de fixar tarifas de dezembro. Com os metais em alta, feche na segunda as cotações de cabos e conectores do primeiro trimestre."
+    "scm": "O Brent de fevereiro, referência a partir de amanhã, está cinco dólares abaixo do de janeiro: use esse contrato para negociar as sobretaxas de combustível de dezembro. A OPEP+ não muda a produção até março, mas a disputa com o Iraque e as tensões no Oriente Médio mantêm a volatilidade; não assine tarifas fixas de longo prazo nesta semana."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: Dow, S&P 500 y Nasdaq cierran la semana de Acción de Gracias con alzas por el rebote de la IA (27 nov 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
+     "t": "Investing.com: los futuros suben con el renovado optimismo por la IA; la semana de Huang en el Congreso, en la mira (30 nov 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/futures-rise-amid-renewed-ai-093841231.html"
     },
     {
-     "t": "Reuters: el petróleo logra su primera ganancia semanal de noviembre por temores de oferta (27 nov 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-track-snap-3-week-082519990.html"
+     "t": "Oilprice.com: la OPEP+ se estanca porque Irak exige una cuota de producción más alta (30 nov 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/opec-deadlocked-iraq-demands-higher-063500817.html"
     },
     {
-     "t": "Reuters: Irak negocia con la OPEP una cuota de producción más alta antes de la reunión de la OPEP+ (27 nov 2026)",
-     "u": "https://finance.yahoo.com/news/iraq-talks-opec-higher-oil-163604121.html"
+     "t": "Stocktwits: el petróleo sube; la OPEP+ pospone sus metas de 2027 (30 nov 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-prices-climb-overnight-opec-045340555.html"
     },
     {
-     "t": "Baker McKenzie: el USTR propone aranceles de la Sección 301 a 14 economías por exceso de capacidad estructural (25 nov 2026)",
-     "u": "https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/"
+     "t": "Investing.com: el dólar sube y va por un noviembre fuerte; el PMI de China sigue abajo de 50 (30 nov 2026)",
+     "u": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-muted-dollar-drifts-044901738.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 27 nov 2026)",
+     "t": "Yahoo Finance: índices, futuros, divisas y materias primas (30 nov 2026, 05:08 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-11-27-cierre-latam",
-   "fecha": "2026-11-27",
-   "momento": "cierre",
+   "id": "2026-11-30-premercado-latam",
+   "fecha": "2026-11-30",
+   "momento": "premercado",
    "mercado": "latam",
-   "hora": "15:15 CDMX",
-   "fin_de_semana": true,
+   "hora": "05:08 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "La región cierra una semana fuerte: el Ibovespa gana 6.3% y el real se fortalece a 5.55; el peso colombiano, a 3,477",
+    "titular": "América Latina abre la semana con el dólar fuerte y la OPEP+ sin acuerdo de cuotas para 2027",
     "esencial": [
-     "El viernes el Ibovespa cerró en 176,654.90 (−0.08%) y ganó 6.3% en la semana; el S&P/TSX de Canadá terminó en 34,839.87 (+1.20%) y ganó 5.0%.",
-     "El dólar terminó en 5.55 reales, desde 5.95 hace una semana, y en 3,477 pesos colombianos (−1.96% el viernes).",
-     "Para el fin de semana: EE. UU. propuso a Brasil 10% a los aviones y más arancel al azúcar; la OPEP+ decide el domingo."
+     "El viernes el Ibovespa cerró en 176,573.34 (−0.13%) tras ganar 6.2% en la semana, y el S&P/TSX de Canadá en 34,839.87 (+1.20%).",
+     "A las 5:00 CDMX el dólar subía 0.42% a 1,033.92 pesos chilenos y a las 4:00 CDMX 0.99% a 3,508.04 pesos colombianos; el cobre estaba estable en 5.60 dólares por libra.",
+     "Para supply chain: la OPEP+ dejó para junio las cuotas de 2027 y EE. UU. animó a Venezuela a salir de la OPEP; si compras combustibles en la región, no fijes precios de largo plazo esta semana."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "El viernes el Ibovespa cerró en 176,654.90 (−0.08%) y ganó 6.3% en la semana, con un salto de 6.1% el jueves. El S&P/TSX de Canadá cerró en 34,839.87 (+1.20%) y ganó 5.0% en la semana. Los ETF de MSCI subieron el viernes 4.6% en Perú, 3.8% en Chile y 3.5% en Argentina, con el rebote de los metales."
+      "t": "Lo que pasó desde el cierre",
+      "x": "El viernes el Ibovespa cerró en 176,573.34 (−0.13%), con una ganancia semanal de 6.2%, y el S&P/TSX de Canadá en 34,839.87 (+1.20%). El domingo la OPEP+ mantuvo sus metas de producción del primer trimestre de 2027 y dejó para el 6 de junio las del resto del año, por la exigencia de Irak de una cuota más alta; hubo reportes de que EE. UU. animó a Irak y a Venezuela a salir del grupo, según Oilprice.com."
      },
      {
-      "t": "Monedas",
-      "x": "A las 15:15 CDMX el dólar estaba en 5.55 reales (−1.79%), desde 5.95 hace una semana; en 3,477 pesos colombianos (−1.96%), y a las 13:32 en 1,030 pesos chilenos (−0.57%). El peso mexicano terminó en 19.66."
+      "t": "Contexto",
+      "x": "El dólar se fortalece en el mundo y va por su mayor alza mensual desde junio, según Investing.com. A las 5:00 CDMX subía 0.42% a 1,033.92 pesos chilenos y a las 4:00 CDMX 0.99% a 3,508.04 pesos colombianos; el domingo en la noche estaba en 5.56 reales. El cobre estaba estable en 5.60 dólares por libra y el Brent de enero, que vence hoy, en 96.00 dólares."
      },
      {
-      "t": "Por qué",
-      "x": "En Brasil, el mercado reaccionó a reportes de que Luiz Carlos Trabuco, presidente del consejo de Bradesco, podría encabezar el Ministerio de Hacienda, y a un IPCA-15 de 0.22%, menor a lo esperado, según Seu Dinheiro. EE. UU. propuso aranceles a 14 economías de Asia y Europa, ninguna latinoamericana; aparte, propuso a Brasil 10% a los aviones terminados, que pegaría a Embraer, y más arancel al azúcar, según Reuters. El cobre subió 2.3% en la semana, a 5.60 dólares por libra."
-     },
-     {
-      "t": "Qué se espera",
-      "x": "Brasil y EE. UU. siguen sin acuerdo comercial; los aranceles propuestos entrarían en 2027 tras consulta pública. La OPEP+ decide el domingo 29."
-     },
-     {
-      "t": "La próxima semana",
-      "x": "El domingo 29 la OPEP+ decide su producción de 2027. El martes 1 de diciembre sale el ISM manufacturero de EE. UU. y durante la semana salen datos de empleo de EE. UU."
+      "t": "Qué se espera hoy",
+      "x": "Hoy es la última sesión de noviembre. Esta semana salen el ISM manufacturero (martes) y el empleo de EE. UU. (viernes)."
      }
     ],
-    "scm": "Con el real y el peso colombiano en su nivel más fuerte en semanas, cubre el lunes tus pagos en esas monedas. Si compras jets regionales, refacciones aeronáuticas o azúcar de Brasil, revisa contratos antes de enero; con el cobre al alza, cierra las cotizaciones de insumos de Chile y Perú."
+    "scm": "Con el dólar fuerte frente a las monedas de la región, escalona los pagos en pesos chilenos y colombianos. Si compras combustibles o petroquímicos en la región, la falta de acuerdo de la OPEP+ y las presiones sobre Venezuela mantienen la volatilidad: no fijes precios de largo plazo esta semana."
    },
    "en": {
-    "titular": "The region closes a strong week: the Ibovespa gains 6.3% and the real strengthens to 5.55; the Colombian peso at 3,477",
+    "titular": "Latin America opens the week with a strong dollar and OPEC+ without a 2027 quota deal",
     "esencial": [
-     "On Friday the Ibovespa closed at 176,654.90 (−0.08%) and gained 6.3% for the week; Canada's S&P/TSX ended at 34,839.87 (+1.20%) and gained 5.0%.",
-     "The dollar ended at 5.55 reais, from 5.95 a week ago, and at 3,477 Colombian pesos (−1.96% on Friday).",
-     "For the weekend: the US proposed 10% on aircraft and higher sugar duties for Brazil; OPEC+ decides on Sunday."
+     "On Friday the Ibovespa closed at 176,573.34 (−0.13%) after gaining 6.2% for the week, and Canada's S&P/TSX at 34,839.87 (+1.20%).",
+     "At 6:00 a.m. ET the dollar was up 0.42% at 1,033.92 Chilean pesos and at 5:00 a.m. ET up 0.99% at 3,508.04 Colombian pesos; copper was flat at $5.60 per pound.",
+     "For supply chain: OPEC+ left its 2027 quotas until June and the US encouraged Venezuela to leave OPEC; if you buy fuels in the region, do not lock in long-term prices this week."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "On Friday the Ibovespa closed at 176,654.90 (−0.08%) and gained 6.3% for the week, with a 6.1% jump on Thursday. Canada's S&P/TSX closed at 34,839.87 (+1.20%) and gained 5.0% for the week. The MSCI ETFs rose on Friday 4.6% for Peru, 3.8% for Chile and 3.5% for Argentina, on the metals rebound."
+      "t": "What happened since the close",
+      "x": "On Friday the Ibovespa closed at 176,573.34 (−0.13%), with a weekly gain of 6.2%, and Canada's S&P/TSX at 34,839.87 (+1.20%). On Sunday OPEC+ kept its output targets for the first quarter of 2027 and left the rest of the year until June 6, over Iraq's demand for a higher quota; there were reports that the US encouraged Iraq and Venezuela to leave the group, according to Oilprice.com."
      },
      {
-      "t": "Currencies",
-      "x": "At 4:15 p.m. ET the dollar stood at 5.55 reais (−1.79%), from 5.95 a week ago; at 3,477 Colombian pesos (−1.96%), and at 2:32 p.m. at 1,030 Chilean pesos (−0.57%). The Mexican peso ended at 19.66."
+      "t": "Context",
+      "x": "The dollar is strengthening globally and heading for its biggest monthly gain since June, according to Investing.com. At 6:00 a.m. ET it was up 0.42% at 1,033.92 Chilean pesos and at 5:00 a.m. ET up 0.99% at 3,508.04 Colombian pesos; on Sunday night it stood at 5.56 reais. Copper was flat at $5.60 per pound and January Brent, which expires today, at $96.00."
      },
      {
-      "t": "Why",
-      "x": "In Brazil, the market reacted to reports that Luiz Carlos Trabuco, chairman of Bradesco's board, could head the Finance Ministry, and to a lower-than-expected 0.22% IPCA-15, according to Seu Dinheiro. The US proposed tariffs on 14 economies in Asia and Europe, none in Latin America; separately, it proposed 10% on finished aircraft for Brazil, which would hit Embraer, and higher sugar duties, according to Reuters. Copper rose 2.3% for the week to $5.60 per pound."
-     },
-     {
-      "t": "What to expect",
-      "x": "Brazil and the US still have no trade deal; the proposed tariffs would take effect in 2027 after public comment. OPEC+ decides on Sunday the 29th."
-     },
-     {
-      "t": "Next week",
-      "x": "On Sunday the 29th OPEC+ decides its 2027 output. The US ISM manufacturing index comes out on Tuesday, December 1, and US jobs data are released during the week."
+      "t": "What to expect today",
+      "x": "Today is the last session of November. This week brings the US ISM manufacturing index (Tuesday) and jobs report (Friday)."
      }
     ],
-    "scm": "With the real and Colombian peso at their strongest in weeks, cover your payments in those currencies on Monday. If you buy regional jets, aerospace parts or sugar from Brazil, review contracts before January; with copper rising, close quotes for inputs from Chile and Peru."
+    "scm": "With the dollar strong against regional currencies, stagger payments in Chilean and Colombian pesos. If you buy fuels or petrochemicals in the region, the lack of an OPEC+ deal and the pressure on Venezuela keep volatility high: do not lock in long-term prices this week."
    },
    "pt": {
-    "titular": "A região fecha uma semana forte: o Ibovespa ganha 6,3% e o real se fortalece para 5,55; o peso colombiano a 3.477",
+    "titular": "A América Latina abre a semana com o dólar forte e a OPEP+ sem acordo de cotas para 2027",
     "esencial": [
-     "Na sexta o Ibovespa fechou em 176.654,90 (−0,08%) e ganhou 6,3% na semana; o S&P/TSX do Canadá terminou em 34.839,87 (+1,20%) e ganhou 5,0%.",
-     "O dólar terminou em R$ 5,55, desde 5,95 uma semana atrás, e em 3.477 pesos colombianos (−1,96% na sexta).",
-     "Para o fim de semana: os EUA propuseram ao Brasil 10% sobre aviões e mais tarifa sobre o açúcar; a OPEP+ decide no domingo."
+     "Na sexta o Ibovespa fechou em 176.573,34 (−0,13%) depois de ganhar 6,2% na semana, e o S&P/TSX do Canadá em 34.839,87 (+1,20%).",
+     "Às 5h00 (Cidade do México) o dólar subia 0,42% para 1.033,92 pesos chilenos e às 4h00 0,99% para 3.508,04 pesos colombianos; o cobre estava estável em 5,60 dólares por libra.",
+     "Para supply chain: a OPEP+ deixou para junho as cotas de 2027 e os EUA incentivaram a Venezuela a sair da OPEP; se você compra combustíveis na região, não fixe preços de longo prazo nesta semana."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "Na sexta o Ibovespa fechou em 176.654,90 (−0,08%) e ganhou 6,3% na semana, com um salto de 6,1% na quinta. O S&P/TSX do Canadá fechou em 34.839,87 (+1,20%) e ganhou 5,0% na semana. Os ETFs da MSCI subiram na sexta 4,6% no Peru, 3,8% no Chile e 3,5% na Argentina, com o repique dos metais."
+      "t": "O que aconteceu desde o fechamento",
+      "x": "Na sexta o Ibovespa fechou em 176.573,34 (−0,13%), com ganho semanal de 6,2%, e o S&P/TSX do Canadá em 34.839,87 (+1,20%). No domingo a OPEP+ manteve suas metas de produção do primeiro trimestre de 2027 e deixou para 6 de junho as do resto do ano, pela exigência do Iraque de uma cota maior; houve notícias de que os EUA incentivaram o Iraque e a Venezuela a sair do grupo, segundo a Oilprice.com."
      },
      {
-      "t": "Moedas",
-      "x": "Às 15h15 (Cidade do México) o dólar estava em R$ 5,55 (−1,79%), desde 5,95 uma semana atrás; em 3.477 pesos colombianos (−1,96%), e às 13h32 em 1.030 pesos chilenos (−0,57%). O peso mexicano terminou em 19,66."
+      "t": "Contexto",
+      "x": "O dólar se fortalece no mundo e caminha para sua maior alta mensal desde junho, segundo a Investing.com. Às 5h00 (Cidade do México) subia 0,42% para 1.033,92 pesos chilenos e às 4h00 0,99% para 3.508,04 pesos colombianos; no domingo à noite estava em R$ 5,56. O cobre estava estável em 5,60 dólares por libra e o Brent de janeiro, que vence hoje, a 96,00 dólares."
      },
      {
-      "t": "Por quê",
-      "x": "No Brasil, o mercado reagiu a notícias de que Luiz Carlos Trabuco, presidente do conselho do Bradesco, pode comandar o Ministério da Fazenda, e a um IPCA-15 de 0,22%, menor que o esperado, segundo o Seu Dinheiro. Os EUA propuseram tarifas para 14 economias da Ásia e da Europa, nenhuma latino-americana; à parte, propuseram ao Brasil 10% sobre aviões acabados, que atingiria a Embraer, e mais tarifa sobre o açúcar, segundo a Reuters. O cobre subiu 2,3% na semana, para 5,60 dólares por libra."
-     },
-     {
-      "t": "O que se espera",
-      "x": "Brasil e EUA seguem sem acordo comercial; as tarifas propostas entrariam em vigor em 2027 após consulta pública. A OPEP+ decide no domingo, dia 29."
-     },
-     {
-      "t": "A próxima semana",
-      "x": "No domingo, dia 29, a OPEP+ decide a produção de 2027. Na terça, 1º de dezembro, sai o ISM industrial dos EUA e durante a semana saem dados de emprego dos EUA."
+      "t": "O que se espera hoje",
+      "x": "Hoje é a última sessão de novembro. Nesta semana saem o ISM industrial (terça) e o emprego dos EUA (sexta)."
      }
     ],
-    "scm": "Com o real e o peso colombiano no nível mais forte em semanas, cubra na segunda seus pagamentos nessas moedas. Se você compra jatos regionais, peças aeronáuticas ou açúcar do Brasil, revise contratos antes de janeiro; com o cobre em alta, feche as cotações de insumos do Chile e do Peru."
+    "scm": "Com o dólar forte frente às moedas da região, escalone os pagamentos em pesos chilenos e colombianos. Se você compra combustíveis ou petroquímicos na região, a falta de acordo da OPEP+ e a pressão sobre a Venezuela mantêm a volatilidade: não fixe preços de longo prazo nesta semana."
    },
    "fuentes": [
     {
-     "t": "Seu Dinheiro: el Ibovespa se dispara por la especulación sobre Hacienda, el IPCA-15 y la agenda fiscal (26 nov 2026)",
-     "u": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-dispara-mais-de-3-e-dolar-recua-a-r-572-o-que-anima-o-mercado-hoje-davs/"
+     "t": "Oilprice.com: la OPEP+ se estanca porque Irak exige una cuota de producción más alta (30 nov 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/opec-deadlocked-iraq-demands-higher-063500817.html"
     },
     {
-     "t": "Reuters: EE. UU. propone nuevos aranceles a Brasil, incluido 10% a los aviones (25 nov 2026)",
-     "u": "https://finance.yahoo.com/news/us-proposes-higher-tariffs-brazil-131543830.html"
+     "t": "Investing.com: el dólar sube y va por un noviembre fuerte; el PMI de China sigue abajo de 50 (30 nov 2026)",
+     "u": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-muted-dollar-drifts-044901738.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 27 nov 2026)",
+     "t": "Yahoo Finance: índices, futuros, divisas y materias primas (30 nov 2026, 05:08 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
@@ -233,116 +197,96 @@
    ]
   },
   "mexico": {
-   "id": "2026-11-27-cierre-mexico",
-   "fecha": "2026-11-27",
-   "momento": "cierre",
+   "id": "2026-11-30-premercado-mexico",
+   "fecha": "2026-11-30",
+   "momento": "premercado",
    "mercado": "mexico",
-   "hora": "15:15 CDMX",
-   "fin_de_semana": true,
+   "hora": "05:08 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El IPC gana 4.3% en la semana con exportaciones récord; el peso cierra en 19.66 y el lunes rige un FIX de 19.7203",
+    "titular": "El peso abre la semana en 19.71; hoy rige el FIX de 19.7203 y el del viernes bajó a 19.6598",
     "esencial": [
-     "El S&P/BMV IPC terminó el viernes en 71,661.25 puntos (+1.86%) y ganó 4.3% en la semana, desde 68,695.45.",
-     "El peso cerró en 19.66 por dólar, desde 19.17 hace una semana (+2.6% el dólar); el lunes rige el FIX de 19.7203.",
-     "Para el fin de semana: las exportaciones de octubre crecieron 30.2% y México quedó, por ahora, fuera de los aranceles propuestos por EE. UU. a 14 economías."
+     "A las 5:09 CDMX el peso cotizaba en 19.71 por dólar (+0.42% el dólar); el viernes el S&P/BMV IPC cerró en 71,657.88 puntos (+1.85%) y ganó 4.3% en la semana.",
+     "Hoy rige para pagos el FIX de 19.7203; el que Banxico determinó el viernes fue de 19.6598, se publica hoy en el DOF y rige mañana martes.",
+     "Para supply chain: si tienes pagos en dólares esta semana, el FIX de mañana es seis centavos más bajo que el de hoy; compara contra el tipo de mercado antes de pagar."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "El S&P/BMV IPC cerró el viernes en 71,661.25 puntos (+1.86%) y ganó 4.3% en la semana, desde 68,695.45. El peso terminó en 19.66 por dólar a las 15:15 CDMX (−0.20% el dólar), desde 19.17 hace una semana; el miércoles tocó 19.85, su nivel más débil desde abril de 2025. Hoy rigió para pagos el FIX de 19.7040 y el lunes 30 rige el de 19.7203."
+      "t": "Lo que pasó desde el cierre",
+      "x": "El viernes el S&P/BMV IPC cerró en 71,657.88 puntos (+1.85%), con una ganancia semanal de 4.3%, y el peso en cerca de 19.66. Banxico determinó el viernes un FIX de 19.6598 (−0.31%), que se publica hoy en el DOF y rige para pagos el martes 1 de diciembre; hoy rige el de 19.7203. A las 5:09 CDMX el peso estaba en 19.71 por dólar (+0.42% el dólar), con el dólar fuerte en el mundo: va por su mayor alza mensual desde junio, según Investing.com."
      },
      {
-      "t": "Por qué",
-      "x": "EE. UU. propuso aranceles de 15% a 35% a 14 economías de Asia y Europa y dejó pendiente la investigación sobre México, sin plazo, según Expansión; el IPC subió 3% ese día. Las exportaciones de octubre sumaron 86,009 millones de dólares (+30.2%), con un superávit de 298.2 millones, impulsadas por el equipo de cómputo; las automotrices crecieron sólo 5.6%. En contra, la desocupación subió a 3.0% en octubre y el peso se debilitó por la salida de inversiones de carry trade ante un menor diferencial de tasas con EE. UU."
+      "t": "Contexto",
+      "x": "El fin de semana la OPEP+ mantuvo sus metas de producción del primer trimestre de 2027 y dejó para junio las del resto del año. Los futuros de Wall Street suben con el optimismo por la IA y Asia cerró con fuertes alzas. El mercado da casi por segura un alza de tasas de la Fed el 9 de diciembre, lo que sostiene al dólar."
      },
      {
-      "t": "Qué se espera",
-      "x": "Los comentarios sobre los aranceles de EE. UU. se reciben hasta el 5 de enero y las audiencias empiezan el 25 de enero. La Fed decide el 9 de diciembre y el mercado da casi por segura un alza."
-     },
-     {
-      "t": "La próxima semana",
-      "x": "El lunes 30 rige el FIX de 19.7203. El domingo 29 la OPEP+ decide su producción de 2027, lo que moverá al combustible. El martes 1 de diciembre sale el ISM manufacturero de EE. UU., referencia para la demanda de exportaciones mexicanas."
+      "t": "Qué se espera hoy",
+      "x": "Hoy es la última sesión de noviembre. Esta semana salen el ISM manufacturero de EE. UU. (martes) y el reporte de empleo de EE. UU. (viernes), datos que mueven al peso."
      }
     ],
-    "scm": "Actualiza el tipo de cambio de tus costos del primer trimestre con un peso cerca de 19.7. Si estás en electrónica o cómputo, asegura capacidad de cruce para diciembre; si exportas autopartes, revisa los pronósticos con tus clientes. Si compras en Asia o Europa, compara el costo con arancel contra proveedores en México."
+    "scm": "Hoy los pagos en dólares al FIX se liquidan a 19.7203, pero el de mañana será de 19.6598: si el pago puede esperar un día, revisa la diferencia. Con el ISM y el empleo de EE. UU. esta semana, escalona tus compras de dólares en lugar de hacerlas en un solo día."
    },
    "en": {
-    "titular": "The IPC gains 4.3% for the week on record exports; the peso closes at 19.66 and a 19.7203 FIX applies Monday",
+    "titular": "The peso opens the week at 19.71; today the 19.7203 FIX applies and Friday’s fell to 19.6598",
     "esencial": [
-     "The S&P/BMV IPC ended Friday at 71,661.25 points (+1.86%) and gained 4.3% for the week, from 68,695.45.",
-     "The peso closed at 19.66 per dollar, from 19.17 a week ago (dollar +2.6%); on Monday the 19.7203 FIX applies.",
-     "For the weekend: October exports grew 30.2% and Mexico was left out, for now, of the US tariffs proposed on 14 economies."
+     "At 5:09 a.m. Mexico City time the peso traded at 19.71 per dollar (dollar +0.42%); on Friday the S&P/BMV IPC closed at 71,657.88 points (+1.85%) and gained 4.3% for the week.",
+     "Today the 19.7203 FIX applies to payments; the one Banxico set on Friday was 19.6598, is published today in the DOF and applies tomorrow, Tuesday.",
+     "For supply chain: if you have dollar payments this week, tomorrow’s FIX is six cents lower than today’s; compare it with the market rate before paying."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "The S&P/BMV IPC closed Friday at 71,661.25 points (+1.86%) and gained 4.3% for the week, from 68,695.45. The peso ended at 19.66 per dollar at 3:15 p.m. Mexico City time (dollar −0.20%), from 19.17 a week ago; on Wednesday it touched 19.85, its weakest since April 2025. Today the 19.7040 FIX applied to payments and on Monday the 30th the 19.7203 one applies."
+      "t": "What happened since the close",
+      "x": "On Friday the S&P/BMV IPC closed at 71,657.88 points (+1.85%), with a weekly gain of 4.3%, and the peso at about 19.66. Banxico set a 19.6598 FIX on Friday (−0.31%), published today in the DOF and applying to payments on Tuesday, December 1; today the 19.7203 one applies. At 5:09 a.m. the peso stood at 19.71 per dollar (dollar +0.42%), with a strong dollar globally: it is heading for its biggest monthly gain since June, according to Investing.com."
      },
      {
-      "t": "Why",
-      "x": "The US proposed tariffs of 15% to 35% on 14 economies in Asia and Europe and left the investigation on Mexico pending, with no deadline, according to Expansión; the IPC rose 3% that day. October exports totaled $86.009 billion (+30.2%), with a $298.2 million surplus, driven by computer equipment; auto exports grew only 5.6%. On the downside, unemployment rose to 3.0% in October and the peso weakened on carry trade unwinding amid a narrower rate gap with the US."
+      "t": "Context",
+      "x": "Over the weekend OPEC+ kept its output targets for the first quarter of 2027 and left the rest of the year until June. Wall Street futures are rising on AI optimism and Asia closed sharply higher. The market sees a Fed rate hike on December 9 as almost certain, which supports the dollar."
      },
      {
-      "t": "What to expect",
-      "x": "Comments on the US tariffs are due January 5 and hearings begin January 25. The Fed decides on December 9 and markets see a hike as nearly certain."
-     },
-     {
-      "t": "Next week",
-      "x": "On Monday the 30th the 19.7203 FIX applies. On Sunday the 29th OPEC+ decides its 2027 output, which will move fuel prices. The US ISM manufacturing index comes out on Tuesday, December 1, a reference for demand for Mexican exports."
+      "t": "What to expect today",
+      "x": "Today is the last session of November. This week brings the US ISM manufacturing index (Tuesday) and the US jobs report (Friday), data that move the peso."
      }
     ],
-    "scm": "Update the exchange rate in your first-quarter costs with the peso near 19.7. If you are in electronics or computing, secure crossing capacity for December; if you export auto parts, review forecasts with your customers. If you buy in Asia or Europe, compare tariffed costs against suppliers in Mexico."
+    "scm": "Today dollar payments at the FIX settle at 19.7203, but tomorrow’s will be 19.6598: if the payment can wait a day, check the difference. With the US ISM and jobs data this week, stagger your dollar purchases instead of making them on a single day."
    },
    "pt": {
-    "titular": "O IPC ganha 4,3% na semana com exportações recorde; o peso fecha em 19,66 e na segunda vale um FIX de 19,7203",
+    "titular": "O peso abre a semana em 19,71; hoje vale o FIX de 19,7203 e o de sexta caiu para 19,6598",
     "esencial": [
-     "O S&P/BMV IPC terminou a sexta em 71.661,25 pontos (+1,86%) e ganhou 4,3% na semana, desde 68.695,45.",
-     "O peso fechou em 19,66 por dólar, desde 19,17 uma semana atrás (dólar +2,6%); na segunda vale o FIX de 19,7203.",
-     "Para o fim de semana: as exportações de outubro cresceram 30,2% e o México ficou, por enquanto, fora das tarifas propostas pelos EUA a 14 economias."
+     "Às 5h09 (Cidade do México) o peso era cotado a 19,71 por dólar (dólar +0,42%); na sexta o S&P/BMV IPC fechou em 71.657,88 pontos (+1,85%) e ganhou 4,3% na semana.",
+     "Hoje vale para pagamentos o FIX de 19,7203; o definido na sexta pelo Banxico foi de 19,6598, é publicado hoje no DOF e vale amanhã, terça.",
+     "Para supply chain: se você tem pagamentos em dólares nesta semana, o FIX de amanhã é seis centavos menor que o de hoje; compare com a taxa de mercado antes de pagar."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "O S&P/BMV IPC fechou a sexta em 71.661,25 pontos (+1,86%) e ganhou 4,3% na semana, desde 68.695,45. O peso terminou em 19,66 por dólar às 15h15 (Cidade do México) (dólar −0,20%), desde 19,17 uma semana atrás; na quarta tocou 19,85, seu nível mais fraco desde abril de 2025. Hoje valeu para pagamentos o FIX de 19,7040 e na segunda, dia 30, vale o de 19,7203."
+      "t": "O que aconteceu desde o fechamento",
+      "x": "Na sexta o S&P/BMV IPC fechou em 71.657,88 pontos (+1,85%), com ganho semanal de 4,3%, e o peso em cerca de 19,66. O Banxico definiu na sexta um FIX de 19,6598 (−0,31%), publicado hoje no DOF e que vale para pagamentos na terça, 1º de dezembro; hoje vale o de 19,7203. Às 5h09 o peso estava em 19,71 por dólar (dólar +0,42%), com o dólar forte no mundo: caminha para sua maior alta mensal desde junho, segundo a Investing.com."
      },
      {
-      "t": "Por quê",
-      "x": "Os EUA propuseram tarifas de 15% a 35% para 14 economias da Ásia e da Europa e deixaram pendente a investigação sobre o México, sem prazo, segundo a Expansión; o IPC subiu 3% naquele dia. As exportações de outubro somaram 86,009 bilhões de dólares (+30,2%), com superávit de 298,2 milhões, impulsionadas pelos equipamentos de computação; as automotivas cresceram só 5,6%. Em contrapartida, o desemprego subiu para 3,0% em outubro e o peso se enfraqueceu pela saída de operações de carry trade diante de um diferencial de juros menor com os EUA."
+      "t": "Contexto",
+      "x": "No fim de semana a OPEP+ manteve suas metas de produção do primeiro trimestre de 2027 e deixou para junho as do resto do ano. Os futuros de Wall Street sobem com o otimismo com a IA e a Ásia fechou em forte alta. O mercado dá como quase certa uma alta de juros do Fed em 9 de dezembro, o que sustenta o dólar."
      },
      {
-      "t": "O que se espera",
-      "x": "Os comentários sobre as tarifas dos EUA vão até 5 de janeiro e as audiências começam em 25 de janeiro. O Fed decide em 9 de dezembro e o mercado considera uma alta quase certa."
-     },
-     {
-      "t": "A próxima semana",
-      "x": "Na segunda, dia 30, vale o FIX de 19,7203. No domingo, dia 29, a OPEP+ decide a produção de 2027, o que vai mover o combustível. Na terça, 1º de dezembro, sai o ISM industrial dos EUA, referência para a demanda por exportações mexicanas."
+      "t": "O que se espera hoje",
+      "x": "Hoje é a última sessão de novembro. Nesta semana saem o ISM industrial dos EUA (terça) e o relatório de emprego dos EUA (sexta), dados que movem o peso."
      }
     ],
-    "scm": "Atualize a taxa de câmbio dos seus custos do primeiro trimestre com o peso perto de 19,7. Se você está em eletrônica ou computação, garanta capacidade de travessia para dezembro; se exporta autopeças, revise as previsões com seus clientes. Se compra na Ásia ou na Europa, compare o custo com tarifa frente a fornecedores no México."
+    "scm": "Hoje os pagamentos em dólares ao FIX se liquidam a 19,7203, mas o de amanhã será de 19,6598: se o pagamento puder esperar um dia, verifique a diferença. Com o ISM e o emprego dos EUA nesta semana, escalone suas compras de dólares em vez de fazê-las num só dia."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: IPC México (^MXX), 27 nov 2026",
-     "u": "https://finance.yahoo.com/quote/%5EMXX/"
-    },
-    {
-     "t": "Energy Magazine: México rompe récord de exportaciones por la IA; los autos siguen desacelerando (27 nov 2026)",
-     "u": "https://energymagazine.mx/2026/11/mexico-rompe-record-de-exportaciones-por-la-ia-autos-continuan-desacelerando/"
-    },
-    {
-     "t": "Expansión: México libra por ahora los aranceles que EE. UU. propone a 14 economías (25 nov 2026)",
-     "u": "https://expansion.mx/economia/2026/11/25/eu-propone-aranceles-14-economias-mexico-queda-fuera"
-    },
-    {
-     "t": "Alto Nivel: el desempleo en México sube a 3% en octubre, su nivel más alto en cuatro años (26 nov 2026)",
-     "u": "https://www.altonivel.com.mx/desempleo-en-mexico-sube-a-3-en-octubre-su-nivel-mas-alto-en-cuatro-anos/"
-    },
-    {
-     "t": "Banxico: tipo de cambio FIX (26 nov 2026: 19.7203)",
+     "t": "Banxico: tipo de cambio FIX (27 nov 2026: 19.6598)",
      "u": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 27 nov 2026)",
+     "t": "Investing.com: el dólar sube y va por un noviembre fuerte; el PMI de China sigue abajo de 50 (30 nov 2026)",
+     "u": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-muted-dollar-drifts-044901738.html"
+    },
+    {
+     "t": "Investing.com: los futuros suben con el renovado optimismo por la IA; la semana de Huang en el Congreso, en la mira (30 nov 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/futures-rise-amid-renewed-ai-093841231.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, futuros, divisas y materias primas (30 nov 2026, 05:08 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -697,8 +641,8 @@
    "nombre": "Euro Stoxx 50",
    "name_en": "Euro Stoxx 50",
    "grupo": "bolsa",
-   "valor": 6089.2,
-   "cambio": 1.24,
+   "valor": 6111.41,
+   "cambio": 0.36,
    "unidad": "puntos",
    "name_pt": "Euro Stoxx 50"
   },
@@ -706,8 +650,8 @@
    "nombre": "Nikkei 225",
    "name_en": "Nikkei 225",
    "grupo": "bolsa",
-   "valor": 58711.11,
-   "cambio": 2.11,
+   "valor": 60070.75,
+   "cambio": 2.32,
    "unidad": "puntos",
    "name_pt": "Nikkei 225"
   },
@@ -715,8 +659,8 @@
    "nombre": "KOSPI",
    "name_en": "KOSPI",
    "grupo": "bolsa",
-   "valor": 4915.68,
-   "cambio": 4.34,
+   "valor": 5221.17,
+   "cambio": 6.21,
    "unidad": "puntos",
    "name_pt": "KOSPI"
   },
@@ -724,8 +668,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.66,
-   "cambio": -0.2,
+   "valor": 19.71,
+   "cambio": 0.42,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -733,8 +677,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0936,
-   "cambio": -0.36,
+   "valor": 1.0909,
+   "cambio": -0.27,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -742,8 +686,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 159.57,
-   "cambio": 0.22,
+   "valor": 159.7,
+   "cambio": 0.12,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -751,8 +695,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 83.08,
-   "cambio": -0.72,
+   "valor": 83.89,
+   "cambio": 0.97,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -760,8 +704,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 95.44,
-   "cambio": -1.17,
+   "valor": 96.0,
+   "cambio": 0.59,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -778,8 +722,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3668.5,
-   "cambio": 2.09,
+   "valor": 3688.6,
+   "cambio": 0.55,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -788,7 +732,7 @@
    "name_en": "Copper",
    "grupo": "materia_prima",
    "valor": 5.6,
-   "cambio": 3.13,
+   "cambio": -0.01,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -823,19 +767,13 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 59785.51,
-   "cambio": -1.17,
+   "valor": 59669.19,
+   "cambio": -0.47,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
  ],
  "agenda": [
-  {
-   "fecha": "2026-11-29",
-   "es": "Reunión de la OPEP+: producción de 2027",
-   "en": "OPEC+ meeting: 2027 output",
-   "pt": "Reunião da OPEP+: produção de 2027"
-  },
   {
    "fecha": "2026-12-01",
    "es": "ISM manufacturero de noviembre",
