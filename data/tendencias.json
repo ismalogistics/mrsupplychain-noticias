@@ -1,93 +1,15 @@
 {
- "actualizado": "2026-11-30T21:18:59Z",
- "fecha": "2026-11-30",
+ "actualizado": "2026-12-01T15:10:26Z",
+ "fecha": "2026-12-01",
  "titular": {
-  "es": "Cierre: la IA empuja a Wall Street, el Brent cae 19% en noviembre y el FIX sube a 19.7268",
-  "en": "Close: AI lifts Wall Street, Brent falls 19% in November and the FIX rises to 19.7268",
-  "pt": "Fechamento: a IA impulsiona Wall Street, o Brent cai 19% em novembro e o FIX sobe para 19,7268"
+  "es": "Martes: tres petroleros dañados en Ormuz, Nvidia sube mientras Huang comparece y el cobre repunta",
+  "en": "Tuesday: three tankers damaged in Hormuz, Nvidia rises as Huang testifies and copper rebounds",
+  "pt": "Terça: três petroleiros danificados em Ormuz, a Nvidia sobe enquanto Huang depõe e o cobre se recupera"
  },
  "items": [
   {
-   "id": "semis",
-   "dir": "up",
-   "calor": 3,
-   "mx": false,
-   "latam": false,
-   "es": "Semiconductores y electrónica",
-   "en": "Semiconductors and electronics",
-   "pt": "Semicondutores e eletrônica",
-   "titular": {
-    "es": "Los chips cierran con +2.7%: Micron +6.7% y Broadcom +3.8%; Nvidia sube 1.4% antes de las audiencias",
-    "en": "Chips close +2.7%: Micron +6.7% and Broadcom +3.8%; Nvidia rises 1.4% ahead of the hearings",
-    "pt": "Os chips fecham com +2,7%: Micron +6,7% e Broadcom +3,8%; a Nvidia sobe 1,4% antes das audiências"
-   },
-   "x": {
-    "es": "El índice de semiconductores cerró con +2.74%: Micron +6.7%, Broadcom +3.8%, TSMC +3.4% y Nvidia +1.4%. Nvidia anunció que su nuevo jefe de cumplimiento, un jefe de seguridad y un vicepresidente de seguridad nacional reportarán al director general, como parte de su plan para vigilar sus exportaciones de chips, según Reuters. Jensen Huang se reúne mañana con legisladores y el jueves comparece ante el Senado.",
-    "en": "The semiconductor index closed +2.74%: Micron +6.7%, Broadcom +3.8%, TSMC +3.4% and Nvidia +1.4%. Nvidia announced that its new chief compliance officer, a chief security officer and a vice president for national security will report to the CEO, as part of its plan to monitor chip exports, according to Reuters. Jensen Huang meets lawmakers tomorrow and appears before the Senate on Thursday.",
-    "pt": "O índice de semicondutores fechou com +2,74%: Micron +6,7%, Broadcom +3,8%, TSMC +3,4% e Nvidia +1,4%. A Nvidia anunciou que seu novo diretor de compliance, um diretor de segurança e um vice-presidente de segurança nacional vão se reportar ao CEO, como parte do plano para monitorar suas exportações de chips, segundo a Reuters. Jensen Huang se reúne amanhã com legisladores e na quinta depõe no Senado."
-   },
-   "scm": {
-    "es": "Si compras GPU para operaciones en el Sudeste Asiático, pide a tu proveedor la documentación de cumplimiento de exportación antes de cerrar pedidos; asegura volúmenes de memoria del primer trimestre.",
-    "en": "If you buy GPUs for operations in Southeast Asia, ask your supplier for export-compliance documentation before closing orders; secure first-quarter memory volumes.",
-    "pt": "Se você compra GPUs para operações no Sudeste Asiático, peça ao fornecedor a documentação de compliance de exportação antes de fechar pedidos; garanta volumes de memória do primeiro trimestre."
-   },
-   "fuentes": [
-    {
-     "t": "Reuters: Nvidia pone a su nuevo jefe de cumplimiento bajo el director general (30 nov 2026)",
-     "u": "https://finance.yahoo.com/technology/ai/articles/nvidia-deploy-tracking-tools-curb-140725127.html"
-    },
-    {
-     "t": "Reuters: Wall Street cierra al alza, encabezado por el rebote de Alphabet y otras acciones de IA (30 nov 2026)",
-     "u": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-rise-ai-103406009.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 30 nov 2026)",
-     "u": "https://finance.yahoo.com/markets/"
-    }
-   ]
-  },
-  {
-   "id": "servidores",
-   "dir": "up",
-   "calor": 3,
-   "mx": false,
-   "latam": false,
-   "es": "Servidores e infraestructura de IA",
-   "en": "Servers and AI infrastructure",
-   "pt": "Servidores e infraestrutura de IA",
-   "titular": {
-    "es": "Anthropic sube casi 16% a 106.45 dólares y Alphabet 7.4%; Dell cierra con +3.6%",
-    "en": "Anthropic jumps nearly 16% to $106.45 and Alphabet 7.4%; Dell closes +3.6%",
-    "pt": "A Anthropic sobe quase 16% para 106,45 dólares e a Alphabet 7,4%; a Dell fecha com +3,6%"
-   },
-   "x": {
-    "es": "Anthropic cerró en 106.45 dólares (+15.9%), después de que su director dijo que retrasará al menos seis semanas el preentrenamiento de su siguiente modelo para reforzar su seguridad, según Yahoo Finance. Alphabet subió 7.4% y Dell 3.6%; CoreWeave y Nebius también subieron, según Reuters.",
-    "en": "Anthropic closed at $106.45 (+15.9%), after its CEO said it will delay pretraining of its next model by at least six weeks to strengthen its safety, according to Yahoo Finance. Alphabet rose 7.4% and Dell 3.6%; CoreWeave and Nebius also rose, according to Reuters.",
-    "pt": "A Anthropic fechou a 106,45 dólares (+15,9%), depois que seu CEO disse que vai adiar em pelo menos seis semanas o pré-treinamento de seu próximo modelo para reforçar a segurança, segundo o Yahoo Finance. A Alphabet subiu 7,4% e a Dell 3,6%; CoreWeave e Nebius também subiram, segundo a Reuters."
-   },
-   "scm": {
-    "es": "La demanda de infraestructura de IA sigue fuerte: confirma plazos de entrega de servidores del primer trimestre y capacidad de cruce para equipo de cómputo.",
-    "en": "AI infrastructure demand remains strong: confirm first-quarter server delivery dates and crossing capacity for computer equipment.",
-    "pt": "A demanda por infraestrutura de IA segue forte: confirme prazos de entrega de servidores do primeiro trimestre e capacidade de travessia para equipamentos de computação."
-   },
-   "fuentes": [
-    {
-     "t": "Yahoo Finance: Dow, S&P 500 y Nasdaq cierran noviembre al alza; Anthropic sube casi 16% (30 nov 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"
-    },
-    {
-     "t": "Reuters: Wall Street cierra al alza, encabezado por el rebote de Alphabet y otras acciones de IA (30 nov 2026)",
-     "u": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-rise-ai-103406009.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 30 nov 2026)",
-     "u": "https://finance.yahoo.com/markets/"
-    }
-   ]
-  },
-  {
    "id": "energia",
-   "dir": "down",
+   "dir": "up",
    "calor": 3,
    "mx": true,
    "latam": true,
@@ -95,27 +17,101 @@
    "en": "Energy and fuels",
    "pt": "Energia e combustíveis",
    "titular": {
-    "es": "El Brent cae cerca de 19% en noviembre; el contrato de febrero, nueva referencia, liquida en 90.44",
-    "en": "Brent falls about 19% in November; the February contract, the new benchmark, settles at $90.44",
-    "pt": "O Brent cai cerca de 19% em novembro; o contrato de fevereiro, nova referência, liquida a 90,44"
+    "es": "Tres petroleros chocan con minas en Ormuz: el Brent sube 4.6% a 94.59 y el diésel 4.5%",
+    "en": "Three tankers hit mines in Hormuz: Brent rises 4.6% to $94.59 and diesel 4.5%",
+    "pt": "Três petroleiros batem em minas em Ormuz: o Brent sobe 4,6% para 94,59 e o diesel 4,5%"
    },
    "x": {
-    "es": "El Brent de enero liquidó en 95.66 dólares (+0.23%) antes de vencer y el de febrero en 90.44; el WTI cayó 0.82% a 82.40 y el diésel en futuros 2.1% a 3.60 dólares por galón. En noviembre el Brent perdió cerca de 19% y el WTI cerca de 21%, su primera baja mensual desde junio, porque los productores de Medio Oriente siguieron exportando pese a los ataques, según Reuters.",
-    "en": "January Brent settled at $95.66 (+0.23%) before expiring and February at $90.44; WTI fell 0.82% to $82.40 and diesel futures 2.1% to $3.60 a gallon. In November Brent lost about 19% and WTI about 21%, their first monthly drop since June, as Middle East producers kept exporting despite the attacks, according to Reuters.",
-    "pt": "O Brent de janeiro liquidou a 95,66 dólares (+0,23%) antes de vencer e o de fevereiro a 90,44; o WTI caiu 0,82% para 82,40 e o diesel em futuros 2,1% para 3,60 dólares por galão. Em novembro o Brent perdeu cerca de 19% e o WTI cerca de 21%, a primeira queda mensal desde junho, porque os produtores do Oriente Médio seguiram exportando apesar dos ataques, segundo a Reuters."
+    "es": "Tres petroleros chocaron con minas al intentar salir del estrecho de Ormuz por una ruta que Irán considera no autorizada; el tercero se incendió al norte de la península de Musandam, según la Guardia Revolucionaria de Irán citada por Reuters. A las 8:57 CDMX el Brent de febrero subía 4.59% a 94.59 dólares, el WTI 4.84% a 86.39 y el diésel en futuros 4.49% a 3.75 dólares por galón. La capacidad de petroleros vacíos que entran al Golfo ha caído 40% desde finales de agosto, según un analista citado por Reuters.",
+    "en": "Three tankers hit mines while trying to leave the Strait of Hormuz by a route Iran considers unauthorized; the third caught fire north of the Musandam peninsula, according to Iran’s Revolutionary Guards cited by Reuters. At 9:57 a.m. ET February Brent was up 4.59% at $94.59, WTI 4.84% at $86.39 and diesel futures 4.49% at $3.75 a gallon. Empty tanker capacity heading into the Gulf has fallen 40% since late August, according to an analyst cited by Reuters.",
+    "pt": "Três petroleiros bateram em minas ao tentar sair do estreito de Ormuz por uma rota que o Irã considera não autorizada; o terceiro pegou fogo ao norte da península de Musandam, segundo a Guarda Revolucionária do Irã citada pela Reuters. Às 8h57 (Cidade do México) o Brent de fevereiro subia 4,59% para 94,59 dólares, o WTI 4,84% para 86,39 e o diesel em futuros 4,49% para 3,75 dólares por galão. A capacidade de petroleiros vazios que entram no Golfo caiu 40% desde o fim de agosto, segundo um analista citado pela Reuters."
    },
    "scm": {
-    "es": "Negocia los recargos de combustible de diciembre con el Brent de febrero (90.44) y el diésel a la baja; mantén el ajuste semanal por el riesgo en Ormuz y el Mar Rojo.",
-    "en": "Negotiate December fuel surcharges using February Brent ($90.44) and falling diesel; keep weekly adjustment given risk in Hormuz and the Red Sea.",
-    "pt": "Negocie as sobretaxas de combustível de dezembro com o Brent de fevereiro (90,44) e o diesel em queda; mantenha o ajuste semanal pelo risco em Ormuz e no Mar Vermelho."
+    "es": "Revisa hoy los recargos de combustible de diciembre y su ajuste semanal; si mueves carga por el Golfo Pérsico, confirma rutas y recargos por riesgo de guerra.",
+    "en": "Review December fuel surcharges and their weekly adjustment today; if you move cargo through the Persian Gulf, confirm routes and war-risk surcharges.",
+    "pt": "Revise hoje as sobretaxas de combustível de dezembro e seu ajuste semanal; se você movimenta carga pelo Golfo Pérsico, confirme rotas e sobretaxas de risco de guerra."
    },
    "fuentes": [
     {
-     "t": "Reuters: el petróleo baja y marca su primera pérdida mensual desde junio (30 nov 2026)",
-     "u": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
+     "t": "Reuters: el petróleo sube más de 3% porque los ataques en Medio Oriente contrarrestan el temor a un exceso de oferta (1 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 30 nov 2026)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (1 dic 2026, 09:08 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
+    }
+   ]
+  },
+  {
+   "id": "semis",
+   "dir": "up",
+   "calor": 2,
+   "mx": false,
+   "latam": false,
+   "es": "Semiconductores y electrónica",
+   "en": "Semiconductors and electronics",
+   "pt": "Semicondutores e eletrônica",
+   "titular": {
+    "es": "Nvidia sube 3.5% mientras Huang comparece a puerta cerrada; los chips ganan 2.4%",
+    "en": "Nvidia rises 3.5% as Huang appears behind closed doors; chips gain 2.4%",
+    "pt": "A Nvidia sobe 3,5% enquanto Huang depõe a portas fechadas; os chips ganham 2,4%"
+   },
+   "x": {
+    "es": "A las 9:07 CDMX el índice de semiconductores subía 2.42%: Nvidia +3.5%, Broadcom +3.8% y Marvell +3.3%. Jensen Huang comparece hoy a puerta cerrada ante los líderes de los comités de Asuntos Exteriores y sobre China de la Cámara de Representantes por envíos de chips de Nvidia a China; en su declaración defendió que a EE. UU. le conviene que China tenga acceso a ciertos chips. La directora de finanzas de Nvidia dijo que la hoja de ruta de productos sigue intacta, según Yahoo Finance.",
+    "en": "At 10:07 a.m. ET the semiconductor index was up 2.42%: Nvidia +3.5%, Broadcom +3.8% and Marvell +3.3%. Jensen Huang appears today behind closed doors before the leaders of the House Foreign Affairs and China committees over shipments of Nvidia chips to China; in his statement he argued the US benefits if China has access to certain chips. Nvidia’s CFO said the product roadmap remains intact, according to Yahoo Finance.",
+    "pt": "Às 9h07 (Cidade do México) o índice de semicondutores subia 2,42%: Nvidia +3,5%, Broadcom +3,8% e Marvell +3,3%. Jensen Huang depõe hoje a portas fechadas diante dos líderes dos comitês de Relações Exteriores e sobre a China da Câmara por envios de chips da Nvidia à China; em sua declaração defendeu que os EUA se beneficiam se a China tiver acesso a certos chips. A diretora financeira da Nvidia disse que o roteiro de produtos segue intacto, segundo o Yahoo Finance."
+   },
+   "scm": {
+    "es": "Si compras GPU para operaciones fuera de EE. UU., sigue las audiencias: pueden traer más controles de exportación; pide a tu proveedor la documentación de cumplimiento.",
+    "en": "If you buy GPUs for operations outside the US, follow the hearings: they may bring more export controls; ask your supplier for compliance documentation.",
+    "pt": "Se você compra GPUs para operações fora dos EUA, acompanhe as audiências: podem trazer mais controles de exportação; peça ao fornecedor a documentação de compliance."
+   },
+   "fuentes": [
+    {
+     "t": "Yahoo Finance: Jensen Huang comparece mientras Nvidia arranca su evento GTC en Washington (1 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (1 dic 2026, 09:08 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
+    }
+   ]
+  },
+  {
+   "id": "servidores",
+   "dir": "up",
+   "calor": 2,
+   "mx": false,
+   "latam": false,
+   "es": "Servidores e infraestructura de IA",
+   "en": "Servers and AI infrastructure",
+   "pt": "Servidores e infraestrutura de IA",
+   "titular": {
+    "es": "Nvidia presenta en Washington un servidor para centros de datos en el espacio; Dell sube 3.2%",
+    "en": "Nvidia unveils a server for data centers in space in Washington; Dell rises 3.2%",
+    "pt": "A Nvidia apresenta em Washington um servidor para data centers no espaço; a Dell sobe 3,2%"
+   },
+   "x": {
+    "es": "En su evento GTC en Washington, Nvidia presentó un servidor para centros de datos diseñado para el espacio y nuevos modelos abiertos de IA, según Yahoo Finance. A las 9:07 CDMX Dell subía 3.2% a 338.77 dólares. Las acciones de tecnología se recuperan tras un noviembre volátil, según AFP.",
+    "en": "At its GTC event in Washington, Nvidia unveiled a data center server designed for space and new open AI models, according to Yahoo Finance. At 10:07 a.m. ET Dell was up 3.2% at $338.77. Tech stocks are recovering after a volatile November, according to AFP.",
+    "pt": "Em seu evento GTC em Washington, a Nvidia apresentou um servidor para data centers projetado para o espaço e novos modelos abertos de IA, segundo o Yahoo Finance. Às 9h07 (Cidade do México) a Dell subia 3,2% para 338,77 dólares. As ações de tecnologia se recuperam após um novembro volátil, segundo a AFP."
+   },
+   "scm": {
+    "es": "La demanda de infraestructura de IA sigue fuerte: confirma plazos de entrega de servidores del primer trimestre.",
+    "en": "AI infrastructure demand remains strong: confirm first-quarter server delivery dates.",
+    "pt": "A demanda por infraestrutura de IA segue forte: confirme prazos de entrega de servidores do primeiro trimestre."
+   },
+   "fuentes": [
+    {
+     "t": "Yahoo Finance: Jensen Huang comparece mientras Nvidia arranca su evento GTC en Washington (1 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html"
+    },
+    {
+     "t": "AFP: las bolsas suben mientras se sostiene el rebote de la tecnología (1 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (1 dic 2026, 09:08 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -126,34 +122,34 @@
    "calor": 2,
    "mx": false,
    "latam": false,
-   "es": "Manufactura",
-   "en": "Manufacturing",
-   "pt": "Manufatura",
+   "es": "Manufactura y comercio con China",
+   "en": "Manufacturing and trade with China",
+   "pt": "Manufatura e comércio com a China",
    "titular": {
-    "es": "China: los PMI de manufactura y servicios de noviembre quedan abajo de 50",
-    "en": "China: November manufacturing and services PMIs stay below 50",
-    "pt": "China: os PMIs industrial e de serviços de novembro ficam abaixo de 50"
+    "es": "EE. UU. advierte que China es un lugar más riesgoso para hacer negocios",
+    "en": "The US warns China is a riskier place to do business",
+    "pt": "Os EUA advertem que a China é um lugar mais arriscado para fazer negócios"
    },
    "x": {
-    "es": "Los índices PMI oficiales de manufactura y de servicios de China quedaron abajo de 50 en noviembre, lo que indica contracción en ambos sectores, según Investing.com. Mañana sale el ISM manufacturero de EE. UU.",
-    "en": "China's official manufacturing and services PMIs stayed below 50 in November, indicating contraction in both sectors, according to Investing.com. The US ISM manufacturing index comes out tomorrow.",
-    "pt": "Os PMIs oficiais industrial e de serviços da China ficaram abaixo de 50 em novembro, o que indica contração nos dois setores, segundo a Investing.com. Amanhã sai o ISM industrial dos EUA."
+    "es": "EE. UU. advirtió ayer que las nuevas reglas que China introdujo este año para ampliar su autoridad sobre las actividades de empresas extranjeras la hacen un lugar más riesgoso para hacer negocios; Hong Kong y Shanghái bajaron, según AFP. Esta mañana sale el ISM manufacturero de EE. UU.",
+    "en": "The US warned yesterday that new rules China introduced this year expanding its authority over foreign firms’ activities make it a riskier place to do business; Hong Kong and Shanghai fell, according to AFP. The US ISM manufacturing index comes out this morning.",
+    "pt": "Os EUA advertiram ontem que as novas regras que a China introduziu neste ano para ampliar sua autoridade sobre as atividades de empresas estrangeiras a tornam um lugar mais arriscado para fazer negócios; Hong Kong e Xangai caíram, segundo a AFP. Nesta manhã sai o ISM industrial dos EUA."
    },
    "scm": {
-    "es": "Con la manufactura china en contracción, pide a tus proveedores en China descuentos o mejores plazos para pedidos del primer trimestre.",
-    "en": "With Chinese manufacturing contracting, ask your suppliers in China for discounts or better terms on first-quarter orders.",
-    "pt": "Com a indústria chinesa em contração, peça a seus fornecedores na China descontos ou melhores prazos para pedidos do primeiro trimestre."
+    "es": "Si dependes de proveedores en China, revisa tu plan de contingencia y la opción de un segundo proveedor en México o el Sudeste Asiático.",
+    "en": "If you depend on suppliers in China, review your contingency plan and the option of a second supplier in Mexico or Southeast Asia.",
+    "pt": "Se você depende de fornecedores na China, revise seu plano de contingência e a opção de um segundo fornecedor no México ou no Sudeste Asiático."
    },
    "fuentes": [
     {
-     "t": "Investing.com: el dólar sube y va por un noviembre fuerte; el PMI de China sigue abajo de 50 (30 nov 2026)",
-     "u": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-muted-dollar-drifts-044901738.html"
+     "t": "AFP: las bolsas suben mientras se sostiene el rebote de la tecnología (1 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html"
     }
    ]
   },
   {
    "id": "mineria",
-   "dir": "down",
+   "dir": "up",
    "calor": 2,
    "mx": true,
    "latam": true,
@@ -161,23 +157,23 @@
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "El cobre cierra con −0.9% a 5.55 dólares y Grupo México cae 1.6%",
-    "en": "Copper closes −0.9% at $5.55 and Grupo México falls 1.6%",
-    "pt": "O cobre fecha com −0,9% a 5,55 dólares e o Grupo México cai 1,6%"
+    "es": "El cobre sube 1.7% a 5.64 dólares y Grupo México gana 1.4%",
+    "en": "Copper rises 1.7% to $5.64 and Grupo México gains 1.4%",
+    "pt": "O cobre sobe 1,7% para 5,64 dólares e o Grupo México ganha 1,4%"
    },
    "x": {
-    "es": "El cobre bajó 0.87% a 5.55 dólares por libra, la plata 1.22% a 43.17 dólares y el oro 0.47% a 3,651.20 (15:05 CDMX). Grupo México cerró con −1.6%.",
-    "en": "Copper fell 0.87% to $5.55 per pound, silver 1.22% to $43.17 and gold 0.47% to $3,651.20 (4:05 p.m. ET). Grupo México closed −1.6%.",
-    "pt": "O cobre caiu 0,87% para 5,55 dólares por libra, a prata 1,22% para 43,17 dólares e o ouro 0,47% para 3.651,20 (15h05 de Cidade do México). O Grupo México fechou com −1,6%."
+    "es": "A las 8:57 CDMX el cobre subía 1.68% a 5.64 dólares por libra, la plata 1.59% a 44.11 dólares y el oro 0.31% a 3,677.10. A las 8:47 CDMX Grupo México subía 1.43% y Cemex 3.17%.",
+    "en": "At 9:57 a.m. ET copper was up 1.68% at $5.64 per pound, silver 1.59% at $44.11 and gold 0.31% at $3,677.10. At 9:47 a.m. ET Grupo México was up 1.43% and Cemex 3.17%.",
+    "pt": "Às 8h57 (Cidade do México) o cobre subia 1,68% para 5,64 dólares por libra, a prata 1,59% para 44,11 dólares e o ouro 0,31% para 3.677,10. Às 8h47 o Grupo México subia 1,43% e a Cemex 3,17%."
    },
    "scm": {
-    "es": "Los metales bajan tras el rebote de la semana pasada: no hay prisa por cerrar compras de cable y conectores.",
-    "en": "Metals are easing after last week’s rebound: there is no rush to close cable and connector purchases.",
-    "pt": "Os metais recuam após o repique da semana passada: não há pressa para fechar compras de cabos e conectores."
+    "es": "El cobre vuelve a subir: si tienes compras de cable y conectores para el primer trimestre, considera cubrir parte del volumen.",
+    "en": "Copper is rising again: if you have cable and connector purchases for the first quarter, consider hedging part of the volume.",
+    "pt": "O cobre volta a subir: se você tem compras de cabos e conectores para o primeiro trimestre, considere cobrir parte do volume."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 30 nov 2026)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (1 dic 2026, 09:08 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]

@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-01-apertura-global",
+   "fecha": "2026-12-01",
+   "momento": "apertura",
+   "mercado": "global",
+   "titular_es": "El petróleo sube 4.6% tras la explosión de tres petroleros en Ormuz; Wall Street abre en alza con Nvidia +3.5%",
+   "titular_en": "Oil jumps 4.6% after three tankers explode in Hormuz; Wall Street opens higher with Nvidia +3.5%",
+   "titular_pt": "O petróleo sobe 4,6% após explosão de três petroleiros em Ormuz; Wall Street abre em alta com Nvidia +3,5%"
+  },
+  {
+   "id": "2026-12-01-apertura-latam",
+   "fecha": "2026-12-01",
+   "momento": "apertura",
+   "mercado": "latam",
+   "titular_es": "El Ibovespa baja 0.7% y el peso colombiano cede 1%; el cobre sube 1.7%",
+   "titular_en": "The Ibovespa falls 0.7% and the Colombian peso slips 1%; copper rises 1.7%",
+   "titular_pt": "O Ibovespa cai 0,7% e o peso colombiano cede 1%; o cobre sobe 1,7%"
+  },
+  {
+   "id": "2026-12-01-apertura-mexico",
+   "fecha": "2026-12-01",
+   "momento": "apertura",
+   "mercado": "mexico",
+   "titular_es": "El IPC sube 0.7% con Cemex (+3.2%) y el peso opera en 19.66; hoy rige el FIX de 19.6598",
+   "titular_en": "The IPC rises 0.7% with Cemex (+3.2%) and the peso trades at 19.66; today the 19.6598 FIX applies",
+   "titular_pt": "O IPC sobe 0,7% com a Cemex (+3,2%) e o peso opera em 19,66; hoje vale o FIX de 19,6598"
+  },
+  {
    "id": "2026-12-01-premercado-global",
    "fecha": "2026-12-01",
    "momento": "premercado",
@@ -782,33 +809,6 @@
    "titular_es": "El peso amanece en 19.04 con el dólar en máximos de 19 meses; hoy rige para pagos el FIX de 18.6723",
    "titular_en": "The peso starts at 19.04 with the dollar at 19-month highs; the 18.6723 FIX applies to payments today",
    "titular_pt": "O peso amanhece em 19,04 com o dólar na máxima em 19 meses; hoje vale para pagamentos o FIX de 18,6723"
-  },
-  {
-   "id": "2026-11-19-cierre-global",
-   "fecha": "2026-11-19",
-   "momento": "cierre",
-   "mercado": "global",
-   "titular_es": "El Dow pierde 1,100 puntos: Anthropic sube 17% en su debut, pero el S&P 500 cae 2% y suma cinco sesiones a la baja",
-   "titular_en": "The Dow loses 1,100 points: Anthropic rises 17% on its debut, but the S&P 500 falls 2% for a fifth losing session",
-   "titular_pt": "O Dow perde 1.100 pontos: a Anthropic sobe 17% na estreia, mas o S&P 500 cai 2% e soma cinco sessões em queda"
-  },
-  {
-   "id": "2026-11-19-cierre-latam",
-   "fecha": "2026-11-19",
-   "momento": "cierre",
-   "mercado": "latam",
-   "titular_es": "Argentina cae 3.8% y Perú 2.4%; el real se debilita 1.5% a 5.93",
-   "titular_en": "Argentina falls 3.8% and Peru 2.4%; the real weakens 1.5% to 5.93",
-   "titular_pt": "A Argentina cai 3,8% e o Peru 2,4%; o real se enfraquece 1,5% para 5,93"
-  },
-  {
-   "id": "2026-11-19-cierre-mexico",
-   "fecha": "2026-11-19",
-   "momento": "cierre",
-   "mercado": "mexico",
-   "titular_es": "El peso cierra en 19.08, su nivel más débil en semanas, y el IPC cae 0.6%; mañana rige el FIX de 18.6723",
-   "titular_en": "The peso closes at 19.08, its weakest in weeks, and the IPC falls 0.6%; the 18.6723 FIX applies tomorrow",
-   "titular_pt": "O peso fecha em 19,08, seu nível mais fraco em semanas, e o IPC cai 0,6%; amanhã vale o FIX de 18,6723"
   }
  ]
 }
