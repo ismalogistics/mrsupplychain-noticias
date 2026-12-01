@@ -1,206 +1,190 @@
 {
- "actualizado": "2026-11-30T21:18:59Z",
- "momento": "cierre",
+ "actualizado": "2026-12-01T11:10:53Z",
+ "momento": "premercado",
  "briefs": {
   "global": {
-   "id": "2026-11-30-cierre-global",
-   "fecha": "2026-11-30",
-   "momento": "cierre",
+   "id": "2026-12-01-premercado-global",
+   "fecha": "2026-12-01",
+   "momento": "premercado",
    "mercado": "global",
-   "hora": "15:16 CDMX",
+   "hora": "05:10 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "Wall Street cierra noviembre con alzas (Nasdaq +1.45%) y Anthropic sube casi 16%; el petróleo cae 19% en el mes",
+    "titular": "Futuros al alza antes del ISM y de Huang en el Congreso; el petróleo sube 1.5% por nuevas explosiones en Ormuz",
     "esencial": [
-     "El S&P 500 cerró en 7,344.73 (+0.65%), el Nasdaq en 24,479.21 (+1.45%) y el Dow en 50,823.73 (+0.10%), pero noviembre terminó en pérdida: cerca de −3% el S&P 500 y −4% el Nasdaq, según Reuters.",
-     "Anthropic subió casi 16% a 106.45 dólares, Alphabet 7.4% y Micron 6.7%; el Brent de febrero, la nueva referencia, liquidó en 90.44 dólares y el WTI en 82.40 (−0.82%).",
-     "Para supply chain: el Brent cayó cerca de 19% en noviembre; usa el contrato de febrero para negociar recargos de combustible de diciembre y asegura volúmenes de memoria y servidores del primer trimestre."
+     "A las 4:59 CDMX los futuros del Nasdaq 100 subían 0.73%, los del S&P 500 0.49% y los del Dow 0.20%; el Euro Stoxx 50 ganaba 0.54% y el VIX bajaba a 20.74.",
+     "El Brent de febrero, la nueva referencia, subía 1.45% a 91.75 dólares y el WTI 1.35% a 83.51, después de que dos petroleros explotaron al chocar con minas en Ormuz, según Reuters.",
+     "Para supply chain: hoy salen el ISM manufacturero y las vacantes de empleo de EE. UU.; con el petróleo de vuelta al alza, mantén los recargos de combustible indexados y con ajuste semanal."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "Wall Street cerró la última sesión de noviembre en alza: el S&P 500 terminó en 7,344.73 (+0.65%), el Nasdaq en 24,479.21 (+1.45%) y el Dow en 50,823.73 (+0.10%); el VIX bajó 7.4% a 22.04. Aun así, el mes cerró en pérdida: cerca de −3% el S&P 500 y −4% el Nasdaq, su mayor baja mensual desde marzo, según Reuters. Anthropic subió casi 16% a 106.45 dólares, Alphabet 7.4%, Micron 6.7%, Broadcom 3.8% y Nvidia 1.4%; el índice de semiconductores ganó 2.7%. El Treasury a 10 años terminó en 4.92%."
+      "t": "Lo que pasó desde el cierre",
+      "x": "Wall Street cerró noviembre con alzas el lunes (S&P 500 +0.65%, Nasdaq +1.45%), aunque el mes terminó en pérdida. En la madrugada, dos petroleros explotaron al chocar con minas cuando intentaban salir del estrecho de Ormuz por una ruta que Irán considera no autorizada, según la Guardia Revolucionaria de Irán citada por Reuters; la coalición encabezada por Arabia Saudita dijo que interceptó dos misiles crucero y seis drones lanzados por los hutíes. Hoy Jensen Huang, director de Nvidia, comparece a puerta cerrada ante el Comité de Asuntos Exteriores de la Cámara de Representantes."
      },
      {
-      "t": "Por qué",
-      "x": "Las acciones de IA extendieron su recuperación tras la caída de las semanas pasadas. Anthropic subió después de que su director, Dario Amodei, dijo que la empresa retrasará al menos seis semanas el preentrenamiento de su siguiente modelo para reforzar su seguridad, según Yahoo Finance; Tesla subió 3.4% por reportes de una posible fusión con SpaceX. En petróleo, el Brent de enero liquidó en 95.66 dólares antes de vencer y el de febrero en 90.44; el WTI cayó 0.82% a 82.40. En noviembre el Brent perdió cerca de 19% y el WTI cerca de 21%, porque los productores de Medio Oriente siguieron exportando pese a los ataques en Ormuz y en Arabia Saudita, según Reuters."
+      "t": "Asia, Europa y futuros",
+      "x": "Asia cerró mixta: Nikkei +0.47% (60,355.85), KOSPI +1.21% y Taiwán +1.02%, mientras Hang Seng bajaba 0.44% y Shanghái 0.58%. A las 4:54 CDMX el Euro Stoxx 50 subía 0.54% (6,124.87), el DAX 0.74% y el FTSE 100 0.34%. A las 4:59 CDMX los futuros del Nasdaq 100 subían 0.73%, los del S&P 500 0.49% y los del Dow 0.20%. El Brent de febrero estaba en 91.75 dólares (+1.45%) y el WTI en 83.51 (+1.35%); el oro subía 0.38%, la plata 1.94% y el cobre 1.26% a 5.62 dólares por libra."
      },
      {
-      "t": "Qué se espera",
-      "x": "Mañana sale el ISM manufacturero de EE. UU. y Jensen Huang, director de Nvidia, se reúne a puerta cerrada con legisladores; el jueves comparece ante el Comité Bancario del Senado. El viernes sale el reporte de empleo de noviembre. El mercado descuenta por completo un alza de tasas de la Fed de un cuarto de punto el 9 de diciembre, según Reuters."
+      "t": "Qué se espera hoy",
+      "x": "Hoy salen los índices PMI de S&P Global, el ISM manufacturero de noviembre y las vacantes de empleo (JOLTS) de EE. UU. Después del cierre reportan Marvell, Okta y MongoDB. El jueves Huang comparece en público ante el Senado y el viernes sale el reporte de empleo."
      }
     ],
-    "scm": "Desde mañana, el Brent de febrero (90.44 dólares) es la referencia: úsalo para negociar los recargos de combustible de diciembre, cinco dólares abajo del contrato de enero. La demanda de infraestructura de IA sigue fuerte: asegura volúmenes y precios de memoria, almacenamiento y servidores para el primer trimestre."
+    "scm": "El ISM de hoy dirá si la manufactura de EE. UU. sigue creciendo: si tus clientes son fabricantes de EE. UU., revisa tus pronósticos de diciembre con ese dato. Con el petróleo de vuelta al alza por los ataques en Ormuz, mantén los recargos de combustible indexados al Brent de febrero y con ajuste semanal."
    },
    "en": {
-    "titular": "Wall Street ends November with gains (Nasdaq +1.45%) and Anthropic jumps nearly 16%; oil falls 19% for the month",
+    "titular": "Futures rise ahead of the ISM and Huang in Congress; oil gains 1.5% on new explosions in Hormuz",
     "esencial": [
-     "The S&P 500 closed at 7,344.73 (+0.65%), the Nasdaq at 24,479.21 (+1.45%) and the Dow at 50,823.73 (+0.10%), but November ended with a loss: about −3% for the S&P 500 and −4% for the Nasdaq, according to Reuters.",
-     "Anthropic rose nearly 16% to $106.45, Alphabet 7.4% and Micron 6.7%; February Brent, the new benchmark, settled at $90.44 and WTI at $82.40 (−0.82%).",
-     "For supply chain: Brent fell about 19% in November; use the February contract to negotiate December fuel surcharges and secure first-quarter memory and server volumes."
+     "At 5:59 a.m. ET Nasdaq 100 futures were up 0.73%, S&P 500 futures 0.49% and Dow futures 0.20%; the Euro Stoxx 50 gained 0.54% and the VIX fell to 20.74.",
+     "February Brent, the new benchmark, rose 1.45% to $91.75 and WTI 1.35% to $83.51, after two tankers exploded on hitting mines in Hormuz, according to Reuters.",
+     "For supply chain: the US ISM manufacturing index and job openings come out today; with oil rising again, keep fuel surcharges indexed with weekly adjustment."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "Wall Street closed the last session of November higher: the S&P 500 ended at 7,344.73 (+0.65%), the Nasdaq at 24,479.21 (+1.45%) and the Dow at 50,823.73 (+0.10%); the VIX fell 7.4% to 22.04. Even so, the month ended with a loss: about −3% for the S&P 500 and −4% for the Nasdaq, its biggest monthly drop since March, according to Reuters. Anthropic rose nearly 16% to $106.45, Alphabet 7.4%, Micron 6.7%, Broadcom 3.8% and Nvidia 1.4%; the semiconductor index gained 2.7%. The 10-year Treasury ended at 4.92%."
+      "t": "What happened since the close",
+      "x": "Wall Street ended November with gains on Monday (S&P 500 +0.65%, Nasdaq +1.45%), although the month closed with a loss. Overnight, two tankers exploded on hitting mines while trying to leave the Strait of Hormuz by a route Iran considers unauthorized, according to Iran’s Revolutionary Guards cited by Reuters; the Saudi-led coalition said it intercepted two cruise missiles and six drones launched by the Houthis. Today Nvidia CEO Jensen Huang appears behind closed doors before the House Foreign Affairs Committee."
      },
      {
-      "t": "Why",
-      "x": "AI stocks extended their recovery after the selloff of recent weeks. Anthropic rose after CEO Dario Amodei said the company will delay pretraining of its next model by at least six weeks to strengthen its safety, according to Yahoo Finance; Tesla rose 3.4% on reports of a possible merger with SpaceX. In oil, January Brent settled at $95.66 before expiring and February at $90.44; WTI fell 0.82% to $82.40. In November Brent lost about 19% and WTI about 21%, as Middle East producers kept exporting despite the attacks in Hormuz and Saudi Arabia, according to Reuters."
+      "t": "Asia, Europe and futures",
+      "x": "Asia closed mixed: Nikkei +0.47% (60,355.85), KOSPI +1.21% and Taiwan +1.02%, while Hang Seng fell 0.44% and Shanghai 0.58%. At 5:54 a.m. ET the Euro Stoxx 50 was up 0.54% (6,124.87), the DAX 0.74% and the FTSE 100 0.34%. At 5:59 a.m. ET Nasdaq 100 futures were up 0.73%, S&P 500 futures 0.49% and Dow futures 0.20%. February Brent stood at $91.75 (+1.45%) and WTI at $83.51 (+1.35%); gold rose 0.38%, silver 1.94% and copper 1.26% to $5.62 per pound."
      },
      {
-      "t": "What to expect",
-      "x": "The US ISM manufacturing index comes out tomorrow and Nvidia CEO Jensen Huang meets lawmakers behind closed doors; on Thursday he appears before the Senate Banking Committee. The November jobs report comes out on Friday. The market fully prices in a quarter-point Fed rate hike on December 9, according to Reuters."
+      "t": "What to expect today",
+      "x": "Today brings the S&P Global PMIs, the November ISM manufacturing index and US job openings (JOLTS). Marvell, Okta and MongoDB report after the close. On Thursday Huang appears publicly before the Senate and on Friday the jobs report comes out."
      }
     ],
-    "scm": "From tomorrow, February Brent ($90.44) is the benchmark: use it to negotiate December fuel surcharges, five dollars below the January contract. Demand for AI infrastructure remains strong: secure first-quarter volumes and prices for memory, storage and servers."
+    "scm": "Today’s ISM will show whether US manufacturing keeps growing: if your customers are US manufacturers, review your December forecasts with that figure. With oil rising again on the Hormuz attacks, keep fuel surcharges indexed to February Brent with weekly adjustment."
    },
    "pt": {
-    "titular": "Wall Street fecha novembro em alta (Nasdaq +1,45%) e a Anthropic sobe quase 16%; o petróleo cai 19% no mês",
+    "titular": "Futuros em alta antes do ISM e de Huang no Congresso; o petróleo sobe 1,5% com novas explosões em Ormuz",
     "esencial": [
-     "O S&P 500 fechou em 7.344,73 (+0,65%), o Nasdaq em 24.479,21 (+1,45%) e o Dow em 50.823,73 (+0,10%), mas novembro terminou em perda: cerca de −3% o S&P 500 e −4% o Nasdaq, segundo a Reuters.",
-     "A Anthropic subiu quase 16% para 106,45 dólares, a Alphabet 7,4% e a Micron 6,7%; o Brent de fevereiro, a nova referência, liquidou a 90,44 dólares e o WTI a 82,40 (−0,82%).",
-     "Para supply chain: o Brent caiu cerca de 19% em novembro; use o contrato de fevereiro para negociar as sobretaxas de combustível de dezembro e garanta volumes de memória e servidores do primeiro trimestre."
+     "Às 4h59 (Cidade do México) os futuros do Nasdaq 100 subiam 0,73%, os do S&P 500 0,49% e os do Dow 0,20%; o Euro Stoxx 50 ganhava 0,54% e o VIX caía para 20,74.",
+     "O Brent de fevereiro, a nova referência, subia 1,45% para 91,75 dólares e o WTI 1,35% para 83,51, depois que dois petroleiros explodiram ao bater em minas em Ormuz, segundo a Reuters.",
+     "Para supply chain: hoje saem o ISM industrial e as vagas de emprego dos EUA; com o petróleo voltando a subir, mantenha as sobretaxas de combustível indexadas e com ajuste semanal."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "Wall Street fechou a última sessão de novembro em alta: o S&P 500 terminou em 7.344,73 (+0,65%), o Nasdaq em 24.479,21 (+1,45%) e o Dow em 50.823,73 (+0,10%); o VIX caiu 7,4% para 22,04. Mesmo assim, o mês fechou em perda: cerca de −3% o S&P 500 e −4% o Nasdaq, sua maior queda mensal desde março, segundo a Reuters. A Anthropic subiu quase 16% para 106,45 dólares, a Alphabet 7,4%, a Micron 6,7%, a Broadcom 3,8% e a Nvidia 1,4%; o índice de semicondutores ganhou 2,7%. O Treasury de 10 anos terminou em 4,92%."
+      "t": "O que aconteceu desde o fechamento",
+      "x": "Wall Street fechou novembro em alta na segunda (S&P 500 +0,65%, Nasdaq +1,45%), embora o mês tenha terminado em perda. Na madrugada, dois petroleiros explodiram ao bater em minas quando tentavam sair do estreito de Ormuz por uma rota que o Irã considera não autorizada, segundo a Guarda Revolucionária do Irã citada pela Reuters; a coalizão liderada pela Arábia Saudita disse ter interceptado dois mísseis de cruzeiro e seis drones lançados pelos houthis. Hoje Jensen Huang, CEO da Nvidia, depõe a portas fechadas no Comitê de Relações Exteriores da Câmara."
      },
      {
-      "t": "Por quê",
-      "x": "As ações de IA ampliaram sua recuperação após a queda das últimas semanas. A Anthropic subiu depois que seu CEO, Dario Amodei, disse que a empresa vai adiar em pelo menos seis semanas o pré-treinamento de seu próximo modelo para reforçar a segurança, segundo o Yahoo Finance; a Tesla subiu 3,4% com notícias de uma possível fusão com a SpaceX. No petróleo, o Brent de janeiro liquidou a 95,66 dólares antes de vencer e o de fevereiro a 90,44; o WTI caiu 0,82% para 82,40. Em novembro o Brent perdeu cerca de 19% e o WTI cerca de 21%, porque os produtores do Oriente Médio seguiram exportando apesar dos ataques em Ormuz e na Arábia Saudita, segundo a Reuters."
+      "t": "Ásia, Europa e futuros",
+      "x": "A Ásia fechou mista: Nikkei +0,47% (60.355,85), KOSPI +1,21% e Taiwan +1,02%, enquanto o Hang Seng caía 0,44% e Xangai 0,58%. Às 4h54 (Cidade do México) o Euro Stoxx 50 subia 0,54% (6.124,87), o DAX 0,74% e o FTSE 100 0,34%. Às 4h59 os futuros do Nasdaq 100 subiam 0,73%, os do S&P 500 0,49% e os do Dow 0,20%. O Brent de fevereiro estava a 91,75 dólares (+1,45%) e o WTI a 83,51 (+1,35%); o ouro subia 0,38%, a prata 1,94% e o cobre 1,26% para 5,62 dólares por libra."
      },
      {
-      "t": "O que se espera",
-      "x": "Amanhã sai o ISM industrial dos EUA e o CEO da Nvidia, Jensen Huang, se reúne a portas fechadas com legisladores; na quinta depõe no Comitê Bancário do Senado. Na sexta sai o relatório de emprego de novembro. O mercado precifica totalmente uma alta de juros do Fed de um quarto de ponto em 9 de dezembro, segundo a Reuters."
+      "t": "O que se espera hoje",
+      "x": "Hoje saem os PMIs da S&P Global, o ISM industrial de novembro e as vagas de emprego (JOLTS) dos EUA. Depois do fechamento divulgam resultados Marvell, Okta e MongoDB. Na quinta Huang depõe em público no Senado e na sexta sai o relatório de emprego."
      }
     ],
-    "scm": "A partir de amanhã, o Brent de fevereiro (90,44 dólares) é a referência: use-o para negociar as sobretaxas de combustível de dezembro, cinco dólares abaixo do contrato de janeiro. A demanda por infraestrutura de IA segue forte: garanta volumes e preços de memória, armazenamento e servidores para o primeiro trimestre."
+    "scm": "O ISM de hoje mostrará se a indústria dos EUA segue crescendo: se seus clientes são fabricantes dos EUA, revise suas previsões de dezembro com esse dado. Com o petróleo voltando a subir pelos ataques em Ormuz, mantenha as sobretaxas de combustível indexadas ao Brent de fevereiro e com ajuste semanal."
    },
    "fuentes": [
     {
-     "t": "Reuters: Wall Street cierra al alza, encabezado por el rebote de Alphabet y otras acciones de IA (30 nov 2026)",
-     "u": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-rise-ai-103406009.html"
+     "t": "Yahoo Finance: los futuros de Dow, S&P 500 y Nasdaq suben mientras se estabiliza el comercio de la IA (1 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html"
     },
     {
-     "t": "Yahoo Finance: Dow, S&P 500 y Nasdaq cierran noviembre al alza; Anthropic sube casi 16% (30 nov 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"
+     "t": "Reuters: el petróleo sube porque los ataques en Medio Oriente contrarrestan el temor a un exceso de oferta (1 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html"
     },
     {
-     "t": "Reuters: Nvidia pone a su nuevo jefe de cumplimiento bajo el director general (30 nov 2026)",
-     "u": "https://finance.yahoo.com/technology/ai/articles/nvidia-deploy-tracking-tools-curb-140725127.html"
+     "t": "InvestorsHub: el Brent y el WTI suben 1.1% por los incidentes en Ormuz (1 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/brent-wti-crude-rise-1-102123969.html"
     },
     {
-     "t": "Reuters: el petróleo baja y marca su primera pérdida mensual desde junio (30 nov 2026)",
-     "u": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
+     "t": "MT Newswires: la tecnología sostiene a las bolsas de Asia (1 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/tech-strength-prevails-asian-stock-103638117.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 30 nov 2026)",
+     "t": "Yahoo Finance: índices, futuros, divisas y materias primas (1 dic 2026, 05:09 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-11-30-cierre-latam",
-   "fecha": "2026-11-30",
-   "momento": "cierre",
+   "id": "2026-12-01-premercado-latam",
+   "fecha": "2026-12-01",
+   "momento": "premercado",
    "mercado": "latam",
-   "hora": "15:16 CDMX",
+   "hora": "05:10 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "El Ibovespa sube 1.0% y cierra noviembre arriba de 178,000; el peso colombiano cede 0.6%",
+    "titular": "El cobre sube 1.3% y las monedas de la región se recuperan; el Ibovespa cerró noviembre arriba de 178,000",
     "esencial": [
-     "A las 15:01 CDMX el Ibovespa estaba en 178,356.39 puntos (+1.01%) y el S&P/TSX de Canadá cerró en 34,950.81 (+0.32%).",
-     "El dólar subió 0.16% a 5.57 reales, 0.50% a 1,034.70 pesos chilenos y 0.63% a 3,495.49 pesos colombianos.",
-     "Para supply chain: el Brent cayó cerca de 19% en noviembre y el cobre bajó 0.87%; con el dólar fuerte, escalona los pagos en monedas de la región."
+     "Ayer el Ibovespa cerró en 178,348.23 puntos (+1.01%) y el S&P/TSX de Canadá en 34,950.81 (+0.32%).",
+     "En la madrugada el dólar bajaba 0.50% a 1,029.57 pesos chilenos y 0.17% a 5.56 reales; a las 4:00 CDMX subía 0.24% a 3,496.72 pesos colombianos.",
+     "Para supply chain: el cobre sube 1.26% a 5.62 dólares por libra y el petróleo 1.5%; si compras insumos de cobre o combustibles en la región, revisa precios antes de cerrar."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "A las 15:01 CDMX el Ibovespa estaba en 178,356.39 puntos (+1.01%), y el S&P/TSX de Canadá, socio de México en el T-MEC, cerró en 34,950.81 (+0.32%). El cobre bajó 0.87% a 5.55 dólares por libra."
+      "t": "Lo que pasó desde el cierre",
+      "x": "Ayer el Ibovespa cerró en 178,348.23 puntos (+1.01%) y el S&P/TSX de Canadá en 34,950.81 (+0.32%). En la madrugada, dos petroleros explotaron al chocar con minas en Ormuz y la coalición encabezada por Arabia Saudita interceptó misiles y drones lanzados por los hutíes, según Reuters."
      },
      {
-      "t": "Monedas",
-      "x": "El dólar subió 0.16% a 5.57 reales (a las 15:15 CDMX), 0.50% a 1,034.70 pesos chilenos (14:54 CDMX) y 0.63% a 3,495.49 pesos colombianos (14:39 CDMX). El peso mexicano terminó en 19.68 (+0.26% el dólar)."
+      "t": "Contexto",
+      "x": "El dólar baja en el mundo (−0.22% el índice del dólar). A las 5:08 CDMX bajaba 0.50% a 1,029.57 pesos chilenos y a las 5:05 CDMX 0.17% a 5.56 reales; a las 4:00 CDMX subía 0.24% a 3,496.72 pesos colombianos. El cobre subía 1.26% a 5.62 dólares por libra y el Brent de febrero 1.45% a 91.75."
      },
      {
-      "t": "Por qué",
-      "x": "El dólar se fortaleció en el mundo porque el mercado descuenta por completo un alza de tasas de la Fed el 9 de diciembre, según Reuters. El petróleo liquidó a la baja: el WTI en 82.40 dólares (−0.82%) y el Brent de febrero en 90.44; en noviembre el Brent perdió cerca de 19%."
-     },
-     {
-      "t": "Qué se espera",
-      "x": "Mañana sale el ISM manufacturero de EE. UU. y el viernes el reporte de empleo, que mueven a las monedas de la región."
+      "t": "Qué se espera hoy",
+      "x": "Hoy salen el ISM manufacturero y las vacantes de empleo de EE. UU.; el viernes, el reporte de empleo."
      }
     ],
-    "scm": "Con el dólar fuerte frente a las monedas de la región, escalona los pagos en reales y en pesos chilenos y colombianos. Si compras combustibles en la región, usa el Brent de febrero (90.44 dólares) como referencia para los recargos de diciembre."
+    "scm": "Con el cobre y el petróleo de vuelta al alza, revisa los precios de insumos de cobre de Chile y Perú y de combustibles antes de cerrar compras. Aprovecha el peso chileno más fuerte si tienes pagos pendientes en Chile."
    },
    "en": {
-    "titular": "The Ibovespa rises 1.0% and ends November above 178,000; the Colombian peso slips 0.6%",
+    "titular": "Copper rises 1.3% and regional currencies recover; the Ibovespa ended November above 178,000",
     "esencial": [
-     "At 4:01 p.m. ET the Ibovespa stood at 178,356.39 points (+1.01%) and Canada's S&P/TSX closed at 34,950.81 (+0.32%).",
-     "The dollar rose 0.16% to 5.57 reais, 0.50% to 1,034.70 Chilean pesos and 0.63% to 3,495.49 Colombian pesos.",
-     "For supply chain: Brent fell about 19% in November and copper fell 0.87%; with a strong dollar, stagger payments in regional currencies."
+     "Yesterday the Ibovespa closed at 178,348.23 points (+1.01%) and Canada's S&P/TSX at 34,950.81 (+0.32%).",
+     "Overnight the dollar fell 0.50% to 1,029.57 Chilean pesos and 0.17% to 5.56 reais; at 5:00 a.m. ET it was up 0.24% at 3,496.72 Colombian pesos.",
+     "For supply chain: copper rises 1.26% to $5.62 per pound and oil 1.5%; if you buy copper inputs or fuels in the region, check prices before closing."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "At 4:01 p.m. ET the Ibovespa stood at 178,356.39 points (+1.01%), and Canada's S&P/TSX, Mexico's USMCA partner, closed at 34,950.81 (+0.32%). Copper fell 0.87% to $5.55 per pound."
+      "t": "What happened since the close",
+      "x": "Yesterday the Ibovespa closed at 178,348.23 points (+1.01%) and Canada's S&P/TSX at 34,950.81 (+0.32%). Overnight, two tankers exploded on hitting mines in Hormuz and the Saudi-led coalition intercepted missiles and drones launched by the Houthis, according to Reuters."
      },
      {
-      "t": "Currencies",
-      "x": "The dollar rose 0.16% to 5.57 reais (at 4:15 p.m. ET), 0.50% to 1,034.70 Chilean pesos (3:54 p.m. ET) and 0.63% to 3,495.49 Colombian pesos (3:39 p.m. ET). The Mexican peso ended at 19.68 (dollar +0.26%)."
+      "t": "Context",
+      "x": "The dollar is falling globally (dollar index −0.22%). At 6:08 a.m. ET it was down 0.50% at 1,029.57 Chilean pesos and at 6:05 a.m. ET 0.17% at 5.56 reais; at 5:00 a.m. ET it was up 0.24% at 3,496.72 Colombian pesos. Copper rose 1.26% to $5.62 per pound and February Brent 1.45% to $91.75."
      },
      {
-      "t": "Why",
-      "x": "The dollar strengthened globally as the market fully prices in a Fed rate hike on December 9, according to Reuters. Oil settled lower: WTI at $82.40 (−0.82%) and February Brent at $90.44; in November Brent lost about 19%."
-     },
-     {
-      "t": "What to expect",
-      "x": "The US ISM manufacturing index comes out tomorrow and the jobs report on Friday, both of which move regional currencies."
+      "t": "What to expect today",
+      "x": "Today brings the US ISM manufacturing index and job openings; on Friday, the jobs report."
      }
     ],
-    "scm": "With the dollar strong against regional currencies, stagger payments in reais and Chilean and Colombian pesos. If you buy fuels in the region, use February Brent ($90.44) as the benchmark for December surcharges."
+    "scm": "With copper and oil rising again, check prices of copper inputs from Chile and Peru and of fuels before closing purchases. Take advantage of the stronger Chilean peso if you have pending payments in Chile."
    },
    "pt": {
-    "titular": "O Ibovespa sobe 1,0% e fecha novembro acima de 178.000; o peso colombiano cede 0,6%",
+    "titular": "O cobre sobe 1,3% e as moedas da região se recuperam; o Ibovespa fechou novembro acima de 178.000",
     "esencial": [
-     "Às 15h01 (Cidade do México) o Ibovespa estava em 178.356,39 pontos (+1,01%) e o S&P/TSX do Canadá fechou em 34.950,81 (+0,32%).",
-     "O dólar subiu 0,16% para R$ 5,57, 0,50% para 1.034,70 pesos chilenos e 0,63% para 3.495,49 pesos colombianos.",
-     "Para supply chain: o Brent caiu cerca de 19% em novembro e o cobre recuou 0,87%; com o dólar forte, escalone os pagamentos em moedas da região."
+     "Ontem o Ibovespa fechou em 178.348,23 pontos (+1,01%) e o S&P/TSX do Canadá em 34.950,81 (+0,32%).",
+     "Na madrugada o dólar caía 0,50% para 1.029,57 pesos chilenos e 0,17% para R$ 5,56; às 4h00 (Cidade do México) subia 0,24% para 3.496,72 pesos colombianos.",
+     "Para supply chain: o cobre sobe 1,26% para 5,62 dólares por libra e o petróleo 1,5%; se você compra insumos de cobre ou combustíveis na região, revise preços antes de fechar."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "Às 15h01 (Cidade do México) o Ibovespa estava em 178.356,39 pontos (+1,01%), e o S&P/TSX do Canadá, sócio do México no T-MEC, fechou em 34.950,81 (+0,32%). O cobre caiu 0,87% para 5,55 dólares por libra."
+      "t": "O que aconteceu desde o fechamento",
+      "x": "Ontem o Ibovespa fechou em 178.348,23 pontos (+1,01%) e o S&P/TSX do Canadá em 34.950,81 (+0,32%). Na madrugada, dois petroleiros explodiram ao bater em minas em Ormuz e a coalizão liderada pela Arábia Saudita interceptou mísseis e drones lançados pelos houthis, segundo a Reuters."
      },
      {
-      "t": "Moedas",
-      "x": "O dólar subiu 0,16% para R$ 5,57 (às 15h15 de Cidade do México), 0,50% para 1.034,70 pesos chilenos (14h54) e 0,63% para 3.495,49 pesos colombianos (14h39). O peso mexicano terminou em 19,68 (dólar +0,26%)."
+      "t": "Contexto",
+      "x": "O dólar cai no mundo (−0,22% o índice do dólar). Às 5h08 (Cidade do México) caía 0,50% para 1.029,57 pesos chilenos e às 5h05 0,17% para R$ 5,56; às 4h00 subia 0,24% para 3.496,72 pesos colombianos. O cobre subia 1,26% para 5,62 dólares por libra e o Brent de fevereiro 1,45% para 91,75."
      },
      {
-      "t": "Por quê",
-      "x": "O dólar se fortaleceu no mundo porque o mercado precifica totalmente uma alta de juros do Fed em 9 de dezembro, segundo a Reuters. O petróleo liquidou em queda: o WTI a 82,40 dólares (−0,82%) e o Brent de fevereiro a 90,44; em novembro o Brent perdeu cerca de 19%."
-     },
-     {
-      "t": "O que se espera",
-      "x": "Amanhã sai o ISM industrial dos EUA e na sexta o relatório de emprego, que movem as moedas da região."
+      "t": "O que se espera hoje",
+      "x": "Hoje saem o ISM industrial e as vagas de emprego dos EUA; na sexta, o relatório de emprego."
      }
     ],
-    "scm": "Com o dólar forte frente às moedas da região, escalone os pagamentos em reais e pesos chilenos e colombianos. Se você compra combustíveis na região, use o Brent de fevereiro (90,44 dólares) como referência para as sobretaxas de dezembro."
+    "scm": "Com o cobre e o petróleo voltando a subir, revise os preços de insumos de cobre do Chile e do Peru e de combustíveis antes de fechar compras. Aproveite o peso chileno mais forte se tiver pagamentos pendentes no Chile."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 30 nov 2026)",
+     "t": "Reuters: el petróleo sube porque los ataques en Medio Oriente contrarrestan el temor a un exceso de oferta (1 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, futuros, divisas y materias primas (1 dic 2026, 05:09 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
-    },
-    {
-     "t": "Reuters: el petróleo baja y marca su primera pérdida mensual desde junio (30 nov 2026)",
-     "u": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
-    },
-    {
-     "t": "Reuters: Wall Street cierra al alza, encabezado por el rebote de Alphabet y otras acciones de IA (30 nov 2026)",
-     "u": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-rise-ai-103406009.html"
     },
     {
      "t": "Mr. Supply Chain México: mapa de calor de América",
@@ -209,100 +193,96 @@
    ]
   },
   "mexico": {
-   "id": "2026-11-30-cierre-mexico",
-   "fecha": "2026-11-30",
-   "momento": "cierre",
+   "id": "2026-12-01-premercado-mexico",
+   "fecha": "2026-12-01",
+   "momento": "premercado",
    "mercado": "mexico",
-   "hora": "15:16 CDMX",
+   "hora": "05:10 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "El IPC cierra con +0.42% y el peso en 19.68; el FIX sube a 19.7268, su nivel más alto en 12 meses",
+    "titular": "El peso se fortalece a 19.58; hoy rige el FIX de 19.6598 y mañana el de 19.7268",
     "esencial": [
-     "El S&P/BMV IPC cerró en 71,956.01 puntos (+0.42%), con Cemex +1.5% y Walmex +0.7%; Grupo México cayó 1.6%.",
-     "Banxico determinó un FIX de 19.7268 (+0.34%), su nivel más alto en 12 meses; rige para pagos el miércoles 2 de diciembre. A las 15:15 CDMX el peso estaba en 19.68 por dólar.",
-     "Para supply chain: mañana rige el FIX de 19.6598 y el miércoles el de 19.7268; si tienes pagos en dólares esta semana, conviene liquidarlos mañana."
+     "A las 5:09 CDMX el peso estaba en 19.58 por dólar (−0.43% el dólar); ayer el S&P/BMV IPC cerró en 71,948.00 puntos (+0.40%).",
+     "Hoy rige para pagos el FIX de 19.6598; el que Banxico determinó ayer, de 19.7268, el más alto en 12 meses, rige mañana miércoles.",
+     "Para supply chain: el FIX de hoy es siete centavos más bajo que el de mañana; si tienes pagos en dólares esta semana, liquídalos hoy."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "El S&P/BMV IPC cerró en 71,956.01 puntos (+0.42%), después de tocar terreno negativo a media sesión: Cemex subió 1.5% y Walmex 0.7%, mientras Grupo México cayó 1.6% con el cobre. A las 15:15 CDMX el peso estaba en 19.68 por dólar (+0.26% el dólar). Banxico determinó un FIX de 19.7268, 0.34% arriba del 19.6598 del viernes y su nivel más alto en 12 meses, según Columna Digital y Sinaloa en Línea."
+      "t": "Lo que pasó desde el cierre",
+      "x": "Ayer el S&P/BMV IPC cerró en 71,948.00 puntos (+0.40%) y el peso en cerca de 19.68. Banxico determinó un FIX de 19.7268 (+0.34%), su nivel más alto en 12 meses según Columna Digital, que se publica hoy en el DOF y rige mañana. En la madrugada el peso se fortaleció: a las 5:09 CDMX estaba en 19.58 por dólar (−0.43% el dólar), con el índice del dólar a la baja (−0.22%)."
      },
      {
-      "t": "Por qué",
-      "x": "El dólar se fortaleció en el mundo (el índice del dólar subió 0.40%), porque el mercado descuenta por completo un alza de tasas de la Fed el 9 de diciembre, según Reuters. El IPC se recuperó en la tarde con Wall Street. El cobre bajó 0.87% a 5.55 dólares por libra y pesó sobre Grupo México."
+      "t": "Contexto",
+      "x": "Los futuros de Wall Street suben antes del ISM manufacturero de EE. UU. y de la comparecencia a puerta cerrada de Jensen Huang, director de Nvidia, en el Congreso. El petróleo sube 1.5% por nuevas explosiones de petroleros en Ormuz y el cobre 1.3%."
      },
      {
-      "t": "Qué se espera",
-      "x": "Mañana rige para pagos el FIX de 19.6598 y el miércoles el de 19.7268. Esta semana salen el ISM manufacturero de EE. UU. (mañana) y el reporte de empleo de noviembre (viernes)."
+      "t": "Qué se espera hoy",
+      "x": "Hoy salen el ISM manufacturero y las vacantes de empleo de EE. UU.; el viernes, el reporte de empleo. El 9 de diciembre la Fed anuncia su decisión de tasas."
      }
     ],
-    "scm": "Mañana los pagos en dólares al FIX se liquidan a 19.6598, siete centavos abajo del de miércoles (19.7268): si tienes pagos esta semana, conviene adelantarlos a mañana. Con el cobre a la baja, no hay prisa por cerrar compras de cable y conectores."
+    "scm": "Hoy los pagos en dólares al FIX se liquidan a 19.6598, siete centavos abajo del de mañana (19.7268): si tienes pagos esta semana, adelántalos a hoy. Con el peso más fuerte en la madrugada, aprovecha para cubrir parte de tus compras de dólares de diciembre."
    },
    "en": {
-    "titular": "The IPC closes +0.42% and the peso at 19.68; the FIX rises to 19.7268, its highest in 12 months",
+    "titular": "The peso strengthens to 19.58; today the 19.6598 FIX applies and tomorrow the 19.7268 one",
     "esencial": [
-     "The S&P/BMV IPC closed at 71,956.01 points (+0.42%), with Cemex +1.5% and Walmex +0.7%; Grupo México fell 1.6%.",
-     "Banxico set a FIX of 19.7268 (+0.34%), its highest in 12 months; it applies to payments on Wednesday, December 2. At 3:15 p.m. Mexico City time the peso stood at 19.68 per dollar.",
-     "For supply chain: tomorrow the 19.6598 FIX applies and on Wednesday the 19.7268 one; if you have dollar payments this week, it pays to settle them tomorrow."
+     "At 5:09 a.m. Mexico City time the peso stood at 19.58 per dollar (dollar −0.43%); yesterday the S&P/BMV IPC closed at 71,948.00 points (+0.40%).",
+     "Today the 19.6598 FIX applies to payments; the one Banxico set yesterday, 19.7268, the highest in 12 months, applies tomorrow, Wednesday.",
+     "For supply chain: today’s FIX is seven cents below tomorrow’s; if you have dollar payments this week, settle them today."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "The S&P/BMV IPC closed at 71,956.01 points (+0.42%), after dipping into negative territory at midday: Cemex rose 1.5% and Walmex 0.7%, while Grupo México fell 1.6% with copper. At 3:15 p.m. Mexico City time the peso stood at 19.68 per dollar (dollar +0.26%). Banxico set a FIX of 19.7268, 0.34% above Friday’s 19.6598 and its highest in 12 months, according to Columna Digital and Sinaloa en Línea."
+      "t": "What happened since the close",
+      "x": "Yesterday the S&P/BMV IPC closed at 71,948.00 points (+0.40%) and the peso at about 19.68. Banxico set a FIX of 19.7268 (+0.34%), its highest in 12 months according to Columna Digital, published today in the DOF and applying tomorrow. Overnight the peso strengthened: at 5:09 a.m. it stood at 19.58 per dollar (dollar −0.43%), with the dollar index lower (−0.22%)."
      },
      {
-      "t": "Why",
-      "x": "The dollar strengthened globally (the dollar index rose 0.40%), as the market fully prices in a Fed rate hike on December 9, according to Reuters. The IPC recovered in the afternoon with Wall Street. Copper fell 0.87% to $5.55 per pound and weighed on Grupo México."
+      "t": "Context",
+      "x": "Wall Street futures are rising ahead of the US ISM manufacturing index and the closed-door appearance of Nvidia CEO Jensen Huang in Congress. Oil is up 1.5% on new tanker explosions in Hormuz and copper 1.3%."
      },
      {
-      "t": "What to expect",
-      "x": "Tomorrow the 19.6598 FIX applies to payments and on Wednesday the 19.7268 one. This week brings the US ISM manufacturing index (tomorrow) and the November jobs report (Friday)."
+      "t": "What to expect today",
+      "x": "Today brings the US ISM manufacturing index and job openings; on Friday, the jobs report. On December 9 the Fed announces its rate decision."
      }
     ],
-    "scm": "Tomorrow dollar payments at the FIX settle at 19.6598, seven cents below Wednesday’s (19.7268): if you have payments this week, it pays to bring them forward to tomorrow. With copper falling, there is no rush to close cable and connector purchases."
+    "scm": "Today dollar payments at the FIX settle at 19.6598, seven cents below tomorrow’s (19.7268): if you have payments this week, bring them forward to today. With the peso stronger overnight, take the opportunity to hedge part of your December dollar purchases."
    },
    "pt": {
-    "titular": "O IPC fecha com +0,42% e o peso em 19,68; o FIX sobe para 19,7268, maior nível em 12 meses",
+    "titular": "O peso se fortalece para 19,58; hoje vale o FIX de 19,6598 e amanhã o de 19,7268",
     "esencial": [
-     "O S&P/BMV IPC fechou em 71.956,01 pontos (+0,42%), com Cemex +1,5% e Walmex +0,7%; o Grupo México caiu 1,6%.",
-     "O Banxico definiu um FIX de 19,7268 (+0,34%), seu maior nível em 12 meses; vale para pagamentos na quarta, 2 de dezembro. Às 15h15 (Cidade do México) o peso estava em 19,68 por dólar.",
-     "Para supply chain: amanhã vale o FIX de 19,6598 e na quarta o de 19,7268; se você tem pagamentos em dólares nesta semana, convém liquidá-los amanhã."
+     "Às 5h09 (Cidade do México) o peso estava em 19,58 por dólar (dólar −0,43%); ontem o S&P/BMV IPC fechou em 71.948,00 pontos (+0,40%).",
+     "Hoje vale para pagamentos o FIX de 19,6598; o definido ontem pelo Banxico, de 19,7268, o maior em 12 meses, vale amanhã, quarta.",
+     "Para supply chain: o FIX de hoje é sete centavos menor que o de amanhã; se você tem pagamentos em dólares nesta semana, liquide-os hoje."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "O S&P/BMV IPC fechou em 71.956,01 pontos (+0,42%), depois de passar ao negativo no meio da sessão: a Cemex subiu 1,5% e a Walmex 0,7%, enquanto o Grupo México caiu 1,6% com o cobre. Às 15h15 (Cidade do México) o peso estava em 19,68 por dólar (dólar +0,26%). O Banxico definiu um FIX de 19,7268, 0,34% acima do 19,6598 de sexta e seu maior nível em 12 meses, segundo a Columna Digital e o Sinaloa en Línea."
+      "t": "O que aconteceu desde o fechamento",
+      "x": "Ontem o S&P/BMV IPC fechou em 71.948,00 pontos (+0,40%) e o peso em cerca de 19,68. O Banxico definiu um FIX de 19,7268 (+0,34%), seu maior nível em 12 meses segundo a Columna Digital, publicado hoje no DOF e que vale amanhã. Na madrugada o peso se fortaleceu: às 5h09 estava em 19,58 por dólar (dólar −0,43%), com o índice do dólar em queda (−0,22%)."
      },
      {
-      "t": "Por quê",
-      "x": "O dólar se fortaleceu no mundo (o índice do dólar subiu 0,40%), porque o mercado precifica totalmente uma alta de juros do Fed em 9 de dezembro, segundo a Reuters. O IPC se recuperou à tarde com Wall Street. O cobre caiu 0,87% para 5,55 dólares por libra e pesou sobre o Grupo México."
+      "t": "Contexto",
+      "x": "Os futuros de Wall Street sobem antes do ISM industrial dos EUA e do depoimento a portas fechadas de Jensen Huang, CEO da Nvidia, no Congresso. O petróleo sobe 1,5% com novas explosões de petroleiros em Ormuz e o cobre 1,3%."
      },
      {
-      "t": "O que se espera",
-      "x": "Amanhã vale para pagamentos o FIX de 19,6598 e na quarta o de 19,7268. Nesta semana saem o ISM industrial dos EUA (amanhã) e o relatório de emprego de novembro (sexta)."
+      "t": "O que se espera hoje",
+      "x": "Hoje saem o ISM industrial e as vagas de emprego dos EUA; na sexta, o relatório de emprego. Em 9 de dezembro o Fed anuncia sua decisão de juros."
      }
     ],
-    "scm": "Amanhã os pagamentos em dólares ao FIX se liquidam a 19,6598, sete centavos abaixo do de quarta (19,7268): se você tem pagamentos nesta semana, convém antecipá-los para amanhã. Com o cobre em queda, não há pressa para fechar compras de cabos e conectores."
+    "scm": "Hoje os pagamentos em dólares ao FIX se liquidam a 19,6598, sete centavos abaixo do de amanhã (19,7268): se você tem pagamentos nesta semana, antecipe-os para hoje. Com o peso mais forte na madrugada, aproveite para cobrir parte de suas compras de dólares de dezembro."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: IPC México (^MXX), 30 nov 2026",
-     "u": "https://finance.yahoo.com/quote/%5EMXX/"
-    },
-    {
-     "t": "Columna Digital: el peso se deprecia; el FIX sube a 19.7268, su nivel más alto en 12 meses (30 nov 2026)",
+     "t": "Columna Digital: el FIX sube a 19.7268, su nivel más alto en 12 meses (30 nov 2026)",
      "u": "https://columnadigital.com/peso-deprecia-19-7268-dolar-nivel-alto-12-meses/"
     },
     {
-     "t": "Sinaloa en Línea: precio del dólar hoy 30 de noviembre; el FIX de hoy es 19.7268 (30 nov 2026)",
-     "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-30-noviembre/"
+     "t": "Banxico: tipo de cambio FIX (27 nov 2026: 19.6598)",
+     "u": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp"
     },
     {
-     "t": "Reuters: Wall Street cierra al alza, encabezado por el rebote de Alphabet y otras acciones de IA (30 nov 2026)",
-     "u": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-rise-ai-103406009.html"
+     "t": "Yahoo Finance: los futuros de Dow, S&P 500 y Nasdaq suben mientras se estabiliza el comercio de la IA (1 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 30 nov 2026)",
+     "t": "Yahoo Finance: índices, futuros, divisas y materias primas (1 dic 2026, 05:09 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -311,7 +291,7 @@
  "lectura": {
   "es": {
    "titular": "Wall Street cierra noviembre con alzas pero el mes queda en rojo; el petróleo cae 19% y el FIX sube a 19.7268",
-   "resumen": "El lunes cerró un noviembre volátil. Wall Street subió con la recuperación de las acciones de IA (Anthropic +16%, Alphabet +7.4%, Micron +6.7%), aunque el S&P 500 perdió cerca de 3% en el mes y el Nasdaq 4%. El petróleo terminó noviembre con su primera baja mensual desde junio: el Brent cayó cerca de 19% y desde mañana su referencia es el contrato de febrero, en 90.44 dólares. En México, el IPC cerró con +0.42% y Banxico fijó un FIX de 19.7268, el más alto en 12 meses, que rige el miércoles; mañana rige el de 19.6598.",
+   "resumen": "El lunes cerró un noviembre volátil. Wall Street subió con la recuperación de las acciones de IA (Anthropic +16%, Alphabet +7.4%, Micron +6.7%), aunque el S&P 500 perdió cerca de 3% en el mes y el Nasdaq 4%. El petróleo terminó noviembre con su primera baja mensual desde junio: el Brent cayó cerca de 19% y desde mañana su referencia es el contrato de febrero, en 90.44 dólares. En México, el IPC cerró con +0.40% y Banxico fijó un FIX de 19.7268, el más alto en 12 meses, que rige el miércoles; mañana rige el de 19.6598.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -413,7 +393,7 @@
   },
   "en": {
    "titular": "Wall Street ends November higher but the month closes in the red; oil falls 19% and the FIX rises to 19.7268",
-   "resumen": "Monday closed a volatile November. Wall Street rose on the recovery of AI stocks (Anthropic +16%, Alphabet +7.4%, Micron +6.7%), although the S&P 500 lost about 3% for the month and the Nasdaq 4%. Oil ended November with its first monthly drop since June: Brent fell about 19% and from tomorrow its benchmark is the February contract, at $90.44. In Mexico, the IPC closed +0.42% and Banxico set a FIX of 19.7268, the highest in 12 months, which applies on Wednesday; tomorrow the 19.6598 one applies.",
+   "resumen": "Monday closed a volatile November. Wall Street rose on the recovery of AI stocks (Anthropic +16%, Alphabet +7.4%, Micron +6.7%), although the S&P 500 lost about 3% for the month and the Nasdaq 4%. Oil ended November with its first monthly drop since June: Brent fell about 19% and from tomorrow its benchmark is the February contract, at $90.44. In Mexico, the IPC closed +0.40% and Banxico set a FIX of 19.7268, the highest in 12 months, which applies on Wednesday; tomorrow the 19.6598 one applies.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -515,7 +495,7 @@
   },
   "pt": {
    "titular": "Wall Street fecha novembro em alta, mas o mês termina no vermelho; o petróleo cai 19% e o FIX sobe para 19,7268",
-   "resumen": "A segunda fechou um novembro volátil. Wall Street subiu com a recuperação das ações de IA (Anthropic +16%, Alphabet +7,4%, Micron +6,7%), embora o S&P 500 tenha perdido cerca de 3% no mês e o Nasdaq 4%. O petróleo terminou novembro com a primeira queda mensal desde junho: o Brent caiu cerca de 19% e a partir de amanhã sua referência é o contrato de fevereiro, a 90,44 dólares. No México, o IPC fechou com +0,42% e o Banxico fixou um FIX de 19,7268, o maior em 12 meses, que vale na quarta; amanhã vale o de 19,6598.",
+   "resumen": "A segunda fechou um novembro volátil. Wall Street subiu com a recuperação das ações de IA (Anthropic +16%, Alphabet +7,4%, Micron +6,7%), embora o S&P 500 tenha perdido cerca de 3% no mês e o Nasdaq 4%. O petróleo terminou novembro com a primeira queda mensal desde junho: o Brent caiu cerca de 19% e a partir de amanhã sua referência é o contrato de fevereiro, a 90,44 dólares. No México, o IPC fechou com +0,40% e o Banxico fixou um FIX de 19,7268, o maior em 12 meses, que vale na quarta; amanhã vale o de 19,6598.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -621,8 +601,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 71956.01,
-   "cambio": 0.42,
+   "valor": 71948.0,
+   "cambio": 0.4,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -657,8 +637,8 @@
    "nombre": "Euro Stoxx 50",
    "name_en": "Euro Stoxx 50",
    "grupo": "bolsa",
-   "valor": 6092.09,
-   "cambio": 0.05,
+   "valor": 6124.87,
+   "cambio": 0.54,
    "unidad": "puntos",
    "name_pt": "Euro Stoxx 50"
   },
@@ -666,8 +646,8 @@
    "nombre": "Nikkei 225",
    "name_en": "Nikkei 225",
    "grupo": "bolsa",
-   "valor": 60070.75,
-   "cambio": 2.32,
+   "valor": 60355.85,
+   "cambio": 0.47,
    "unidad": "puntos",
    "name_pt": "Nikkei 225"
   },
@@ -675,8 +655,8 @@
    "nombre": "KOSPI",
    "name_en": "KOSPI",
    "grupo": "bolsa",
-   "valor": 5221.17,
-   "cambio": 6.21,
+   "valor": 5284.58,
+   "cambio": 1.21,
    "unidad": "puntos",
    "name_pt": "KOSPI"
   },
@@ -684,8 +664,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.68,
-   "cambio": 0.26,
+   "valor": 19.58,
+   "cambio": -0.43,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -693,8 +673,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0887,
-   "cambio": -0.48,
+   "valor": 1.0922,
+   "cambio": 0.32,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -702,8 +682,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 159.6,
-   "cambio": 0.05,
+   "valor": 159.77,
+   "cambio": 0.14,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -711,8 +691,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 82.4,
-   "cambio": -0.82,
+   "valor": 83.51,
+   "cambio": 1.35,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -720,8 +700,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 95.66,
-   "cambio": 0.23,
+   "valor": 91.75,
+   "cambio": 1.45,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -738,8 +718,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3651.2,
-   "cambio": -0.47,
+   "valor": 3679.6,
+   "cambio": 0.38,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -747,8 +727,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.55,
-   "cambio": -0.87,
+   "valor": 5.62,
+   "cambio": 1.26,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -783,8 +763,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 58661.21,
-   "cambio": -2.16,
+   "valor": 61357.3,
+   "cambio": 3.05,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
