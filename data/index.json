@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-01-mediodia-global",
+   "fecha": "2026-12-01",
+   "momento": "mediodia",
+   "mercado": "global",
+   "titular_es": "El ISM se mantiene en 55.4 y las vacantes suben a 7.7 millones; el Treasury pasa de 5% y Wall Street amplía alzas con los chips (+3.9%)",
+   "titular_en": "The ISM holds at 55.4 and job openings rise to 7.7 million; the Treasury tops 5% and Wall Street extends gains on chips (+3.9%)",
+   "titular_pt": "O ISM se mantém em 55,4 e as vagas sobem para 7,7 milhões; o Treasury passa de 5% e Wall Street amplia ganhos com os chips (+3,9%)"
+  },
+  {
+   "id": "2026-12-01-mediodia-latam",
+   "fecha": "2026-12-01",
+   "momento": "mediodia",
+   "mercado": "latam",
+   "titular_es": "El Ibovespa cae 1.5% con el Treasury arriba de 5%; los pesos chileno y colombiano se fortalecen",
+   "titular_en": "The Ibovespa falls 1.5% with the Treasury above 5%; the Chilean and Colombian pesos strengthen",
+   "titular_pt": "O Ibovespa cai 1,5% com o Treasury acima de 5%; os pesos chileno e colombiano se fortalecem"
+  },
+  {
+   "id": "2026-12-01-mediodia-mexico",
+   "fecha": "2026-12-01",
+   "momento": "mediodia",
+   "mercado": "mexico",
+   "titular_es": "El IPC borra su alza y queda plano (−0.04%); el peso opera en 19.65 pese al Treasury arriba de 5%",
+   "titular_en": "The IPC erases its gain and is flat (−0.04%); the peso trades at 19.65 despite the Treasury above 5%",
+   "titular_pt": "O IPC apaga a alta e fica estável (−0,04%); o peso opera em 19,65 apesar do Treasury acima de 5%"
+  },
+  {
    "id": "2026-12-01-apertura-global",
    "fecha": "2026-12-01",
    "momento": "apertura",
@@ -782,33 +809,6 @@
    "titular_es": "El peso se fortalece a 18.97 y el IPC baja 0.3%; el FIX del jueves fue de 19.0270",
    "titular_en": "The peso firms to 18.97 and the IPC slips 0.3%; Thursday's FIX was 19.0270",
    "titular_pt": "O peso se fortalece para 18,97 e o IPC cai 0,3%; o FIX de quinta foi de 19,0270"
-  },
-  {
-   "id": "2026-11-20-premercado-global",
-   "fecha": "2026-11-20",
-   "momento": "premercado",
-   "mercado": "global",
-   "titular_es": "Asia se desploma con la IA: Taiwán cae 10.4%, Corea 5.2% y Japón 5.1%; el oro baja 2.6%",
-   "titular_en": "Asia plunges on AI: Taiwan falls 10.4%, Korea 5.2% and Japan 5.1%; gold drops 2.6%",
-   "titular_pt": "A Ásia despenca com a IA: Taiwan cai 10,4%, a Coreia 5,2% e o Japão 5,1%; o ouro cai 2,6%"
-  },
-  {
-   "id": "2026-11-20-premercado-latam",
-   "fecha": "2026-11-20",
-   "momento": "premercado",
-   "mercado": "latam",
-   "titular_es": "La región cierra una semana difícil: el real abre en 5.93 y los metales vuelven a caer",
-   "titular_en": "The region closes a tough week: the real opens at 5.93 and metals fall again",
-   "titular_pt": "A região fecha uma semana difícil: o real abre em 5,93 e os metais voltam a cair"
-  },
-  {
-   "id": "2026-11-20-premercado-mexico",
-   "fecha": "2026-11-20",
-   "momento": "premercado",
-   "mercado": "mexico",
-   "titular_es": "El peso amanece en 19.04 con el dólar en máximos de 19 meses; hoy rige para pagos el FIX de 18.6723",
-   "titular_en": "The peso starts at 19.04 with the dollar at 19-month highs; the 18.6723 FIX applies to payments today",
-   "titular_pt": "O peso amanhece em 19,04 com o dólar na máxima em 19 meses; hoje vale para pagamentos o FIX de 18,6723"
   }
  ]
 }
