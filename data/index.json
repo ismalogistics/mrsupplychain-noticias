@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-02-apertura-global",
+   "fecha": "2026-12-02",
+   "momento": "apertura",
+   "mercado": "global",
+   "titular_es": "El Dow sube 0.8% y el Nasdaq baja 0.4% con Nvidia (−3.6%); ADP suma 76,000 empleos y el petróleo sigue arriba de 96",
+   "titular_en": "The Dow rises 0.8% and the Nasdaq falls 0.4% on Nvidia (−3.6%); ADP adds 76,000 jobs and oil stays above $96",
+   "titular_pt": "O Dow sobe 0,8% e o Nasdaq cai 0,4% com a Nvidia (−3,6%); ADP soma 76.000 empregos e o petróleo segue acima de 96"
+  },
+  {
+   "id": "2026-12-02-apertura-latam",
+   "fecha": "2026-12-02",
+   "momento": "apertura",
+   "mercado": "latam",
+   "titular_es": "El TSX sube 1% y el peso chileno se fortalece a 1,021.50; el Ibovespa baja 0.8%",
+   "titular_en": "The TSX rises 1% and the Chilean peso strengthens to 1,021.50; the Ibovespa falls 0.8%",
+   "titular_pt": "O TSX sobe 1% e o peso chileno se fortalece para 1.021,50; o Ibovespa cai 0,8%"
+  },
+  {
+   "id": "2026-12-02-apertura-mexico",
+   "fecha": "2026-12-02",
+   "momento": "apertura",
+   "mercado": "mexico",
+   "titular_es": "El peso se fortalece a 19.59 y el IPC sube 0.2%; hoy rige el FIX de 19.7268 y mañana baja a 19.6533",
+   "titular_en": "The peso strengthens to 19.59 and the IPC rises 0.2%; today the 19.7268 FIX applies and tomorrow it falls to 19.6533",
+   "titular_pt": "O peso se fortalece para 19,59 e o IPC sobe 0,2%; hoje vale o FIX de 19,7268 e amanhã cai para 19,6533"
+  },
+  {
    "id": "2026-12-02-premercado-global",
    "fecha": "2026-12-02",
    "momento": "premercado",
@@ -782,33 +809,6 @@
    "titular_es": "Hoy rige un FIX de 19.0270 y el peso amanece en 19.18; el FIX del viernes fue de 19.0228",
    "titular_en": "A 19.0270 FIX applies today and the peso opens at 19.18; Friday’s FIX was 19.0228",
    "titular_pt": "Hoje vale um FIX de 19,0270 e o peso amanhece em 19,18; o FIX de sexta foi de 19,0228"
-  },
-  {
-   "id": "2026-11-20-cierre-global",
-   "fecha": "2026-11-20",
-   "momento": "cierre",
-   "mercado": "global",
-   "titular_es": "Semana negra para la IA: el Nasdaq se desploma 5.3%, Nvidia 14% y el S&P 500 y el Dow entran en corrección",
-   "titular_en": "A dark week for AI: the Nasdaq plunges 5.3%, Nvidia 14% and the S&P 500 and Dow enter correction",
-   "titular_pt": "Semana negra para a IA: o Nasdaq despenca 5,3%, a Nvidia 14% e o S&P 500 e o Dow entram em correção"
-  },
-  {
-   "id": "2026-11-20-cierre-latam",
-   "fecha": "2026-11-20",
-   "momento": "cierre",
-   "mercado": "latam",
-   "titular_es": "Canadá pierde 8% en la semana y el peso colombiano se debilita 2.2%; Brasil no operó",
-   "titular_en": "Canada loses 8% for the week and the Colombian peso weakens 2.2%; Brazil was closed",
-   "titular_pt": "O Canadá perde 8% na semana e o peso colombiano se enfraquece 2,2%; o Brasil não operou"
-  },
-  {
-   "id": "2026-11-20-cierre-mexico",
-   "fecha": "2026-11-20",
-   "momento": "cierre",
-   "mercado": "mexico",
-   "titular_es": "El peso cierra la semana en 19.17 y el IPC aguanta; el lunes rige un FIX de 19.0270",
-   "titular_en": "The peso ends the week at 19.17 and the IPC holds; a 19.0270 FIX applies on Monday",
-   "titular_pt": "O peso fecha a semana em 19,17 e o IPC resiste; na segunda vale um FIX de 19,0270"
   }
  ]
 }
