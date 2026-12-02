@@ -1,206 +1,190 @@
 {
- "actualizado": "2026-12-01T21:18:36Z",
- "momento": "cierre",
+ "actualizado": "2026-12-02T11:10:17Z",
+ "momento": "premercado",
  "briefs": {
   "global": {
-   "id": "2026-12-01-cierre-global",
-   "fecha": "2026-12-01",
-   "momento": "cierre",
+   "id": "2026-12-02-premercado-global",
+   "fecha": "2026-12-02",
+   "momento": "premercado",
    "mercado": "global",
-   "hora": "15:17 CDMX",
+   "hora": "05:12 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "Wall Street sube por tercer día con los chips (+4.7%) pese al petróleo (+4.7%) y al Treasury en 5.05%; Marvell reporta ventas récord",
+    "titular": "Futuros del Nasdaq bajan 1% con Marvell (−7.7%) y la memoria; dos petroleros más se incendian en Ormuz y el Brent sube a 96",
     "esencial": [
-     "El S&P 500 cerró en 7,404.20 (+0.81%), el Nasdaq en 24,800.05 (+1.31%) y el Dow en 50,935.33 (+0.22%); el índice de semiconductores ganó 4.71% y Dell 7.5%.",
-     "El Brent de febrero subió 4.66% a 94.65 dólares y el WTI 4.75% a 86.31 por la explosión de tres petroleros en Ormuz; el Treasury a 10 años subió 13 puntos base a 5.05% tras un ISM de 55.4.",
-     "Para supply chain: Marvell reportó ventas récord por 3,155 millones de dólares (+52%) y prevé 3,900 millones el próximo trimestre; la demanda de centros de datos sigue acelerando, así que asegura componentes ópticos y de red del primer trimestre."
+     "A las 4:58 CDMX los futuros del Nasdaq 100 bajaban 0.99% y los del S&P 500 0.21%, mientras los del Dow subían 0.37%; en preapertura Marvell caía 7.7%, Micron 3.6% y Nvidia 2.4%.",
+     "Dos petroleros más se incendiaron al chocar con minas en Ormuz, según la Guardia Revolucionaria de Irán citada por Reuters; el Brent de febrero subía 1.56% a 96.27 dólares y el diésel 1.64%.",
+     "Para supply chain: AMD prevé que el alza en el costo de la memoria haga caer más de 10% los envíos de computadoras en 2027 y Micron espera escasez de memoria más fuerte en 2027 y 2028; si compras equipo de cómputo, asegura volúmenes y precios ya."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "Wall Street subió por tercer día: el S&P 500 cerró en 7,404.20 (+0.81%), el Nasdaq en 24,800.05 (+1.31%) y el Dow en 50,935.33 (+0.22%); el VIX bajó 12.7% a 19.17. El índice de semiconductores ganó 4.71%: Marvell +6.0%, Micron +6.0%, Broadcom +5.4% y Nvidia +2.7%; Dell subió 7.5% y Anthropic 4.1%. El Treasury a 10 años subió 13 puntos base a 5.05%, arriba de 5% por primera vez en casi dos semanas. El Brent de febrero subió 4.66% a 94.65 dólares y el WTI 4.75% a 86.31."
+      "t": "Lo que pasó desde el cierre",
+      "x": "Wall Street cerró ayer con alzas por tercer día (S&P 500 +0.81%, Nasdaq +1.31%). Después del cierre, Marvell reportó ventas récord, pero en preapertura caía 7.7% por dudas sobre su compra de Lumentum y una baja de recomendación, según Stocktwits y MT Newswires; MongoDB caía más de 11% pese a superar estimaciones. Jensen Huang dijo a dos comités de la Cámara de Representantes que Nvidia cumplió con los controles de exportación; mañana comparece en público ante el Senado. Berkshire Hathaway anunció anoche el fallecimiento de Warren Buffett, su presidente emérito, a los 96 años. En Ormuz, dos petroleros más se incendiaron al chocar con minas, uno cerca del puerto omaní de Khasab, según Reuters."
      },
      {
-      "t": "Por qué",
-      "x": "Las acciones de chips encabezaron el rebote de la IA mientras Jensen Huang, director de Nvidia, respondía a puerta cerrada preguntas de legisladores sobre envíos de chips a China, según Yahoo Finance. Los datos de EE. UU. salieron arriba de lo esperado: el ISM manufacturero quedó en 55.4, con más pedidos y empleo, y las vacantes de empleo subieron a 7.7 millones; eso subió las tasas y reforzó la expectativa de un alza de la Fed la próxima semana. El petróleo saltó porque tres petroleros chocaron con minas al intentar salir de Ormuz, según Reuters. Después del cierre, Marvell reportó ventas récord del trimestre por 3,155 millones de dólares (+52% anual), con ventas de centros de datos arriba 75%, y prevé 3,900 millones para el siguiente trimestre."
+      "t": "Asia, Europa y futuros",
+      "x": "Asia cerró mixta: Nikkei +0.46% (60,632.73) y KOSPI +1.22%, mientras Hang Seng bajaba 1.04% y Shanghái 0.18%. A las 4:53 CDMX el Euro Stoxx 50 subía 0.61% (6,174.57), el CAC 40 0.93% y el DAX 0.34%. A las 4:58 CDMX los futuros del Nasdaq 100 bajaban 0.99% y los del S&P 500 0.21%, mientras los del Dow subían 0.37%. El Brent de febrero estaba en 96.27 dólares (+1.56%), el WTI en 87.65 (+1.44%) y el diésel en futuros en 3.82 (+1.64%); el oro subía 0.77%, la plata 1.73% y el cobre 1.22% a 5.66 dólares por libra."
      },
      {
-      "t": "Qué se espera",
-      "x": "Mañana se publica el reporte de empleo privado de ADP en EE. UU. El jueves Huang comparece en público ante el Comité Bancario del Senado y el viernes sale el reporte de empleo de noviembre. La Fed decide el 9 de diciembre."
+      "t": "Qué se espera hoy",
+      "x": "Hoy sale el reporte de empleo privado de ADP en EE. UU. Mañana Jensen Huang comparece ante el Comité Bancario del Senado y el viernes sale el reporte de empleo de noviembre. La Fed decide el 9 de diciembre; el Treasury a 10 años se mantiene arriba de 5%."
      }
     ],
-    "scm": "Con el diésel arriba 4.5% en un día y el riesgo en Ormuz al alza, revisa los recargos de combustible de diciembre y su ajuste semanal. La demanda de centros de datos sigue acelerando (Marvell prevé crecer más de 20% el próximo trimestre): asegura volúmenes de componentes ópticos, de red y servidores para el primer trimestre."
+    "scm": "La escasez de memoria ya pega en el precio del equipo: AMD prevé una caída de más de 10% en los envíos de computadoras en 2027 por el costo de la memoria, y Micron espera que 2027 y 2028 sean más apretados que 2026, según Stocktwits. Si tu operación compra laptops, servidores o memoria, adelanta pedidos y fija precios. Con cinco petroleros dañados en Ormuz en dos días, mantén los recargos de combustible con ajuste semanal."
    },
    "en": {
-    "titular": "Wall Street rises for a third day on chips (+4.7%) despite oil (+4.7%) and a 5.05% Treasury; Marvell reports record sales",
+    "titular": "Nasdaq futures fall 1% on Marvell (−7.7%) and memory; two more tankers catch fire in Hormuz and Brent rises to $96",
     "esencial": [
-     "The S&P 500 closed at 7,404.20 (+0.81%), the Nasdaq at 24,800.05 (+1.31%) and the Dow at 50,935.33 (+0.22%); the semiconductor index gained 4.71% and Dell 7.5%.",
-     "February Brent rose 4.66% to $94.65 and WTI 4.75% to $86.31 after three tankers exploded in Hormuz; the 10-year Treasury rose 13 basis points to 5.05% after an ISM of 55.4.",
-     "For supply chain: Marvell reported record sales of $3.155 billion (+52%) and expects $3.9 billion next quarter; data center demand keeps accelerating, so secure first-quarter optical and networking components."
+     "At 5:58 a.m. ET Nasdaq 100 futures were down 0.99% and S&P 500 futures 0.21%, while Dow futures rose 0.37%; premarket, Marvell fell 7.7%, Micron 3.6% and Nvidia 2.4%.",
+     "Two more tankers caught fire after hitting mines in Hormuz, according to Iran’s Revolutionary Guards cited by Reuters; February Brent rose 1.56% to $96.27 and diesel 1.64%.",
+     "For supply chain: AMD expects higher memory costs to cut PC shipments by more than 10% in 2027 and Micron expects tighter memory shortages in 2027 and 2028; if you buy computer equipment, secure volumes and prices now."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "Wall Street rose for a third day: the S&P 500 closed at 7,404.20 (+0.81%), the Nasdaq at 24,800.05 (+1.31%) and the Dow at 50,935.33 (+0.22%); the VIX fell 12.7% to 19.17. The semiconductor index gained 4.71%: Marvell +6.0%, Micron +6.0%, Broadcom +5.4% and Nvidia +2.7%; Dell rose 7.5% and Anthropic 4.1%. The 10-year Treasury rose 13 basis points to 5.05%, above 5% for the first time in nearly two weeks. February Brent rose 4.66% to $94.65 and WTI 4.75% to $86.31."
+      "t": "What happened since the close",
+      "x": "Wall Street closed higher yesterday for a third day (S&P 500 +0.81%, Nasdaq +1.31%). After the close, Marvell reported record sales, but premarket it was down 7.7% on doubts about its Lumentum acquisition and a rating downgrade, according to Stocktwits and MT Newswires; MongoDB fell more than 11% despite beating estimates. Jensen Huang told two House committees that Nvidia complied with export controls; tomorrow he appears publicly before the Senate. Berkshire Hathaway announced last night the death of Warren Buffett, its chairman emeritus, at 96. In Hormuz, two more tankers caught fire after hitting mines, one near Oman’s port of Khasab, according to Reuters."
      },
      {
-      "t": "Why",
-      "x": "Chip stocks led the AI rebound while Nvidia CEO Jensen Huang answered lawmakers’ questions behind closed doors about chip shipments to China, according to Yahoo Finance. US data came in above expectations: the ISM manufacturing index stood at 55.4, with more orders and hiring, and job openings rose to 7.7 million; that lifted yields and reinforced expectations of a Fed hike next week. Oil jumped after three tankers hit mines while trying to leave Hormuz, according to Reuters. After the close, Marvell reported record quarterly sales of $3.155 billion (+52% year on year), with data center sales up 75%, and expects $3.9 billion next quarter."
+      "t": "Asia, Europe and futures",
+      "x": "Asia closed mixed: Nikkei +0.46% (60,632.73) and KOSPI +1.22%, while Hang Seng fell 1.04% and Shanghai 0.18%. At 5:53 a.m. ET the Euro Stoxx 50 was up 0.61% (6,174.57), the CAC 40 0.93% and the DAX 0.34%. At 5:58 a.m. ET Nasdaq 100 futures were down 0.99% and S&P 500 futures 0.21%, while Dow futures rose 0.37%. February Brent stood at $96.27 (+1.56%), WTI at $87.65 (+1.44%) and diesel futures at $3.82 (+1.64%); gold rose 0.77%, silver 1.73% and copper 1.22% to $5.66 per pound."
      },
      {
-      "t": "What to expect",
-      "x": "Tomorrow brings the US ADP private payrolls report. On Thursday Huang appears publicly before the Senate Banking Committee and on Friday the November jobs report comes out. The Fed decides on December 9."
+      "t": "What to expect today",
+      "x": "Today brings the US ADP private payrolls report. Tomorrow Jensen Huang appears before the Senate Banking Committee and on Friday the November jobs report comes out. The Fed decides on December 9; the 10-year Treasury remains above 5%."
      }
     ],
-    "scm": "With diesel up 4.5% in one day and rising risk in Hormuz, review December fuel surcharges and their weekly adjustment. Data center demand keeps accelerating (Marvell expects growth of more than 20% next quarter): secure first-quarter volumes of optical, networking and server components."
+    "scm": "The memory shortage is already hitting equipment prices: AMD expects PC shipments to fall more than 10% in 2027 due to memory costs, and Micron expects 2027 and 2028 to be tighter than 2026, according to Stocktwits. If your operation buys laptops, servers or memory, bring orders forward and lock in prices. With five tankers damaged in Hormuz in two days, keep fuel surcharges on weekly adjustment."
    },
    "pt": {
-    "titular": "Wall Street sobe pelo terceiro dia com os chips (+4,7%) apesar do petróleo (+4,7%) e do Treasury em 5,05%; Marvell reporta vendas recorde",
+    "titular": "Futuros do Nasdaq caem 1% com Marvell (−7,7%) e a memória; mais dois petroleiros pegam fogo em Ormuz e o Brent sobe para 96",
     "esencial": [
-     "O S&P 500 fechou em 7.404,20 (+0,81%), o Nasdaq em 24.800,05 (+1,31%) e o Dow em 50.935,33 (+0,22%); o índice de semicondutores ganhou 4,71% e a Dell 7,5%.",
-     "O Brent de fevereiro subiu 4,66% para 94,65 dólares e o WTI 4,75% para 86,31 após a explosão de três petroleiros em Ormuz; o Treasury de 10 anos subiu 13 pontos-base para 5,05% após um ISM de 55,4.",
-     "Para supply chain: a Marvell reportou vendas recorde de 3,155 bilhões de dólares (+52%) e prevê 3,9 bilhões no próximo trimestre; a demanda de data centers segue acelerando, então garanta componentes ópticos e de rede do primeiro trimestre."
+     "Às 4h58 (Cidade do México) os futuros do Nasdaq 100 caíam 0,99% e os do S&P 500 0,21%, enquanto os do Dow subiam 0,37%; no pré-mercado a Marvell caía 7,7%, a Micron 3,6% e a Nvidia 2,4%.",
+     "Mais dois petroleiros pegaram fogo ao bater em minas em Ormuz, segundo a Guarda Revolucionária do Irã citada pela Reuters; o Brent de fevereiro subia 1,56% para 96,27 dólares e o diesel 1,64%.",
+     "Para supply chain: a AMD prevê que a alta no custo da memória derrube em mais de 10% os embarques de computadores em 2027 e a Micron espera escassez de memória mais forte em 2027 e 2028; se você compra equipamentos de computação, garanta volumes e preços já."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "Wall Street subiu pelo terceiro dia: o S&P 500 fechou em 7.404,20 (+0,81%), o Nasdaq em 24.800,05 (+1,31%) e o Dow em 50.935,33 (+0,22%); o VIX caiu 12,7% para 19,17. O índice de semicondutores ganhou 4,71%: Marvell +6,0%, Micron +6,0%, Broadcom +5,4% e Nvidia +2,7%; a Dell subiu 7,5% e a Anthropic 4,1%. O Treasury de 10 anos subiu 13 pontos-base para 5,05%, acima de 5% pela primeira vez em quase duas semanas. O Brent de fevereiro subiu 4,66% para 94,65 dólares e o WTI 4,75% para 86,31."
+      "t": "O que aconteceu desde o fechamento",
+      "x": "Wall Street fechou ontem em alta pelo terceiro dia (S&P 500 +0,81%, Nasdaq +1,31%). Depois do fechamento, a Marvell reportou vendas recorde, mas no pré-mercado caía 7,7% por dúvidas sobre a compra da Lumentum e um rebaixamento de recomendação, segundo a Stocktwits e a MT Newswires; a MongoDB caía mais de 11% apesar de superar estimativas. Jensen Huang disse a dois comitês da Câmara que a Nvidia cumpriu os controles de exportação; amanhã depõe em público no Senado. A Berkshire Hathaway anunciou ontem à noite a morte de Warren Buffett, seu presidente emérito, aos 96 anos. Em Ormuz, mais dois petroleiros pegaram fogo ao bater em minas, um perto do porto omanense de Khasab, segundo a Reuters."
      },
      {
-      "t": "Por quê",
-      "x": "As ações de chips lideraram o repique da IA enquanto Jensen Huang, CEO da Nvidia, respondia a portas fechadas a perguntas de legisladores sobre envios de chips à China, segundo o Yahoo Finance. Os dados dos EUA vieram acima do esperado: o ISM industrial ficou em 55,4, com mais pedidos e emprego, e as vagas de emprego subiram para 7,7 milhões; isso elevou os juros e reforçou a expectativa de uma alta do Fed na próxima semana. O petróleo saltou porque três petroleiros bateram em minas ao tentar sair de Ormuz, segundo a Reuters. Depois do fechamento, a Marvell reportou vendas trimestrais recorde de 3,155 bilhões de dólares (+52% ao ano), com vendas de data centers em alta de 75%, e prevê 3,9 bilhões para o próximo trimestre."
+      "t": "Ásia, Europa e futuros",
+      "x": "A Ásia fechou mista: Nikkei +0,46% (60.632,73) e KOSPI +1,22%, enquanto o Hang Seng caía 1,04% e Xangai 0,18%. Às 4h53 (Cidade do México) o Euro Stoxx 50 subia 0,61% (6.174,57), o CAC 40 0,93% e o DAX 0,34%. Às 4h58 os futuros do Nasdaq 100 caíam 0,99% e os do S&P 500 0,21%, enquanto os do Dow subiam 0,37%. O Brent de fevereiro estava a 96,27 dólares (+1,56%), o WTI a 87,65 (+1,44%) e o diesel em futuros a 3,82 (+1,64%); o ouro subia 0,77%, a prata 1,73% e o cobre 1,22% para 5,66 dólares por libra."
      },
      {
-      "t": "O que se espera",
-      "x": "Amanhã sai o relatório de emprego privado da ADP nos EUA. Na quinta Huang depõe em público no Comitê Bancário do Senado e na sexta sai o relatório de emprego de novembro. O Fed decide em 9 de dezembro."
+      "t": "O que se espera hoje",
+      "x": "Hoje sai o relatório de emprego privado da ADP nos EUA. Amanhã Jensen Huang depõe no Comitê Bancário do Senado e na sexta sai o relatório de emprego de novembro. O Fed decide em 9 de dezembro; o Treasury de 10 anos segue acima de 5%."
      }
     ],
-    "scm": "Com o diesel em alta de 4,5% em um dia e o risco em Ormuz em alta, revise as sobretaxas de combustível de dezembro e seu ajuste semanal. A demanda de data centers segue acelerando (a Marvell prevê crescer mais de 20% no próximo trimestre): garanta volumes de componentes ópticos, de rede e servidores para o primeiro trimestre."
+    "scm": "A escassez de memória já pesa no preço dos equipamentos: a AMD prevê queda de mais de 10% nos embarques de computadores em 2027 pelo custo da memória, e a Micron espera que 2027 e 2028 sejam mais apertados que 2026, segundo a Stocktwits. Se sua operação compra laptops, servidores ou memória, antecipe pedidos e fixe preços. Com cinco petroleiros danificados em Ormuz em dois dias, mantenha as sobretaxas de combustível com ajuste semanal."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: el Dow sube y el S&P 500 y el Nasdaq ganan por tercer día con el rebote de la IA (1 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
+     "t": "InvestorsHub: los futuros bajan mientras el mercado asimila la muerte de Buffett, el escrutinio a Nvidia y el gasto en IA (2 dic 2026)",
+     "u": "https://finance.yahoo.com/technology/ai/articles/us-futures-fall-markets-assess-101018137.html"
     },
     {
-     "t": "Yahoo Finance: ISM manufacturero en 55.4 y vacantes de empleo en 7.7 millones (1 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+     "t": "Stocktwits: los futuros se mezclan y retroceden las acciones de IA: Micron, Marvell, Nvidia y AMD (2 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-turn-mixed-ai-100111831.html"
     },
     {
-     "t": "Marvell Technology: resultados del tercer trimestre fiscal 2027 (Business Wire, 1 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/marvell-technology-inc-reports-third-210500954.html"
+     "t": "Reuters: el petróleo sube cerca de 1% por los ataques a barcos en el estrecho de Ormuz (2 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html"
     },
     {
-     "t": "Reuters: el petróleo sube más de 3% porque los ataques en Medio Oriente contrarrestan el temor a un exceso de oferta (1 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html"
+     "t": "Business Wire: Berkshire Hathaway anuncia el fallecimiento de Warren E. Buffett, su presidente emérito (1 dic 2026)",
+     "u": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 1 dic 2026)",
+     "t": "Yahoo Finance: índices, futuros, divisas y materias primas (2 dic 2026, 05:08 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-01-cierre-latam",
-   "fecha": "2026-12-01",
-   "momento": "cierre",
+   "id": "2026-12-02-premercado-latam",
+   "fecha": "2026-12-02",
+   "momento": "premercado",
    "mercado": "latam",
-   "hora": "15:17 CDMX",
+   "hora": "05:12 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "El Ibovespa cae 2.1% y el real se debilita a 5.59; el peso colombiano gana 1.4%",
+    "titular": "El cobre sube 1.2% y el petróleo 1.6%; el real y el peso chileno se fortalecen tras la caída del Ibovespa",
     "esencial": [
-     "El Ibovespa terminó en 174,679.66 puntos (−2.06%) y el S&P/TSX de Canadá cerró en 34,991.76 (+0.12%).",
-     "El dólar subió 0.45% a 5.59 reales y bajó 1.38% a 3,440.49 pesos colombianos y 0.63% a 1,028.15 pesos chilenos.",
-     "Para supply chain: el petróleo subió 4.7% y el cobre 0.7%; revisa precios de combustibles e insumos de cobre en la región antes de cerrar compras."
+     "Ayer el Ibovespa cerró en 174,631.19 puntos (−2.08%) y el S&P/TSX de Canadá en 34,991.76 (+0.12%).",
+     "En la madrugada el dólar bajaba 0.25% a 1,025.55 pesos chilenos y 0.24% a 5.58 reales, y subía 0.13% a 3,441.98 pesos colombianos.",
+     "Para supply chain: el cobre sube 1.22% a 5.66 dólares por libra y el Brent 1.56% a 96.27; revisa precios de insumos de cobre y de combustibles antes de cerrar compras."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "El Ibovespa terminó en 174,679.66 puntos (−2.06%), su segunda baja tras cerrar noviembre arriba de 178,000, y el S&P/TSX de Canadá, socio de México en el T-MEC, cerró en 34,991.76 (+0.12%). El cobre subió 0.74% a 5.59 dólares por libra."
+      "t": "Lo que pasó desde el cierre",
+      "x": "Ayer el Ibovespa cerró en 174,631.19 puntos (−2.08%), con el Treasury a 10 años arriba de 5%, y el S&P/TSX de Canadá en 34,991.76 (+0.12%). En la madrugada, dos petroleros más se incendiaron al chocar con minas en Ormuz, según Reuters."
      },
      {
-      "t": "Monedas",
-      "x": "El dólar subió 0.45% a 5.59 reales (15:16 CDMX) y bajó 1.38% a 3,440.49 pesos colombianos (15:05 CDMX) y 0.63% a 1,028.15 pesos chilenos (14:53 CDMX). El peso mexicano terminó en 19.66 (−0.04% el dólar)."
+      "t": "Contexto",
+      "x": "A las 5:03 CDMX el dólar bajaba 0.25% a 1,025.55 pesos chilenos, a las 5:05 CDMX 0.24% a 5.58 reales y a las 5:01 CDMX subía 0.13% a 3,441.98 pesos colombianos. El cobre subía 1.22% a 5.66 dólares por libra y el Brent de febrero 1.56% a 96.27."
      },
      {
-      "t": "Por qué",
-      "x": "El Ibovespa y el real resintieron el alza del Treasury a 10 años a 5.05% tras los datos fuertes de EE. UU. El peso colombiano se apoyó en el salto del petróleo: el WTI subió 4.75% a 86.31 dólares y el Brent de febrero 4.66% a 94.65 por la explosión de tres petroleros en Ormuz, según Reuters."
-     },
-     {
-      "t": "Qué se espera",
-      "x": "Mañana sale en EE. UU. el reporte de empleo privado de ADP; el viernes, el reporte de empleo."
+      "t": "Qué se espera hoy",
+      "x": "Hoy sale el empleo privado de ADP en EE. UU.; el viernes, el reporte de empleo de noviembre."
      }
     ],
-    "scm": "Con el petróleo arriba 4.7%, revisa precios de combustibles y petroquímicos en la región antes de cerrar compras. Aprovecha el peso colombiano más fuerte si tienes pagos pendientes en Colombia y escalona los pagos en reales."
+    "scm": "Con el cobre y el petróleo al alza, revisa precios de insumos de cobre de Chile y Perú y de combustibles antes de cerrar compras. Aprovecha el peso chileno más fuerte si tienes pagos pendientes en Chile."
    },
    "en": {
-    "titular": "The Ibovespa falls 2.1% and the real weakens to 5.59; the Colombian peso gains 1.4%",
+    "titular": "Copper rises 1.2% and oil 1.6%; the real and Chilean peso strengthen after the Ibovespa’s drop",
     "esencial": [
-     "The Ibovespa ended at 174,679.66 points (−2.06%) and Canada's S&P/TSX closed at 34,991.76 (+0.12%).",
-     "The dollar rose 0.45% to 5.59 reais and fell 1.38% to 3,440.49 Colombian pesos and 0.63% to 1,028.15 Chilean pesos.",
-     "For supply chain: oil rose 4.7% and copper 0.7%; check fuel and copper input prices in the region before closing purchases."
+     "Yesterday the Ibovespa closed at 174,631.19 points (−2.08%) and Canada's S&P/TSX at 34,991.76 (+0.12%).",
+     "Overnight the dollar fell 0.25% to 1,025.55 Chilean pesos and 0.24% to 5.58 reais, and rose 0.13% to 3,441.98 Colombian pesos.",
+     "For supply chain: copper rises 1.22% to $5.66 per pound and Brent 1.56% to $96.27; check copper input and fuel prices before closing purchases."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "The Ibovespa ended at 174,679.66 points (−2.06%), its second drop after ending November above 178,000, and Canada's S&P/TSX, Mexico's USMCA partner, closed at 34,991.76 (+0.12%). Copper rose 0.74% to $5.59 per pound."
+      "t": "What happened since the close",
+      "x": "Yesterday the Ibovespa closed at 174,631.19 points (−2.08%), with the 10-year Treasury above 5%, and Canada's S&P/TSX at 34,991.76 (+0.12%). Overnight, two more tankers caught fire after hitting mines in Hormuz, according to Reuters."
      },
      {
-      "t": "Currencies",
-      "x": "The dollar rose 0.45% to 5.59 reais (4:16 p.m. ET) and fell 1.38% to 3,440.49 Colombian pesos (4:05 p.m. ET) and 0.63% to 1,028.15 Chilean pesos (3:53 p.m. ET). The Mexican peso ended at 19.66 (dollar −0.04%)."
+      "t": "Context",
+      "x": "At 6:03 a.m. ET the dollar was down 0.25% at 1,025.55 Chilean pesos, at 6:05 a.m. ET 0.24% at 5.58 reais and at 6:01 a.m. ET up 0.13% at 3,441.98 Colombian pesos. Copper rose 1.22% to $5.66 per pound and February Brent 1.56% to $96.27."
      },
      {
-      "t": "Why",
-      "x": "The Ibovespa and the real felt the rise in the 10-year Treasury to 5.05% after strong US data. The Colombian peso was supported by the jump in oil: WTI rose 4.75% to $86.31 and February Brent 4.66% to $94.65 after three tankers exploded in Hormuz, according to Reuters."
-     },
-     {
-      "t": "What to expect",
-      "x": "Tomorrow the US releases the ADP private payrolls report; on Friday, the jobs report."
+      "t": "What to expect today",
+      "x": "Today brings US ADP private payrolls; on Friday, the November jobs report."
      }
     ],
-    "scm": "With oil up 4.7%, check fuel and petrochemical prices in the region before closing purchases. Take advantage of the stronger Colombian peso if you have pending payments in Colombia and stagger payments in reais."
+    "scm": "With copper and oil rising, check prices of copper inputs from Chile and Peru and of fuels before closing purchases. Take advantage of the stronger Chilean peso if you have pending payments in Chile."
    },
    "pt": {
-    "titular": "O Ibovespa cai 2,1% e o real se enfraquece para 5,59; o peso colombiano ganha 1,4%",
+    "titular": "O cobre sobe 1,2% e o petróleo 1,6%; o real e o peso chileno se fortalecem após a queda do Ibovespa",
     "esencial": [
-     "O Ibovespa terminou em 174.679,66 pontos (−2,06%) e o S&P/TSX do Canadá fechou em 34.991,76 (+0,12%).",
-     "O dólar subiu 0,45% para R$ 5,59 e caiu 1,38% para 3.440,49 pesos colombianos e 0,63% para 1.028,15 pesos chilenos.",
-     "Para supply chain: o petróleo subiu 4,7% e o cobre 0,7%; revise preços de combustíveis e insumos de cobre na região antes de fechar compras."
+     "Ontem o Ibovespa fechou em 174.631,19 pontos (−2,08%) e o S&P/TSX do Canadá em 34.991,76 (+0,12%).",
+     "Na madrugada o dólar caía 0,25% para 1.025,55 pesos chilenos e 0,24% para R$ 5,58, e subia 0,13% para 3.441,98 pesos colombianos.",
+     "Para supply chain: o cobre sobe 1,22% para 5,66 dólares por libra e o Brent 1,56% para 96,27; revise preços de insumos de cobre e de combustíveis antes de fechar compras."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "O Ibovespa terminou em 174.679,66 pontos (−2,06%), a segunda queda após fechar novembro acima de 178.000, e o S&P/TSX do Canadá, sócio do México no T-MEC, fechou em 34.991,76 (+0,12%). O cobre subiu 0,74% para 5,59 dólares por libra."
+      "t": "O que aconteceu desde o fechamento",
+      "x": "Ontem o Ibovespa fechou em 174.631,19 pontos (−2,08%), com o Treasury de 10 anos acima de 5%, e o S&P/TSX do Canadá em 34.991,76 (+0,12%). Na madrugada, mais dois petroleiros pegaram fogo ao bater em minas em Ormuz, segundo a Reuters."
      },
      {
-      "t": "Moedas",
-      "x": "O dólar subiu 0,45% para R$ 5,59 (15h16 de Cidade do México) e caiu 1,38% para 3.440,49 pesos colombianos (15h05) e 0,63% para 1.028,15 pesos chilenos (14h53). O peso mexicano terminou em 19,66 (dólar −0,04%)."
+      "t": "Contexto",
+      "x": "Às 5h03 (Cidade do México) o dólar caía 0,25% para 1.025,55 pesos chilenos, às 5h05 0,24% para R$ 5,58 e às 5h01 subia 0,13% para 3.441,98 pesos colombianos. O cobre subia 1,22% para 5,66 dólares por libra e o Brent de fevereiro 1,56% para 96,27."
      },
      {
-      "t": "Por quê",
-      "x": "O Ibovespa e o real sentiram a alta do Treasury de 10 anos para 5,05% após os dados fortes dos EUA. O peso colombiano se apoiou no salto do petróleo: o WTI subiu 4,75% para 86,31 dólares e o Brent de fevereiro 4,66% para 94,65 pela explosão de três petroleiros em Ormuz, segundo a Reuters."
-     },
-     {
-      "t": "O que se espera",
-      "x": "Amanhã sai nos EUA o relatório de emprego privado da ADP; na sexta, o relatório de emprego."
+      "t": "O que se espera hoje",
+      "x": "Hoje sai o emprego privado da ADP nos EUA; na sexta, o relatório de emprego de novembro."
      }
     ],
-    "scm": "Com o petróleo em alta de 4,7%, revise preços de combustíveis e petroquímicos na região antes de fechar compras. Aproveite o peso colombiano mais forte se tiver pagamentos pendentes na Colômbia e escalone os pagamentos em reais."
+    "scm": "Com o cobre e o petróleo em alta, revise preços de insumos de cobre do Chile e do Peru e de combustíveis antes de fechar compras. Aproveite o peso chileno mais forte se tiver pagamentos pendentes no Chile."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 1 dic 2026)",
+     "t": "Reuters: el petróleo sube cerca de 1% por los ataques a barcos en el estrecho de Ormuz (2 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, futuros, divisas y materias primas (2 dic 2026, 05:08 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
-    },
-    {
-     "t": "Reuters: el petróleo sube más de 3% porque los ataques en Medio Oriente contrarrestan el temor a un exceso de oferta (1 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html"
-    },
-    {
-     "t": "Yahoo Finance: ISM manufacturero en 55.4 y vacantes de empleo en 7.7 millones (1 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
     },
     {
      "t": "Mr. Supply Chain México: mapa de calor de América",
@@ -209,101 +193,93 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-01-cierre-mexico",
-   "fecha": "2026-12-01",
-   "momento": "cierre",
+   "id": "2026-12-02-premercado-mexico",
+   "fecha": "2026-12-02",
+   "momento": "premercado",
    "mercado": "mexico",
-   "hora": "15:17 CDMX",
+   "hora": "05:12 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "El IPC cierra con −0.39% y el peso en 19.66; el FIX baja a 19.6533",
+    "titular": "El peso abre en 19.66; hoy rige el FIX más alto de la semana (19.7268) y mañana baja a 19.6533",
     "esencial": [
-     "El S&P/BMV IPC cerró en 71,669.32 puntos (−0.39%), con Walmex −0.6%; Cemex subió 1.5% y Grupo México 1.0%.",
-     "Banxico determinó un FIX de 19.6533 (−0.37%), que rige para pagos el jueves 3 de diciembre; mañana rige el de 19.7268. A las 15:16 CDMX el peso estaba en 19.66 por dólar.",
-     "Para supply chain: mañana rige el FIX más alto de la semana (19.7268); si un pago en dólares puede esperar al jueves, se liquidará siete centavos más abajo."
+     "A las 5:08 CDMX el peso estaba en 19.66 por dólar (+0.11% el dólar); ayer el S&P/BMV IPC cerró en 71,686.26 puntos (−0.36%).",
+     "Hoy rige para pagos el FIX de 19.7268; mañana rige el de 19.6533, que Banxico determinó ayer.",
+     "Para supply chain: si un pago en dólares puede esperar a mañana, se liquidará siete centavos más abajo; con el petróleo arriba de 96 dólares, revisa los recargos de combustible."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "El S&P/BMV IPC cerró en 71,669.32 puntos (−0.39%), después de subir 0.69% en la apertura: Walmex bajó 0.6%, mientras Cemex subió 1.5% y Grupo México 1.0%. A las 15:16 CDMX el peso estaba en 19.66 por dólar (−0.04% el dólar). Banxico determinó un FIX de 19.6533, 0.37% abajo del 19.7268 de ayer, según su cuenta oficial en X."
+      "t": "Lo que pasó desde el cierre",
+      "x": "Ayer el S&P/BMV IPC cerró en 71,686.26 puntos (−0.36%) y el peso en cerca de 19.66. Banxico determinó un FIX de 19.6533 (−0.37%), según su cuenta oficial en X, que se publica hoy en el DOF y rige mañana. A las 5:08 CDMX el peso estaba en 19.66 por dólar (+0.11% el dólar)."
      },
      {
-      "t": "Por qué",
-      "x": "El IPC borró su alza cuando el Treasury a 10 años subió 13 puntos base a 5.05%, tras un ISM manufacturero (55.4) y unas vacantes de empleo (7.7 millones) mejores de lo esperado en EE. UU. El peso se mantuvo estable pese al alza de las tasas y del petróleo (+4.7%)."
+      "t": "Contexto",
+      "x": "Los futuros del Nasdaq bajan 1% con las acciones de chips, y el petróleo sube 1.6% porque dos petroleros más se incendiaron en Ormuz. El Treasury a 10 años sigue arriba de 5% tras los datos fuertes de ayer en EE. UU., lo que mantiene la expectativa de un alza de la Fed el 9 de diciembre."
      },
      {
-      "t": "Qué se espera",
-      "x": "Mañana rige para pagos el FIX de 19.7268 y el jueves el de 19.6533. Esta semana salen en EE. UU. el empleo privado de ADP (mañana) y el reporte de empleo de noviembre (viernes)."
+      "t": "Qué se espera hoy",
+      "x": "Hoy sale el empleo privado de ADP en EE. UU. y el viernes el reporte de empleo de noviembre, datos que mueven al peso."
      }
     ],
-    "scm": "Mañana los pagos en dólares al FIX se liquidan a 19.7268, el más alto de la semana; el jueves bajan a 19.6533. Si un pago puede esperar un día, revisa la diferencia. Con el diésel al alza, revisa los recargos de combustible de tus transportistas."
+    "scm": "Hoy los pagos en dólares al FIX se liquidan a 19.7268, el más alto de la semana; mañana bajan a 19.6533. Si el pago puede esperar un día, revisa la diferencia. Con el petróleo y el diésel al alza, revisa los recargos de combustible de tus transportistas."
    },
    "en": {
-    "titular": "The IPC closes −0.39% and the peso at 19.66; the FIX falls to 19.6533",
+    "titular": "The peso opens at 19.66; today the week’s highest FIX (19.7268) applies and tomorrow it falls to 19.6533",
     "esencial": [
-     "The S&P/BMV IPC closed at 71,669.32 points (−0.39%), with Walmex −0.6%; Cemex rose 1.5% and Grupo México 1.0%.",
-     "Banxico set a FIX of 19.6533 (−0.37%), which applies to payments on Thursday, December 3; tomorrow the 19.7268 one applies. At 3:16 p.m. Mexico City time the peso stood at 19.66 per dollar.",
-     "For supply chain: tomorrow the week’s highest FIX (19.7268) applies; if a dollar payment can wait until Thursday, it will settle seven cents lower."
+     "At 5:08 a.m. Mexico City time the peso stood at 19.66 per dollar (dollar +0.11%); yesterday the S&P/BMV IPC closed at 71,686.26 points (−0.36%).",
+     "Today the 19.7268 FIX applies to payments; tomorrow the 19.6533 one applies, set by Banxico yesterday.",
+     "For supply chain: if a dollar payment can wait until tomorrow, it will settle seven cents lower; with oil above $96, review fuel surcharges."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "The S&P/BMV IPC closed at 71,669.32 points (−0.39%), after rising 0.69% at the open: Walmex fell 0.6%, while Cemex rose 1.5% and Grupo México 1.0%. At 3:16 p.m. Mexico City time the peso stood at 19.66 per dollar (dollar −0.04%). Banxico set a FIX of 19.6533, 0.37% below yesterday’s 19.7268, according to its official X account."
+      "t": "What happened since the close",
+      "x": "Yesterday the S&P/BMV IPC closed at 71,686.26 points (−0.36%) and the peso at about 19.66. Banxico set a FIX of 19.6533 (−0.37%), according to its official X account, published today in the DOF and applying tomorrow. At 5:08 a.m. the peso stood at 19.66 per dollar (dollar +0.11%)."
      },
      {
-      "t": "Why",
-      "x": "The IPC erased its gain when the 10-year Treasury rose 13 basis points to 5.05%, after better-than-expected US ISM manufacturing (55.4) and job openings (7.7 million) data. The peso held steady despite higher yields and oil (+4.7%)."
+      "t": "Context",
+      "x": "Nasdaq futures are down 1% on chip stocks, and oil is up 1.6% after two more tankers caught fire in Hormuz. The 10-year Treasury remains above 5% after yesterday’s strong US data, keeping expectations of a Fed hike on December 9."
      },
      {
-      "t": "What to expect",
-      "x": "Tomorrow the 19.7268 FIX applies to payments and on Thursday the 19.6533 one. This week the US releases ADP private payrolls (tomorrow) and the November jobs report (Friday)."
+      "t": "What to expect today",
+      "x": "Today brings US ADP private payrolls and on Friday the November jobs report, data that move the peso."
      }
     ],
-    "scm": "Tomorrow dollar payments at the FIX settle at 19.7268, the highest of the week; on Thursday they fall to 19.6533. If a payment can wait a day, check the difference. With diesel rising, review your carriers’ fuel surcharges."
+    "scm": "Today dollar payments at the FIX settle at 19.7268, the highest of the week; tomorrow they fall to 19.6533. If the payment can wait a day, check the difference. With oil and diesel rising, review your carriers’ fuel surcharges."
    },
    "pt": {
-    "titular": "O IPC fecha com −0,39% e o peso em 19,66; o FIX cai para 19,6533",
+    "titular": "O peso abre em 19,66; hoje vale o FIX mais alto da semana (19,7268) e amanhã cai para 19,6533",
     "esencial": [
-     "O S&P/BMV IPC fechou em 71.669,32 pontos (−0,39%), com Walmex −0,6%; a Cemex subiu 1,5% e o Grupo México 1,0%.",
-     "O Banxico definiu um FIX de 19,6533 (−0,37%), que vale para pagamentos na quinta, 3 de dezembro; amanhã vale o de 19,7268. Às 15h16 (Cidade do México) o peso estava em 19,66 por dólar.",
-     "Para supply chain: amanhã vale o FIX mais alto da semana (19,7268); se um pagamento em dólares puder esperar até quinta, será liquidado sete centavos abaixo."
+     "Às 5h08 (Cidade do México) o peso estava em 19,66 por dólar (dólar +0,11%); ontem o S&P/BMV IPC fechou em 71.686,26 pontos (−0,36%).",
+     "Hoje vale para pagamentos o FIX de 19,7268; amanhã vale o de 19,6533, definido ontem pelo Banxico.",
+     "Para supply chain: se um pagamento em dólares puder esperar até amanhã, será liquidado sete centavos abaixo; com o petróleo acima de 96 dólares, revise as sobretaxas de combustível."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "O S&P/BMV IPC fechou em 71.669,32 pontos (−0,39%), depois de subir 0,69% na abertura: a Walmex caiu 0,6%, enquanto a Cemex subiu 1,5% e o Grupo México 1,0%. Às 15h16 (Cidade do México) o peso estava em 19,66 por dólar (dólar −0,04%). O Banxico definiu um FIX de 19,6533, 0,37% abaixo do 19,7268 de ontem, segundo sua conta oficial no X."
+      "t": "O que aconteceu desde o fechamento",
+      "x": "Ontem o S&P/BMV IPC fechou em 71.686,26 pontos (−0,36%) e o peso em cerca de 19,66. O Banxico definiu um FIX de 19,6533 (−0,37%), segundo sua conta oficial no X, publicado hoje no DOF e que vale amanhã. Às 5h08 o peso estava em 19,66 por dólar (dólar +0,11%)."
      },
      {
-      "t": "Por quê",
-      "x": "O IPC apagou a alta quando o Treasury de 10 anos subiu 13 pontos-base para 5,05%, após um ISM industrial (55,4) e vagas de emprego (7,7 milhões) melhores que o esperado nos EUA. O peso se manteve estável apesar da alta dos juros e do petróleo (+4,7%)."
+      "t": "Contexto",
+      "x": "Os futuros do Nasdaq caem 1% com as ações de chips, e o petróleo sobe 1,6% porque mais dois petroleiros pegaram fogo em Ormuz. O Treasury de 10 anos segue acima de 5% após os dados fortes de ontem nos EUA, o que mantém a expectativa de uma alta do Fed em 9 de dezembro."
      },
      {
-      "t": "O que se espera",
-      "x": "Amanhã vale para pagamentos o FIX de 19,7268 e na quinta o de 19,6533. Nesta semana saem nos EUA o emprego privado da ADP (amanhã) e o relatório de emprego de novembro (sexta)."
+      "t": "O que se espera hoje",
+      "x": "Hoje sai o emprego privado da ADP nos EUA e na sexta o relatório de emprego de novembro, dados que movem o peso."
      }
     ],
-    "scm": "Amanhã os pagamentos em dólares ao FIX se liquidam a 19,7268, o mais alto da semana; na quinta caem para 19,6533. Se um pagamento puder esperar um dia, verifique a diferença. Com o diesel em alta, revise as sobretaxas de combustível de suas transportadoras."
+    "scm": "Hoje os pagamentos em dólares ao FIX se liquidam a 19,7268, o mais alto da semana; amanhã caem para 19,6533. Se o pagamento puder esperar um dia, verifique a diferença. Com o petróleo e o diesel em alta, revise as sobretaxas de combustível de suas transportadoras."
    },
    "fuentes": [
-    {
-     "t": "Yahoo Finance: IPC México (^MXX), 1 dic 2026",
-     "u": "https://finance.yahoo.com/quote/%5EMXX/"
-    },
     {
      "t": "Banco de México en X: FIX determinado el 01/12/2026, 19.6533",
      "u": "https://x.com/Banxico/status/2127825165186748768"
     },
     {
-     "t": "Sinaloa en Línea: precio del dólar hoy 1 de diciembre; el FIX baja a 19.65 (1 dic 2026)",
-     "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-1-diciembre/"
-    },
-    {
-     "t": "Yahoo Finance: ISM manufacturero en 55.4 y vacantes de empleo en 7.7 millones (1 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 1 dic 2026)",
+     "t": "Yahoo Finance: índices, futuros, divisas y materias primas (2 dic 2026, 05:08 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
+    },
+    {
+     "t": "Reuters: el petróleo sube cerca de 1% por los ataques a barcos en el estrecho de Ormuz (2 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html"
     }
    ]
   }
@@ -311,7 +287,7 @@
  "lectura": {
   "es": {
    "titular": "Wall Street sube por tercer día con los chips pese al petróleo y al Treasury en 5.05%; el FIX baja a 19.6533",
-   "resumen": "El martes dejó tres señales para supply chain. El petróleo subió 4.7% y el diésel 4.5% por la explosión de tres petroleros en Ormuz: los recargos de combustible de diciembre van a subir. Los datos de EE. UU. salieron fuertes (ISM en 55.4, vacantes en 7.7 millones) y el Treasury pasó de 5%, pero los fabricantes reportan plazos de entrega más largos. Y la demanda de IA sigue acelerando: los chips subieron 4.7% y Marvell reportó ventas récord. En México el IPC cerró con −0.39% y el FIX bajó a 19.6533.",
+   "resumen": "El martes dejó tres señales para supply chain. El petróleo subió 4.7% y el diésel 4.5% por la explosión de tres petroleros en Ormuz: los recargos de combustible de diciembre van a subir. Los datos de EE. UU. salieron fuertes (ISM en 55.4, vacantes en 7.7 millones) y el Treasury pasó de 5%, pero los fabricantes reportan plazos de entrega más largos. Y la demanda de IA sigue acelerando: los chips subieron 4.7% y Marvell reportó ventas récord. En México el IPC cerró con −0.36% y el FIX bajó a 19.6533.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -413,7 +389,7 @@
   },
   "en": {
    "titular": "Wall Street rises for a third day on chips despite oil and a 5.05% Treasury; the FIX falls to 19.6533",
-   "resumen": "Tuesday left three signals for supply chain. Oil rose 4.7% and diesel 4.5% after three tankers exploded in Hormuz: December fuel surcharges will rise. US data came in strong (ISM at 55.4, job openings at 7.7 million) and the Treasury topped 5%, but manufacturers report longer lead times. And AI demand keeps accelerating: chips rose 4.7% and Marvell reported record sales. In Mexico the IPC closed −0.39% and the FIX fell to 19.6533.",
+   "resumen": "Tuesday left three signals for supply chain. Oil rose 4.7% and diesel 4.5% after three tankers exploded in Hormuz: December fuel surcharges will rise. US data came in strong (ISM at 55.4, job openings at 7.7 million) and the Treasury topped 5%, but manufacturers report longer lead times. And AI demand keeps accelerating: chips rose 4.7% and Marvell reported record sales. In Mexico the IPC closed −0.36% and the FIX fell to 19.6533.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -515,7 +491,7 @@
   },
   "pt": {
    "titular": "Wall Street sobe pelo terceiro dia com os chips apesar do petróleo e do Treasury em 5,05%; o FIX cai para 19,6533",
-   "resumen": "A terça deixou três sinais para supply chain. O petróleo subiu 4,7% e o diesel 4,5% pela explosão de três petroleiros em Ormuz: as sobretaxas de combustível de dezembro vão subir. Os dados dos EUA vieram fortes (ISM em 55,4, vagas em 7,7 milhões) e o Treasury passou de 5%, mas os fabricantes relatam prazos de entrega mais longos. E a demanda de IA segue acelerando: os chips subiram 4,7% e a Marvell reportou vendas recorde. No México o IPC fechou com −0,39% e o FIX caiu para 19,6533.",
+   "resumen": "A terça deixou três sinais para supply chain. O petróleo subiu 4,7% e o diesel 4,5% pela explosão de três petroleiros em Ormuz: as sobretaxas de combustível de dezembro vão subir. Os dados dos EUA vieram fortes (ISM em 55,4, vagas em 7,7 milhões) e o Treasury passou de 5%, mas os fabricantes relatam prazos de entrega mais longos. E a demanda de IA segue acelerando: os chips subiram 4,7% e a Marvell reportou vendas recorde. No México o IPC fechou com −0,36% e o FIX caiu para 19,6533.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -621,8 +597,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 71669.32,
-   "cambio": -0.39,
+   "valor": 71686.26,
+   "cambio": -0.36,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -657,8 +633,8 @@
    "nombre": "Euro Stoxx 50",
    "name_en": "Euro Stoxx 50",
    "grupo": "bolsa",
-   "valor": 6137.36,
-   "cambio": 0.74,
+   "valor": 6174.57,
+   "cambio": 0.61,
    "unidad": "puntos",
    "name_pt": "Euro Stoxx 50"
   },
@@ -666,8 +642,8 @@
    "nombre": "Nikkei 225",
    "name_en": "Nikkei 225",
    "grupo": "bolsa",
-   "valor": 60355.85,
-   "cambio": 0.47,
+   "valor": 60632.73,
+   "cambio": 0.46,
    "unidad": "puntos",
    "name_pt": "Nikkei 225"
   },
@@ -675,8 +651,8 @@
    "nombre": "KOSPI",
    "name_en": "KOSPI",
    "grupo": "bolsa",
-   "valor": 5284.58,
-   "cambio": 1.21,
+   "valor": 5348.86,
+   "cambio": 1.22,
    "unidad": "puntos",
    "name_pt": "KOSPI"
   },
@@ -685,7 +661,7 @@
    "name_en": "USD/MXN",
    "grupo": "divisa",
    "valor": 19.66,
-   "cambio": -0.04,
+   "cambio": 0.11,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -693,8 +669,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0859,
-   "cambio": -0.26,
+   "valor": 1.0861,
+   "cambio": 0.01,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -702,8 +678,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 160.86,
-   "cambio": 0.82,
+   "valor": 161.41,
+   "cambio": 0.4,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -711,8 +687,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 86.31,
-   "cambio": 4.75,
+   "valor": 87.65,
+   "cambio": 1.44,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -720,8 +696,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 94.65,
-   "cambio": 4.66,
+   "valor": 96.27,
+   "cambio": 1.56,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -738,8 +714,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3636.1,
-   "cambio": -0.81,
+   "valor": 3655.8,
+   "cambio": 0.77,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -747,8 +723,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.59,
-   "cambio": 0.74,
+   "valor": 5.66,
+   "cambio": 1.22,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -783,8 +759,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 60218.06,
-   "cambio": 1.14,
+   "valor": 59652.14,
+   "cambio": 0.03,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
