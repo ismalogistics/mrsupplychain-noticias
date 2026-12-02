@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-02-cierre-global",
+   "fecha": "2026-12-02",
+   "momento": "cierre",
+   "mercado": "global",
+   "titular_es": "Los chips pierden 320,000 millones de dólares con Nvidia (−3%) y el Nasdaq rompe su racha; el Dow sube 0.6% y el petróleo vuelve a subir",
+   "titular_en": "Chips lose $320 billion with Nvidia (−3%) and the Nasdaq snaps its streak; the Dow rises 0.6% and oil climbs again",
+   "titular_pt": "Os chips perdem 320 bilhões de dólares com a Nvidia (−3%) e o Nasdaq interrompe a sequência; o Dow sobe 0,6% e o petróleo volta a subir"
+  },
+  {
+   "id": "2026-12-02-cierre-latam",
+   "fecha": "2026-12-02",
+   "momento": "cierre",
+   "mercado": "latam",
+   "titular_es": "El TSX sube 1.2% con los metales y el peso chileno se fortalece; el Ibovespa cae 1.1%",
+   "titular_en": "The TSX rises 1.2% on metals and the Chilean peso strengthens; the Ibovespa falls 1.1%",
+   "titular_pt": "O TSX sobe 1,2% com os metais e o peso chileno se fortalece; o Ibovespa cai 1,1%"
+  },
+  {
+   "id": "2026-12-02-cierre-mexico",
+   "fecha": "2026-12-02",
+   "momento": "cierre",
+   "mercado": "mexico",
+   "titular_es": "El IPC sube 0.6% y el peso cierra en 19.53, su mejor nivel de la semana; el FIX baja a 19.6127",
+   "titular_en": "The IPC rises 0.6% and the peso closes at 19.53, its best level of the week; the FIX falls to 19.6127",
+   "titular_pt": "O IPC sobe 0,6% e o peso fecha em 19,53, seu melhor nível da semana; o FIX cai para 19,6127"
+  },
+  {
    "id": "2026-12-02-mediodia-global",
    "fecha": "2026-12-02",
    "momento": "mediodia",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC sube 1.1% y el peso se mantiene en 19.14; hoy rige el FIX de 19.0270",
    "titular_en": "The IPC rises 1.1% and the peso holds at 19.14; the 19.0270 FIX applies today",
    "titular_pt": "O IPC sobe 1,1% e o peso se mantém em 19,14; hoje vale o FIX de 19,0270"
-  },
-  {
-   "id": "2026-11-23-apertura-global",
-   "fecha": "2026-11-23",
-   "momento": "apertura",
-   "mercado": "global",
-   "titular_es": "Jensen Huang regresa a Nvidia: la acción se dispara 32%, el Nasdaq 6.7% y el S&P 500 4.7%",
-   "titular_en": "Jensen Huang returns to Nvidia: the stock soars 32%, the Nasdaq 6.7% and the S&P 500 4.7%",
-   "titular_pt": "Jensen Huang volta à Nvidia: a ação dispara 32%, o Nasdaq 6,7% e o S&P 500 4,7%"
-  },
-  {
-   "id": "2026-11-23-apertura-latam",
-   "fecha": "2026-11-23",
-   "momento": "apertura",
-   "mercado": "latam",
-   "titular_es": "Canadá sube 2.8% y Argentina 4.3% con el rebote; el Ibovespa baja 0.6% al reabrir",
-   "titular_en": "Canada rises 2.8% and Argentina 4.3% with the rebound; the Ibovespa slips 0.6% as it reopens",
-   "titular_pt": "O Canadá sobe 2,8% e a Argentina 4,3% com o repique; o Ibovespa cai 0,6% na reabertura"
-  },
-  {
-   "id": "2026-11-23-apertura-mexico",
-   "fecha": "2026-11-23",
-   "momento": "apertura",
-   "mercado": "mexico",
-   "titular_es": "El IPC sube 1% con el rebote global y el peso se mantiene en 19.18; el FIX del viernes fue de 19.0228",
-   "titular_en": "The IPC rises 1% with the global rebound and the peso holds at 19.18; Friday's FIX was 19.0228",
-   "titular_pt": "O IPC sobe 1% com o repique global e o peso se mantém em 19,18; o FIX de sexta foi de 19,0228"
   }
  ]
 }

@@ -1,90 +1,95 @@
 {
- "actualizado": "2026-12-02T17:39:56Z",
- "momento": "mediodia",
+ "actualizado": "2026-12-02T21:20:02Z",
+ "momento": "cierre",
  "briefs": {
   "global": {
-   "id": "2026-12-02-mediodia-global",
+   "id": "2026-12-02-cierre-global",
    "fecha": "2026-12-02",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "global",
-   "hora": "11:38 CDMX",
+   "hora": "15:17 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El petróleo borra su alza (Brent en 94.85) pese a Ormuz; Nvidia baja 3% tras reconocer Huang desvíos de chips a China",
+    "titular": "Los chips pierden 320,000 millones de dólares con Nvidia (−3%) y el Nasdaq rompe su racha; el Dow sube 0.6% y el petróleo vuelve a subir",
     "esencial": [
-     "A las 11:37 CDMX el Dow subía 0.74% (51,311.84), el S&P 500 0.13% y el Nasdaq bajaba 0.35%; los semiconductores caían 1.76% y Nvidia 3.0%.",
-     "El Brent de febrero pasó de subir 1.3% en la mañana a quedar casi sin cambio en 94.85 dólares (+0.06%); el diésel en futuros bajaba 0.34% a 3.74.",
-     "Para supply chain: Ford llamó a revisión 704,152 SUV Bronco Sport y Escape por posibles fugas de monóxido de carbono; si surtes autopartes a Ford, prepárate para pedidos de refacciones."
+     "El S&P 500 cerró en 7,401.26 (−0.04%), el Nasdaq en 24,689.01 (−0.45%) y el Dow en 51,257.32 (+0.63%); el índice de semiconductores cayó 2.59% y Nvidia 3.0%.",
+     "El Brent de febrero terminó en 95.68 dólares (+0.94%) y el WTI en 87.41 (+1.16%), tras otros dos petroleros dañados en Ormuz; Ford cayó 6.9% por la revisión de 704,152 SUV.",
+     "Para supply chain: el Treasury a 10 años sigue arriba de 5% por segundo día y el mercado da casi por segura un alza de la Fed la próxima semana; el financiamiento de inventario se encarece."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, el Dow subía 0.8% y el Nasdaq bajaba con Nvidia, mientras el petróleo seguía al alza por dos petroleros más incendiados en Ormuz. El reporte de ADP mostró 76,000 empleos privados en noviembre, por debajo de los 80,000 esperados."
+      "t": "Qué pasó",
+      "x": "Wall Street cerró mixto: el S&P 500 terminó en 7,401.26 (−0.04%), el Nasdaq en 24,689.01 (−0.45%), que rompió una racha de tres días al alza, y el Dow en 51,257.32 (+0.63%); el VIX bajó a 18.35. El índice de semiconductores cayó 2.59% y las acciones de chips perdieron unos 320,000 millones de dólares de valor de mercado, según Yahoo Finance: Nvidia −3.0%, Micron −1.7% y AMD −1.3%, mientras Dell subió 1.2%. Ford cayó 6.9% y Amgen subió 3.4%. El Treasury a 10 años quedó en 5.08%."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:37 CDMX el Dow subía 0.74% a 51,311.84, el S&P 500 0.13% a 7,413.47 y el Nasdaq bajaba 0.35% a 24,712.26; el VIX bajaba a 18.77. El índice de semiconductores caía 1.76%: Nvidia −3.0% y AMD −0.6%, mientras Micron subía 0.6%. A las 11:27 CDMX el Brent de febrero estaba en 94.85 dólares (+0.06%), el WTI en 86.57 (+0.19%) y el diésel en futuros en 3.74 (−0.34%). El Treasury a 10 años estaba en 5.07%."
+      "t": "Por qué",
+      "x": "Nvidia bajó antes de que su director, Jensen Huang, comparezca mañana ante el Comité Bancario del Senado; legisladores dijeron que sus explicaciones no los convencieron, mientras la empresa aseguró a los inversionistas que controles de exportación más estrictos no frenarán su crecimiento, según Reuters. Ford cayó tras llamar a revisión 704,152 SUV Bronco Sport y Escape por un defecto que puede dejar entrar monóxido de carbono a la cabina. ADP reportó 76,000 empleos privados en noviembre y el mercado da casi por segura un alza de un cuarto de punto de la Fed la próxima semana. El petróleo volvió a subir en la tarde tras otros dos petroleros dañados por minas en Ormuz."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "El petróleo borró casi toda su alza de la mañana pese a los ataques en Ormuz; analistas de ING citados por Reuters esperan una prima de riesgo, pero no precios mucho más altos, porque el petróleo sigue saliendo del Golfo. Jensen Huang reconoció desvíos de chips de Nvidia a China, según MT Newswires; mañana comparece en público ante el Senado. Ford cayó más de 3% tras llamar a revisión 704,152 SUV Bronco Sport y Escape por un defecto que puede dejar entrar monóxido de carbono a la cabina, según Yahoo Finance."
+      "t": "Qué se espera",
+      "x": "Mañana Jensen Huang comparece en público ante el Comité Bancario del Senado. El viernes sale el reporte de empleo de noviembre en EE. UU. y Rocket Companies entra al S&P 500. La Fed decide el 9 de diciembre."
      }
     ],
-    "scm": "El petróleo se calmó en la tarde, pero el riesgo en Ormuz sigue: no firmes tarifas fijas de combustible y mantén el ajuste semanal. Si surtes autopartes a Ford, espera pedidos de refacciones por la revisión de 704,152 vehículos y confirma capacidad. Si compras GPU para operaciones fuera de EE. UU., espera controles de exportación más estrictos."
+    "scm": "Con el Treasury arriba de 5% y un alza de la Fed casi segura, el costo de financiar inventario sube: revisa niveles de inventario y plazos de pago. Si surtes autopartes a Ford, prepárate para pedidos de refacciones por la revisión de 704,152 vehículos. Con el petróleo de vuelta arriba de 95 dólares, mantén los recargos de combustible con ajuste semanal."
    },
    "en": {
-    "titular": "Oil erases its gain (Brent at $94.85) despite Hormuz; Nvidia falls 3% after Huang acknowledges chip diversions to China",
+    "titular": "Chips lose $320 billion with Nvidia (−3%) and the Nasdaq snaps its streak; the Dow rises 0.6% and oil climbs again",
     "esencial": [
-     "At 12:37 p.m. ET the Dow was up 0.74% (51,311.84), the S&P 500 0.13% and the Nasdaq down 0.35%; semiconductors fell 1.76% and Nvidia 3.0%.",
-     "February Brent went from rising 1.3% in the morning to nearly flat at $94.85 (+0.06%); diesel futures fell 0.34% to $3.74.",
-     "For supply chain: Ford recalled 704,152 Bronco Sport and Escape SUVs over possible carbon monoxide leaks; if you supply auto parts to Ford, prepare for replacement-part orders."
+     "The S&P 500 closed at 7,401.26 (−0.04%), the Nasdaq at 24,689.01 (−0.45%) and the Dow at 51,257.32 (+0.63%); the semiconductor index fell 2.59% and Nvidia 3.0%.",
+     "February Brent ended at $95.68 (+0.94%) and WTI at $87.41 (+1.16%), after two more tankers were damaged in Hormuz; Ford fell 6.9% over the recall of 704,152 SUVs.",
+     "For supply chain: the 10-year Treasury stays above 5% for a second day and the market sees a Fed hike next week as almost certain; inventory financing is getting more expensive."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, the Dow was up 0.8% and the Nasdaq was falling with Nvidia, while oil kept rising after two more tankers caught fire in Hormuz. The ADP report showed 76,000 private jobs in November, below the 80,000 expected."
+      "t": "What happened",
+      "x": "Wall Street closed mixed: the S&P 500 ended at 7,401.26 (−0.04%), the Nasdaq at 24,689.01 (−0.45%), snapping a three-day winning streak, and the Dow at 51,257.32 (+0.63%); the VIX fell to 18.35. The semiconductor index fell 2.59% and chip stocks lost about $320 billion in market value, according to Yahoo Finance: Nvidia −3.0%, Micron −1.7% and AMD −1.3%, while Dell rose 1.2%. Ford fell 6.9% and Amgen rose 3.4%. The 10-year Treasury stood at 5.08%."
      },
      {
-      "t": "How it is going",
-      "x": "At 12:37 p.m. ET the Dow was up 0.74% at 51,311.84, the S&P 500 0.13% at 7,413.47 and the Nasdaq down 0.35% at 24,712.26; the VIX fell to 18.77. The semiconductor index fell 1.76%: Nvidia −3.0% and AMD −0.6%, while Micron rose 0.6%. At 12:27 p.m. ET February Brent stood at $94.85 (+0.06%), WTI at $86.57 (+0.19%) and diesel futures at $3.74 (−0.34%). The 10-year Treasury stood at 5.07%."
+      "t": "Why",
+      "x": "Nvidia fell ahead of CEO Jensen Huang’s appearance tomorrow before the Senate Banking Committee; lawmakers said his explanations did not convince them, while the company assured investors that tighter export controls will not derail its growth, according to Reuters. Ford fell after recalling 704,152 Bronco Sport and Escape SUVs over a defect that can let carbon monoxide into the cabin. ADP reported 76,000 private jobs in November and the market sees a quarter-point Fed hike next week as almost certain. Oil rose again in the afternoon after two more tankers were damaged by mines in Hormuz."
      },
      {
-      "t": "What surprised",
-      "x": "Oil erased almost all of its morning gain despite the attacks in Hormuz; ING analysts cited by Reuters expect a risk premium but not much higher prices, as oil keeps flowing out of the Gulf. Jensen Huang acknowledged diversions of Nvidia chips to China, according to MT Newswires; tomorrow he appears publicly before the Senate. Ford fell more than 3% after recalling 704,152 Bronco Sport and Escape SUVs over a defect that can let carbon monoxide into the cabin, according to Yahoo Finance."
+      "t": "What to expect",
+      "x": "Tomorrow Jensen Huang appears publicly before the Senate Banking Committee. On Friday the US November jobs report comes out and Rocket Companies joins the S&P 500. The Fed decides on December 9."
      }
     ],
-    "scm": "Oil calmed in the afternoon, but the Hormuz risk remains: do not sign fixed fuel rates and keep weekly adjustment. If you supply auto parts to Ford, expect replacement-part orders from the recall of 704,152 vehicles and confirm capacity. If you buy GPUs for operations outside the US, expect stricter export controls."
+    "scm": "With the Treasury above 5% and a Fed hike almost certain, the cost of financing inventory rises: review inventory levels and payment terms. If you supply auto parts to Ford, prepare for replacement-part orders from the recall of 704,152 vehicles. With oil back above $95, keep fuel surcharges on weekly adjustment."
    },
    "pt": {
-    "titular": "O petróleo apaga a alta (Brent em 94,85) apesar de Ormuz; a Nvidia cai 3% após Huang reconhecer desvios de chips para a China",
+    "titular": "Os chips perdem 320 bilhões de dólares com a Nvidia (−3%) e o Nasdaq interrompe a sequência; o Dow sobe 0,6% e o petróleo volta a subir",
     "esencial": [
-     "Às 11h37 (Cidade do México) o Dow subia 0,74% (51.311,84), o S&P 500 0,13% e o Nasdaq caía 0,35%; os semicondutores caíam 1,76% e a Nvidia 3,0%.",
-     "O Brent de fevereiro passou de subir 1,3% de manhã a ficar quase estável em 94,85 dólares (+0,06%); o diesel em futuros caía 0,34% para 3,74.",
-     "Para supply chain: a Ford fez recall de 704.152 SUVs Bronco Sport e Escape por possíveis vazamentos de monóxido de carbono; se você fornece autopeças à Ford, prepare-se para pedidos de reposição."
+     "O S&P 500 fechou em 7.401,26 (−0,04%), o Nasdaq em 24.689,01 (−0,45%) e o Dow em 51.257,32 (+0,63%); o índice de semicondutores caiu 2,59% e a Nvidia 3,0%.",
+     "O Brent de fevereiro terminou a 95,68 dólares (+0,94%) e o WTI a 87,41 (+1,16%), após mais dois petroleiros danificados em Ormuz; a Ford caiu 6,9% pelo recall de 704.152 SUVs.",
+     "Para supply chain: o Treasury de 10 anos segue acima de 5% pelo segundo dia e o mercado dá como quase certa uma alta do Fed na próxima semana; o financiamento de estoques fica mais caro."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, o Dow subia 0,8% e o Nasdaq caía com a Nvidia, enquanto o petróleo seguia em alta com mais dois petroleiros incendiados em Ormuz. O relatório da ADP mostrou 76.000 empregos privados em novembro, abaixo dos 80.000 esperados."
+      "t": "O que aconteceu",
+      "x": "Wall Street fechou misto: o S&P 500 terminou em 7.401,26 (−0,04%), o Nasdaq em 24.689,01 (−0,45%), interrompendo uma sequência de três dias de alta, e o Dow em 51.257,32 (+0,63%); o VIX caiu para 18,35. O índice de semicondutores caiu 2,59% e as ações de chips perderam cerca de 320 bilhões de dólares em valor de mercado, segundo o Yahoo Finance: Nvidia −3,0%, Micron −1,7% e AMD −1,3%, enquanto a Dell subiu 1,2%. A Ford caiu 6,9% e a Amgen subiu 3,4%. O Treasury de 10 anos ficou em 5,08%."
      },
      {
-      "t": "Como vai",
-      "x": "Às 11h37 (Cidade do México) o Dow subia 0,74% para 51.311,84, o S&P 500 0,13% para 7.413,47 e o Nasdaq caía 0,35% para 24.712,26; o VIX caía para 18,77. O índice de semicondutores caía 1,76%: Nvidia −3,0% e AMD −0,6%, enquanto a Micron subia 0,6%. Às 11h27 o Brent de fevereiro estava a 94,85 dólares (+0,06%), o WTI a 86,57 (+0,19%) e o diesel em futuros a 3,74 (−0,34%). O Treasury de 10 anos estava em 5,07%."
+      "t": "Por quê",
+      "x": "A Nvidia caiu antes do depoimento de seu CEO, Jensen Huang, amanhã no Comitê Bancário do Senado; legisladores disseram que suas explicações não os convenceram, enquanto a empresa garantiu aos investidores que controles de exportação mais rígidos não vão frear seu crescimento, segundo a Reuters. A Ford caiu após fazer recall de 704.152 SUVs Bronco Sport e Escape por um defeito que pode deixar entrar monóxido de carbono na cabine. A ADP reportou 76.000 empregos privados em novembro e o mercado dá como quase certa uma alta de um quarto de ponto do Fed na próxima semana. O petróleo voltou a subir à tarde após mais dois petroleiros danificados por minas em Ormuz."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O petróleo apagou quase toda a alta da manhã apesar dos ataques em Ormuz; analistas do ING citados pela Reuters esperam um prêmio de risco, mas não preços muito mais altos, porque o petróleo segue saindo do Golfo. Jensen Huang reconheceu desvios de chips da Nvidia para a China, segundo a MT Newswires; amanhã depõe em público no Senado. A Ford caiu mais de 3% após fazer recall de 704.152 SUVs Bronco Sport e Escape por um defeito que pode deixar entrar monóxido de carbono na cabine, segundo o Yahoo Finance."
+      "t": "O que se espera",
+      "x": "Amanhã Jensen Huang depõe em público no Comitê Bancário do Senado. Na sexta sai o relatório de emprego de novembro nos EUA e a Rocket Companies entra no S&P 500. O Fed decide em 9 de dezembro."
      }
     ],
-    "scm": "O petróleo se acalmou à tarde, mas o risco em Ormuz continua: não assine tarifas fixas de combustível e mantenha o ajuste semanal. Se você fornece autopeças à Ford, espere pedidos de reposição pelo recall de 704.152 veículos e confirme capacidade. Se compra GPUs para operações fora dos EUA, espere controles de exportação mais rígidos."
+    "scm": "Com o Treasury acima de 5% e uma alta do Fed quase certa, o custo de financiar estoques sobe: revise níveis de estoque e prazos de pagamento. Se você fornece autopeças à Ford, prepare-se para pedidos de reposição pelo recall de 704.152 veículos. Com o petróleo de volta acima de 95 dólares, mantenha as sobretaxas de combustível com ajuste semanal."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: Dow, S&P 500 y Nasdaq oscilan mientras el mercado despide a Buffett y se frena el rally de la IA (2 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-waver-as-investors-mourn-warren-buffett-ai-rally-stalls-171856624.html"
+     "t": "Reuters: Wall Street cierra mixto; Nvidia pesa sobre el Nasdaq (2 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-slip-ai-rebound-105440990.html"
     },
     {
-     "t": "MT Newswires: Huang reconoce desvíos de chips de Nvidia a China; muere Warren Buffett a los 96 (2 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-huang-acknowledges-171949928.html"
+     "t": "Yahoo Finance: el Nasdaq rompe su racha de tres días con la caída de Nvidia; los chips pierden 320,000 millones de dólares (2 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+    },
+    {
+     "t": "Yahoo Finance: Ford llama a revisión 704,152 SUV por posibles fugas de monóxido de carbono (2 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-waver-as-investors-mourn-warren-buffett-ai-rally-stalls-171856624.html"
     },
     {
      "t": "Yahoo Finance: los empleadores privados sumaron 76,000 empleos en noviembre, según ADP (2 dic 2026)",
@@ -95,89 +100,102 @@
      "u": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (2 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 2 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-02-mediodia-latam",
+   "id": "2026-12-02-cierre-latam",
    "fecha": "2026-12-02",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "latam",
-   "hora": "11:38 CDMX",
+   "hora": "15:17 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El TSX sube 1.1% y el peso colombiano cae 1.4% con el petróleo; el Ibovespa baja 0.7%",
+    "titular": "El TSX sube 1.2% con los metales y el peso chileno se fortalece; el Ibovespa cae 1.1%",
     "esencial": [
-     "A las 11:22 CDMX el Ibovespa bajaba 0.66% a 173,481.44 puntos y a las 11:37 CDMX el S&P/TSX de Canadá subía 1.05%.",
-     "A las 11:37 CDMX el dólar subía 1.35% a 3,484.04 pesos colombianos y estaba en 5.59 reales; a las 11:24 CDMX bajaba 0.68% a 1,021.15 pesos chilenos.",
-     "Para supply chain: el cobre sube 1.13% a 5.65 dólares por libra y la plata 2.75%; revisa precios de insumos metálicos de Chile y Perú antes de cerrar compras."
+     "A las 15:00 CDMX el Ibovespa estaba en 172,775.90 puntos (−1.06%) y el S&P/TSX de Canadá cerró en 35,408.14 (+1.19%).",
+     "El dólar bajó 0.72% a 1,020.73 pesos chilenos y quedó en 5.59 reales, y subió 0.76% a 3,463.59 pesos colombianos.",
+     "Para supply chain: la plata subió 3.4% y el cobre 1.4% a 5.66 dólares por libra; revisa precios de insumos metálicos de Chile, Perú y Canadá antes de cerrar compras."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, el TSX subía 1%, el peso chileno se fortalecía y el Ibovespa bajaba 0.8%, con los metales al alza."
+      "t": "Qué pasó",
+      "x": "A las 15:00 CDMX el Ibovespa estaba en 172,775.90 puntos (−1.06%), su segundo día a la baja, y el S&P/TSX de Canadá, socio de México en el T-MEC, cerró en 35,408.14 (+1.19%). El cobre subió 1.38% a 5.66 dólares por libra, la plata 3.44% y el oro 1.62%."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:22 CDMX el Ibovespa bajaba 0.66% a 173,481.44 puntos y a las 11:37 CDMX el S&P/TSX de Canadá subía 1.05% a 35,358.34. El dólar subía 1.35% a 3,484.04 pesos colombianos y estaba en 5.59 reales (−0.05%); a las 11:24 CDMX bajaba 0.68% a 1,021.15 pesos chilenos. El cobre subía 1.13% a 5.65 dólares por libra y la plata 2.75%."
+      "t": "Monedas",
+      "x": "El dólar bajó 0.72% a 1,020.73 pesos chilenos (14:24 CDMX) y quedó en 5.59 reales (−0.06%, 15:15 CDMX), y subió 0.76% a 3,463.59 pesos colombianos (15:07 CDMX). El peso mexicano terminó en 19.53 (−0.58% el dólar)."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "El peso colombiano amplió su caída a 1.35% cuando el petróleo borró su alza de la mañana: el Brent de febrero quedó en 94.85 dólares (+0.06%)."
+      "t": "Por qué",
+      "x": "Los metales impulsaron a Canadá y al peso chileno. El Ibovespa resintió el Treasury a 10 años arriba de 5% por segundo día. El petróleo volvió a subir en la tarde (Brent de febrero en 95.68 dólares) tras otros dos petroleros dañados en Ormuz, según Reuters."
+     },
+     {
+      "t": "Qué se espera",
+      "x": "El viernes sale el reporte de empleo de EE. UU. y la Fed decide el 9 de diciembre."
      }
     ],
-    "scm": "Con el cobre y la plata al alza, revisa los precios de insumos metálicos de Chile y Perú antes de cerrar compras. Aprovecha el peso chileno fuerte para pagos en Chile y escalona los pagos en pesos colombianos."
+    "scm": "Con el cobre y la plata al alza, revisa los precios de insumos metálicos de Chile, Perú y Canadá antes de cerrar compras. Aprovecha el peso chileno fuerte si tienes pagos pendientes en Chile y escalona los pagos en reales."
    },
    "en": {
-    "titular": "The TSX rises 1.1% and the Colombian peso falls 1.4% with oil; the Ibovespa slips 0.7%",
+    "titular": "The TSX rises 1.2% on metals and the Chilean peso strengthens; the Ibovespa falls 1.1%",
     "esencial": [
-     "At 12:22 p.m. ET the Ibovespa was down 0.66% at 173,481.44 points and at 12:37 p.m. ET Canada's S&P/TSX was up 1.05%.",
-     "At 12:37 p.m. ET the dollar was up 1.35% at 3,484.04 Colombian pesos and stood at 5.59 reais; at 12:24 p.m. ET it was down 0.68% at 1,021.15 Chilean pesos.",
-     "For supply chain: copper rises 1.13% to $5.65 per pound and silver 2.75%; check metal input prices from Chile and Peru before closing purchases."
+     "At 4:00 p.m. ET the Ibovespa stood at 172,775.90 points (−1.06%) and Canada's S&P/TSX closed at 35,408.14 (+1.19%).",
+     "The dollar fell 0.72% to 1,020.73 Chilean pesos and held at 5.59 reais, and rose 0.76% to 3,463.59 Colombian pesos.",
+     "For supply chain: silver rose 3.4% and copper 1.4% to $5.66 per pound; check metal input prices from Chile, Peru and Canada before closing purchases."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, the TSX was up 1%, the Chilean peso was strengthening and the Ibovespa was down 0.8%, with metals rising."
+      "t": "What happened",
+      "x": "At 4:00 p.m. ET the Ibovespa stood at 172,775.90 points (−1.06%), its second day of losses, and Canada's S&P/TSX, Mexico's USMCA partner, closed at 35,408.14 (+1.19%). Copper rose 1.38% to $5.66 per pound, silver 3.44% and gold 1.62%."
      },
      {
-      "t": "How it is going",
-      "x": "At 12:22 p.m. ET the Ibovespa was down 0.66% at 173,481.44 points and at 12:37 p.m. ET Canada's S&P/TSX was up 1.05% at 35,358.34. The dollar was up 1.35% at 3,484.04 Colombian pesos and stood at 5.59 reais (−0.05%); at 12:24 p.m. ET it was down 0.68% at 1,021.15 Chilean pesos. Copper rose 1.13% to $5.65 per pound and silver 2.75%."
+      "t": "Currencies",
+      "x": "The dollar fell 0.72% to 1,020.73 Chilean pesos (3:24 p.m. ET) and held at 5.59 reais (−0.06%, 4:15 p.m. ET), and rose 0.76% to 3,463.59 Colombian pesos (4:07 p.m. ET). The Mexican peso ended at 19.53 (dollar −0.58%)."
      },
      {
-      "t": "What surprised",
-      "x": "The Colombian peso extended its drop to 1.35% as oil erased its morning gain: February Brent stood at $94.85 (+0.06%)."
+      "t": "Why",
+      "x": "Metals lifted Canada and the Chilean peso. The Ibovespa felt the 10-year Treasury above 5% for a second day. Oil rose again in the afternoon (February Brent at $95.68) after two more tankers were damaged in Hormuz, according to Reuters."
+     },
+     {
+      "t": "What to expect",
+      "x": "On Friday the US jobs report comes out and the Fed decides on December 9."
      }
     ],
-    "scm": "With copper and silver rising, check metal input prices from Chile and Peru before closing purchases. Take advantage of the strong Chilean peso for payments in Chile and stagger payments in Colombian pesos."
+    "scm": "With copper and silver rising, check prices of metal inputs from Chile, Peru and Canada before closing purchases. Take advantage of the strong Chilean peso if you have pending payments in Chile and stagger payments in reais."
    },
    "pt": {
-    "titular": "O TSX sobe 1,1% e o peso colombiano cai 1,4% com o petróleo; o Ibovespa recua 0,7%",
+    "titular": "O TSX sobe 1,2% com os metais e o peso chileno se fortalece; o Ibovespa cai 1,1%",
     "esencial": [
-     "Às 11h22 (Cidade do México) o Ibovespa caía 0,66% para 173.481,44 pontos e às 11h37 o S&P/TSX do Canadá subia 1,05%.",
-     "Às 11h37 o dólar subia 1,35% para 3.484,04 pesos colombianos e estava em R$ 5,59; às 11h24 caía 0,68% para 1.021,15 pesos chilenos.",
-     "Para supply chain: o cobre sobe 1,13% para 5,65 dólares por libra e a prata 2,75%; revise preços de insumos metálicos do Chile e do Peru antes de fechar compras."
+     "Às 15h00 (Cidade do México) o Ibovespa estava em 172.775,90 pontos (−1,06%) e o S&P/TSX do Canadá fechou em 35.408,14 (+1,19%).",
+     "O dólar caiu 0,72% para 1.020,73 pesos chilenos e ficou em R$ 5,59, e subiu 0,76% para 3.463,59 pesos colombianos.",
+     "Para supply chain: a prata subiu 3,4% e o cobre 1,4% para 5,66 dólares por libra; revise preços de insumos metálicos do Chile, do Peru e do Canadá antes de fechar compras."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, o TSX subia 1%, o peso chileno se fortalecia e o Ibovespa caía 0,8%, com os metais em alta."
+      "t": "O que aconteceu",
+      "x": "Às 15h00 (Cidade do México) o Ibovespa estava em 172.775,90 pontos (−1,06%), o segundo dia em queda, e o S&P/TSX do Canadá, sócio do México no T-MEC, fechou em 35.408,14 (+1,19%). O cobre subiu 1,38% para 5,66 dólares por libra, a prata 3,44% e o ouro 1,62%."
      },
      {
-      "t": "Como vai",
-      "x": "Às 11h22 (Cidade do México) o Ibovespa caía 0,66% para 173.481,44 pontos e às 11h37 o S&P/TSX do Canadá subia 1,05% para 35.358,34. O dólar subia 1,35% para 3.484,04 pesos colombianos e estava em R$ 5,59 (−0,05%); às 11h24 caía 0,68% para 1.021,15 pesos chilenos. O cobre subia 1,13% para 5,65 dólares por libra e a prata 2,75%."
+      "t": "Moedas",
+      "x": "O dólar caiu 0,72% para 1.020,73 pesos chilenos (14h24 de Cidade do México) e ficou em R$ 5,59 (−0,06%, 15h15), e subiu 0,76% para 3.463,59 pesos colombianos (15h07). O peso mexicano terminou em 19,53 (dólar −0,58%)."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O peso colombiano ampliou a queda para 1,35% quando o petróleo apagou a alta da manhã: o Brent de fevereiro ficou em 94,85 dólares (+0,06%)."
+      "t": "Por quê",
+      "x": "Os metais impulsionaram o Canadá e o peso chileno. O Ibovespa sentiu o Treasury de 10 anos acima de 5% pelo segundo dia. O petróleo voltou a subir à tarde (Brent de fevereiro a 95,68 dólares) após mais dois petroleiros danificados em Ormuz, segundo a Reuters."
+     },
+     {
+      "t": "O que se espera",
+      "x": "Na sexta sai o relatório de emprego dos EUA e o Fed decide em 9 de dezembro."
      }
     ],
-    "scm": "Com o cobre e a prata em alta, revise os preços de insumos metálicos do Chile e do Peru antes de fechar compras. Aproveite o peso chileno forte para pagamentos no Chile e escalone os pagamentos em pesos colombianos."
+    "scm": "Com o cobre e a prata em alta, revise os preços de insumos metálicos do Chile, do Peru e do Canadá antes de fechar compras. Aproveite o peso chileno forte se tiver pagamentos pendentes no Chile e escalone os pagamentos em reais."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (2 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 2 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
@@ -191,79 +209,80 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-02-mediodia-mexico",
+   "id": "2026-12-02-cierre-mexico",
    "fecha": "2026-12-02",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "mexico",
-   "hora": "11:38 CDMX",
+   "hora": "15:17 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El peso se fortalece a 19.56, su mejor nivel de la semana; el IPC queda plano (+0.07%)",
+    "titular": "El IPC sube 0.6% y el peso cierra en 19.53, su mejor nivel de la semana; el FIX baja a 19.6127",
     "esencial": [
-     "A las 11:37 CDMX el peso estaba en 19.56 por dólar (−0.41% el dólar), abajo de los FIX de hoy (19.7268) y de mañana (19.6533).",
-     "A las 11:17 CDMX el S&P/BMV IPC subía 0.07% a 71,738.64 puntos, con Grupo México −0.3%.",
-     "Para supply chain: con el peso en 19.56, aprovecha para cubrir parte de tus compras de dólares de diciembre; si puedes, paga mañana, cuando el FIX baja a 19.6533."
+     "El S&P/BMV IPC cerró en 72,103.09 puntos (+0.58%), con Walmex +1.2%; a las 15:15 CDMX el peso estaba en 19.53 por dólar (−0.58% el dólar).",
+     "Banxico determinó un FIX de 19.6127 (−0.21%), que rige para pagos el viernes 4 de diciembre; mañana rige el de 19.6533.",
+     "Para supply chain: el peso de mercado (19.53) está abajo de los FIX de mañana y del viernes; aprovecha para cubrir parte de tus compras de dólares de diciembre."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, el peso estaba en 19.59 y el IPC subía 0.24% con Cemex; hoy rige el FIX de 19.7268 y mañana el de 19.6533."
+      "t": "Qué pasó",
+      "x": "El S&P/BMV IPC cerró en 72,103.09 puntos (+0.58%): Walmex subió 1.2%, mientras Grupo México bajó 0.6% y Cemex 0.3%. A las 15:15 CDMX el peso estaba en 19.53 por dólar (−0.58% el dólar), su nivel más fuerte de la semana. Banxico determinó un FIX de 19.6127, 0.21% abajo del 19.6533 de ayer, según su Sistema de Información Económica."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:37 CDMX el peso estaba en 19.56 por dólar (−0.41% el dólar), su nivel más fuerte de la semana. A las 11:17 CDMX el S&P/BMV IPC subía 0.07% a 71,738.64 puntos: Cemex +0.4% y Walmex +0.2%, mientras Grupo México bajaba 0.3%."
+      "t": "Por qué",
+      "x": "El peso se fortaleció pese a que el índice del dólar subió 0.12% y el Treasury a 10 años siguió arriba de 5%. El IPC subió en la tarde con las emisoras de consumo, mientras Wall Street cerró mixto."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "El peso siguió fortaleciéndose aunque el índice del dólar subía 0.14% y el Treasury a 10 años seguía en 5.07%. El IPC perdió casi toda su ganancia de la mañana."
+      "t": "Qué se espera",
+      "x": "Mañana rige para pagos el FIX de 19.6533 y el viernes el de 19.6127. El viernes sale el reporte de empleo de EE. UU. y la Fed decide el 9 de diciembre."
      }
     ],
-    "scm": "Con el peso en 19.56, más fuerte que los FIX de hoy y de mañana, cubre parte de tus compras de dólares de diciembre. Si tienes pagos al FIX, mañana se liquidan a 19.6533, siete centavos abajo de hoy."
+    "scm": "Con el peso en 19.53, abajo de los FIX de mañana (19.6533) y del viernes (19.6127), cubre parte de tus compras de dólares de diciembre. Si tienes pagos al FIX esta semana, el viernes se liquidan cuatro centavos más abajo que mañana."
    },
    "en": {
-    "titular": "The peso strengthens to 19.56, its best level of the week; the IPC is flat (+0.07%)",
+    "titular": "The IPC rises 0.6% and the peso closes at 19.53, its best level of the week; the FIX falls to 19.6127",
     "esencial": [
-     "At 11:37 a.m. Mexico City time the peso stood at 19.56 per dollar (dollar −0.41%), below today’s FIX (19.7268) and tomorrow’s (19.6533).",
-     "At 11:17 a.m. the S&P/BMV IPC was up 0.07% at 71,738.64 points, with Grupo México −0.3%.",
-     "For supply chain: with the peso at 19.56, take the opportunity to hedge part of your December dollar purchases; if you can, pay tomorrow, when the FIX falls to 19.6533."
+     "The S&P/BMV IPC closed at 72,103.09 points (+0.58%), with Walmex +1.2%; at 3:15 p.m. Mexico City time the peso stood at 19.53 per dollar (dollar −0.58%).",
+     "Banxico set a FIX of 19.6127 (−0.21%), which applies to payments on Friday, December 4; tomorrow the 19.6533 one applies.",
+     "For supply chain: the market peso (19.53) is below tomorrow’s and Friday’s FIX; take the opportunity to hedge part of your December dollar purchases."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, the peso stood at 19.59 and the IPC was up 0.24% with Cemex; today the 19.7268 FIX applies and tomorrow the 19.6533 one."
+      "t": "What happened",
+      "x": "The S&P/BMV IPC closed at 72,103.09 points (+0.58%): Walmex rose 1.2%, while Grupo México fell 0.6% and Cemex 0.3%. At 3:15 p.m. Mexico City time the peso stood at 19.53 per dollar (dollar −0.58%), its strongest level of the week. Banxico set a FIX of 19.6127, 0.21% below yesterday’s 19.6533, according to its Economic Information System."
      },
      {
-      "t": "How it is going",
-      "x": "At 11:37 a.m. Mexico City time the peso stood at 19.56 per dollar (dollar −0.41%), its strongest level of the week. At 11:17 a.m. the S&P/BMV IPC was up 0.07% at 71,738.64 points: Cemex +0.4% and Walmex +0.2%, while Grupo México fell 0.3%."
+      "t": "Why",
+      "x": "The peso strengthened even though the dollar index rose 0.12% and the 10-year Treasury stayed above 5%. The IPC rose in the afternoon with consumer stocks, while Wall Street closed mixed."
      },
      {
-      "t": "What surprised",
-      "x": "The peso kept strengthening even though the dollar index rose 0.14% and the 10-year Treasury held at 5.07%. The IPC gave back almost all of its morning gain."
+      "t": "What to expect",
+      "x": "Tomorrow the 19.6533 FIX applies to payments and on Friday the 19.6127 one. On Friday the US jobs report comes out and the Fed decides on December 9."
      }
     ],
-    "scm": "With the peso at 19.56, stronger than today’s and tomorrow’s FIX, hedge part of your December dollar purchases. If you have payments at the FIX, tomorrow they settle at 19.6533, seven cents below today."
+    "scm": "With the peso at 19.53, below tomorrow’s FIX (19.6533) and Friday’s (19.6127), hedge part of your December dollar purchases. If you have payments at the FIX this week, on Friday they settle four cents below tomorrow."
    },
    "pt": {
-    "titular": "O peso se fortalece para 19,56, seu melhor nível da semana; o IPC fica estável (+0,07%)",
+    "titular": "O IPC sobe 0,6% e o peso fecha em 19,53, seu melhor nível da semana; o FIX cai para 19,6127",
     "esencial": [
-     "Às 11h37 (Cidade do México) o peso estava em 19,56 por dólar (dólar −0,41%), abaixo dos FIX de hoje (19,7268) e de amanhã (19,6533).",
-     "Às 11h17 o S&P/BMV IPC subia 0,07% para 71.738,64 pontos, com Grupo México −0,3%.",
-     "Para supply chain: com o peso em 19,56, aproveite para cobrir parte de suas compras de dólares de dezembro; se puder, pague amanhã, quando o FIX cai para 19,6533."
+     "O S&P/BMV IPC fechou em 72.103,09 pontos (+0,58%), com Walmex +1,2%; às 15h15 (Cidade do México) o peso estava em 19,53 por dólar (dólar −0,58%).",
+     "O Banxico definiu um FIX de 19,6127 (−0,21%), que vale para pagamentos na sexta, 4 de dezembro; amanhã vale o de 19,6533.",
+     "Para supply chain: o peso de mercado (19,53) está abaixo dos FIX de amanhã e de sexta; aproveite para cobrir parte de suas compras de dólares de dezembro."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, o peso estava em 19,59 e o IPC subia 0,24% com a Cemex; hoje vale o FIX de 19,7268 e amanhã o de 19,6533."
+      "t": "O que aconteceu",
+      "x": "O S&P/BMV IPC fechou em 72.103,09 pontos (+0,58%): a Walmex subiu 1,2%, enquanto o Grupo México caiu 0,6% e a Cemex 0,3%. Às 15h15 (Cidade do México) o peso estava em 19,53 por dólar (dólar −0,58%), seu nível mais forte da semana. O Banxico definiu um FIX de 19,6127, 0,21% abaixo do 19,6533 de ontem, segundo seu Sistema de Informação Econômica."
      },
      {
-      "t": "Como vai",
-      "x": "Às 11h37 (Cidade do México) o peso estava em 19,56 por dólar (dólar −0,41%), seu nível mais forte da semana. Às 11h17 o S&P/BMV IPC subia 0,07% para 71.738,64 pontos: Cemex +0,4% e Walmex +0,2%, enquanto o Grupo México caía 0,3%."
+      "t": "Por quê",
+      "x": "O peso se fortaleceu embora o índice do dólar tenha subido 0,12% e o Treasury de 10 anos tenha seguido acima de 5%. O IPC subiu à tarde com as ações de consumo, enquanto Wall Street fechou misto."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O peso seguiu se fortalecendo embora o índice do dólar subisse 0,14% e o Treasury de 10 anos seguisse em 5,07%. O IPC perdeu quase todo o ganho da manhã."
+      "t": "O que se espera",
+      "x": "Amanhã vale para pagamentos o FIX de 19,6533 e na sexta o de 19,6127. Na sexta sai o relatório de emprego dos EUA e o Fed decide em 9 de dezembro."
      }
     ],
-    "scm": "Com o peso em 19,56, mais forte que os FIX de hoje e de amanhã, cubra parte de suas compras de dólares de dezembro. Se tem pagamentos ao FIX, amanhã eles se liquidam a 19,6533, sete centavos abaixo de hoje."
+    "scm": "Com o peso em 19,53, abaixo dos FIX de amanhã (19,6533) e de sexta (19,6127), cubra parte de suas compras de dólares de dezembro. Se tem pagamentos ao FIX nesta semana, na sexta eles se liquidam quatro centavos abaixo de amanhã."
    },
    "fuentes": [
     {
@@ -271,11 +290,15 @@
      "u": "https://finance.yahoo.com/quote/%5EMXX/"
     },
     {
-     "t": "Banco de México en X: FIX determinado el 01/12/2026, 19.6533",
-     "u": "https://x.com/Banxico/status/2127825165186748768"
+     "t": "Banxico, Sistema de Información Económica: tipo de cambio FIX (2 dic 2026: 19.6127)",
+     "u": "https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?accion=consultarCuadro&idCuadro=CF102&sector=6&locale=es"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (2 dic 2026, 11:37 CDMX)",
+     "t": "Sinaloa en Línea: precio del dólar hoy 2 de diciembre; el FIX baja a 19.61 (2 dic 2026)",
+     "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-2-diciembre/"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 2 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -283,8 +306,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "El petróleo borra su alza pese a Ormuz, Nvidia cae 3% y el peso se fortalece a 19.56",
-   "resumen": "A media sesión, el miércoles se calma: el petróleo borró su alza de la mañana (Brent en 94.85) pese a los ataques en Ormuz, y el Dow sube 0.7% mientras Nvidia baja 3% tras reconocer Huang desvíos de chips a China. Ford llamó a revisión 704,152 SUV, lo que puede traer pedidos de refacciones. En México el peso se fortalece a 19.56, abajo de los FIX de hoy y de mañana: buen momento para cubrir compras de dólares.",
+   "titular": "Los chips pierden 320,000 millones de dólares con Nvidia y el Nasdaq rompe su racha; el peso cierra en 19.53 y el FIX baja a 19.6127",
+   "resumen": "El miércoles dejó tres señales para supply chain. El Treasury a 10 años siguió arriba de 5% y el mercado da casi por segura un alza de la Fed la próxima semana: financiar inventario cuesta más. El petróleo volvió a subir en la tarde (Brent en 95.68) por más petroleros dañados en Ormuz. Y Ford llamó a revisión 704,152 SUV, lo que puede traer pedidos de refacciones. En México el peso cerró en 19.53, su mejor nivel de la semana, y el FIX bajó a 19.6127.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -385,8 +408,8 @@
    ]
   },
   "en": {
-   "titular": "Oil erases its gain despite Hormuz, Nvidia falls 3% and the peso strengthens to 19.56",
-   "resumen": "At midday, Wednesday calms down: oil erased its morning gain (Brent at $94.85) despite the Hormuz attacks, and the Dow rises 0.7% while Nvidia falls 3% after Huang acknowledged chip diversions to China. Ford recalled 704,152 SUVs, which may bring replacement-part orders. In Mexico the peso strengthens to 19.56, below today’s and tomorrow’s FIX: a good moment to hedge dollar purchases.",
+   "titular": "Chips lose $320 billion with Nvidia and the Nasdaq snaps its streak; the peso closes at 19.53 and the FIX falls to 19.6127",
+   "resumen": "Wednesday left three signals for supply chain. The 10-year Treasury stayed above 5% and the market sees a Fed hike next week as almost certain: financing inventory costs more. Oil rose again in the afternoon (Brent at $95.68) on more tankers damaged in Hormuz. And Ford recalled 704,152 SUVs, which may bring replacement-part orders. In Mexico the peso closed at 19.53, its best level of the week, and the FIX fell to 19.6127.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -487,8 +510,8 @@
    ]
   },
   "pt": {
-   "titular": "O petróleo apaga a alta apesar de Ormuz, a Nvidia cai 3% e o peso se fortalece para 19,56",
-   "resumen": "No meio da sessão, a quarta se acalma: o petróleo apagou a alta da manhã (Brent em 94,85) apesar dos ataques em Ormuz, e o Dow sobe 0,7% enquanto a Nvidia cai 3% após Huang reconhecer desvios de chips para a China. A Ford fez recall de 704.152 SUVs, o que pode trazer pedidos de reposição. No México o peso se fortalece para 19,56, abaixo dos FIX de hoje e de amanhã: bom momento para cobrir compras de dólares.",
+   "titular": "Os chips perdem 320 bilhões de dólares com a Nvidia e o Nasdaq interrompe a sequência; o peso fecha em 19,53 e o FIX cai para 19,6127",
+   "resumen": "A quarta deixou três sinais para supply chain. O Treasury de 10 anos seguiu acima de 5% e o mercado dá como quase certa uma alta do Fed na próxima semana: financiar estoques custa mais. O petróleo voltou a subir à tarde (Brent a 95,68) com mais petroleiros danificados em Ormuz. E a Ford fez recall de 704.152 SUVs, o que pode trazer pedidos de reposição. No México o peso fechou em 19,53, seu melhor nível da semana, e o FIX caiu para 19,6127.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -594,8 +617,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 71738.64,
-   "cambio": 0.07,
+   "valor": 72103.09,
+   "cambio": 0.58,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -603,8 +626,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7413.47,
-   "cambio": 0.13,
+   "valor": 7401.26,
+   "cambio": -0.04,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -612,8 +635,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 24712.26,
-   "cambio": -0.35,
+   "valor": 24689.01,
+   "cambio": -0.45,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -621,8 +644,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 51311.84,
-   "cambio": 0.74,
+   "valor": 51257.32,
+   "cambio": 0.63,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -657,8 +680,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.56,
-   "cambio": -0.41,
+   "valor": 19.53,
+   "cambio": -0.58,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -666,8 +689,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0844,
-   "cambio": -0.15,
+   "valor": 1.084,
+   "cambio": -0.18,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -675,8 +698,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 160.85,
-   "cambio": 0.05,
+   "valor": 160.83,
+   "cambio": 0.04,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -684,8 +707,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 86.57,
-   "cambio": 0.19,
+   "valor": 87.41,
+   "cambio": 1.16,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -693,8 +716,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 94.85,
-   "cambio": 0.06,
+   "valor": 95.68,
+   "cambio": 0.94,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -711,8 +734,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3670.9,
-   "cambio": 1.19,
+   "valor": 3686.4,
+   "cambio": 1.62,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -720,8 +743,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.65,
-   "cambio": 1.13,
+   "valor": 5.66,
+   "cambio": 1.38,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -729,8 +752,8 @@
    "nombre": "Treasury 10 años",
    "name_en": "10-yr Treasury",
    "grupo": "bono",
-   "valor": 5.07,
-   "cambio": 1,
+   "valor": 5.08,
+   "cambio": 2,
    "unidad": "%",
    "name_pt": "Título do Tesouro 10 anos"
   },
@@ -756,19 +779,13 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 59417.74,
-   "cambio": -0.36,
+   "valor": 59439.93,
+   "cambio": -0.32,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
  ],
  "agenda": [
-  {
-   "fecha": "2026-12-02",
-   "es": "Rige para pagos el FIX de 19.7268; empleo privado de ADP en EE. UU.",
-   "en": "The 19.7268 FIX applies to payments; US ADP private payrolls",
-   "pt": "Vale para pagamentos o FIX de 19,7268; emprego privado ADP nos EUA"
-  },
   {
    "fecha": "2026-12-03",
    "es": "Huang comparece ante el Comité Bancario del Senado",
@@ -786,6 +803,12 @@
    "es": "Reporte de empleo de noviembre en EE. UU.",
    "en": "US November jobs report",
    "pt": "Relatório de emprego de novembro nos EUA"
+  },
+  {
+   "fecha": "2026-12-04",
+   "es": "Rige para pagos el FIX de 19.6127",
+   "en": "The 19.6127 FIX applies to payments",
+   "pt": "Vale para pagamentos o FIX de 19,6127"
   },
   {
    "fecha": "2026-12-09",

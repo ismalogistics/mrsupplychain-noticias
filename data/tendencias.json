@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-02T17:39:56Z",
+ "actualizado": "2026-12-02T21:20:02Z",
  "fecha": "2026-12-02",
  "titular": {
-  "es": "Mediodía: el petróleo borra su alza, Nvidia cae 3% y Ford llama a revisión 704,152 SUV",
-  "en": "Midday: oil erases its gain, Nvidia falls 3% and Ford recalls 704,152 SUVs",
-  "pt": "Meio-dia: o petróleo apaga a alta, a Nvidia cai 3% e a Ford faz recall de 704.152 SUVs"
+  "es": "Cierre: los chips pierden 320,000 millones, Ford cae 6.9% por su revisión y el petróleo vuelve a subir",
+  "en": "Close: chips lose $320 billion, Ford falls 6.9% on its recall and oil climbs again",
+  "pt": "Fechamento: os chips perdem 320 bilhões, a Ford cai 6,9% pelo recall e o petróleo volta a subir"
  },
  "items": [
   {
    "id": "energia",
-   "dir": "mixed",
+   "dir": "up",
    "calor": 2,
    "mx": true,
    "latam": true,
@@ -17,19 +17,19 @@
    "en": "Energy and fuels",
    "pt": "Energia e combustíveis",
    "titular": {
-    "es": "El Brent borra su alza (94.85) pese a dos petroleros más dañados en Ormuz; el diésel baja 0.3%",
-    "en": "Brent erases its gain ($94.85) despite two more tankers damaged in Hormuz; diesel falls 0.3%",
-    "pt": "O Brent apaga a alta (94,85) apesar de mais dois petroleiros danificados em Ormuz; o diesel cai 0,3%"
+    "es": "El Brent cierra con +0.9% (95.68) tras más petroleros dañados en Ormuz; el diésel, estable en 3.76",
+    "en": "Brent closes +0.9% ($95.68) after more tankers damaged in Hormuz; diesel steady at $3.76",
+    "pt": "O Brent fecha com +0,9% (95,68) após mais petroleiros danificados em Ormuz; o diesel estável em 3,76"
    },
    "x": {
-    "es": "A las 11:27 CDMX el Brent de febrero estaba en 94.85 dólares (+0.06%), después de subir 1.3% en la mañana; el WTI en 86.57 (+0.19%) y el diésel en futuros en 3.74 dólares por galón (−0.34%). Dos petroleros más se incendiaron al chocar con minas en Ormuz, según Reuters; ING espera una prima de riesgo, pero no precios mucho más altos, porque el petróleo sigue saliendo del Golfo.",
-    "en": "At 12:27 p.m. ET February Brent stood at $94.85 (+0.06%), after rising 1.3% in the morning; WTI at $86.57 (+0.19%) and diesel futures at $3.74 a gallon (−0.34%). Two more tankers caught fire after hitting mines in Hormuz, according to Reuters; ING expects a risk premium but not much higher prices, as oil keeps flowing out of the Gulf.",
-    "pt": "Às 11h27 (Cidade do México) o Brent de fevereiro estava a 94,85 dólares (+0,06%), depois de subir 1,3% de manhã; o WTI a 86,57 (+0,19%) e o diesel em futuros a 3,74 dólares por galão (−0,34%). Mais dois petroleiros pegaram fogo ao bater em minas em Ormuz, segundo a Reuters; o ING espera um prêmio de risco, mas não preços muito mais altos, porque o petróleo segue saindo do Golfo."
+    "es": "El Brent de febrero terminó en 95.68 dólares (+0.94%, 15:03 CDMX) y el WTI en 87.41 (+1.16%), después de borrar su alza a media sesión; el diésel en futuros quedó en 3.76 dólares por galón (+0.01%). Dos petroleros más se incendiaron al chocar con minas en Ormuz, según Reuters; ING espera una prima de riesgo, pero no precios mucho más altos.",
+    "en": "February Brent ended at $95.68 (+0.94%, 4:03 p.m. ET) and WTI at $87.41 (+1.16%), after erasing their gain at midday; diesel futures stood at $3.76 a gallon (+0.01%). Two more tankers caught fire after hitting mines in Hormuz, according to Reuters; ING expects a risk premium but not much higher prices.",
+    "pt": "O Brent de fevereiro terminou a 95,68 dólares (+0,94%, 15h03 de Cidade do México) e o WTI a 87,41 (+1,16%), depois de apagar a alta no meio da sessão; o diesel em futuros ficou em 3,76 dólares por galão (+0,01%). Mais dois petroleiros pegaram fogo ao bater em minas em Ormuz, segundo a Reuters; o ING espera um prêmio de risco, mas não preços muito mais altos."
    },
    "scm": {
-    "es": "No firmes tarifas fijas de combustible: mantén el ajuste semanal mientras dure el riesgo en Ormuz.",
-    "en": "Do not sign fixed fuel rates: keep weekly adjustment while the Hormuz risk lasts.",
-    "pt": "Não assine tarifas fixas de combustível: mantenha o ajuste semanal enquanto durar o risco em Ormuz."
+    "es": "Mantén los recargos de combustible con ajuste semanal y, si mueves carga por el Golfo Pérsico, confirma rutas y recargos por riesgo de guerra.",
+    "en": "Keep fuel surcharges on weekly adjustment and, if you move cargo through the Persian Gulf, confirm routes and war-risk surcharges.",
+    "pt": "Mantenha as sobretaxas de combustível com ajuste semanal e, se você movimenta carga pelo Golfo Pérsico, confirme rotas e sobretaxas de risco de guerra."
    },
    "fuentes": [
     {
@@ -37,7 +37,7 @@
      "u": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (2 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 2 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -45,38 +45,38 @@
   {
    "id": "semis",
    "dir": "down",
-   "calor": 2,
+   "calor": 3,
    "mx": false,
    "latam": false,
    "es": "Semiconductores y electrónica",
    "en": "Semiconductors and electronics",
    "pt": "Semicondutores e eletrônica",
    "titular": {
-    "es": "Nvidia baja 3% tras reconocer Huang desvíos de chips a China; los chips caen 1.8%",
-    "en": "Nvidia falls 3% after Huang acknowledges chip diversions to China; chips fall 1.8%",
-    "pt": "A Nvidia cai 3% após Huang reconhecer desvios de chips para a China; os chips caem 1,8%"
+    "es": "Los chips pierden 320,000 millones de dólares: el índice cae 2.6% y Nvidia 3% antes de Huang en el Senado",
+    "en": "Chips lose $320 billion: the index falls 2.6% and Nvidia 3% ahead of Huang at the Senate",
+    "pt": "Os chips perdem 320 bilhões de dólares: o índice cai 2,6% e a Nvidia 3% antes de Huang no Senado"
    },
    "x": {
-    "es": "A las 11:37 CDMX el índice de semiconductores bajaba 1.76%: Nvidia −3.0% y AMD −0.6%, mientras Micron subía 0.6% y Marvell recuperaba terreno (+0.1%). Jensen Huang reconoció desvíos de chips de Nvidia a China, según MT Newswires; mañana comparece en público ante el Comité Bancario del Senado.",
-    "en": "At 12:37 p.m. ET the semiconductor index was down 1.76%: Nvidia −3.0% and AMD −0.6%, while Micron rose 0.6% and Marvell recovered (+0.1%). Jensen Huang acknowledged diversions of Nvidia chips to China, according to MT Newswires; tomorrow he appears publicly before the Senate Banking Committee.",
-    "pt": "Às 11h37 (Cidade do México) o índice de semicondutores caía 1,76%: Nvidia −3,0% e AMD −0,6%, enquanto a Micron subia 0,6% e a Marvell se recuperava (+0,1%). Jensen Huang reconheceu desvios de chips da Nvidia para a China, segundo a MT Newswires; amanhã depõe em público no Comitê Bancário do Senado."
+    "es": "El índice de semiconductores cayó 2.59% y las acciones de chips perdieron unos 320,000 millones de dólares de valor de mercado, según Yahoo Finance: Nvidia −3.0%, Micron −1.7% y AMD −1.3%. Legisladores dijeron que las explicaciones de Jensen Huang no los convencieron, mientras Nvidia aseguró que controles de exportación más estrictos no frenarán su crecimiento, según Reuters. Mañana Huang comparece en público ante el Senado.",
+    "en": "The semiconductor index fell 2.59% and chip stocks lost about $320 billion in market value, according to Yahoo Finance: Nvidia −3.0%, Micron −1.7% and AMD −1.3%. Lawmakers said Jensen Huang’s explanations did not convince them, while Nvidia said tighter export controls will not derail its growth, according to Reuters. Tomorrow Huang appears publicly before the Senate.",
+    "pt": "O índice de semicondutores caiu 2,59% e as ações de chips perderam cerca de 320 bilhões de dólares em valor de mercado, segundo o Yahoo Finance: Nvidia −3,0%, Micron −1,7% e AMD −1,3%. Legisladores disseram que as explicações de Jensen Huang não os convenceram, enquanto a Nvidia garantiu que controles de exportação mais rígidos não vão frear seu crescimento, segundo a Reuters. Amanhã Huang depõe em público no Senado."
    },
    "scm": {
-    "es": "Si compras GPU para operaciones fuera de EE. UU., espera controles de exportación más estrictos y más documentación: pídela a tu proveedor antes de cerrar pedidos.",
-    "en": "If you buy GPUs for operations outside the US, expect stricter export controls and more paperwork: ask your supplier for it before closing orders.",
-    "pt": "Se você compra GPUs para operações fora dos EUA, espere controles de exportação mais rígidos e mais documentação: peça ao fornecedor antes de fechar pedidos."
+    "es": "Si compras GPU para operaciones fuera de EE. UU., espera controles de exportación más estrictos: pide a tu proveedor la documentación de cumplimiento antes de cerrar pedidos.",
+    "en": "If you buy GPUs for operations outside the US, expect stricter export controls: ask your supplier for compliance documentation before closing orders.",
+    "pt": "Se você compra GPUs para operações fora dos EUA, espere controles de exportação mais rígidos: peça ao fornecedor a documentação de compliance antes de fechar pedidos."
    },
    "fuentes": [
     {
-     "t": "MT Newswires: Huang reconoce desvíos de chips de Nvidia a China; muere Warren Buffett a los 96 (2 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-huang-acknowledges-171949928.html"
+     "t": "Reuters: Wall Street cierra mixto; Nvidia pesa sobre el Nasdaq (2 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-slip-ai-rebound-105440990.html"
     },
     {
-     "t": "Yahoo Finance: Dow, S&P 500 y Nasdaq oscilan mientras el mercado despide a Buffett y se frena el rally de la IA (2 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-waver-as-investors-mourn-warren-buffett-ai-rally-stalls-171856624.html"
+     "t": "Yahoo Finance: el Nasdaq rompe su racha de tres días con la caída de Nvidia; los chips pierden 320,000 millones de dólares (2 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (2 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 2 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -118,22 +118,22 @@
   },
   {
    "id": "manufactura",
-   "dir": "mixed",
-   "calor": 2,
+   "dir": "down",
+   "calor": 3,
    "mx": false,
    "latam": false,
    "es": "Manufactura y empleo",
    "en": "Manufacturing and jobs",
    "pt": "Manufatura e emprego",
    "titular": {
-    "es": "Ford llama a revisión 704,152 SUV; ADP: la manufactura de EE. UU. pierde 5,000 empleos",
-    "en": "Ford recalls 704,152 SUVs; ADP: US manufacturing loses 5,000 jobs",
-    "pt": "A Ford faz recall de 704.152 SUVs; ADP: a indústria dos EUA perde 5.000 empregos"
+    "es": "Ford cae 6.9% tras llamar a revisión 704,152 SUV; la manufactura de EE. UU. pierde 5,000 empleos",
+    "en": "Ford falls 6.9% after recalling 704,152 SUVs; US manufacturing loses 5,000 jobs",
+    "pt": "A Ford cai 6,9% após recall de 704.152 SUVs; a indústria dos EUA perde 5.000 empregos"
    },
    "x": {
-    "es": "Ford llamó a revisión 704,152 SUV Bronco Sport y Escape por un defecto que puede dejar entrar monóxido de carbono a la cabina; dijo que prepara una solución y su acción caía más de 3%, según Yahoo Finance. En noviembre el sector privado de EE. UU. sumó 76,000 empleos (80,000 esperados) y la manufactura perdió 5,000, según ADP.",
-    "en": "Ford recalled 704,152 Bronco Sport and Escape SUVs over a defect that can let carbon monoxide into the cabin; it said a remedy is under development and its stock fell more than 3%, according to Yahoo Finance. In November the US private sector added 76,000 jobs (80,000 expected) and manufacturing lost 5,000, according to ADP.",
-    "pt": "A Ford fez recall de 704.152 SUVs Bronco Sport e Escape por um defeito que pode deixar entrar monóxido de carbono na cabine; disse que prepara uma solução e sua ação caía mais de 3%, segundo o Yahoo Finance. Em novembro o setor privado dos EUA somou 76.000 empregos (80.000 esperados) e a indústria perdeu 5.000, segundo a ADP."
+    "es": "Ford cerró con −6.9% a 11.47 dólares tras llamar a revisión 704,152 SUV Bronco Sport y Escape por un defecto que puede dejar entrar monóxido de carbono a la cabina; dijo que prepara una solución, según Yahoo Finance. En noviembre el sector privado de EE. UU. sumó 76,000 empleos y la manufactura perdió 5,000, según ADP.",
+    "en": "Ford closed −6.9% at $11.47 after recalling 704,152 Bronco Sport and Escape SUVs over a defect that can let carbon monoxide into the cabin; it said a remedy is under development, according to Yahoo Finance. In November the US private sector added 76,000 jobs and manufacturing lost 5,000, according to ADP.",
+    "pt": "A Ford fechou com −6,9% a 11,47 dólares após fazer recall de 704.152 SUVs Bronco Sport e Escape por um defeito que pode deixar entrar monóxido de carbono na cabine; disse que prepara uma solução, segundo o Yahoo Finance. Em novembro o setor privado dos EUA somou 76.000 empregos e a indústria perdeu 5.000, segundo a ADP."
    },
    "scm": {
     "es": "Si surtes autopartes a Ford, espera pedidos de refacciones por la revisión y confirma tu capacidad; con fabricantes de EE. UU. que no contratan, espera plazos de entrega más largos.",
@@ -142,7 +142,7 @@
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: Dow, S&P 500 y Nasdaq oscilan mientras el mercado despide a Buffett y se frena el rally de la IA (2 dic 2026)",
+     "t": "Yahoo Finance: Ford llama a revisión 704,152 SUV por posibles fugas de monóxido de carbono (2 dic 2026)",
      "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-waver-as-investors-mourn-warren-buffett-ai-rally-stalls-171856624.html"
     },
     {
@@ -161,14 +161,14 @@
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "La plata sube 2.8% y el cobre 1.1% a 5.65 dólares",
-    "en": "Silver rises 2.8% and copper 1.1% to $5.65",
-    "pt": "A prata sobe 2,8% e o cobre 1,1% para 5,65 dólares"
+    "es": "La plata cierra con +3.4% y el cobre con +1.4% a 5.66 dólares",
+    "en": "Silver closes +3.4% and copper +1.4% at $5.66",
+    "pt": "A prata fecha com +3,4% e o cobre com +1,4% a 5,66 dólares"
    },
    "x": {
-    "es": "A las 11:27 CDMX la plata subía 2.75% a 44.47 dólares, el oro 1.19% a 3,670.90 y el cobre 1.13% a 5.65 dólares por libra. A las 11:17 CDMX Grupo México bajaba 0.3%.",
-    "en": "At 12:27 p.m. ET silver was up 2.75% at $44.47, gold 1.19% at $3,670.90 and copper 1.13% at $5.65 per pound. At 12:17 p.m. ET Grupo México was down 0.3%.",
-    "pt": "Às 11h27 (Cidade do México) a prata subia 2,75% para 44,47 dólares, o ouro 1,19% para 3.670,90 e o cobre 1,13% para 5,65 dólares por libra. Às 11h17 o Grupo México caía 0,3%."
+    "es": "La plata subió 3.44% a 44.76 dólares, el oro 1.62% a 3,686.40 y el cobre 1.38% a 5.66 dólares por libra (15:05 CDMX). El S&P/TSX de Canadá subió 1.19% con las mineras, mientras Grupo México cerró con −0.6%.",
+    "en": "Silver rose 3.44% to $44.76, gold 1.62% to $3,686.40 and copper 1.38% to $5.66 per pound (4:05 p.m. ET). Canada’s S&P/TSX rose 1.19% with miners, while Grupo México closed −0.6%.",
+    "pt": "A prata subiu 3,44% para 44,76 dólares, o ouro 1,62% para 3.686,40 e o cobre 1,38% para 5,66 dólares por libra (15h05 de Cidade do México). O S&P/TSX do Canadá subiu 1,19% com as mineradoras, enquanto o Grupo México fechou com −0,6%."
    },
    "scm": {
     "es": "El cobre sigue cerca de máximos: si tienes compras de cable y conectores para el primer trimestre, considera cubrir parte del volumen.",
@@ -177,7 +177,7 @@
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (2 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 2 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
