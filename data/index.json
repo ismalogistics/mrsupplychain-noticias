@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-02-mediodia-global",
+   "fecha": "2026-12-02",
+   "momento": "mediodia",
+   "mercado": "global",
+   "titular_es": "El petróleo borra su alza (Brent en 94.85) pese a Ormuz; Nvidia baja 3% tras reconocer Huang desvíos de chips a China",
+   "titular_en": "Oil erases its gain (Brent at $94.85) despite Hormuz; Nvidia falls 3% after Huang acknowledges chip diversions to China",
+   "titular_pt": "O petróleo apaga a alta (Brent em 94,85) apesar de Ormuz; a Nvidia cai 3% após Huang reconhecer desvios de chips para a China"
+  },
+  {
+   "id": "2026-12-02-mediodia-latam",
+   "fecha": "2026-12-02",
+   "momento": "mediodia",
+   "mercado": "latam",
+   "titular_es": "El TSX sube 1.1% y el peso colombiano cae 1.4% con el petróleo; el Ibovespa baja 0.7%",
+   "titular_en": "The TSX rises 1.1% and the Colombian peso falls 1.4% with oil; the Ibovespa slips 0.7%",
+   "titular_pt": "O TSX sobe 1,1% e o peso colombiano cai 1,4% com o petróleo; o Ibovespa recua 0,7%"
+  },
+  {
+   "id": "2026-12-02-mediodia-mexico",
+   "fecha": "2026-12-02",
+   "momento": "mediodia",
+   "mercado": "mexico",
+   "titular_es": "El peso se fortalece a 19.56, su mejor nivel de la semana; el IPC queda plano (+0.07%)",
+   "titular_en": "The peso strengthens to 19.56, its best level of the week; the IPC is flat (+0.07%)",
+   "titular_pt": "O peso se fortalece para 19,56, seu melhor nível da semana; o IPC fica estável (+0,07%)"
+  },
+  {
    "id": "2026-12-02-apertura-global",
    "fecha": "2026-12-02",
    "momento": "apertura",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC sube 1% con el rebote global y el peso se mantiene en 19.18; el FIX del viernes fue de 19.0228",
    "titular_en": "The IPC rises 1% with the global rebound and the peso holds at 19.18; Friday's FIX was 19.0228",
    "titular_pt": "O IPC sobe 1% com o repique global e o peso se mantém em 19,18; o FIX de sexta foi de 19,0228"
-  },
-  {
-   "id": "2026-11-23-premercado-global",
-   "fecha": "2026-11-23",
-   "momento": "premercado",
-   "mercado": "global",
-   "titular_es": "Rebote de alivio: los futuros del Nasdaq suben 3.6% y Nvidia 8.7% antes de la apertura, tras la peor semana desde 2020",
-   "titular_en": "Relief rally: Nasdaq futures rise 3.6% and Nvidia 8.7% before the open, after the worst week since 2020",
-   "titular_pt": "Alívio: os futuros do Nasdaq sobem 3,6% e a Nvidia 8,7% antes da abertura, depois da pior semana desde 2020"
-  },
-  {
-   "id": "2026-11-23-premercado-latam",
-   "fecha": "2026-11-23",
-   "momento": "premercado",
-   "mercado": "latam",
-   "titular_es": "Brasil reabre tras el feriado y el real amanece más firme en 5.91; Canadá viene de perder 8% en la semana",
-   "titular_en": "Brazil reopens after the holiday and the real firms to 5.91; Canada comes off an 8% weekly loss",
-   "titular_pt": "O Brasil reabre depois do feriado e o real amanhece mais firme em 5,91; o Canadá vem de perder 8% na semana"
-  },
-  {
-   "id": "2026-11-23-premercado-mexico",
-   "fecha": "2026-11-23",
-   "momento": "premercado",
-   "mercado": "mexico",
-   "titular_es": "Hoy rige un FIX de 19.0270 y el peso amanece en 19.18; el FIX del viernes fue de 19.0228",
-   "titular_en": "A 19.0270 FIX applies today and the peso opens at 19.18; Friday’s FIX was 19.0228",
-   "titular_pt": "Hoje vale um FIX de 19,0270 e o peso amanhece em 19,18; o FIX de sexta foi de 19,0228"
   }
  ]
 }
