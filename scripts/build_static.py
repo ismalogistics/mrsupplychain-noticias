@@ -21,7 +21,7 @@ DATA = os.path.join(ROOT, 'data')
 SITE = 'https://mrsupplychain.ai/noticias/'
 MARCA = 'Mr. Supply Chain® México'
 # Páginas especiales (carpeta, fecha de última modificación ISO)
-ESPECIALES = [('alerta-cifrado-ia-2026', '2026-12-03T10:50:00-06:00'), ('ciberataque-sap-2026', '2026-12-01T08:45:00-06:00'), ('paro-aereo-eeuu-2026', '2026-12-02T19:10:00-06:00'), ('caidas-digitales-nsa-2026', '2026-11-24T17:45:00-06:00'), ('elecciones-eeuu-2026', '2026-11-05T16:00:00-06:00')]
+ESPECIALES = [('alerta-cifrado-ia-2026', '2026-12-03T16:45:00-06:00'), ('ciberataque-sap-2026', '2026-12-01T08:45:00-06:00'), ('paro-aereo-eeuu-2026', '2026-12-02T19:10:00-06:00'), ('caidas-digitales-nsa-2026', '2026-11-24T17:45:00-06:00'), ('elecciones-eeuu-2026', '2026-11-05T16:00:00-06:00')]
 MOM = {'es': {'premercado': 'Premercado', 'apertura': 'Apertura', 'mediodia': 'Mediodía', 'cierre': 'Cierre'},
        'en': {'premercado': 'Pre-market', 'apertura': 'Open', 'mediodia': 'Midday', 'cierre': 'Close'},
        'pt': {'premercado': 'Pré-mercado', 'apertura': 'Abertura', 'mediodia': 'Meio-dia', 'cierre': 'Fechamento'}}
