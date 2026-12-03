@@ -329,6 +329,8 @@ a { color: inherit; }
   .nx-themes .deep:last-child:nth-child(odd) { grid-column: span 2; }
 }
 .nx-tm { margin: 8px 0 0; font-size: 12px; color: #9a9ea6; line-height: 1.5; }
+.nx-pv { margin: 8px 0 0; font-size: 12px; color: #9a9ea6; line-height: 1.5; }
+.nx-pv a { color: inherit; text-decoration: underline; }
 
 /* Newsletter CTA */
 .nx-nl{display:grid;grid-template-columns:96px 1fr auto;gap:20px;align-items:center;margin:32px 0 8px;padding:20px 22px;border-radius:16px;background:linear-gradient(135deg,#163e86,#0b1f47);color:#fff}

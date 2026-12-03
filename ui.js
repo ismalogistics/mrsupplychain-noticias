@@ -82,3 +82,6 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+
+/* LinkedIn Insight Tag (Partner ID 10183778) — carga el mismo archivo que el sitio principal */
+;(function(){var s=document.createElement('script');s.src='/assets/li-insight.js';s.async=true;document.head.appendChild(s);})();
