@@ -10,10 +10,10 @@
   };
   var data = null, cur = null, box = null;
   // Especial destacado arriba del hero (se oculta solo después de HASTA).
-  var ESP = { url: BASE + 'especiales/ciberataque-sap-2026/?utm_source=home&utm_medium=banner&utm_campaign=sap2026', hasta: '2026-12-04T23:59:00-06:00',
-    es: { k: 'Última hora · Especial', h: 'Ciberataque a SAP', s: 'Entraron a la fábrica del software que mueve la cadena de suministro. Qué se sabe, qué no, por qué puede ser un parteaguas para supply chain y qué hacer esta semana.', b: 'Ver el especial' },
-    en: { k: 'Breaking · Special', h: 'Cyberattack on SAP', s: 'They got into the factory of the software that runs the supply chain. What is known, what is not, why it may be a watershed for supply chain and what to do this week.', b: 'See the special' },
-    pt: { k: 'Última hora · Especial', h: 'Ataque cibernético à SAP', s: 'Entraram na fábrica do software que move a cadeia de suprimentos. O que se sabe, o que não, por que pode ser um divisor de águas para supply chain e o que fazer nesta semana.', b: 'Ver o especial' } };
+  var ESP = { url: BASE + 'especiales/alerta-cifrado-ia-2026/?utm_source=home&utm_medium=banner&utm_campaign=cifrado2026', hasta: '2026-12-11T23:59:00-06:00',
+    es: { k: 'Última hora · Especial', h: 'Alerta del cifrado', s: 'La IA adelanta la migración poscuántica: la NSA, CISA y la Casa Blanca piden acelerar. Qué se sabe, qué no y qué hacer en tu cadena de suministro.', b: 'Ver el especial' },
+    en: { k: 'Breaking · Special', h: 'Encryption alert', s: 'AI pulls the post-quantum migration forward: the NSA, CISA and the White House ask to speed up. What is known, what is not and what to do in your supply chain.', b: 'See the special' },
+    pt: { k: 'Última hora · Especial', h: 'Alerta da criptografia', s: 'A IA antecipa a migração pós-quântica: a NSA, a CISA e a Casa Branca pedem para acelerar. O que se sabe, o que não e o que fazer na sua cadeia de suprimentos.', b: 'Ver o especial' } };
   var espBox = null, espCur = null;
   function renderEsp() {
     var l = lang(); if (!espBox || l === espCur) return; espCur = l; var E = ESP[l];
