@@ -1,90 +1,91 @@
 {
- "actualizado": "2026-12-03T17:41:43Z",
- "momento": "mediodia",
+ "actualizado": "2026-12-03T21:19:12Z",
+ "momento": "cierre",
  "briefs": {
   "global": {
-   "id": "2026-12-03-mediodia-global",
+   "id": "2026-12-03-cierre-global",
    "fecha": "2026-12-03",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "global",
-   "hora": "11:38 CDMX",
+   "hora": "15:17 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "Los chips suben 4.2% con la memoria (Micron +7%, Dell +8%) mientras Huang admite contrabando en el Senado; el peso se debilita a 19.72",
+    "titular": "Los chips suben 3.9% por la escasez de memoria y la ciberseguridad 14%; el petróleo cae 2.5% y el bitcoin toca su mínimo en dos años",
     "esencial": [
-     "A las 11:37 CDMX el S&P 500 subía 0.13% (7,410.98), el Nasdaq 0.52% y el Dow bajaba 0.30%; el índice de semiconductores ganaba 4.17%, con Micron +7.2% y Dell +8.3%.",
-     "IDC prevé que la escasez de memoria dure hasta 2027 y que sus precios suban otro 20% a 30% este trimestre, y Goldman Sachs elevó su recomendación de Micron a compra, según TIKR.",
-     "Para supply chain: si compras servidores, laptops o memoria, presupuesta aumentos de 20% a 30% en el componente de memoria y asegura volúmenes de 2027 ya."
+     "Wall Street cerró mixto: el S&P 500 subió 0.06% a 7,405.70, el Nasdaq 0.34% a 24,772.97 y el Dow bajó 0.19% a 51,160.53, según cifras preliminares de Reuters.",
+     "El índice de semiconductores subió 3.90% (AMD +7.1%, Micron +5.8%) porque IDC prevé escasez de memoria hasta 2027, mientras el Brent cerró en 92.94 dólares (−2.5%) por más oferta.",
+     "Para supply chain: la memoria seguirá cara hasta 2027 y el diésel cayó 4.7%; presupuesta el alza en equipo electrónico y pide que el recargo de combustible refleje la baja."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, Wall Street bajaba y el bitcoin se desplomaba 11% después de que la NSA pidió acelerar el cambio a cifrado poscuántico; el mercado esperaba la comparecencia pública de Jensen Huang ante el Comité Bancario del Senado."
+      "t": "Qué pasó",
+      "x": "Wall Street cerró mixto: el S&P 500 subió 0.06% a 7,405.70, el Nasdaq 0.34% a 24,772.97 y el Dow bajó 0.19% a 51,160.53, según cifras preliminares de Reuters. El índice de semiconductores ganó 3.90%, con AMD +7.1%, Micron +5.8% y Dell +5.3%, mientras Nvidia bajó 0.8%. Palo Alto Networks (+14.2%) y Cloudflare (+13.3%) lideraron a la ciberseguridad, y el bitcoin cayó 11.6% a 52,059 dólares, su nivel más bajo en dos años. Salesforce terminó con −4.9%."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:37 CDMX el S&P 500 subía 0.13% a 7,410.98, el Nasdaq 0.52% a 24,817.26 y el Dow bajaba 0.30% a 51,102.44. El índice de semiconductores ganaba 4.17%: Micron +7.2% y Dell +8.3%, mientras Nvidia bajaba 0.4%. Cloudflare (+17%) y Palo Alto Networks (+17%) seguían al alza por la alerta sobre el cifrado, y el bitcoin estaba en 53,149 dólares (−9.7%). Salesforce bajaba 7%. El Treasury a 10 años subía a 5.10%."
+      "t": "Por qué",
+      "x": "Las empresas de tecnología de EE. UU. pidieron acelerar el cambio a cifrado poscuántico, lo que impulsó a la ciberseguridad y golpeó a las cripto, según Reuters. Los chips subieron porque IDC prevé escasez de memoria hasta 2027 con precios arriba otro 20% a 30% este trimestre, según TIKR. Nvidia bajó tras la primera comparecencia pública de Jensen Huang ante el Senado, donde reconoció que chips de Nvidia han sido contrabandeados a China. Salesforce pronosticó ingresos del cuarto trimestre por debajo de lo esperado. El Brent cerró en 92.94 dólares (−2.5%) y el WTI en 84.36 (−3%) por inventarios más altos y producción récord en EE. UU., aunque siguen los ataques a petroleros en Ormuz, según Reuters."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "Los chips pasaron de caer en la mañana a subir 4% por la memoria: IDC prevé escasez hasta 2027 con precios de memoria arriba otro 20% a 30% este trimestre, y Goldman Sachs elevó a Micron a compra; SK hynix subió 8%, según TIKR. En el Senado, Huang reconoció que chips de Nvidia han sido contrabandeados a China y se comprometió a frenarlo, según Yahoo Finance. El petróleo seguía a la baja pese a nuevos ataques de Irán en Ormuz: el Brent de febrero estaba en 93.57 dólares (−1.85%) y el diésel bajaba 4%."
+      "t": "Qué se espera",
+      "x": "Las solicitudes de subsidio por desempleo en EE. UU. bajaron a su nivel más bajo en más de 57 años y la actividad de servicios repuntó en noviembre, según Reuters; el mercado da casi por segura un alza de un cuarto de punto de la Fed el 9 de diciembre y más de 70% de probabilidad de otra en enero (CME FedWatch). Mañana se publica el reporte de empleo de noviembre en EE. UU."
      }
     ],
-    "scm": "La memoria seguirá cara todo 2027: presupuesta aumentos de 20% a 30% en el componente de memoria de servidores, laptops y equipo electrónico, y negocia volúmenes de 2027 ya. Con el diésel abajo 4%, pide a tus transportistas que reflejen la baja en el recargo de la próxima semana."
+    "scm": "La memoria seguirá cara hasta 2027: presupuesta aumentos de 20% a 30% en el componente de memoria de servidores y equipo electrónico. Con el diésel abajo 4.7% en futuros, pide a tus transportistas que reflejen la baja en el recargo de la próxima semana; con la Fed por subir tasas, revisa el costo de financiar inventario."
    },
    "en": {
-    "titular": "Chips rise 4.2% on memory (Micron +7%, Dell +8%) as Huang admits smuggling at the Senate; the peso weakens to 19.72",
+    "titular": "Chips rise 3.9% on the memory shortage and cybersecurity 14%; oil falls 2.5% and bitcoin hits a two-year low",
     "esencial": [
-     "At 12:37 p.m. ET the S&P 500 was up 0.13% (7,410.98), the Nasdaq 0.52% and the Dow down 0.30%; the semiconductor index gained 4.17%, with Micron +7.2% and Dell +8.3%.",
-     "IDC expects the memory shortage to last through 2027 and prices to rise another 20% to 30% this quarter, and Goldman Sachs upgraded Micron to buy, according to TIKR.",
-     "For supply chain: if you buy servers, laptops or memory, budget 20% to 30% increases in the memory component and secure 2027 volumes now."
+     "Wall Street closed mixed: the S&P 500 rose 0.06% to 7,405.70, the Nasdaq 0.34% to 24,772.97 and the Dow fell 0.19% to 51,160.53, according to preliminary Reuters figures.",
+     "The semiconductor index rose 3.90% (AMD +7.1%, Micron +5.8%) because IDC expects a memory shortage through 2027, while Brent settled at $92.94 (−2.5%) on more supply.",
+     "For supply chain: memory will stay expensive through 2027 and diesel fell 4.7%; budget the increase in electronic equipment and ask for the fuel surcharge to reflect the drop."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, Wall Street was falling and bitcoin was plunging 11% after the NSA urged an accelerated switch to post-quantum encryption; the market was awaiting Jensen Huang’s public appearance before the Senate Banking Committee."
+      "t": "What happened",
+      "x": "Wall Street closed mixed: the S&P 500 rose 0.06% to 7,405.70, the Nasdaq 0.34% to 24,772.97 and the Dow fell 0.19% to 51,160.53, according to preliminary Reuters figures. The semiconductor index gained 3.90%, with AMD +7.1%, Micron +5.8% and Dell +5.3%, while Nvidia fell 0.8%. Palo Alto Networks (+14.2%) and Cloudflare (+13.3%) led cybersecurity, and bitcoin fell 11.6% to $52,059, its lowest level in two years. Salesforce ended −4.9%."
      },
      {
-      "t": "How it is going",
-      "x": "At 12:37 p.m. ET the S&P 500 was up 0.13% at 7,410.98, the Nasdaq 0.52% at 24,817.26 and the Dow down 0.30% at 51,102.44. The semiconductor index gained 4.17%: Micron +7.2% and Dell +8.3%, while Nvidia fell 0.4%. Cloudflare (+17%) and Palo Alto Networks (+17%) kept rising on the encryption alert, and bitcoin stood at $53,149 (−9.7%). Salesforce fell 7%. The 10-year Treasury rose to 5.10%."
+      "t": "Why",
+      "x": "US tech companies urged an accelerated switch to post-quantum encryption, which lifted cybersecurity and hit crypto, according to Reuters. Chips rose because IDC expects a memory shortage through 2027 with prices up another 20% to 30% this quarter, according to TIKR. Nvidia fell after Jensen Huang’s first public appearance before the Senate, where he acknowledged that Nvidia chips have been smuggled into China. Salesforce forecast fourth-quarter revenue below expectations. Brent settled at $92.94 (−2.5%) and WTI at $84.36 (−3%) on higher inventories and record US production, even as attacks on tankers in Hormuz continue, according to Reuters."
      },
      {
-      "t": "What surprised",
-      "x": "Chips went from falling in the morning to rising 4% on memory: IDC expects a shortage through 2027 with memory prices up another 20% to 30% this quarter, and Goldman Sachs upgraded Micron to buy; SK hynix rose 8%, according to TIKR. At the Senate, Huang acknowledged that Nvidia chips have been smuggled into China and committed to stopping it, according to Yahoo Finance. Oil kept falling despite new Iranian attacks in Hormuz: February Brent stood at $93.57 (−1.85%) and diesel fell 4%."
+      "t": "What to expect",
+      "x": "US jobless claims fell to their lowest level in more than 57 years and services activity picked up in November, according to Reuters; the market sees a quarter-point Fed hike on December 9 as almost certain and a more than 70% chance of another in January (CME FedWatch). Tomorrow brings the US November jobs report."
      }
     ],
-    "scm": "Memory will stay expensive throughout 2027: budget 20% to 30% increases in the memory component of servers, laptops and electronic equipment, and negotiate 2027 volumes now. With diesel down 4%, ask your carriers to reflect the drop in next week’s surcharge."
+    "scm": "Memory will stay expensive through 2027: budget 20% to 30% increases in the memory component of servers and electronic equipment. With diesel futures down 4.7%, ask your carriers to reflect the drop in next week’s surcharge; with the Fed about to raise rates, review the cost of financing inventory."
    },
    "pt": {
-    "titular": "Os chips sobem 4,2% com a memória (Micron +7%, Dell +8%) enquanto Huang admite contrabando no Senado; o peso se enfraquece para 19,72",
+    "titular": "Os chips sobem 3,9% pela escassez de memória e a cibersegurança 14%; o petróleo cai 2,5% e o bitcoin toca a mínima em dois anos",
     "esencial": [
-     "Às 11h37 (Cidade do México) o S&P 500 subia 0,13% (7.410,98), o Nasdaq 0,52% e o Dow caía 0,30%; o índice de semicondutores ganhava 4,17%, com Micron +7,2% e Dell +8,3%.",
-     "A IDC prevê que a escassez de memória dure até 2027 e que os preços subam mais 20% a 30% neste trimestre, e o Goldman Sachs elevou a Micron para compra, segundo a TIKR.",
-     "Para supply chain: se você compra servidores, laptops ou memória, orce aumentos de 20% a 30% no componente de memória e garanta volumes de 2027 já."
+     "Wall Street fechou misto: o S&P 500 subiu 0,06% para 7.405,70, o Nasdaq 0,34% para 24.772,97 e o Dow caiu 0,19% para 51.160,53, segundo números preliminares da Reuters.",
+     "O índice de semicondutores subiu 3,90% (AMD +7,1%, Micron +5,8%) porque a IDC prevê escassez de memória até 2027, enquanto o Brent fechou a 92,94 dólares (−2,5%) com mais oferta.",
+     "Para supply chain: a memória seguirá cara até 2027 e o diesel caiu 4,7%; orce a alta em equipamentos eletrônicos e peça que a sobretaxa de combustível reflita a queda."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, Wall Street caía e o bitcoin despencava 11% depois que a NSA pediu acelerar a mudança para criptografia pós-quântica; o mercado esperava o depoimento público de Jensen Huang no Comitê Bancário do Senado."
+      "t": "O que aconteceu",
+      "x": "Wall Street fechou misto: o S&P 500 subiu 0,06% para 7.405,70, o Nasdaq 0,34% para 24.772,97 e o Dow caiu 0,19% para 51.160,53, segundo números preliminares da Reuters. O índice de semicondutores ganhou 3,90%, com AMD +7,1%, Micron +5,8% e Dell +5,3%, enquanto a Nvidia caiu 0,8%. Palo Alto Networks (+14,2%) e Cloudflare (+13,3%) lideraram a cibersegurança, e o bitcoin caiu 11,6% para 52.059 dólares, seu nível mais baixo em dois anos. A Salesforce terminou com −4,9%."
      },
      {
-      "t": "Como vai",
-      "x": "Às 11h37 (Cidade do México) o S&P 500 subia 0,13% para 7.410,98, o Nasdaq 0,52% para 24.817,26 e o Dow caía 0,30% para 51.102,44. O índice de semicondutores ganhava 4,17%: Micron +7,2% e Dell +8,3%, enquanto a Nvidia caía 0,4%. Cloudflare (+17%) e Palo Alto Networks (+17%) seguiam em alta pelo alerta sobre criptografia, e o bitcoin estava em 53.149 dólares (−9,7%). A Salesforce caía 7%. O Treasury de 10 anos subia para 5,10%."
+      "t": "Por quê",
+      "x": "As empresas de tecnologia dos EUA pediram acelerar a mudança para criptografia pós-quântica, o que impulsionou a cibersegurança e golpeou as cripto, segundo a Reuters. Os chips subiram porque a IDC prevê escassez de memória até 2027 com preços em alta de mais 20% a 30% neste trimestre, segundo a TIKR. A Nvidia caiu após o primeiro depoimento público de Jensen Huang no Senado, onde ele reconheceu que chips da Nvidia foram contrabandeados para a China. A Salesforce projetou receita do quarto trimestre abaixo do esperado. O Brent fechou a 92,94 dólares (−2,5%) e o WTI a 84,36 (−3%) com estoques maiores e produção recorde nos EUA, embora sigam os ataques a petroleiros em Ormuz, segundo a Reuters."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "Os chips passaram de cair de manhã a subir 4% pela memória: a IDC prevê escassez até 2027 com preços de memória em alta de mais 20% a 30% neste trimestre, e o Goldman Sachs elevou a Micron para compra; a SK hynix subiu 8%, segundo a TIKR. No Senado, Huang reconheceu que chips da Nvidia foram contrabandeados para a China e se comprometeu a frear isso, segundo o Yahoo Finance. O petróleo seguia em queda apesar de novos ataques do Irã em Ormuz: o Brent de fevereiro estava a 93,57 dólares (−1,85%) e o diesel caía 4%."
+      "t": "O que se espera",
+      "x": "Os pedidos de seguro-desemprego nos EUA caíram ao menor nível em mais de 57 anos e a atividade de serviços se recuperou em novembro, segundo a Reuters; o mercado dá como quase certa uma alta de um quarto de ponto do Fed em 9 de dezembro e mais de 70% de chance de outra em janeiro (CME FedWatch). Amanhã sai o relatório de emprego de novembro nos EUA."
      }
     ],
-    "scm": "A memória seguirá cara durante todo 2027: orce aumentos de 20% a 30% no componente de memória de servidores, laptops e equipamentos eletrônicos, e negocie volumes de 2027 já. Com o diesel em queda de 4%, peça às transportadoras que reflitam a baixa na sobretaxa da próxima semana."
+    "scm": "A memória seguirá cara até 2027: orce aumentos de 20% a 30% no componente de memória de servidores e equipamentos eletrônicos. Com o diesel em futuros 4,7% abaixo, peça às transportadoras que reflitam a queda na sobretaxa da próxima semana; com o Fed prestes a subir juros, revise o custo de financiar estoques."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: el Dow baja y el S&P 500 y el Nasdaq suben pese al desplome de las cripto y la audiencia de Huang (3 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+     "t": "Reuters: Wall Street cierra mixto después de que senadores cuestionan al director de Nvidia (3 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html"
     },
     {
-     "t": "Yahoo Finance: Nvidia reduce sus pérdidas mientras Huang comparece ante el Congreso; el resto de los chips sube (3 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html"
+     "t": "Yahoo Finance: el Dow baja y el S&P 500 y el Nasdaq suben con la audiencia de Nvidia y el desplome del bitcoin (3 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
     },
     {
      "t": "TIKR: SK hynix sube 8% porque IDC ve escasez de memoria hasta 2027; Goldman eleva a Micron (3 dic 2026)",
@@ -95,97 +96,110 @@
      "u": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
     },
     {
-     "t": "Reuters: el petróleo baja por el aumento de la oferta frente a los ataques a barcos en el Golfo (3 dic 2026)",
+     "t": "Reuters: el petróleo cierra 2 dólares abajo por más oferta pese a los ataques a petroleros en el Golfo (3 dic 2026)",
      "u": "https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (3 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 3 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-03-mediodia-latam",
+   "id": "2026-12-03-cierre-latam",
    "fecha": "2026-12-03",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "latam",
-   "hora": "11:38 CDMX",
+   "hora": "15:17 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El Ibovespa cae 1.5% y el real y el peso colombiano pierden más de 1%; la plata sube 3.9%",
+    "titular": "El Ibovespa cae 1% por tercer día y el real y el peso colombiano pierden más de 1.3%; la plata sube 3.4%",
     "esencial": [
-     "A las 11:22 CDMX el Ibovespa bajaba 1.50% a 170,038.11 puntos y a las 11:37 CDMX el S&P/TSX de Canadá estaba sin cambio (35,413.01).",
-     "A las 11:37 CDMX el dólar subía 1.16% a 5.65 reales, 1.13% a 3,515.19 pesos colombianos y 0.73% a 1,028.20 pesos chilenos.",
-     "Para supply chain: con el dólar fuerte frente a todas las monedas de la región, escalona los pagos en moneda local; el cobre está estable en 5.68 dólares por libra."
+     "A las 15:00 CDMX el Ibovespa bajaba 1.03% a 170,840.47 puntos y a las 15:17 CDMX el S&P/TSX de Canadá subía 0.18% a 35,471.63.",
+     "El dólar subió 1.52% a 3,528.99 pesos colombianos, 1.32% a 5.66 reales y 0.86% a 1,029.47 pesos chilenos.",
+     "Para supply chain: con el dólar fuerte frente a todas las monedas de la región, escalona los pagos en moneda local; la plata subió 3.4% y el cobre quedó en 5.69 dólares por libra."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, el Ibovespa bajaba 0.4% y las monedas de la región se debilitaban con la aversión al riesgo por el desplome del bitcoin."
+      "t": "Qué pasó",
+      "x": "A las 15:00 CDMX el Ibovespa bajaba 1.03% a 170,840.47 puntos, su tercer día a la baja, y a las 15:17 CDMX el S&P/TSX de Canadá subía 0.18% a 35,471.63. La plata subió 3.41% a 46.25 dólares, el oro 2.36% a 3,766.30 y el cobre 0.33% a 5.69 dólares por libra (15:05 CDMX)."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:22 CDMX el Ibovespa bajaba 1.50% a 170,038.11 puntos, su tercer día a la baja, y a las 11:37 CDMX el S&P/TSX de Canadá estaba sin cambio en 35,413.01. El dólar subía 1.16% a 5.65 reales, 1.13% a 3,515.19 pesos colombianos y 0.73% a 1,028.20 pesos chilenos. La plata subía 3.90%, el oro 2.41% y el cobre 0.17% a 5.68 dólares por libra."
+      "t": "Monedas",
+      "x": "El dólar subió 1.52% a 3,528.99 pesos colombianos, 1.32% a 5.66 reales, 0.91% a 19.69 pesos mexicanos y 0.86% a 1,029.47 pesos chilenos."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "Las monedas de la región ampliaron su caída aunque Wall Street pasó a terreno positivo con los chips. El petróleo bajaba 1.9% pese a nuevos ataques de Irán en Ormuz."
+      "t": "Por qué",
+      "x": "Las monedas y bolsas de la región se debilitaron con la aversión al riesgo por el desplome del bitcoin (−11.6%) y un dólar más firme, mientras Wall Street cerró mixto. El petróleo cayó 2.5% por más oferta en EE. UU., lo que pesa sobre las petroleras de la región."
+     },
+     {
+      "t": "Qué se espera",
+      "x": "Mañana se publica el reporte de empleo de noviembre en EE. UU. y la Fed decide el 9 de diciembre: un alza de tasas tiende a fortalecer al dólar frente a las monedas de la región."
      }
     ],
-    "scm": "Con el dólar fuerte frente al real, el peso colombiano y el chileno, escalona los pagos en moneda local y evita cerrar todo en un solo día. Con la plata y el oro al alza, revisa precios de insumos con metales preciosos."
+    "scm": "Con el dólar fuerte frente al real y los pesos colombiano y chileno, escalona los pagos en moneda local. La plata y el oro siguen al alza: revisa precios de insumos electrónicos con metales preciosos antes de cerrar compras."
    },
    "en": {
-    "titular": "The Ibovespa falls 1.5% and the real and Colombian peso lose more than 1%; silver rises 3.9%",
+    "titular": "The Ibovespa falls 1% for a third day and the real and Colombian peso lose more than 1.3%; silver rises 3.4%",
     "esencial": [
-     "At 12:22 p.m. ET the Ibovespa was down 1.50% at 170,038.11 points and at 12:37 p.m. ET Canada's S&P/TSX was flat (35,413.01).",
-     "At 12:37 p.m. ET the dollar was up 1.16% at 5.65 reais, 1.13% at 3,515.19 Colombian pesos and 0.73% at 1,028.20 Chilean pesos.",
-     "For supply chain: with the dollar strong against all regional currencies, stagger payments in local currency; copper is steady at $5.68 per pound."
+     "At 4:00 p.m. ET the Ibovespa was down 1.03% at 170,840.47 points and at 4:17 p.m. ET Canada's S&P/TSX was up 0.18% at 35,471.63.",
+     "The dollar rose 1.52% to 3,528.99 Colombian pesos, 1.32% to 5.66 reais and 0.86% to 1,029.47 Chilean pesos.",
+     "For supply chain: with the dollar strong against all regional currencies, stagger payments in local currency; silver rose 3.4% and copper stood at $5.69 per pound."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, the Ibovespa was down 0.4% and regional currencies were weakening with risk aversion over the bitcoin plunge."
+      "t": "What happened",
+      "x": "At 4:00 p.m. ET the Ibovespa was down 1.03% at 170,840.47 points, its third day of losses, and at 4:17 p.m. ET Canada's S&P/TSX was up 0.18% at 35,471.63. Silver rose 3.41% to $46.25, gold 2.36% to $3,766.30 and copper 0.33% to $5.69 per pound (4:05 p.m. ET)."
      },
      {
-      "t": "How it is going",
-      "x": "At 12:22 p.m. ET the Ibovespa was down 1.50% at 170,038.11 points, its third day of losses, and at 12:37 p.m. ET Canada's S&P/TSX was flat at 35,413.01. The dollar was up 1.16% at 5.65 reais, 1.13% at 3,515.19 Colombian pesos and 0.73% at 1,028.20 Chilean pesos. Silver rose 3.90%, gold 2.41% and copper 0.17% to $5.68 per pound."
+      "t": "Currencies",
+      "x": "The dollar rose 1.52% to 3,528.99 Colombian pesos, 1.32% to 5.66 reais, 0.91% to 19.69 Mexican pesos and 0.86% to 1,029.47 Chilean pesos."
      },
      {
-      "t": "What surprised",
-      "x": "Regional currencies extended their losses even as Wall Street turned positive with chips. Oil fell 1.9% despite new Iranian attacks in Hormuz."
+      "t": "Why",
+      "x": "Regional currencies and stocks weakened with risk aversion over the bitcoin plunge (−11.6%) and a firmer dollar, while Wall Street closed mixed. Oil fell 2.5% on more US supply, which weighs on the region’s oil companies."
+     },
+     {
+      "t": "What to expect",
+      "x": "Tomorrow brings the US November jobs report and the Fed decides on December 9: a rate hike tends to strengthen the dollar against regional currencies."
      }
     ],
-    "scm": "With the dollar strong against the real and the Colombian and Chilean pesos, stagger payments in local currency and avoid closing everything on one day. With silver and gold rising, check prices of inputs containing precious metals."
+    "scm": "With the dollar strong against the real and the Colombian and Chilean pesos, stagger payments in local currency. Silver and gold keep rising: check prices of electronic inputs containing precious metals before closing purchases."
    },
    "pt": {
-    "titular": "O Ibovespa cai 1,5% e o real e o peso colombiano perdem mais de 1%; a prata sobe 3,9%",
+    "titular": "O Ibovespa cai 1% pelo terceiro dia e o real e o peso colombiano perdem mais de 1,3%; a prata sobe 3,4%",
     "esencial": [
-     "Às 11h22 (Cidade do México) o Ibovespa caía 1,50% para 170.038,11 pontos e às 11h37 o S&P/TSX do Canadá estava estável (35.413,01).",
-     "Às 11h37 o dólar subia 1,16% para R$ 5,65, 1,13% para 3.515,19 pesos colombianos e 0,73% para 1.028,20 pesos chilenos.",
-     "Para supply chain: com o dólar forte frente a todas as moedas da região, escalone os pagamentos em moeda local; o cobre está estável em 5,68 dólares por libra."
+     "Às 15h00 (Cidade do México) o Ibovespa caía 1,03% para 170.840,47 pontos e às 15h17 o S&P/TSX do Canadá subia 0,18% para 35.471,63.",
+     "O dólar subiu 1,52% para 3.528,99 pesos colombianos, 1,32% para R$ 5,66 e 0,86% para 1.029,47 pesos chilenos.",
+     "Para supply chain: com o dólar forte frente a todas as moedas da região, escalone os pagamentos em moeda local; a prata subiu 3,4% e o cobre ficou em 5,69 dólares por libra."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, o Ibovespa caía 0,4% e as moedas da região se enfraqueciam com a aversão ao risco pela queda do bitcoin."
+      "t": "O que aconteceu",
+      "x": "Às 15h00 (Cidade do México) o Ibovespa caía 1,03% para 170.840,47 pontos, o terceiro dia em queda, e às 15h17 o S&P/TSX do Canadá subia 0,18% para 35.471,63. A prata subiu 3,41% para 46,25 dólares, o ouro 2,36% para 3.766,30 e o cobre 0,33% para 5,69 dólares por libra (15h05)."
      },
      {
-      "t": "Como vai",
-      "x": "Às 11h22 (Cidade do México) o Ibovespa caía 1,50% para 170.038,11 pontos, o terceiro dia em queda, e às 11h37 o S&P/TSX do Canadá estava estável em 35.413,01. O dólar subia 1,16% para R$ 5,65, 1,13% para 3.515,19 pesos colombianos e 0,73% para 1.028,20 pesos chilenos. A prata subia 3,90%, o ouro 2,41% e o cobre 0,17% para 5,68 dólares por libra."
+      "t": "Moedas",
+      "x": "O dólar subiu 1,52% para 3.528,99 pesos colombianos, 1,32% para R$ 5,66, 0,91% para 19,69 pesos mexicanos e 0,86% para 1.029,47 pesos chilenos."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "As moedas da região ampliaram a queda mesmo com Wall Street passando ao positivo com os chips. O petróleo caía 1,9% apesar de novos ataques do Irã em Ormuz."
+      "t": "Por quê",
+      "x": "As moedas e bolsas da região se enfraqueceram com a aversão ao risco pela queda do bitcoin (−11,6%) e um dólar mais firme, enquanto Wall Street fechou misto. O petróleo caiu 2,5% com mais oferta nos EUA, o que pesa sobre as petroleiras da região."
+     },
+     {
+      "t": "O que se espera",
+      "x": "Amanhã sai o relatório de emprego de novembro nos EUA e o Fed decide em 9 de dezembro: uma alta de juros tende a fortalecer o dólar frente às moedas da região."
      }
     ],
-    "scm": "Com o dólar forte frente ao real e aos pesos colombiano e chileno, escalone os pagamentos em moeda local e evite fechar tudo num só dia. Com a prata e o ouro em alta, revise preços de insumos com metais preciosos."
+    "scm": "Com o dólar forte frente ao real e aos pesos colombiano e chileno, escalone os pagamentos em moeda local. A prata e o ouro seguem em alta: revise preços de insumos eletrônicos com metais preciosos antes de fechar compras."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (3 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 3 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
-     "t": "Reuters: el petróleo baja por el aumento de la oferta frente a los ataques a barcos en el Golfo (3 dic 2026)",
+     "t": "Reuters: el petróleo cierra 2 dólares abajo por más oferta pese a los ataques a petroleros en el Golfo (3 dic 2026)",
      "u": "https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html"
     },
     {
@@ -195,79 +209,80 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-03-mediodia-mexico",
+   "id": "2026-12-03-cierre-mexico",
    "fecha": "2026-12-03",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "mexico",
-   "hora": "11:38 CDMX",
+   "hora": "15:17 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El peso se debilita 1% a 19.72 y el IPC baja 0.6%; hoy rige el FIX de 19.6533 y mañana el de 19.6127",
+    "titular": "El peso cierra en 19.69 y el FIX sube a 19.6772; el IPC baja 0.5% con Walmex",
     "esencial": [
-     "A las 11:37 CDMX el peso estaba en 19.72 por dólar (+1.02% el dólar); a las 11:17 CDMX el S&P/BMV IPC bajaba 0.57% a 71,666.88 puntos.",
-     "Las monedas de la región también se debilitaban: el dólar subía 1.16% frente al real y 1.13% frente al peso colombiano, con su índice global arriba 0.18%.",
-     "Para supply chain: con el peso arriba de los FIX de hoy (19.6533) y mañana (19.6127), los pagos al FIX salen más baratos que comprar dólares en el mercado; no persigas el tipo de cambio y escalona compras."
+     "A las 15:17 CDMX el peso estaba en 19.69 por dólar (+0.91% el dólar) y Banxico fijó un FIX de 19.6772 (+0.33%), que rige para pagos el lunes 7 de diciembre.",
+     "El S&P/BMV IPC cerró en 71,688.12 puntos (−0.54%), con Walmex −1.3%, mientras Cemex subió 0.8% y Grupo México 0.2%.",
+     "Para supply chain: el peso se debilitó con las monedas de la región; usa los FIX de mañana (19.6127) y del lunes (19.6772) para tus pagos y escalona las compras de dólares de diciembre."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, el peso estaba en 19.64 y el IPC casi sin cambio, con aversión al riesgo por el desplome del bitcoin y la alerta de la NSA sobre el cifrado."
+      "t": "Qué pasó",
+      "x": "A las 15:17 CDMX el peso estaba en 19.69 por dólar (+0.91% el dólar), después de cerrar ayer en 19.53. Banxico fijó un FIX de 19.6772, 6.45 centavos arriba del de ayer (+0.33%), que rige para pagos el lunes 7 de diciembre. El S&P/BMV IPC cerró en 71,688.12 puntos (−0.54%): Walmex −1.3%, mientras Cemex subió 0.8% y Grupo México 0.2%."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:37 CDMX el peso estaba en 19.72 por dólar (+1.02% el dólar), su nivel más débil de la semana. A las 11:17 CDMX el S&P/BMV IPC bajaba 0.57% a 71,666.88 puntos: Walmex −0.9% y Cemex −0.4%, mientras Grupo México subía 1.0%."
+      "t": "Por qué",
+      "x": "Las monedas de América Latina se debilitaron en bloque, con aversión al riesgo por el desplome del bitcoin y un dólar más firme (su índice global subió 0.21%). Ninguna de las fuentes consultadas atribuye el movimiento del peso a una noticia local. El Treasury a 10 años quedó en 5.08% y el mercado espera un alza de la Fed el 9 de diciembre."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "El peso amplió su debilidad aunque Wall Street pasó a terreno positivo; las monedas de América Latina se debilitaron en bloque y el Treasury a 10 años subió a 5.10%. Hoy rige para pagos el FIX de 19.6533 y mañana el de 19.6127."
+      "t": "Qué se espera",
+      "x": "Mañana rige para pagos el FIX de 19.6127 y el lunes el de 19.6772. Mañana se publica el reporte de empleo de noviembre en EE. UU., que mueve al peso; la Fed decide el 9 de diciembre."
      }
     ],
-    "scm": "Con el peso en 19.72, los pagos al FIX de hoy (19.6533) y de mañana (19.6127) salen más baratos que comprar dólares en el mercado: usa el FIX para tus pagos de esta semana y escalona tus compras de dólares de diciembre."
+    "scm": "Con el peso en 19.69, los FIX de mañana (19.6127) y del lunes (19.6772) salen más baratos que comprar dólares en el mercado: úsalos para tus pagos y escalona las compras de dólares de diciembre en lugar de cerrar todo en un día."
    },
    "en": {
-    "titular": "The peso weakens 1% to 19.72 and the IPC falls 0.6%; today the 19.6533 FIX applies and tomorrow the 19.6127 one",
+    "titular": "The peso closes at 19.69 and the FIX rises to 19.6772; the IPC falls 0.5% with Walmex",
     "esencial": [
-     "At 11:37 a.m. Mexico City time the peso stood at 19.72 per dollar (dollar +1.02%); at 11:17 a.m. the S&P/BMV IPC was down 0.57% at 71,666.88 points.",
-     "Regional currencies were also weakening: the dollar rose 1.16% against the real and 1.13% against the Colombian peso, with its global index up 0.18%.",
-     "For supply chain: with the peso above today’s FIX (19.6533) and tomorrow’s (19.6127), payments at the FIX are cheaper than buying dollars in the market; do not chase the rate and stagger purchases."
+     "At 3:17 p.m. Mexico City time the peso stood at 19.69 per dollar (dollar +0.91%) and Banxico set a FIX of 19.6772 (+0.33%), which applies to payments on Monday, December 7.",
+     "The S&P/BMV IPC closed at 71,688.12 points (−0.54%), with Walmex −1.3%, while Cemex rose 0.8% and Grupo México 0.2%.",
+     "For supply chain: the peso weakened along with regional currencies; use tomorrow’s FIX (19.6127) and Monday’s (19.6772) for your payments and stagger December dollar purchases."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, the peso stood at 19.64 and the IPC was nearly flat, with risk aversion over the bitcoin plunge and the NSA encryption alert."
+      "t": "What happened",
+      "x": "At 3:17 p.m. Mexico City time the peso stood at 19.69 per dollar (dollar +0.91%), after closing yesterday at 19.53. Banxico set a FIX of 19.6772, 6.45 cents above yesterday’s (+0.33%), which applies to payments on Monday, December 7. The S&P/BMV IPC closed at 71,688.12 points (−0.54%): Walmex −1.3%, while Cemex rose 0.8% and Grupo México 0.2%."
      },
      {
-      "t": "How it is going",
-      "x": "At 11:37 a.m. Mexico City time the peso stood at 19.72 per dollar (dollar +1.02%), its weakest level of the week. At 11:17 a.m. the S&P/BMV IPC was down 0.57% at 71,666.88 points: Walmex −0.9% and Cemex −0.4%, while Grupo México rose 1.0%."
+      "t": "Why",
+      "x": "Latin American currencies weakened across the board, with risk aversion over the bitcoin plunge and a firmer dollar (its global index rose 0.21%). None of the sources consulted attribute the peso’s move to local news. The 10-year Treasury stood at 5.08% and the market expects a Fed hike on December 9."
      },
      {
-      "t": "What surprised",
-      "x": "The peso extended its weakness even as Wall Street turned positive; Latin American currencies weakened across the board and the 10-year Treasury rose to 5.10%. Today the 19.6533 FIX applies to payments and tomorrow the 19.6127 one."
+      "t": "What to expect",
+      "x": "Tomorrow the 19.6127 FIX applies to payments and on Monday the 19.6772 one. Tomorrow brings the US November jobs report, which moves the peso; the Fed decides on December 9."
      }
     ],
-    "scm": "With the peso at 19.72, payments at today’s FIX (19.6533) and tomorrow’s (19.6127) are cheaper than buying dollars in the market: use the FIX for this week’s payments and stagger your December dollar purchases."
+    "scm": "With the peso at 19.69, tomorrow’s FIX (19.6127) and Monday’s (19.6772) are cheaper than buying dollars in the market: use them for your payments and stagger December dollar purchases instead of closing everything in one day."
    },
    "pt": {
-    "titular": "O peso se enfraquece 1% para 19,72 e o IPC cai 0,6%; hoje vale o FIX de 19,6533 e amanhã o de 19,6127",
+    "titular": "O peso fecha em 19,69 e o FIX sobe para 19,6772; o IPC cai 0,5% com o Walmex",
     "esencial": [
-     "Às 11h37 (Cidade do México) o peso estava em 19,72 por dólar (dólar +1,02%); às 11h17 o S&P/BMV IPC caía 0,57% para 71.666,88 pontos.",
-     "As moedas da região também se enfraqueciam: o dólar subia 1,16% frente ao real e 1,13% frente ao peso colombiano, com seu índice global em alta de 0,18%.",
-     "Para supply chain: com o peso acima dos FIX de hoje (19,6533) e de amanhã (19,6127), os pagamentos ao FIX saem mais baratos que comprar dólares no mercado; não persiga a taxa e escalone compras."
+     "Às 15h17 (Cidade do México) o peso estava em 19,69 por dólar (dólar +0,91%) e o Banxico fixou um FIX de 19,6772 (+0,33%), que vale para pagamentos na segunda-feira, 7 de dezembro.",
+     "O S&P/BMV IPC fechou em 71.688,12 pontos (−0,54%), com Walmex −1,3%, enquanto a Cemex subiu 0,8% e o Grupo México 0,2%.",
+     "Para supply chain: o peso se enfraqueceu com as moedas da região; use os FIX de amanhã (19,6127) e de segunda (19,6772) para seus pagamentos e escalone as compras de dólares de dezembro."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, o peso estava em 19,64 e o IPC quase estável, com aversão ao risco pela queda do bitcoin e o alerta da NSA sobre criptografia."
+      "t": "O que aconteceu",
+      "x": "Às 15h17 (Cidade do México) o peso estava em 19,69 por dólar (dólar +0,91%), depois de fechar ontem em 19,53. O Banxico fixou um FIX de 19,6772, 6,45 centavos acima do de ontem (+0,33%), que vale para pagamentos na segunda-feira, 7 de dezembro. O S&P/BMV IPC fechou em 71.688,12 pontos (−0,54%): Walmex −1,3%, enquanto a Cemex subiu 0,8% e o Grupo México 0,2%."
      },
      {
-      "t": "Como vai",
-      "x": "Às 11h37 (Cidade do México) o peso estava em 19,72 por dólar (dólar +1,02%), seu nível mais fraco da semana. Às 11h17 o S&P/BMV IPC caía 0,57% para 71.666,88 pontos: Walmex −0,9% e Cemex −0,4%, enquanto o Grupo México subia 1,0%."
+      "t": "Por quê",
+      "x": "As moedas da América Latina se enfraqueceram em bloco, com aversão ao risco pela queda do bitcoin e um dólar mais firme (seu índice global subiu 0,21%). Nenhuma das fontes consultadas atribui o movimento do peso a uma notícia local. O Treasury de 10 anos ficou em 5,08% e o mercado espera uma alta do Fed em 9 de dezembro."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O peso ampliou a fraqueza mesmo com Wall Street passando ao positivo; as moedas da América Latina se enfraqueceram em bloco e o Treasury de 10 anos subiu para 5,10%. Hoje vale para pagamentos o FIX de 19,6533 e amanhã o de 19,6127."
+      "t": "O que se espera",
+      "x": "Amanhã vale para pagamentos o FIX de 19,6127 e na segunda o de 19,6772. Amanhã sai o relatório de emprego de novembro nos EUA, que move o peso; o Fed decide em 9 de dezembro."
      }
     ],
-    "scm": "Com o peso em 19,72, os pagamentos ao FIX de hoje (19,6533) e de amanhã (19,6127) saem mais baratos que comprar dólares no mercado: use o FIX para seus pagamentos desta semana e escalone suas compras de dólares de dezembro."
+    "scm": "Com o peso em 19,69, os FIX de amanhã (19,6127) e de segunda (19,6772) saem mais baratos que comprar dólares no mercado: use-os para seus pagamentos e escalone as compras de dólares de dezembro em vez de fechar tudo num dia."
    },
    "fuentes": [
     {
@@ -275,11 +290,15 @@
      "u": "https://finance.yahoo.com/quote/%5EMXX/"
     },
     {
-     "t": "Banxico, Sistema de Información Económica: tipo de cambio FIX (2 dic 2026: 19.6127)",
+     "t": "Banxico, Sistema de Información Económica: tipo de cambio FIX (3 dic 2026: 19.6772)",
      "u": "https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?accion=consultarCuadro&idCuadro=CF102&sector=6&locale=es"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (3 dic 2026, 11:37 CDMX)",
+     "t": "Sinaloa en Línea: precio del dólar hoy 3 de diciembre; el FIX sube a 19.68 (3 dic 2026)",
+     "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-3-diciembre/"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 3 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -287,8 +306,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "Los chips suben 4.2% por la escasez de memoria y Huang admite contrabando de chips a China; el peso se debilita a 19.72",
-   "resumen": "A media sesión, el mercado cambió de tono: los chips pasaron de caer a subir 4.2% porque IDC prevé escasez de memoria hasta 2027, con precios de memoria arriba otro 20% a 30% este trimestre. En el Senado, Jensen Huang reconoció que chips de Nvidia han sido contrabandeados a China. El bitcoin seguía 9.7% abajo, el diésel bajaba 4% y el peso se debilitaba a 19.72 por dólar; hoy rige el FIX de 19.6533.",
+   "titular": "Los chips suben 3.9% por la escasez de memoria, el petróleo cae 2.5% y el peso cierra en 19.69 con un FIX de 19.6772",
+   "resumen": "El jueves dejó tres señales para supply chain. La memoria seguirá escasa y cara hasta 2027, según IDC: los chips subieron 3.9% y Dell traslada el alza a sus servidores. El combustible da un respiro: el Brent cerró en 92.94 dólares (−2.5%) y el diésel en futuros cayó 4.7% por más oferta en EE. UU. Y el dinero se encarece: el mercado da casi por segura un alza de la Fed el 9 de diciembre. En México el peso cerró en 19.69 y el FIX subió a 19.6772, que rige el lunes.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -389,8 +408,8 @@
    ]
   },
   "en": {
-   "titular": "Chips rise 4.2% on the memory shortage and Huang admits chip smuggling into China; the peso weakens to 19.72",
-   "resumen": "At midday the market changed tone: chips went from falling to rising 4.2% because IDC expects a memory shortage through 2027, with memory prices up another 20% to 30% this quarter. At the Senate, Jensen Huang acknowledged that Nvidia chips have been smuggled into China. Bitcoin was still down 9.7%, diesel fell 4% and the peso weakened to 19.72 per dollar; today the 19.6533 FIX applies.",
+   "titular": "Chips rise 3.9% on the memory shortage, oil falls 2.5% and the peso closes at 19.69 with a 19.6772 FIX",
+   "resumen": "Thursday left three signals for supply chain. Memory will stay scarce and expensive through 2027, according to IDC: chips rose 3.9% and Dell is passing the increase on to its servers. Fuel gives some relief: Brent settled at $92.94 (−2.5%) and diesel futures fell 4.7% on more US supply. And money is getting more expensive: the market sees a Fed hike on December 9 as almost certain. In Mexico the peso closed at 19.69 and the FIX rose to 19.6772, which applies on Monday.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -491,8 +510,8 @@
    ]
   },
   "pt": {
-   "titular": "Os chips sobem 4,2% pela escassez de memória e Huang admite contrabando de chips para a China; o peso se enfraquece para 19,72",
-   "resumen": "No meio da sessão o mercado mudou de tom: os chips passaram de cair a subir 4,2% porque a IDC prevê escassez de memória até 2027, com preços de memória em alta de mais 20% a 30% neste trimestre. No Senado, Jensen Huang reconheceu que chips da Nvidia foram contrabandeados para a China. O bitcoin seguia 9,7% abaixo, o diesel caía 4% e o peso se enfraquecia para 19,72 por dólar; hoje vale o FIX de 19,6533.",
+   "titular": "Os chips sobem 3,9% pela escassez de memória, o petróleo cai 2,5% e o peso fecha em 19,69 com um FIX de 19,6772",
+   "resumen": "A quinta deixou três sinais para supply chain. A memória seguirá escassa e cara até 2027, segundo a IDC: os chips subiram 3,9% e a Dell repassa a alta aos servidores. O combustível dá um alívio: o Brent fechou a 92,94 dólares (−2,5%) e o diesel em futuros caiu 4,7% com mais oferta nos EUA. E o dinheiro fica mais caro: o mercado dá como quase certa uma alta do Fed em 9 de dezembro. No México o peso fechou em 19,69 e o FIX subiu para 19,6772, que vale na segunda.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -598,8 +617,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 71666.88,
-   "cambio": -0.57,
+   "valor": 71688.12,
+   "cambio": -0.54,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -607,8 +626,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7410.98,
-   "cambio": 0.13,
+   "valor": 7405.7,
+   "cambio": 0.06,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -616,8 +635,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 24817.26,
-   "cambio": 0.52,
+   "valor": 24772.97,
+   "cambio": 0.34,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -625,8 +644,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 51102.44,
-   "cambio": -0.3,
+   "valor": 51160.53,
+   "cambio": -0.19,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -661,8 +680,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.72,
-   "cambio": 1.02,
+   "valor": 19.69,
+   "cambio": 0.91,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -670,8 +689,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0817,
-   "cambio": -0.25,
+   "valor": 1.082,
+   "cambio": -0.22,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -679,8 +698,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 160.77,
-   "cambio": 0.01,
+   "valor": 160.85,
+   "cambio": 0.06,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -688,8 +707,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 85.15,
-   "cambio": -2.12,
+   "valor": 84.36,
+   "cambio": -3.0,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -697,8 +716,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 93.57,
-   "cambio": -1.85,
+   "valor": 92.94,
+   "cambio": -2.5,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -715,8 +734,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3768.1,
-   "cambio": 2.41,
+   "valor": 3766.3,
+   "cambio": 2.36,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -724,8 +743,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.68,
-   "cambio": 0.17,
+   "valor": 5.69,
+   "cambio": 0.33,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -733,8 +752,8 @@
    "nombre": "Treasury 10 años",
    "name_en": "10-yr Treasury",
    "grupo": "bono",
-   "valor": 5.1,
-   "cambio": 2,
+   "valor": 5.08,
+   "cambio": 0,
    "unidad": "%",
    "name_pt": "Título do Tesouro 10 anos"
   },
@@ -760,25 +779,13 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 53149.27,
-   "cambio": -9.71,
+   "valor": 52058.9,
+   "cambio": -11.57,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
  ],
  "agenda": [
-  {
-   "fecha": "2026-12-03",
-   "es": "Huang comparece ante el Comité Bancario del Senado",
-   "en": "Huang appears before the Senate Banking Committee",
-   "pt": "Huang depõe no Comitê Bancário do Senado"
-  },
-  {
-   "fecha": "2026-12-03",
-   "es": "Rige para pagos el FIX de 19.6533",
-   "en": "The 19.6533 FIX applies to payments",
-   "pt": "Vale para pagamentos o FIX de 19,6533"
-  },
   {
    "fecha": "2026-12-04",
    "es": "Reporte de empleo de noviembre en EE. UU.",
@@ -790,6 +797,12 @@
    "es": "Rige para pagos el FIX de 19.6127",
    "en": "The 19.6127 FIX applies to payments",
    "pt": "Vale para pagamentos o FIX de 19,6127"
+  },
+  {
+   "fecha": "2026-12-07",
+   "es": "Rige para pagos el FIX de 19.6772",
+   "en": "The 19.6772 FIX applies to payments",
+   "pt": "Vale para pagamentos o FIX de 19,6772"
   },
   {
    "fecha": "2026-12-09",

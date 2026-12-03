@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-03T17:41:43Z",
+ "actualizado": "2026-12-03T21:19:12Z",
  "fecha": "2026-12-03",
  "titular": {
-  "es": "Mediodía: los chips suben 4.2% por la escasez de memoria, la ciberseguridad gana 17% y el diésel cae 4%",
-  "en": "Midday: chips rise 4.2% on the memory shortage, cybersecurity gains 17% and diesel falls 4%",
-  "pt": "Meio-dia: os chips sobem 4,2% pela escassez de memória, a cibersegurança ganha 17% e o diesel cai 4%"
+  "es": "Cierre: los chips suben 3.9% por la memoria, la ciberseguridad hasta 14% y el diésel cae 4.7%",
+  "en": "Close: chips rise 3.9% on memory, cybersecurity up to 14% and diesel falls 4.7%",
+  "pt": "Fechamento: os chips sobem 3,9% pela memória, a cibersegurança até 14% e o diesel cai 4,7%"
  },
  "items": [
   {
@@ -17,14 +17,14 @@
    "en": "Technology and cybersecurity",
    "pt": "Tecnologia e cibersegurança",
    "titular": {
-    "es": "Cloudflare y Palo Alto suben 17% por la alerta del cifrado; Dell gana 8% y el bitcoin sigue 9.7% abajo",
-    "en": "Cloudflare and Palo Alto rise 17% on the encryption alert; Dell gains 8% and bitcoin stays 9.7% lower",
-    "pt": "Cloudflare e Palo Alto sobem 17% pelo alerta de criptografia; a Dell ganha 8% e o bitcoin segue 9,7% abaixo"
+    "es": "Palo Alto sube 14% y Cloudflare 13% por la alerta del cifrado; el bitcoin cae 11.6% a su mínimo en dos años",
+    "en": "Palo Alto rises 14% and Cloudflare 13% on the encryption alert; bitcoin falls 11.6% to a two-year low",
+    "pt": "Palo Alto sobe 14% e Cloudflare 13% pelo alerta de criptografia; o bitcoin cai 11,6% à mínima em dois anos"
    },
    "x": {
-    "es": "A las 11:40 CDMX Cloudflare subía 16.9% y Palo Alto Networks 16.5%, después de que la NSA pidió acelerar el cambio a cifrado poscuántico. Dell ganaba 8.3% porque traslada a sus precios de servidores el alza de la memoria, según TIKR. El bitcoin estaba en 53,149 dólares (−9.7%) y llegó a caer 13%, según Yahoo Finance.",
-    "en": "At 12:40 p.m. ET Cloudflare was up 16.9% and Palo Alto Networks 16.5%, after the NSA urged an accelerated switch to post-quantum encryption. Dell gained 8.3% as it passes higher memory costs on to its server prices, according to TIKR. Bitcoin stood at $53,149 (−9.7%) and fell as much as 13%, according to Yahoo Finance.",
-    "pt": "Às 11h40 (Cidade do México) a Cloudflare subia 16,9% e a Palo Alto Networks 16,5%, depois que a NSA pediu acelerar a mudança para criptografia pós-quântica. A Dell ganhava 8,3% porque repassa aos preços de servidores a alta da memória, segundo a TIKR. O bitcoin estava a 53.149 dólares (−9,7%) e chegou a cair 13%, segundo o Yahoo Finance."
+    "es": "Palo Alto Networks cerró con +14.2% y Cloudflare con +13.3% (15:00 CDMX), después de que empresas de tecnología de EE. UU. pidieron acelerar el cambio a cifrado poscuántico, según Reuters. Dell subió 5.3% porque traslada a sus servidores el alza de la memoria, según TIKR. El bitcoin cayó 11.6% a 52,059 dólares, su nivel más bajo en dos años.",
+    "en": "Palo Alto Networks closed +14.2% and Cloudflare +13.3% (4:00 p.m. ET), after US tech companies urged an accelerated switch to post-quantum encryption, according to Reuters. Dell rose 5.3% as it passes higher memory costs on to its servers, according to TIKR. Bitcoin fell 11.6% to $52,059, its lowest level in two years.",
+    "pt": "A Palo Alto Networks fechou com +14,2% e a Cloudflare com +13,3% (15h00 de Cidade do México), depois que empresas de tecnologia dos EUA pediram acelerar a mudança para criptografia pós-quântica, segundo a Reuters. A Dell subiu 5,3% porque repassa aos servidores a alta da memória, segundo a TIKR. O bitcoin caiu 11,6% para 52.059 dólares, seu nível mais baixo em dois anos."
    },
    "scm": {
     "es": "Pide a tus proveedores de software y equipo su plan de migración a cifrado poscuántico, y espera precios de servidores más altos por la memoria.",
@@ -33,16 +33,16 @@
    },
    "fuentes": [
     {
+     "t": "Reuters: Wall Street cierra mixto después de que senadores cuestionan al director de Nvidia (3 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html"
+    },
+    {
      "t": "Yahoo Finance: el bitcoin cae a su nivel más bajo en dos años tras la alerta sobre el cifrado (3 dic 2026)",
      "u": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
     },
     {
      "t": "TIKR: SK hynix sube 8% porque IDC ve escasez de memoria hasta 2027; Goldman eleva a Micron (3 dic 2026)",
      "u": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-soars-8-idc-164402096.html"
-    },
-    {
-     "t": "Yahoo Finance: el Dow baja y el S&P 500 y el Nasdaq suben pese al desplome de las cripto y la audiencia de Huang (3 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
     }
    ]
   },
@@ -56,14 +56,14 @@
    "en": "Energy and fuels",
    "pt": "Energia e combustíveis",
    "titular": {
-    "es": "El diésel cae 4% y el Brent 1.9% a 93.57 pese a nuevos ataques de Irán en Ormuz",
-    "en": "Diesel falls 4% and Brent 1.9% to $93.57 despite new Iranian attacks in Hormuz",
-    "pt": "O diesel cai 4% e o Brent 1,9% para 93,57 apesar de novos ataques do Irã em Ormuz"
+    "es": "El Brent cierra en 92.94 (−2.5%) y el diésel cae 4.7% por producción récord en EE. UU.",
+    "en": "Brent settles at $92.94 (−2.5%) and diesel falls 4.7% on record US production",
+    "pt": "O Brent fecha a 92,94 (−2,5%) e o diesel cai 4,7% com produção recorde nos EUA"
    },
    "x": {
-    "es": "A las 11:37 CDMX el Brent de febrero estaba en 93.57 dólares (−1.85%), el WTI en 85.15 (−2.12%) y el diésel en futuros en 3.61 dólares por galón (−3.9%). El petróleo bajaba aunque Irán reanudó ataques en Ormuz, según Yahoo Finance, por el aumento de la oferta, según Reuters.",
-    "en": "At 12:37 p.m. ET February Brent stood at $93.57 (−1.85%), WTI at $85.15 (−2.12%) and diesel futures at $3.61 a gallon (−3.9%). Oil fell even as Iran resumed attacks in Hormuz, according to Yahoo Finance, on rising supply, according to Reuters.",
-    "pt": "Às 11h37 (Cidade do México) o Brent de fevereiro estava a 93,57 dólares (−1,85%), o WTI a 85,15 (−2,12%) e o diesel em futuros a 3,61 dólares por galão (−3,9%). O petróleo caía embora o Irã tenha retomado ataques em Ormuz, segundo o Yahoo Finance, pelo aumento da oferta, segundo a Reuters."
+    "es": "El Brent cerró en 92.94 dólares (−2.5%) y el WTI en 84.36 (−3%), por inventarios más altos y producción récord en EE. UU. por sexta semana, según Reuters; el diésel en futuros terminó en 3.59 dólares por galón (−4.7%, 15:05 CDMX). Los ataques a petroleros en Ormuz siguen y ponen un piso a los precios.",
+    "en": "Brent settled at $92.94 (−2.5%) and WTI at $84.36 (−3%), on higher inventories and record US production for a sixth week, according to Reuters; diesel futures ended at $3.59 a gallon (−4.7%, 4:05 p.m. ET). Attacks on tankers in Hormuz continue and put a floor under prices.",
+    "pt": "O Brent fechou a 92,94 dólares (−2,5%) e o WTI a 84,36 (−3%), com estoques maiores e produção recorde nos EUA pela sexta semana, segundo a Reuters; o diesel em futuros terminou a 3,59 dólares por galão (−4,7%, 15h05 de Cidade do México). Os ataques a petroleiros em Ormuz continuam e põem um piso nos preços."
    },
    "scm": {
     "es": "Pide a tus transportistas que reflejen la baja del diésel en el recargo de la próxima semana; si mueves carga por el Golfo Pérsico, confirma recargos por riesgo de guerra.",
@@ -72,15 +72,11 @@
    },
    "fuentes": [
     {
-     "t": "Reuters: el petróleo baja por el aumento de la oferta frente a los ataques a barcos en el Golfo (3 dic 2026)",
+     "t": "Reuters: el petróleo cierra 2 dólares abajo por más oferta pese a los ataques a petroleros en el Golfo (3 dic 2026)",
      "u": "https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html"
     },
     {
-     "t": "Yahoo Finance: el Dow baja y el S&P 500 y el Nasdaq suben pese al desplome de las cripto y la audiencia de Huang (3 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (3 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 3 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -95,14 +91,14 @@
    "en": "Semiconductors and electronics",
    "pt": "Semicondutores e eletrônica",
    "titular": {
-    "es": "Los chips suben 4.2% por la escasez de memoria: Micron +7% y SK hynix +8%; Huang admite contrabando a China",
-    "en": "Chips rise 4.2% on the memory shortage: Micron +7% and SK hynix +8%; Huang admits smuggling into China",
-    "pt": "Os chips sobem 4,2% pela escassez de memória: Micron +7% e SK hynix +8%; Huang admite contrabando para a China"
+    "es": "Los chips suben 3.9% por la escasez de memoria: AMD +7% y Micron +6%; Nvidia baja tras la audiencia de Huang",
+    "en": "Chips rise 3.9% on the memory shortage: AMD +7% and Micron +6%; Nvidia falls after Huang’s hearing",
+    "pt": "Os chips sobem 3,9% pela escassez de memória: AMD +7% e Micron +6%; a Nvidia cai após o depoimento de Huang"
    },
    "x": {
-    "es": "El índice de semiconductores ganaba 4.17% a las 11:37 CDMX: Micron +7.2%, mientras Nvidia bajaba 0.4%. IDC prevé que la escasez de memoria dure hasta 2027 y que los precios suban otro 20% a 30% este trimestre; Goldman Sachs elevó a Micron a compra y SK hynix subió 8%, según TIKR. En el Senado, Jensen Huang reconoció que chips de Nvidia han sido contrabandeados a China y se comprometió a frenarlo, según Yahoo Finance.",
-    "en": "The semiconductor index gained 4.17% at 12:37 p.m. ET: Micron +7.2%, while Nvidia fell 0.4%. IDC expects the memory shortage to last through 2027 and prices to rise another 20% to 30% this quarter; Goldman Sachs upgraded Micron to buy and SK hynix rose 8%, according to TIKR. At the Senate, Jensen Huang acknowledged that Nvidia chips have been smuggled into China and committed to stopping it, according to Yahoo Finance.",
-    "pt": "O índice de semicondutores ganhava 4,17% às 11h37 (Cidade do México): Micron +7,2%, enquanto a Nvidia caía 0,4%. A IDC prevê que a escassez de memória dure até 2027 e que os preços subam mais 20% a 30% neste trimestre; o Goldman Sachs elevou a Micron para compra e a SK hynix subiu 8%, segundo a TIKR. No Senado, Jensen Huang reconheceu que chips da Nvidia foram contrabandeados para a China e se comprometeu a frear isso, segundo o Yahoo Finance."
+    "es": "El índice de semiconductores cerró con +3.90%: AMD +7.1% y Micron +5.8%, mientras Nvidia bajó 0.8% (15:00 CDMX). IDC prevé escasez de memoria hasta 2027 con precios arriba otro 20% a 30% este trimestre, según TIKR. En su primera comparecencia pública ante el Senado, Jensen Huang reconoció que chips de Nvidia han sido contrabandeados a China y se comprometió a frenarlo, según Yahoo Finance.",
+    "en": "The semiconductor index closed +3.90%: AMD +7.1% and Micron +5.8%, while Nvidia fell 0.8% (4:00 p.m. ET). IDC expects a memory shortage through 2027 with prices up another 20% to 30% this quarter, according to TIKR. In his first public appearance before the Senate, Jensen Huang acknowledged that Nvidia chips have been smuggled into China and committed to stopping it, according to Yahoo Finance.",
+    "pt": "O índice de semicondutores fechou com +3,90%: AMD +7,1% e Micron +5,8%, enquanto a Nvidia caiu 0,8% (15h00 de Cidade do México). A IDC prevê escassez de memória até 2027 com preços em alta de mais 20% a 30% neste trimestre, segundo a TIKR. Em seu primeiro depoimento público no Senado, Jensen Huang reconheceu que chips da Nvidia foram contrabandeados para a China e se comprometeu a frear isso, segundo o Yahoo Finance."
    },
    "scm": {
     "es": "Presupuesta aumentos de 20% a 30% en memoria y asegura volúmenes de 2027; si compras GPU para operar fuera de EE. UU., pide documentación de cumplimiento de exportación.",
@@ -111,19 +107,19 @@
    },
    "fuentes": [
     {
+     "t": "Reuters: Wall Street cierra mixto después de que senadores cuestionan al director de Nvidia (3 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html"
+    },
+    {
      "t": "TIKR: SK hynix sube 8% porque IDC ve escasez de memoria hasta 2027; Goldman eleva a Micron (3 dic 2026)",
      "u": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-soars-8-idc-164402096.html"
     },
     {
-     "t": "Yahoo Finance: Nvidia reduce sus pérdidas mientras Huang comparece ante el Congreso; el resto de los chips sube (3 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html"
+     "t": "Yahoo Finance: el Dow baja y el S&P 500 y el Nasdaq suben con la audiencia de Nvidia y el desplome del bitcoin (3 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
     },
     {
-     "t": "Yahoo Finance: el Dow baja y el S&P 500 y el Nasdaq suben pese al desplome de las cripto y la audiencia de Huang (3 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (3 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 3 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -138,14 +134,14 @@
    "en": "Consumer and retail",
    "pt": "Consumo e varejo",
    "titular": {
-    "es": "Kroger se recupera a +1.2% y Dollar General recorta su caída a −0.3%; Salesforce sigue 7% abajo",
-    "en": "Kroger recovers to +1.2% and Dollar General trims its loss to −0.3%; Salesforce stays 7% lower",
-    "pt": "A Kroger se recupera para +1,2% e a Dollar General reduz a queda para −0,3%; a Salesforce segue 7% abaixo"
+    "es": "Kroger cierra con +1.2% y Dollar General con +0.5% tras caer en la apertura; Salesforce pierde 4.9%",
+    "en": "Kroger closes +1.2% and Dollar General +0.5% after falling at the open; Salesforce loses 4.9%",
+    "pt": "A Kroger fecha com +1,2% e a Dollar General com +0,5% após cair na abertura; a Salesforce perde 4,9%"
    },
    "x": {
-    "es": "A las 11:40 CDMX Kroger subía 1.2% y Dollar General bajaba 0.3%, después de caer cerca de 3% en la apertura; Dollar General decepcionó con su guía del cuarto trimestre porque se frena el crecimiento de ventas, según Proactive. Salesforce bajaba 7.1%.",
-    "en": "At 12:40 p.m. ET Kroger was up 1.2% and Dollar General down 0.3%, after falling about 3% at the open; Dollar General disappointed with its fourth-quarter guidance as sales growth slows, according to Proactive. Salesforce fell 7.1%.",
-    "pt": "Às 11h40 (Cidade do México) a Kroger subia 1,2% e a Dollar General caía 0,3%, depois de cair cerca de 3% na abertura; a Dollar General decepcionou com sua orientação do quarto trimestre porque o crescimento das vendas desacelera, segundo a Proactive. A Salesforce caía 7,1%."
+    "es": "Kroger cerró con +1.2% y Dollar General con +0.5% (15:00 CDMX), después de caer cerca de 3% en la apertura; Dollar General decepcionó con su guía del cuarto trimestre porque se frena el crecimiento de ventas, según Proactive. Salesforce perdió 4.9% tras pronosticar ingresos del cuarto trimestre por debajo de lo esperado, según Reuters.",
+    "en": "Kroger closed +1.2% and Dollar General +0.5% (4:00 p.m. ET), after falling about 3% at the open; Dollar General disappointed with its fourth-quarter guidance as sales growth slows, according to Proactive. Salesforce lost 4.9% after forecasting fourth-quarter revenue below expectations, according to Reuters.",
+    "pt": "A Kroger fechou com +1,2% e a Dollar General com +0,5% (15h00 de Cidade do México), depois de cair cerca de 3% na abertura; a Dollar General decepcionou com sua orientação do quarto trimestre porque o crescimento das vendas desacelera, segundo a Proactive. A Salesforce perdeu 4,9% após projetar receita do quarto trimestre abaixo do esperado, segundo a Reuters."
    },
    "scm": {
     "es": "Si surtes a cadenas de descuento en EE. UU., espera pedidos más cautelosos para el primer trimestre y ajusta tu plan de producción.",
@@ -158,8 +154,8 @@
      "u": "https://finance.yahoo.com/markets/stocks/articles/dollar-general-shares-fall-sales-162900867.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (3 dic 2026, 11:37 CDMX)",
-     "u": "https://finance.yahoo.com/markets/"
+     "t": "Reuters: Wall Street cierra mixto después de que senadores cuestionan al director de Nvidia (3 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html"
     }
    ]
   },
@@ -173,23 +169,23 @@
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "La plata sube 3.9% y el oro 2.4% a 3,768 dólares; Grupo México gana 1%",
-    "en": "Silver rises 3.9% and gold 2.4% to $3,768; Grupo México gains 1%",
-    "pt": "A prata sobe 3,9% e o ouro 2,4% para 3.768 dólares; o Grupo México ganha 1%"
+    "es": "La plata cierra con +3.4% y el oro con +2.4% a 3,766 dólares; el cobre, en 5.69",
+    "en": "Silver closes +3.4% and gold +2.4% at $3,766; copper at $5.69",
+    "pt": "A prata fecha com +3,4% e o ouro com +2,4% a 3.766 dólares; o cobre, a 5,69"
    },
    "x": {
-    "es": "A las 11:37 CDMX la plata subía 3.90% a 46.47 dólares, el oro 2.41% a 3,768.10 y el cobre 0.17% a 5.68 dólares por libra. Grupo México ganaba 1.0% en la BMV.",
-    "en": "At 12:37 p.m. ET silver was up 3.90% at $46.47, gold 2.41% at $3,768.10 and copper 0.17% at $5.68 per pound. Grupo México gained 1.0% on the Mexican exchange.",
-    "pt": "Às 11h37 (Cidade do México) a prata subia 3,90% para 46,47 dólares, o ouro 2,41% para 3.768,10 e o cobre 0,17% para 5,68 dólares por libra. O Grupo México ganhava 1,0% na bolsa mexicana."
+    "es": "La plata subió 3.41% a 46.25 dólares, el oro 2.36% a 3,766.30 y el cobre 0.33% a 5.69 dólares por libra (15:05 CDMX). Grupo México cerró con +0.2% y el S&P/TSX de Canadá con +0.18%.",
+    "en": "Silver rose 3.41% to $46.25, gold 2.36% to $3,766.30 and copper 0.33% to $5.69 per pound (4:05 p.m. ET). Grupo México closed +0.2% and Canada’s S&P/TSX +0.18%.",
+    "pt": "A prata subiu 3,41% para 46,25 dólares, o ouro 2,36% para 3.766,30 e o cobre 0,33% para 5,69 dólares por libra (15h05 de Cidade do México). O Grupo México fechou com +0,2% e o S&P/TSX do Canadá com +0,18%."
    },
    "scm": {
-    "es": "Con la plata y el oro al alza, revisa precios de insumos electrónicos con metales preciosos; el cobre sigue estable cerca de máximos.",
-    "en": "With silver and gold rising, check prices of electronic inputs containing precious metals; copper remains steady near highs.",
-    "pt": "Com a prata e o ouro em alta, revise preços de insumos eletrônicos com metais preciosos; o cobre segue estável perto das máximas."
+    "es": "Con la plata y el oro al alza, revisa precios de insumos electrónicos con metales preciosos; el cobre sigue cerca de máximos.",
+    "en": "With silver and gold rising, check prices of electronic inputs containing precious metals; copper remains near highs.",
+    "pt": "Com a prata e o ouro em alta, revise preços de insumos eletrônicos com metais preciosos; o cobre segue perto das máximas."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (3 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 3 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
