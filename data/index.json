@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-03-apertura-global",
+   "fecha": "2026-12-03",
+   "momento": "apertura",
+   "mercado": "global",
+   "titular_es": "El bitcoin se desploma 11% tras la alerta de la NSA sobre el cifrado; Wall Street abre a la baja y el petróleo cae 2.4%",
+   "titular_en": "Bitcoin plunges 11% after the NSA encryption alert; Wall Street opens lower and oil falls 2.4%",
+   "titular_pt": "O bitcoin despenca 11% após o alerta da NSA sobre criptografia; Wall Street abre em queda e o petróleo cai 2,4%"
+  },
+  {
+   "id": "2026-12-03-apertura-latam",
+   "fecha": "2026-12-03",
+   "momento": "apertura",
+   "mercado": "latam",
+   "titular_es": "Las monedas de la región se debilitan con la aversión al riesgo; el Ibovespa baja 0.4% y el oro sube 3%",
+   "titular_en": "Regional currencies weaken on risk aversion; the Ibovespa slips 0.4% and gold rises 3%",
+   "titular_pt": "As moedas da região se enfraquecem com a aversão ao risco; o Ibovespa cai 0,4% e o ouro sobe 3%"
+  },
+  {
+   "id": "2026-12-03-apertura-mexico",
+   "fecha": "2026-12-03",
+   "momento": "apertura",
+   "mercado": "mexico",
+   "titular_es": "El peso se debilita a 19.64 con la aversión al riesgo; el IPC queda plano y hoy rige el FIX de 19.6533",
+   "titular_en": "The peso weakens to 19.64 on risk aversion; the IPC is flat and today the 19.6533 FIX applies",
+   "titular_pt": "O peso se enfraquece para 19,64 com a aversão ao risco; o IPC fica estável e hoje vale o FIX de 19,6533"
+  },
+  {
    "id": "2026-12-03-premercado-global",
    "fecha": "2026-12-03",
    "momento": "premercado",
@@ -782,33 +809,6 @@
    "titular_es": "El peso amanece en 19.26 y hoy sale la inflación de la primera quincena de noviembre; el FIX de ayer fue de 19.1648",
    "titular_en": "The peso opens at 19.26 and first-half November inflation comes out today; yesterday’s FIX was 19.1648",
    "titular_pt": "O peso amanhece em 19,26 e hoje sai a inflação da primeira quinzena de novembro; o FIX de ontem foi de 19,1648"
-  },
-  {
-   "id": "2026-11-23-cierre-global",
-   "fecha": "2026-11-23",
-   "momento": "cierre",
-   "mercado": "global",
-   "titular_es": "El regreso de Jensen Huang dispara a Wall Street: el Nasdaq cierra con +6.5% y el crudo cae a su nivel más bajo desde agosto",
-   "titular_en": "Jensen Huang's return sends Wall Street soaring: the Nasdaq closes +6.5% and crude falls to its lowest since August",
-   "titular_pt": "O retorno de Jensen Huang faz Wall Street disparar: o Nasdaq fecha com +6,5% e o petróleo cai ao menor nível desde agosto"
-  },
-  {
-   "id": "2026-11-23-cierre-latam",
-   "fecha": "2026-11-23",
-   "momento": "cierre",
-   "mercado": "latam",
-   "titular_es": "Argentina sube 4.3% y Perú 3.9% con los metales; el Ibovespa cierra con −0.9% y el real se fortalece",
-   "titular_en": "Argentina rises 4.3% and Peru 3.9% with metals; the Ibovespa closes −0.9% and the real firms",
-   "titular_pt": "A Argentina sobe 4,3% e o Peru 3,9% com os metais; o Ibovespa fecha com −0,9% e o real se fortalece"
-  },
-  {
-   "id": "2026-11-23-cierre-mexico",
-   "fecha": "2026-11-23",
-   "momento": "cierre",
-   "mercado": "mexico",
-   "titular_es": "El IPC cierra con +1% y el peso termina en 19.17; mañana rige un FIX de 19.0228",
-   "titular_en": "The IPC closes +1% and the peso ends at 19.17; a 19.0228 FIX applies tomorrow",
-   "titular_pt": "O IPC fecha com +1% e o peso termina em 19,17; amanhã vale um FIX de 19,0228"
   }
  ]
 }

@@ -1,15 +1,54 @@
 {
- "actualizado": "2026-12-02T21:20:02Z",
- "fecha": "2026-12-02",
+ "actualizado": "2026-12-03T15:11:15Z",
+ "fecha": "2026-12-03",
  "titular": {
-  "es": "Cierre: los chips pierden 320,000 millones, Ford cae 6.9% por su revisión y el petróleo vuelve a subir",
-  "en": "Close: chips lose $320 billion, Ford falls 6.9% on its recall and oil climbs again",
-  "pt": "Fechamento: os chips perdem 320 bilhões, a Ford cai 6,9% pelo recall e o petróleo volta a subir"
+  "es": "Jueves: la alerta sobre el cifrado sacude a las cripto, el diésel baja 3% y el consumo de EE. UU. da señales mixtas",
+  "en": "Thursday: the encryption alert shakes crypto, diesel falls 3% and US consumption sends mixed signals",
+  "pt": "Quinta: o alerta sobre criptografia abala as cripto, o diesel cai 3% e o consumo dos EUA dá sinais mistos"
  },
  "items": [
   {
-   "id": "energia",
+   "id": "servidores",
    "dir": "up",
+   "calor": 3,
+   "mx": true,
+   "latam": true,
+   "es": "Tecnología y ciberseguridad",
+   "en": "Technology and cybersecurity",
+   "pt": "Tecnologia e cibersegurança",
+   "titular": {
+    "es": "La NSA pide acelerar el cambio a cifrado poscuántico; el bitcoin cae 11% y las de ciberseguridad suben más de 10%",
+    "en": "The NSA urges a faster switch to post-quantum encryption; bitcoin falls 11% and cybersecurity stocks rise over 10%",
+    "pt": "A NSA pede acelerar a mudança para criptografia pós-quântica; o bitcoin cai 11% e as de cibersegurança sobem mais de 10%"
+   },
+   "x": {
+    "es": "La NSA pidió a gobierno y empresas acelerar la migración a los algoritmos de cifrado poscuántico del NIST porque los avances en IA podrían encontrar debilidades en la criptografía actual; dijo que no hay una amenaza inmediata. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle respaldaron la guía. A las 9:08 CDMX el bitcoin caía 10.7% a 52,560 dólares, su nivel más bajo desde agosto de 2024, y Cloudflare, Palo Alto Networks y CrowdStrike subían más de 10%, según Yahoo Finance y CNBC. Dell subía 4.6%.",
+    "en": "The NSA urged government and companies to accelerate migration to NIST post-quantum encryption algorithms because advances in AI could find weaknesses in current cryptography; it said there is no immediate threat. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the guidance. At 10:08 a.m. ET bitcoin fell 10.7% to $52,560, its lowest since August 2024, and Cloudflare, Palo Alto Networks and CrowdStrike rose more than 10%, according to Yahoo Finance and CNBC. Dell rose 4.6%.",
+    "pt": "A NSA pediu a governo e empresas que acelerem a migração para os algoritmos de criptografia pós-quântica do NIST porque os avanços em IA poderiam encontrar fraquezas na criptografia atual; disse que não há ameaça imediata. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle apoiaram a orientação. Às 9h08 (Cidade do México) o bitcoin caía 10,7% para 52.560 dólares, o menor nível desde agosto de 2024, e Cloudflare, Palo Alto Networks e CrowdStrike subiam mais de 10%, segundo o Yahoo Finance e a CNBC. A Dell subia 4,6%."
+   },
+   "scm": {
+    "es": "Pide a TI un inventario de sistemas con cifrado (ERP, EDI, portales de proveedores, rastreo) y un plan para adoptar los estándares poscuánticos del NIST; pregunta a tus proveedores de software y logística por su calendario.",
+    "en": "Ask IT for an inventory of encrypted systems (ERP, EDI, supplier portals, tracking) and a plan to adopt NIST post-quantum standards; ask your software and logistics providers for their timelines.",
+    "pt": "Peça à TI um inventário de sistemas com criptografia (ERP, EDI, portais de fornecedores, rastreamento) e um plano para adotar os padrões pós-quânticos do NIST; pergunte a seus fornecedores de software e logística pelo cronograma."
+   },
+   "fuentes": [
+    {
+     "t": "Yahoo Finance: el bitcoin cae a su nivel más bajo en dos años tras la alerta de Washington y las grandes tecnológicas sobre el cifrado (3 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
+    },
+    {
+     "t": "CNBC: el bitcoin cae 13% por la creciente preocupación sobre la seguridad cuántica (3 dic 2026)",
+     "u": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+    },
+    {
+     "t": "Yahoo Finance: Dow, S&P 500 y Nasdaq bajan; las cripto se desploman por el temor sobre el cifrado (3 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+    }
+   ]
+  },
+  {
+   "id": "energia",
+   "dir": "down",
    "calor": 2,
    "mx": true,
    "latam": true,
@@ -17,137 +56,98 @@
    "en": "Energy and fuels",
    "pt": "Energia e combustíveis",
    "titular": {
-    "es": "El Brent cierra con +0.9% (95.68) tras más petroleros dañados en Ormuz; el diésel, estable en 3.76",
-    "en": "Brent closes +0.9% ($95.68) after more tankers damaged in Hormuz; diesel steady at $3.76",
-    "pt": "O Brent fecha com +0,9% (95,68) após mais petroleiros danificados em Ormuz; o diesel estável em 3,76"
+    "es": "El Brent cae 2.4% a 93.02 y el diésel 3.2% por más inventarios en EE. UU.",
+    "en": "Brent falls 2.4% to $93.02 and diesel 3.2% on higher US inventories",
+    "pt": "O Brent cai 2,4% para 93,02 e o diesel 3,2% com mais estoques nos EUA"
    },
    "x": {
-    "es": "El Brent de febrero terminó en 95.68 dólares (+0.94%, 15:03 CDMX) y el WTI en 87.41 (+1.16%), después de borrar su alza a media sesión; el diésel en futuros quedó en 3.76 dólares por galón (+0.01%). Dos petroleros más se incendiaron al chocar con minas en Ormuz, según Reuters; ING espera una prima de riesgo, pero no precios mucho más altos.",
-    "en": "February Brent ended at $95.68 (+0.94%, 4:03 p.m. ET) and WTI at $87.41 (+1.16%), after erasing their gain at midday; diesel futures stood at $3.76 a gallon (+0.01%). Two more tankers caught fire after hitting mines in Hormuz, according to Reuters; ING expects a risk premium but not much higher prices.",
-    "pt": "O Brent de fevereiro terminou a 95,68 dólares (+0,94%, 15h03 de Cidade do México) e o WTI a 87,41 (+1,16%), depois de apagar a alta no meio da sessão; o diesel em futuros ficou em 3,76 dólares por galão (+0,01%). Mais dois petroleiros pegaram fogo ao bater em minas em Ormuz, segundo a Reuters; o ING espera um prêmio de risco, mas não preços muito mais altos."
+    "es": "A las 8:58 CDMX el Brent de febrero estaba en 93.02 dólares (−2.42%), el WTI en 84.66 (−2.68%) y el diésel en futuros en 3.64 dólares por galón (−3.20%). Los inventarios de crudo de EE. UU. subieron y su producción llegó a un récord por sexta semana, aunque la reserva estratégica bajó a su nivel más bajo desde 1982 y siguen los ataques a petroleros en Ormuz, según Reuters.",
+    "en": "At 9:58 a.m. ET February Brent stood at $93.02 (−2.42%), WTI at $84.66 (−2.68%) and diesel futures at $3.64 a gallon (−3.20%). US crude inventories rose and output hit a record for a sixth week, although the strategic reserve fell to its lowest since 1982 and tanker attacks in Hormuz continue, according to Reuters.",
+    "pt": "Às 8h58 (Cidade do México) o Brent de fevereiro estava a 93,02 dólares (−2,42%), o WTI a 84,66 (−2,68%) e o diesel em futuros a 3,64 dólares por galão (−3,20%). Os estoques de petróleo dos EUA subiram e a produção bateu recorde pela sexta semana, embora a reserva estratégica tenha caído ao menor nível desde 1982 e sigam os ataques a petroleiros em Ormuz, segundo a Reuters."
    },
    "scm": {
-    "es": "Mantén los recargos de combustible con ajuste semanal y, si mueves carga por el Golfo Pérsico, confirma rutas y recargos por riesgo de guerra.",
-    "en": "Keep fuel surcharges on weekly adjustment and, if you move cargo through the Persian Gulf, confirm routes and war-risk surcharges.",
-    "pt": "Mantenha as sobretaxas de combustível com ajuste semanal e, se você movimenta carga pelo Golfo Pérsico, confirme rotas e sobretaxas de risco de guerra."
+    "es": "Pide a tus transportistas que reflejen la baja del diésel en el recargo de la próxima semana, pero mantén el ajuste semanal por el riesgo en Ormuz.",
+    "en": "Ask your carriers to reflect the diesel drop in next week’s surcharge, but keep weekly adjustment given the Hormuz risk.",
+    "pt": "Peça às transportadoras que reflitam a queda do diesel na sobretaxa da próxima semana, mas mantenha o ajuste semanal pelo risco em Ormuz."
    },
    "fuentes": [
     {
-     "t": "Reuters: el petróleo extiende su alza por más ataques a barcos en el Golfo (2 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html"
+     "t": "Reuters: el petróleo baja por el aumento de la oferta frente a los ataques a barcos en el Golfo (3 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 2 dic 2026)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (3 dic 2026, 09:08 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
    "id": "semis",
-   "dir": "down",
-   "calor": 3,
+   "dir": "mixed",
+   "calor": 2,
    "mx": false,
    "latam": false,
    "es": "Semiconductores y electrónica",
    "en": "Semiconductors and electronics",
    "pt": "Semicondutores e eletrônica",
    "titular": {
-    "es": "Los chips pierden 320,000 millones de dólares: el índice cae 2.6% y Nvidia 3% antes de Huang en el Senado",
-    "en": "Chips lose $320 billion: the index falls 2.6% and Nvidia 3% ahead of Huang at the Senate",
-    "pt": "Os chips perdem 320 bilhões de dólares: o índice cai 2,6% e a Nvidia 3% antes de Huang no Senado"
+    "es": "Nvidia baja 2.2% antes de Huang en el Senado; Micron sube 3.6%",
+    "en": "Nvidia falls 2.2% ahead of Huang at the Senate; Micron rises 3.6%",
+    "pt": "A Nvidia cai 2,2% antes de Huang no Senado; a Micron sobe 3,6%"
    },
    "x": {
-    "es": "El índice de semiconductores cayó 2.59% y las acciones de chips perdieron unos 320,000 millones de dólares de valor de mercado, según Yahoo Finance: Nvidia −3.0%, Micron −1.7% y AMD −1.3%. Legisladores dijeron que las explicaciones de Jensen Huang no los convencieron, mientras Nvidia aseguró que controles de exportación más estrictos no frenarán su crecimiento, según Reuters. Mañana Huang comparece en público ante el Senado.",
-    "en": "The semiconductor index fell 2.59% and chip stocks lost about $320 billion in market value, according to Yahoo Finance: Nvidia −3.0%, Micron −1.7% and AMD −1.3%. Lawmakers said Jensen Huang’s explanations did not convince them, while Nvidia said tighter export controls will not derail its growth, according to Reuters. Tomorrow Huang appears publicly before the Senate.",
-    "pt": "O índice de semicondutores caiu 2,59% e as ações de chips perderam cerca de 320 bilhões de dólares em valor de mercado, segundo o Yahoo Finance: Nvidia −3,0%, Micron −1,7% e AMD −1,3%. Legisladores disseram que as explicações de Jensen Huang não os convenceram, enquanto a Nvidia garantiu que controles de exportação mais rígidos não vão frear seu crescimento, segundo a Reuters. Amanhã Huang depõe em público no Senado."
+    "es": "A las 9:08 CDMX Nvidia bajaba 2.2% antes de que Jensen Huang comparezca en público ante el Comité Bancario del Senado; en su declaración preparada dice que no cree que Nvidia haya vendido chips a clientes que los desviaran a China y se compromete a frenar el contrabando. Micron subía 3.6% y Broadcom estaba casi sin cambio, según Yahoo Finance.",
+    "en": "At 10:08 a.m. ET Nvidia was down 2.2% ahead of Jensen Huang’s public appearance before the Senate Banking Committee; in his prepared statement he says he does not believe Nvidia sold chips to customers that diverted them to China and commits to stopping smuggling. Micron rose 3.6% and Broadcom was nearly flat, according to Yahoo Finance.",
+    "pt": "Às 9h08 (Cidade do México) a Nvidia caía 2,2% antes do depoimento público de Jensen Huang no Comitê Bancário do Senado; em sua declaração preparada diz não acreditar que a Nvidia tenha vendido chips a clientes que os desviaram para a China e se compromete a frear o contrabando. A Micron subia 3,6% e a Broadcom estava quase estável, segundo o Yahoo Finance."
    },
    "scm": {
-    "es": "Si compras GPU para operaciones fuera de EE. UU., espera controles de exportación más estrictos: pide a tu proveedor la documentación de cumplimiento antes de cerrar pedidos.",
-    "en": "If you buy GPUs for operations outside the US, expect stricter export controls: ask your supplier for compliance documentation before closing orders.",
-    "pt": "Se você compra GPUs para operações fora dos EUA, espere controles de exportação mais rígidos: peça ao fornecedor a documentação de compliance antes de fechar pedidos."
+    "es": "Si compras GPU para operaciones fuera de EE. UU., sigue la audiencia: puede traer controles de exportación más estrictos.",
+    "en": "If you buy GPUs for operations outside the US, follow the hearing: it may bring stricter export controls.",
+    "pt": "Se você compra GPUs para operações fora dos EUA, acompanhe a audiência: pode trazer controles de exportação mais rígidos."
    },
    "fuentes": [
     {
-     "t": "Reuters: Wall Street cierra mixto; Nvidia pesa sobre el Nasdaq (2 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-slip-ai-rebound-105440990.html"
+     "t": "Yahoo Finance: Dow, S&P 500 y Nasdaq bajan; las cripto se desploman por el temor sobre el cifrado (3 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
     },
     {
-     "t": "Yahoo Finance: el Nasdaq rompe su racha de tres días con la caída de Nvidia; los chips pierden 320,000 millones de dólares (2 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 2 dic 2026)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (3 dic 2026, 09:08 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
-   "id": "servidores",
-   "dir": "up",
-   "calor": 3,
-   "mx": false,
+   "id": "retail",
+   "dir": "mixed",
+   "calor": 2,
+   "mx": true,
    "latam": false,
-   "es": "Memoria, computadoras y servidores",
-   "en": "Memory, PCs and servers",
-   "pt": "Memória, computadores e servidores",
+   "es": "Consumo y retail",
+   "en": "Consumer and retail",
+   "pt": "Consumo e varejo",
    "titular": {
-    "es": "AMD prevé que el costo de la memoria haga caer más de 10% los envíos de computadoras en 2027",
-    "en": "AMD expects memory costs to cut PC shipments by more than 10% in 2027",
-    "pt": "A AMD prevê que o custo da memória derrube em mais de 10% os embarques de computadores em 2027"
+    "es": "Kroger y Dollar General superan estimaciones pero caen 3%; Salesforce se desploma 10.6%",
+    "en": "Kroger and Dollar General beat estimates but fall 3%; Salesforce slumps 10.6%",
+    "pt": "Kroger e Dollar General superam estimativas mas caem 3%; a Salesforce despenca 10,6%"
    },
    "x": {
-    "es": "AMD espera que el alza en el costo de la memoria provoque una caída de dos dígitos en los envíos mundiales de computadoras en 2027, liberando memoria para servidores, y que la escasez de memoria pueda durar hasta 2030. Micron dijo que sus clientes ya firmaron contratos de suministro de memoria más allá de 2031 y que 2027 y 2028 serán más apretados que 2026, según Stocktwits. A las 9:09 CDMX Micron subía 1.2% y Dell 0.7%.",
-    "en": "AMD expects higher memory costs to cause a double-digit decline in global PC shipments in 2027, freeing memory for servers, and that the memory shortage could last until 2030. Micron said its customers have already signed memory supply agreements beyond 2031 and that 2027 and 2028 will be tighter than 2026, according to Stocktwits. At 10:09 a.m. ET Micron was up 1.2% and Dell 0.7%.",
-    "pt": "A AMD espera que a alta no custo da memória provoque uma queda de dois dígitos nos embarques mundiais de computadores em 2027, liberando memória para servidores, e que a escassez de memória possa durar até 2030. A Micron disse que seus clientes já assinaram contratos de fornecimento de memória além de 2031 e que 2027 e 2028 serão mais apertados que 2026, segundo a Stocktwits. Às 9h09 (Cidade do México) a Micron subia 1,2% e a Dell 0,7%."
+    "es": "Kroger superó las estimaciones del tercer trimestre y elevó su guía de utilidad por acción de 2026, pero su acción caía más de 3% por una perspectiva de ventas cautelosa; Dollar General también superó estimaciones y mejoró su guía anual, y caía 3%, según InvestorsHub. Salesforce caía 10.6% por una guía del cuarto trimestre débil.",
+    "en": "Kroger beat third-quarter estimates and raised its 2026 earnings-per-share outlook, but its stock fell more than 3% on a cautious sales outlook; Dollar General also beat estimates and improved its annual guidance, and fell 3%, according to InvestorsHub. Salesforce fell 10.6% on weak fourth-quarter guidance.",
+    "pt": "A Kroger superou as estimativas do terceiro trimestre e elevou sua projeção de lucro por ação de 2026, mas a ação caía mais de 3% por uma perspectiva de vendas cautelosa; a Dollar General também superou estimativas e melhorou sua projeção anual, e caía 3%, segundo a InvestorsHub. A Salesforce caía 10,6% por uma projeção fraca do quarto trimestre."
    },
    "scm": {
-    "es": "Si tu operación compra laptops, servidores o memoria, adelanta pedidos de 2027 y fija precios; revisa el ciclo de renovación de equipo con tus áreas de TI.",
-    "en": "If your operation buys laptops, servers or memory, bring 2027 orders forward and lock in prices; review the equipment refresh cycle with your IT teams.",
-    "pt": "Se sua operação compra laptops, servidores ou memória, antecipe pedidos de 2027 e fixe preços; revise o ciclo de renovação de equipamentos com suas áreas de TI."
+    "es": "Las cadenas de autoservicio de EE. UU. ven ventas cautelosas: si exportas alimentos o bienes de consumo, confirma pedidos de enero antes de producir.",
+    "en": "US grocery and discount chains see cautious sales: if you export food or consumer goods, confirm January orders before producing.",
+    "pt": "As redes de supermercados dos EUA veem vendas cautelosas: se você exporta alimentos ou bens de consumo, confirme pedidos de janeiro antes de produzir."
    },
    "fuentes": [
     {
-     "t": "Stocktwits: retroceden Micron, Marvell, Nvidia y AMD; AMD prevé menos envíos de computadoras por el costo de la memoria (2 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-turn-mixed-ai-100111831.html"
+     "t": "InvestorsHub: Kroger cae más de 3% pese a superar estimaciones del tercer trimestre (3 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/kroger-shares-fall-more-3-145153828.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (2 dic 2026, 09:09 CDMX)",
-     "u": "https://finance.yahoo.com/markets/"
-    }
-   ]
-  },
-  {
-   "id": "manufactura",
-   "dir": "down",
-   "calor": 3,
-   "mx": false,
-   "latam": false,
-   "es": "Manufactura y empleo",
-   "en": "Manufacturing and jobs",
-   "pt": "Manufatura e emprego",
-   "titular": {
-    "es": "Ford cae 6.9% tras llamar a revisión 704,152 SUV; la manufactura de EE. UU. pierde 5,000 empleos",
-    "en": "Ford falls 6.9% after recalling 704,152 SUVs; US manufacturing loses 5,000 jobs",
-    "pt": "A Ford cai 6,9% após recall de 704.152 SUVs; a indústria dos EUA perde 5.000 empregos"
-   },
-   "x": {
-    "es": "Ford cerró con −6.9% a 11.47 dólares tras llamar a revisión 704,152 SUV Bronco Sport y Escape por un defecto que puede dejar entrar monóxido de carbono a la cabina; dijo que prepara una solución, según Yahoo Finance. En noviembre el sector privado de EE. UU. sumó 76,000 empleos y la manufactura perdió 5,000, según ADP.",
-    "en": "Ford closed −6.9% at $11.47 after recalling 704,152 Bronco Sport and Escape SUVs over a defect that can let carbon monoxide into the cabin; it said a remedy is under development, according to Yahoo Finance. In November the US private sector added 76,000 jobs and manufacturing lost 5,000, according to ADP.",
-    "pt": "A Ford fechou com −6,9% a 11,47 dólares após fazer recall de 704.152 SUVs Bronco Sport e Escape por um defeito que pode deixar entrar monóxido de carbono na cabine; disse que prepara uma solução, segundo o Yahoo Finance. Em novembro o setor privado dos EUA somou 76.000 empregos e a indústria perdeu 5.000, segundo a ADP."
-   },
-   "scm": {
-    "es": "Si surtes autopartes a Ford, espera pedidos de refacciones por la revisión y confirma tu capacidad; con fabricantes de EE. UU. que no contratan, espera plazos de entrega más largos.",
-    "en": "If you supply auto parts to Ford, expect replacement-part orders from the recall and confirm your capacity; with US manufacturers not hiring, expect longer lead times.",
-    "pt": "Se você fornece autopeças à Ford, espere pedidos de reposição pelo recall e confirme sua capacidade; com fabricantes dos EUA sem contratar, espere prazos de entrega mais longos."
-   },
-   "fuentes": [
-    {
-     "t": "Yahoo Finance: Ford llama a revisión 704,152 SUV por posibles fugas de monóxido de carbono (2 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-waver-as-investors-mourn-warren-buffett-ai-rally-stalls-171856624.html"
-    },
-    {
-     "t": "Yahoo Finance: los empleadores privados sumaron 76,000 empleos en noviembre, según ADP (2 dic 2026)",
-     "u": "https://finance.yahoo.com/economy/article/private-employers-added-76000-jobs-last-month-as-market-remains-stable-135329482.html"
+     "t": "InvestorsHub: Dollar General cae 3% pese a superar estimaciones y mejorar su guía anual (3 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/dollar-general-shares-fall-3-144737913.html"
     }
    ]
   },
@@ -161,23 +161,27 @@
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "La plata cierra con +3.4% y el cobre con +1.4% a 5.66 dólares",
-    "en": "Silver closes +3.4% and copper +1.4% at $5.66",
-    "pt": "A prata fecha com +3,4% e o cobre com +1,4% a 5,66 dólares"
+    "es": "El oro sube 3% a 3,788 dólares y la plata 3.9%; Grupo México gana 1.7%",
+    "en": "Gold rises 3% to $3,788 and silver 3.9%; Grupo México gains 1.7%",
+    "pt": "O ouro sobe 3% para 3.788 dólares e a prata 3,9%; o Grupo México ganha 1,7%"
    },
    "x": {
-    "es": "La plata subió 3.44% a 44.76 dólares, el oro 1.62% a 3,686.40 y el cobre 1.38% a 5.66 dólares por libra (15:05 CDMX). El S&P/TSX de Canadá subió 1.19% con las mineras, mientras Grupo México cerró con −0.6%.",
-    "en": "Silver rose 3.44% to $44.76, gold 1.62% to $3,686.40 and copper 1.38% to $5.66 per pound (4:05 p.m. ET). Canada’s S&P/TSX rose 1.19% with miners, while Grupo México closed −0.6%.",
-    "pt": "A prata subiu 3,44% para 44,76 dólares, o ouro 1,62% para 3.686,40 e o cobre 1,38% para 5,66 dólares por libra (15h05 de Cidade do México). O S&P/TSX do Canadá subiu 1,19% com as mineradoras, enquanto o Grupo México fechou com −0,6%."
+    "es": "A las 8:58 CDMX el oro subía 2.95% a 3,788.10 dólares, la plata 3.88% a 46.46 y el cobre estaba casi sin cambio en 5.66 dólares por libra, con la aversión al riesgo por el desplome de las cripto. A las 8:48 CDMX Grupo México subía 1.65%.",
+    "en": "At 9:58 a.m. ET gold was up 2.95% at $3,788.10, silver 3.88% at $46.46 and copper was nearly flat at $5.66 per pound, with risk aversion over the crypto plunge. At 9:48 a.m. ET Grupo México was up 1.65%.",
+    "pt": "Às 8h58 (Cidade do México) o ouro subia 2,95% para 3.788,10 dólares, a prata 3,88% para 46,46 e o cobre estava quase estável em 5,66 dólares por libra, com a aversão ao risco pela queda das cripto. Às 8h48 o Grupo México subia 1,65%."
    },
    "scm": {
-    "es": "El cobre sigue cerca de máximos: si tienes compras de cable y conectores para el primer trimestre, considera cubrir parte del volumen.",
-    "en": "Copper remains near highs: if you have cable and connector purchases for the first quarter, consider hedging part of the volume.",
-    "pt": "O cobre segue perto das máximas: se você tem compras de cabos e conectores para o primeiro trimestre, considere cobrir parte do volume."
+    "es": "Con el cobre estable cerca de máximos, considera cubrir parte de tus compras de cable y conectores del primer trimestre.",
+    "en": "With copper steady near highs, consider hedging part of your first-quarter cable and connector purchases.",
+    "pt": "Com o cobre estável perto das máximas, considere cobrir parte de suas compras de cabos e conectores do primeiro trimestre."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 2 dic 2026)",
+     "t": "AP: futuros del oro, 3 dic 2026, 10:00 a. m. (hora de Nueva York)",
+     "u": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-futures-150030149.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (3 dic 2026, 09:08 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
