@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-03-premercado-global",
+   "fecha": "2026-12-03",
+   "momento": "premercado",
+   "mercado": "global",
+   "titular_es": "Futuros a la baja antes de Huang en el Senado; el petróleo cae 1.4% por más inventarios en EE. UU. y Asia sube con la IA",
+   "titular_en": "Futures fall ahead of Huang at the Senate; oil drops 1.4% on higher US inventories and Asia rises on AI",
+   "titular_pt": "Futuros em queda antes de Huang no Senado; o petróleo cai 1,4% com mais estoques nos EUA e a Ásia sobe com a IA"
+  },
+  {
+   "id": "2026-12-03-premercado-latam",
+   "fecha": "2026-12-03",
+   "momento": "premercado",
+   "mercado": "latam",
+   "titular_es": "El real y el peso colombiano abren estables tras la caída del Ibovespa; el petróleo baja 1.4%",
+   "titular_en": "The real and Colombian peso open steady after the Ibovespa’s drop; oil falls 1.4%",
+   "titular_pt": "O real e o peso colombiano abrem estáveis após a queda do Ibovespa; o petróleo cai 1,4%"
+  },
+  {
+   "id": "2026-12-03-premercado-mexico",
+   "fecha": "2026-12-03",
+   "momento": "premercado",
+   "mercado": "mexico",
+   "titular_es": "El peso abre en 19.58; hoy rige el FIX de 19.6533 y mañana el de 19.6127",
+   "titular_en": "The peso opens at 19.58; today the 19.6533 FIX applies and tomorrow the 19.6127 one",
+   "titular_pt": "O peso abre em 19,58; hoje vale o FIX de 19,6533 e amanhã o de 19,6127"
+  },
+  {
    "id": "2026-12-02-cierre-global",
    "fecha": "2026-12-02",
    "momento": "cierre",
@@ -14,18 +41,18 @@
    "fecha": "2026-12-02",
    "momento": "cierre",
    "mercado": "latam",
-   "titular_es": "El TSX sube 1.2% con los metales y el peso chileno se fortalece; el Ibovespa cae 1.1%",
-   "titular_en": "The TSX rises 1.2% on metals and the Chilean peso strengthens; the Ibovespa falls 1.1%",
-   "titular_pt": "O TSX sobe 1,2% com os metais e o peso chileno se fortalece; o Ibovespa cai 1,1%"
+   "titular_es": "El TSX sube 1.2% con los metales y el peso chileno se fortalece; el Ibovespa cae 1.2%",
+   "titular_en": "The TSX rises 1.2% on metals and the Chilean peso strengthens; the Ibovespa falls 1.2%",
+   "titular_pt": "O TSX sobe 1,2% com os metais e o peso chileno se fortalece; o Ibovespa cai 1,2%"
   },
   {
    "id": "2026-12-02-cierre-mexico",
    "fecha": "2026-12-02",
    "momento": "cierre",
    "mercado": "mexico",
-   "titular_es": "El IPC sube 0.6% y el peso cierra en 19.53, su mejor nivel de la semana; el FIX baja a 19.6127",
-   "titular_en": "The IPC rises 0.6% and the peso closes at 19.53, its best level of the week; the FIX falls to 19.6127",
-   "titular_pt": "O IPC sobe 0,6% e o peso fecha em 19,53, seu melhor nível da semana; o FIX cai para 19,6127"
+   "titular_es": "El IPC sube 0.55% y el peso cierra en 19.53, su mejor nivel de la semana; el FIX baja a 19.6127",
+   "titular_en": "The IPC rises 0.55% and the peso closes at 19.53, its best level of the week; the FIX falls to 19.6127",
+   "titular_pt": "O IPC sobe 0,55% e o peso fecha em 19,53, seu melhor nível da semana; o FIX cai para 19,6127"
   },
   {
    "id": "2026-12-02-mediodia-global",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC cierra con +1% y el peso termina en 19.17; mañana rige un FIX de 19.0228",
    "titular_en": "The IPC closes +1% and the peso ends at 19.17; a 19.0228 FIX applies tomorrow",
    "titular_pt": "O IPC fecha com +1% e o peso termina em 19,17; amanhã vale um FIX de 19,0228"
-  },
-  {
-   "id": "2026-11-23-mediodia-global",
-   "fecha": "2026-11-23",
-   "momento": "mediodia",
-   "mercado": "global",
-   "titular_es": "El rebote se sostiene: el S&P 500 sube 4.9% y el Nasdaq 6.8%; el crudo cae 3% y el diésel a 3.69",
-   "titular_en": "The rebound holds: the S&P 500 rises 4.9% and the Nasdaq 6.8%; crude falls 3% and diesel to $3.69",
-   "titular_pt": "O repique se mantém: o S&P 500 sobe 4,9% e o Nasdaq 6,8%; o petróleo cai 3% e o diesel vai a 3,69"
-  },
-  {
-   "id": "2026-11-23-mediodia-latam",
-   "fecha": "2026-11-23",
-   "momento": "mediodia",
-   "mercado": "latam",
-   "titular_es": "Perú sube 4.3% y Canadá 3.1% con los metales; el Ibovespa cae 1.1% y el peso colombiano se debilita",
-   "titular_en": "Peru rises 4.3% and Canada 3.1% with metals; the Ibovespa falls 1.1% and the Colombian peso weakens",
-   "titular_pt": "O Peru sobe 4,3% e o Canadá 3,1% com os metais; o Ibovespa cai 1,1% e o peso colombiano se enfraquece"
-  },
-  {
-   "id": "2026-11-23-mediodia-mexico",
-   "fecha": "2026-11-23",
-   "momento": "mediodia",
-   "mercado": "mexico",
-   "titular_es": "El IPC sube 1.1% y el peso se mantiene en 19.14; hoy rige el FIX de 19.0270",
-   "titular_en": "The IPC rises 1.1% and the peso holds at 19.14; the 19.0270 FIX applies today",
-   "titular_pt": "O IPC sobe 1,1% e o peso se mantém em 19,14; hoje vale o FIX de 19,0270"
   }
  ]
 }
