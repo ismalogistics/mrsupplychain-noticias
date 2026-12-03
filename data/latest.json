@@ -1,192 +1,188 @@
 {
- "actualizado": "2026-12-03T15:11:15Z",
- "momento": "apertura",
+ "actualizado": "2026-12-03T17:41:43Z",
+ "momento": "mediodia",
  "briefs": {
   "global": {
-   "id": "2026-12-03-apertura-global",
+   "id": "2026-12-03-mediodia-global",
    "fecha": "2026-12-03",
-   "momento": "apertura",
+   "momento": "mediodia",
    "mercado": "global",
-   "hora": "09:10 CDMX",
+   "hora": "11:38 CDMX",
    "es": {
-    "titular": "El bitcoin se desploma 11% tras la alerta de la NSA sobre el cifrado; Wall Street abre a la baja y el petróleo cae 2.4%",
+    "titular": "Los chips suben 4.2% con la memoria (Micron +7%, Dell +8%) mientras Huang admite contrabando en el Senado; el peso se debilita a 19.72",
     "esencial": [
-     "A las 9:08 CDMX el Dow bajaba 0.52% (50,990.30), el S&P 500 0.38% y el Nasdaq 0.32%; el bitcoin caía 10.7% a 52,560 dólares, su nivel más bajo desde agosto de 2024.",
-     "La NSA pidió a gobierno y empresas acelerar el cambio a cifrado poscuántico porque la IA podría encontrar debilidades en la criptografía actual; Amazon, Anthropic, Apple, Google, Microsoft, OpenAI, Oracle y Cloudflare respaldaron la guía.",
-     "Para supply chain: pide a tu área de TI un plan para migrar a los estándares de cifrado poscuántico del NIST en ERP, EDI y portales con proveedores; el Brent de febrero baja 2.42% a 93.02 dólares y el diésel 3.2%."
+     "A las 11:37 CDMX el S&P 500 subía 0.13% (7,410.98), el Nasdaq 0.52% y el Dow bajaba 0.30%; el índice de semiconductores ganaba 4.17%, con Micron +7.2% y Dell +8.3%.",
+     "IDC prevé que la escasez de memoria dure hasta 2027 y que sus precios suban otro 20% a 30% este trimestre, y Goldman Sachs elevó su recomendación de Micron a compra, según TIKR.",
+     "Para supply chain: si compras servidores, laptops o memoria, presupuesta aumentos de 20% a 30% en el componente de memoria y asegura volúmenes de 2027 ya."
     ],
     "bloques": [
      {
-      "t": "Cómo abrió",
-      "x": "Wall Street abrió a la baja. A las 9:08 CDMX el Dow bajaba 0.52% a 50,990.30, el S&P 500 0.38% a 7,372.81 y el Nasdaq 0.32% a 24,609.99. El bitcoin caía 10.7% a 52,560 dólares, su nivel más bajo desde agosto de 2024, y las acciones de ciberseguridad como Cloudflare, Palo Alto Networks y CrowdStrike subían más de 10%, según Yahoo Finance. Salesforce caía 10.6% por una guía débil, mientras Dell subía 4.6% y Micron 3.6%; Nvidia bajaba 2.2% antes de la comparecencia de Jensen Huang en el Senado."
+      "t": "Lo que se esperaba",
+      "x": "En la apertura, Wall Street bajaba y el bitcoin se desplomaba 11% después de que la NSA pidió acelerar el cambio a cifrado poscuántico; el mercado esperaba la comparecencia pública de Jensen Huang ante el Comité Bancario del Senado."
      },
      {
-      "t": "Lo que mueve al mercado",
-      "x": "La Agencia de Seguridad Nacional de EE. UU. (NSA) pidió a gobierno y empresas acelerar el cambio a algoritmos de cifrado poscuántico porque los avances en IA podrían encontrar debilidades en la criptografía actual; dijo que no hay una amenaza inmediata. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle respaldaron la guía en un comunicado conjunto, según Yahoo Finance y CNBC. El petróleo baja porque los inventarios de crudo de EE. UU. subieron: a las 8:58 CDMX el Brent de febrero estaba en 93.02 dólares (−2.42%), el WTI en 84.66 (−2.68%) y el diésel en futuros en 3.64 (−3.20%). El oro subía 2.95% a 3,788.10 dólares."
+      "t": "Cómo va",
+      "x": "A las 11:37 CDMX el S&P 500 subía 0.13% a 7,410.98, el Nasdaq 0.52% a 24,817.26 y el Dow bajaba 0.30% a 51,102.44. El índice de semiconductores ganaba 4.17%: Micron +7.2% y Dell +8.3%, mientras Nvidia bajaba 0.4%. Cloudflare (+17%) y Palo Alto Networks (+17%) seguían al alza por la alerta sobre el cifrado, y el bitcoin estaba en 53,149 dólares (−9.7%). Salesforce bajaba 7%. El Treasury a 10 años subía a 5.10%."
      },
      {
-      "t": "Qué se espera",
-      "x": "Hoy Jensen Huang comparece en público ante el Comité Bancario del Senado. El reporte de Challenger mostró un aumento en los despidos planeados en noviembre. Mañana sale el reporte de empleo de EE. UU. y la Fed decide el 9 de diciembre."
+      "t": "Lo que sorprendió",
+      "x": "Los chips pasaron de caer en la mañana a subir 4% por la memoria: IDC prevé escasez hasta 2027 con precios de memoria arriba otro 20% a 30% este trimestre, y Goldman Sachs elevó a Micron a compra; SK hynix subió 8%, según TIKR. En el Senado, Huang reconoció que chips de Nvidia han sido contrabandeados a China y se comprometió a frenarlo, según Yahoo Finance. El petróleo seguía a la baja pese a nuevos ataques de Irán en Ormuz: el Brent de febrero estaba en 93.57 dólares (−1.85%) y el diésel bajaba 4%."
      }
     ],
-    "scm": "La alerta de la NSA toca a toda la cadena: ERP, intercambio electrónico de datos (EDI), portales de proveedores y sistemas de rastreo usan cifrado que habrá que migrar. Pide a TI un inventario de sistemas y un plan para adoptar los estándares poscuánticos del NIST, y pregunta a tus proveedores de software y logística por su calendario. Con el diésel abajo 3.2%, pide que la baja se refleje en los recargos de la próxima semana."
+    "scm": "La memoria seguirá cara todo 2027: presupuesta aumentos de 20% a 30% en el componente de memoria de servidores, laptops y equipo electrónico, y negocia volúmenes de 2027 ya. Con el diésel abajo 4%, pide a tus transportistas que reflejen la baja en el recargo de la próxima semana."
    },
    "en": {
-    "titular": "Bitcoin plunges 11% after the NSA encryption alert; Wall Street opens lower and oil falls 2.4%",
+    "titular": "Chips rise 4.2% on memory (Micron +7%, Dell +8%) as Huang admits smuggling at the Senate; the peso weakens to 19.72",
     "esencial": [
-     "At 10:08 a.m. ET the Dow was down 0.52% (50,990.30), the S&P 500 0.38% and the Nasdaq 0.32%; bitcoin fell 10.7% to $52,560, its lowest since August 2024.",
-     "The NSA urged government and companies to accelerate the switch to post-quantum encryption because AI could find weaknesses in current cryptography; Amazon, Anthropic, Apple, Google, Microsoft, OpenAI, Oracle and Cloudflare backed the guidance.",
-     "For supply chain: ask your IT team for a plan to migrate to NIST post-quantum encryption standards in ERP, EDI and supplier portals; February Brent falls 2.42% to $93.02 and diesel 3.2%."
+     "At 12:37 p.m. ET the S&P 500 was up 0.13% (7,410.98), the Nasdaq 0.52% and the Dow down 0.30%; the semiconductor index gained 4.17%, with Micron +7.2% and Dell +8.3%.",
+     "IDC expects the memory shortage to last through 2027 and prices to rise another 20% to 30% this quarter, and Goldman Sachs upgraded Micron to buy, according to TIKR.",
+     "For supply chain: if you buy servers, laptops or memory, budget 20% to 30% increases in the memory component and secure 2027 volumes now."
     ],
     "bloques": [
      {
-      "t": "How it opened",
-      "x": "Wall Street opened lower. At 10:08 a.m. ET the Dow was down 0.52% at 50,990.30, the S&P 500 0.38% at 7,372.81 and the Nasdaq 0.32% at 24,609.99. Bitcoin fell 10.7% to $52,560, its lowest since August 2024, and cybersecurity stocks such as Cloudflare, Palo Alto Networks and CrowdStrike rose more than 10%, according to Yahoo Finance. Salesforce fell 10.6% on weak guidance, while Dell rose 4.6% and Micron 3.6%; Nvidia fell 2.2% ahead of Jensen Huang’s Senate appearance."
+      "t": "What was expected",
+      "x": "At the open, Wall Street was falling and bitcoin was plunging 11% after the NSA urged an accelerated switch to post-quantum encryption; the market was awaiting Jensen Huang’s public appearance before the Senate Banking Committee."
      },
      {
-      "t": "What is moving the market",
-      "x": "The US National Security Agency (NSA) urged government and companies to accelerate the switch to post-quantum encryption algorithms because advances in AI could find weaknesses in current cryptography; it said there is no immediate threat. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the guidance in a joint statement, according to Yahoo Finance and CNBC. Oil is falling because US crude inventories rose: at 9:58 a.m. ET February Brent stood at $93.02 (−2.42%), WTI at $84.66 (−2.68%) and diesel futures at $3.64 (−3.20%). Gold rose 2.95% to $3,788.10."
+      "t": "How it is going",
+      "x": "At 12:37 p.m. ET the S&P 500 was up 0.13% at 7,410.98, the Nasdaq 0.52% at 24,817.26 and the Dow down 0.30% at 51,102.44. The semiconductor index gained 4.17%: Micron +7.2% and Dell +8.3%, while Nvidia fell 0.4%. Cloudflare (+17%) and Palo Alto Networks (+17%) kept rising on the encryption alert, and bitcoin stood at $53,149 (−9.7%). Salesforce fell 7%. The 10-year Treasury rose to 5.10%."
      },
      {
-      "t": "What to expect",
-      "x": "Today Jensen Huang appears publicly before the Senate Banking Committee. The Challenger report showed an increase in planned layoffs in November. Tomorrow the US jobs report comes out and the Fed decides on December 9."
+      "t": "What surprised",
+      "x": "Chips went from falling in the morning to rising 4% on memory: IDC expects a shortage through 2027 with memory prices up another 20% to 30% this quarter, and Goldman Sachs upgraded Micron to buy; SK hynix rose 8%, according to TIKR. At the Senate, Huang acknowledged that Nvidia chips have been smuggled into China and committed to stopping it, according to Yahoo Finance. Oil kept falling despite new Iranian attacks in Hormuz: February Brent stood at $93.57 (−1.85%) and diesel fell 4%."
      }
     ],
-    "scm": "The NSA alert touches the whole chain: ERP, electronic data interchange (EDI), supplier portals and tracking systems use encryption that will need to be migrated. Ask IT for a systems inventory and a plan to adopt NIST post-quantum standards, and ask your software and logistics providers for their timelines. With diesel down 3.2%, ask for the drop to be reflected in next week’s surcharges."
+    "scm": "Memory will stay expensive throughout 2027: budget 20% to 30% increases in the memory component of servers, laptops and electronic equipment, and negotiate 2027 volumes now. With diesel down 4%, ask your carriers to reflect the drop in next week’s surcharge."
    },
    "pt": {
-    "titular": "O bitcoin despenca 11% após o alerta da NSA sobre criptografia; Wall Street abre em queda e o petróleo cai 2,4%",
+    "titular": "Os chips sobem 4,2% com a memória (Micron +7%, Dell +8%) enquanto Huang admite contrabando no Senado; o peso se enfraquece para 19,72",
     "esencial": [
-     "Às 9h08 (Cidade do México) o Dow caía 0,52% (50.990,30), o S&P 500 0,38% e o Nasdaq 0,32%; o bitcoin caía 10,7% para 52.560 dólares, o menor nível desde agosto de 2024.",
-     "A NSA pediu a governo e empresas que acelerem a mudança para criptografia pós-quântica porque a IA poderia encontrar fraquezas na criptografia atual; Amazon, Anthropic, Apple, Google, Microsoft, OpenAI, Oracle e Cloudflare apoiaram a orientação.",
-     "Para supply chain: peça à sua área de TI um plano para migrar aos padrões de criptografia pós-quântica do NIST em ERP, EDI e portais de fornecedores; o Brent de fevereiro cai 2,42% para 93,02 dólares e o diesel 3,2%."
+     "Às 11h37 (Cidade do México) o S&P 500 subia 0,13% (7.410,98), o Nasdaq 0,52% e o Dow caía 0,30%; o índice de semicondutores ganhava 4,17%, com Micron +7,2% e Dell +8,3%.",
+     "A IDC prevê que a escassez de memória dure até 2027 e que os preços subam mais 20% a 30% neste trimestre, e o Goldman Sachs elevou a Micron para compra, segundo a TIKR.",
+     "Para supply chain: se você compra servidores, laptops ou memória, orce aumentos de 20% a 30% no componente de memória e garanta volumes de 2027 já."
     ],
     "bloques": [
      {
-      "t": "Como abriu",
-      "x": "Wall Street abriu em queda. Às 9h08 (Cidade do México) o Dow caía 0,52% para 50.990,30, o S&P 500 0,38% para 7.372,81 e o Nasdaq 0,32% para 24.609,99. O bitcoin caía 10,7% para 52.560 dólares, o menor nível desde agosto de 2024, e as ações de cibersegurança como Cloudflare, Palo Alto Networks e CrowdStrike subiam mais de 10%, segundo o Yahoo Finance. A Salesforce caía 10,6% por uma projeção fraca, enquanto a Dell subia 4,6% e a Micron 3,6%; a Nvidia caía 2,2% antes do depoimento de Jensen Huang no Senado."
+      "t": "O que se esperava",
+      "x": "Na abertura, Wall Street caía e o bitcoin despencava 11% depois que a NSA pediu acelerar a mudança para criptografia pós-quântica; o mercado esperava o depoimento público de Jensen Huang no Comitê Bancário do Senado."
      },
      {
-      "t": "O que move o mercado",
-      "x": "A Agência de Segurança Nacional dos EUA (NSA) pediu a governo e empresas que acelerem a mudança para algoritmos de criptografia pós-quântica porque os avanços em IA poderiam encontrar fraquezas na criptografia atual; disse que não há ameaça imediata. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle apoiaram a orientação em comunicado conjunto, segundo o Yahoo Finance e a CNBC. O petróleo cai porque os estoques de petróleo dos EUA subiram: às 8h58 o Brent de fevereiro estava a 93,02 dólares (−2,42%), o WTI a 84,66 (−2,68%) e o diesel em futuros a 3,64 (−3,20%). O ouro subia 2,95% para 3.788,10 dólares."
+      "t": "Como vai",
+      "x": "Às 11h37 (Cidade do México) o S&P 500 subia 0,13% para 7.410,98, o Nasdaq 0,52% para 24.817,26 e o Dow caía 0,30% para 51.102,44. O índice de semicondutores ganhava 4,17%: Micron +7,2% e Dell +8,3%, enquanto a Nvidia caía 0,4%. Cloudflare (+17%) e Palo Alto Networks (+17%) seguiam em alta pelo alerta sobre criptografia, e o bitcoin estava em 53.149 dólares (−9,7%). A Salesforce caía 7%. O Treasury de 10 anos subia para 5,10%."
      },
      {
-      "t": "O que se espera",
-      "x": "Hoje Jensen Huang depõe em público no Comitê Bancário do Senado. O relatório da Challenger mostrou aumento nas demissões planejadas em novembro. Amanhã sai o relatório de emprego dos EUA e o Fed decide em 9 de dezembro."
+      "t": "O que surpreendeu",
+      "x": "Os chips passaram de cair de manhã a subir 4% pela memória: a IDC prevê escassez até 2027 com preços de memória em alta de mais 20% a 30% neste trimestre, e o Goldman Sachs elevou a Micron para compra; a SK hynix subiu 8%, segundo a TIKR. No Senado, Huang reconheceu que chips da Nvidia foram contrabandeados para a China e se comprometeu a frear isso, segundo o Yahoo Finance. O petróleo seguia em queda apesar de novos ataques do Irã em Ormuz: o Brent de fevereiro estava a 93,57 dólares (−1,85%) e o diesel caía 4%."
      }
     ],
-    "scm": "O alerta da NSA toca toda a cadeia: ERP, intercâmbio eletrônico de dados (EDI), portais de fornecedores e sistemas de rastreamento usam criptografia que precisará ser migrada. Peça à TI um inventário de sistemas e um plano para adotar os padrões pós-quânticos do NIST, e pergunte a seus fornecedores de software e logística pelo cronograma. Com o diesel em queda de 3,2%, peça que a baixa se reflita nas sobretaxas da próxima semana."
+    "scm": "A memória seguirá cara durante todo 2027: orce aumentos de 20% a 30% no componente de memória de servidores, laptops e equipamentos eletrônicos, e negocie volumes de 2027 já. Com o diesel em queda de 4%, peça às transportadoras que reflitam a baixa na sobretaxa da próxima semana."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: Dow, S&P 500 y Nasdaq bajan; las cripto se desploman por el temor sobre el cifrado (3 dic 2026)",
+     "t": "Yahoo Finance: el Dow baja y el S&P 500 y el Nasdaq suben pese al desplome de las cripto y la audiencia de Huang (3 dic 2026)",
      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
     },
     {
-     "t": "Yahoo Finance: el bitcoin cae a su nivel más bajo en dos años tras la alerta de Washington y las grandes tecnológicas sobre el cifrado (3 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
+     "t": "Yahoo Finance: Nvidia reduce sus pérdidas mientras Huang comparece ante el Congreso; el resto de los chips sube (3 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html"
     },
     {
-     "t": "CNBC: el bitcoin cae 13% por la creciente preocupación sobre la seguridad cuántica (3 dic 2026)",
-     "u": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+     "t": "TIKR: SK hynix sube 8% porque IDC ve escasez de memoria hasta 2027; Goldman eleva a Micron (3 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-soars-8-idc-164402096.html"
+    },
+    {
+     "t": "Yahoo Finance: el bitcoin cae a su nivel más bajo en dos años tras la alerta sobre el cifrado (3 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
     },
     {
      "t": "Reuters: el petróleo baja por el aumento de la oferta frente a los ataques a barcos en el Golfo (3 dic 2026)",
      "u": "https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html"
     },
     {
-     "t": "AP: futuros del oro, 3 dic 2026, 10:00 a. m. (hora de Nueva York)",
-     "u": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-futures-150030149.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (3 dic 2026, 09:08 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (3 dic 2026, 11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-03-apertura-latam",
+   "id": "2026-12-03-mediodia-latam",
    "fecha": "2026-12-03",
-   "momento": "apertura",
+   "momento": "mediodia",
    "mercado": "latam",
-   "hora": "09:10 CDMX",
+   "hora": "11:38 CDMX",
    "es": {
-    "titular": "Las monedas de la región se debilitan con la aversión al riesgo; el Ibovespa baja 0.4% y el oro sube 3%",
+    "titular": "El Ibovespa cae 1.5% y el real y el peso colombiano pierden más de 1%; la plata sube 3.9%",
     "esencial": [
-     "A las 8:53 CDMX el Ibovespa bajaba 0.36% a 172,010.28 puntos y a las 9:08 CDMX el S&P/TSX de Canadá estaba sin cambio (35,409.69).",
-     "A las 9:08 CDMX el dólar subía 0.79% a 3,503.28 pesos colombianos, 0.40% a 1,024.86 pesos chilenos y estaba en 5.59 reales.",
-     "Para supply chain: el petróleo baja 2.4% y el diésel 3.2%; revisa precios de combustibles en la región y escalona los pagos en monedas locales."
+     "A las 11:22 CDMX el Ibovespa bajaba 1.50% a 170,038.11 puntos y a las 11:37 CDMX el S&P/TSX de Canadá estaba sin cambio (35,413.01).",
+     "A las 11:37 CDMX el dólar subía 1.16% a 5.65 reales, 1.13% a 3,515.19 pesos colombianos y 0.73% a 1,028.20 pesos chilenos.",
+     "Para supply chain: con el dólar fuerte frente a todas las monedas de la región, escalona los pagos en moneda local; el cobre está estable en 5.68 dólares por libra."
     ],
     "bloques": [
      {
-      "t": "Cómo abrió",
-      "x": "A las 8:53 CDMX el Ibovespa bajaba 0.36% a 172,010.28 puntos, su tercer día a la baja, y a las 9:08 CDMX el S&P/TSX de Canadá estaba sin cambio en 35,409.69. El dólar subía 0.79% a 3,503.28 pesos colombianos, 0.40% a 1,024.86 pesos chilenos y estaba en 5.59 reales (+0.08%)."
+      "t": "Lo que se esperaba",
+      "x": "En la apertura, el Ibovespa bajaba 0.4% y las monedas de la región se debilitaban con la aversión al riesgo por el desplome del bitcoin."
      },
      {
-      "t": "Lo que mueve al mercado",
-      "x": "La aversión al riesgo por el desplome del bitcoin y la alerta de la NSA sobre el cifrado fortalece al dólar. El oro subía 2.95% a 3,788.10 dólares y la plata 3.88%, mientras el cobre estaba casi sin cambio en 5.66 dólares por libra. El petróleo bajaba 2.4% por más inventarios en EE. UU., lo que pesa sobre el peso colombiano."
+      "t": "Cómo va",
+      "x": "A las 11:22 CDMX el Ibovespa bajaba 1.50% a 170,038.11 puntos, su tercer día a la baja, y a las 11:37 CDMX el S&P/TSX de Canadá estaba sin cambio en 35,413.01. El dólar subía 1.16% a 5.65 reales, 1.13% a 3,515.19 pesos colombianos y 0.73% a 1,028.20 pesos chilenos. La plata subía 3.90%, el oro 2.41% y el cobre 0.17% a 5.68 dólares por libra."
      },
      {
-      "t": "Qué se espera",
-      "x": "Mañana sale el reporte de empleo de EE. UU. y la Fed decide el 9 de diciembre."
+      "t": "Lo que sorprendió",
+      "x": "Las monedas de la región ampliaron su caída aunque Wall Street pasó a terreno positivo con los chips. El petróleo bajaba 1.9% pese a nuevos ataques de Irán en Ormuz."
      }
     ],
-    "scm": "Con el dólar fuerte frente a las monedas de la región, escalona los pagos en pesos colombianos y chilenos. Con el petróleo a la baja, revisa precios de combustibles y petroquímicos antes de cerrar compras."
+    "scm": "Con el dólar fuerte frente al real, el peso colombiano y el chileno, escalona los pagos en moneda local y evita cerrar todo en un solo día. Con la plata y el oro al alza, revisa precios de insumos con metales preciosos."
    },
    "en": {
-    "titular": "Regional currencies weaken on risk aversion; the Ibovespa slips 0.4% and gold rises 3%",
+    "titular": "The Ibovespa falls 1.5% and the real and Colombian peso lose more than 1%; silver rises 3.9%",
     "esencial": [
-     "At 9:53 a.m. ET the Ibovespa was down 0.36% at 172,010.28 points and at 10:08 a.m. ET Canada's S&P/TSX was flat (35,409.69).",
-     "At 10:08 a.m. ET the dollar was up 0.79% at 3,503.28 Colombian pesos, 0.40% at 1,024.86 Chilean pesos and stood at 5.59 reais.",
-     "For supply chain: oil falls 2.4% and diesel 3.2%; check fuel prices in the region and stagger payments in local currencies."
+     "At 12:22 p.m. ET the Ibovespa was down 1.50% at 170,038.11 points and at 12:37 p.m. ET Canada's S&P/TSX was flat (35,413.01).",
+     "At 12:37 p.m. ET the dollar was up 1.16% at 5.65 reais, 1.13% at 3,515.19 Colombian pesos and 0.73% at 1,028.20 Chilean pesos.",
+     "For supply chain: with the dollar strong against all regional currencies, stagger payments in local currency; copper is steady at $5.68 per pound."
     ],
     "bloques": [
      {
-      "t": "How it opened",
-      "x": "At 9:53 a.m. ET the Ibovespa was down 0.36% at 172,010.28 points, its third day of losses, and at 10:08 a.m. ET Canada's S&P/TSX was flat at 35,409.69. The dollar was up 0.79% at 3,503.28 Colombian pesos, 0.40% at 1,024.86 Chilean pesos and stood at 5.59 reais (+0.08%)."
+      "t": "What was expected",
+      "x": "At the open, the Ibovespa was down 0.4% and regional currencies were weakening with risk aversion over the bitcoin plunge."
      },
      {
-      "t": "What is moving the market",
-      "x": "Risk aversion over the bitcoin plunge and the NSA encryption alert is strengthening the dollar. Gold rose 2.95% to $3,788.10 and silver 3.88%, while copper was nearly flat at $5.66 per pound. Oil fell 2.4% on higher US inventories, weighing on the Colombian peso."
+      "t": "How it is going",
+      "x": "At 12:22 p.m. ET the Ibovespa was down 1.50% at 170,038.11 points, its third day of losses, and at 12:37 p.m. ET Canada's S&P/TSX was flat at 35,413.01. The dollar was up 1.16% at 5.65 reais, 1.13% at 3,515.19 Colombian pesos and 0.73% at 1,028.20 Chilean pesos. Silver rose 3.90%, gold 2.41% and copper 0.17% to $5.68 per pound."
      },
      {
-      "t": "What to expect",
-      "x": "Tomorrow the US jobs report comes out and the Fed decides on December 9."
+      "t": "What surprised",
+      "x": "Regional currencies extended their losses even as Wall Street turned positive with chips. Oil fell 1.9% despite new Iranian attacks in Hormuz."
      }
     ],
-    "scm": "With the dollar strong against regional currencies, stagger payments in Colombian and Chilean pesos. With oil falling, check fuel and petrochemical prices before closing purchases."
+    "scm": "With the dollar strong against the real and the Colombian and Chilean pesos, stagger payments in local currency and avoid closing everything on one day. With silver and gold rising, check prices of inputs containing precious metals."
    },
    "pt": {
-    "titular": "As moedas da região se enfraquecem com a aversão ao risco; o Ibovespa cai 0,4% e o ouro sobe 3%",
+    "titular": "O Ibovespa cai 1,5% e o real e o peso colombiano perdem mais de 1%; a prata sobe 3,9%",
     "esencial": [
-     "Às 8h53 (Cidade do México) o Ibovespa caía 0,36% para 172.010,28 pontos e às 9h08 o S&P/TSX do Canadá estava estável (35.409,69).",
-     "Às 9h08 o dólar subia 0,79% para 3.503,28 pesos colombianos, 0,40% para 1.024,86 pesos chilenos e estava em R$ 5,59.",
-     "Para supply chain: o petróleo cai 2,4% e o diesel 3,2%; revise preços de combustíveis na região e escalone os pagamentos em moedas locais."
+     "Às 11h22 (Cidade do México) o Ibovespa caía 1,50% para 170.038,11 pontos e às 11h37 o S&P/TSX do Canadá estava estável (35.413,01).",
+     "Às 11h37 o dólar subia 1,16% para R$ 5,65, 1,13% para 3.515,19 pesos colombianos e 0,73% para 1.028,20 pesos chilenos.",
+     "Para supply chain: com o dólar forte frente a todas as moedas da região, escalone os pagamentos em moeda local; o cobre está estável em 5,68 dólares por libra."
     ],
     "bloques": [
      {
-      "t": "Como abriu",
-      "x": "Às 8h53 (Cidade do México) o Ibovespa caía 0,36% para 172.010,28 pontos, o terceiro dia em queda, e às 9h08 o S&P/TSX do Canadá estava estável em 35.409,69. O dólar subia 0,79% para 3.503,28 pesos colombianos, 0,40% para 1.024,86 pesos chilenos e estava em R$ 5,59 (+0,08%)."
+      "t": "O que se esperava",
+      "x": "Na abertura, o Ibovespa caía 0,4% e as moedas da região se enfraqueciam com a aversão ao risco pela queda do bitcoin."
      },
      {
-      "t": "O que move o mercado",
-      "x": "A aversão ao risco pela queda do bitcoin e o alerta da NSA sobre criptografia fortalece o dólar. O ouro subia 2,95% para 3.788,10 dólares e a prata 3,88%, enquanto o cobre estava quase estável em 5,66 dólares por libra. O petróleo caía 2,4% com mais estoques nos EUA, o que pesa sobre o peso colombiano."
+      "t": "Como vai",
+      "x": "Às 11h22 (Cidade do México) o Ibovespa caía 1,50% para 170.038,11 pontos, o terceiro dia em queda, e às 11h37 o S&P/TSX do Canadá estava estável em 35.413,01. O dólar subia 1,16% para R$ 5,65, 1,13% para 3.515,19 pesos colombianos e 0,73% para 1.028,20 pesos chilenos. A prata subia 3,90%, o ouro 2,41% e o cobre 0,17% para 5,68 dólares por libra."
      },
      {
-      "t": "O que se espera",
-      "x": "Amanhã sai o relatório de emprego dos EUA e o Fed decide em 9 de dezembro."
+      "t": "O que surpreendeu",
+      "x": "As moedas da região ampliaram a queda mesmo com Wall Street passando ao positivo com os chips. O petróleo caía 1,9% apesar de novos ataques do Irã em Ormuz."
      }
     ],
-    "scm": "Com o dólar forte frente às moedas da região, escalone os pagamentos em pesos colombianos e chilenos. Com o petróleo em queda, revise preços de combustíveis e petroquímicos antes de fechar compras."
+    "scm": "Com o dólar forte frente ao real e aos pesos colombiano e chileno, escalone os pagamentos em moeda local e evite fechar tudo num só dia. Com a prata e o ouro em alta, revise preços de insumos com metais preciosos."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (3 dic 2026, 09:08 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (3 dic 2026, 11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
-    },
-    {
-     "t": "AP: futuros del oro, 3 dic 2026, 10:00 a. m. (hora de Nueva York)",
-     "u": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-futures-150030149.html"
     },
     {
      "t": "Reuters: el petróleo baja por el aumento de la oferta frente a los ataques a barcos en el Golfo (3 dic 2026)",
@@ -199,79 +195,79 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-03-apertura-mexico",
+   "id": "2026-12-03-mediodia-mexico",
    "fecha": "2026-12-03",
-   "momento": "apertura",
+   "momento": "mediodia",
    "mercado": "mexico",
-   "hora": "09:10 CDMX",
+   "hora": "11:38 CDMX",
    "es": {
-    "titular": "El peso se debilita a 19.64 con la aversión al riesgo; el IPC queda plano y hoy rige el FIX de 19.6533",
+    "titular": "El peso se debilita 1% a 19.72 y el IPC baja 0.6%; hoy rige el FIX de 19.6533 y mañana el de 19.6127",
     "esencial": [
-     "A las 9:08 CDMX el peso estaba en 19.64 por dólar (+0.62% el dólar); a las 8:48 CDMX el S&P/BMV IPC bajaba 0.07% a 72,026.78 puntos.",
-     "Hoy rige para pagos el FIX de 19.6533 y mañana el de 19.6127; el peso de mercado ya está cerca del FIX de hoy.",
-     "Para supply chain: con el peso más débil por la caída de las cripto y el temor sobre el cifrado, escalona tus compras de dólares; si puedes, paga mañana al FIX de 19.6127."
+     "A las 11:37 CDMX el peso estaba en 19.72 por dólar (+1.02% el dólar); a las 11:17 CDMX el S&P/BMV IPC bajaba 0.57% a 71,666.88 puntos.",
+     "Las monedas de la región también se debilitaban: el dólar subía 1.16% frente al real y 1.13% frente al peso colombiano, con su índice global arriba 0.18%.",
+     "Para supply chain: con el peso arriba de los FIX de hoy (19.6533) y mañana (19.6127), los pagos al FIX salen más baratos que comprar dólares en el mercado; no persigas el tipo de cambio y escalona compras."
     ],
     "bloques": [
      {
-      "t": "Cómo abrió",
-      "x": "A las 8:48 CDMX el S&P/BMV IPC bajaba 0.07% a 72,026.78 puntos: Grupo México subía 1.65% con los metales, mientras Walmex bajaba 0.52% y Cemex subía 0.15%. A las 9:08 CDMX el peso estaba en 19.64 por dólar (+0.62% el dólar), después de cerrar ayer en 19.53."
+      "t": "Lo que se esperaba",
+      "x": "En la apertura, el peso estaba en 19.64 y el IPC casi sin cambio, con aversión al riesgo por el desplome del bitcoin y la alerta de la NSA sobre el cifrado."
      },
      {
-      "t": "Lo que mueve al mercado",
-      "x": "La aversión al riesgo por el desplome del bitcoin y la alerta de la NSA sobre el cifrado fortalecía al dólar: su índice subía 0.22%. Hoy rige para pagos el FIX de 19.6533; el que Banxico determinó ayer, de 19.6127 (−0.21%), según su Sistema de Información Económica, rige mañana."
+      "t": "Cómo va",
+      "x": "A las 11:37 CDMX el peso estaba en 19.72 por dólar (+1.02% el dólar), su nivel más débil de la semana. A las 11:17 CDMX el S&P/BMV IPC bajaba 0.57% a 71,666.88 puntos: Walmex −0.9% y Cemex −0.4%, mientras Grupo México subía 1.0%."
      },
      {
-      "t": "Qué se espera",
-      "x": "Mañana sale el reporte de empleo de EE. UU. y rige el FIX de 19.6127. La Fed decide el 9 de diciembre."
+      "t": "Lo que sorprendió",
+      "x": "El peso amplió su debilidad aunque Wall Street pasó a terreno positivo; las monedas de América Latina se debilitaron en bloque y el Treasury a 10 años subió a 5.10%. Hoy rige para pagos el FIX de 19.6533 y mañana el de 19.6127."
      }
     ],
-    "scm": "Con el peso más débil en la mañana, escalona tus compras de dólares en lugar de hacerlas en un solo día. Si tienes pagos al FIX, mañana se liquidan a 19.6127, cuatro centavos abajo de hoy."
+    "scm": "Con el peso en 19.72, los pagos al FIX de hoy (19.6533) y de mañana (19.6127) salen más baratos que comprar dólares en el mercado: usa el FIX para tus pagos de esta semana y escalona tus compras de dólares de diciembre."
    },
    "en": {
-    "titular": "The peso weakens to 19.64 on risk aversion; the IPC is flat and today the 19.6533 FIX applies",
+    "titular": "The peso weakens 1% to 19.72 and the IPC falls 0.6%; today the 19.6533 FIX applies and tomorrow the 19.6127 one",
     "esencial": [
-     "At 9:08 a.m. Mexico City time the peso stood at 19.64 per dollar (dollar +0.62%); at 8:48 a.m. the S&P/BMV IPC was down 0.07% at 72,026.78 points.",
-     "Today the 19.6533 FIX applies to payments and tomorrow the 19.6127 one; the market peso is already close to today’s FIX.",
-     "For supply chain: with the peso weaker on the crypto drop and encryption fears, stagger your dollar purchases; if you can, pay tomorrow at the 19.6127 FIX."
+     "At 11:37 a.m. Mexico City time the peso stood at 19.72 per dollar (dollar +1.02%); at 11:17 a.m. the S&P/BMV IPC was down 0.57% at 71,666.88 points.",
+     "Regional currencies were also weakening: the dollar rose 1.16% against the real and 1.13% against the Colombian peso, with its global index up 0.18%.",
+     "For supply chain: with the peso above today’s FIX (19.6533) and tomorrow’s (19.6127), payments at the FIX are cheaper than buying dollars in the market; do not chase the rate and stagger purchases."
     ],
     "bloques": [
      {
-      "t": "How it opened",
-      "x": "At 8:48 a.m. Mexico City time the S&P/BMV IPC was down 0.07% at 72,026.78 points: Grupo México rose 1.65% with metals, while Walmex fell 0.52% and Cemex rose 0.15%. At 9:08 a.m. the peso stood at 19.64 per dollar (dollar +0.62%), after closing yesterday at 19.53."
+      "t": "What was expected",
+      "x": "At the open, the peso stood at 19.64 and the IPC was nearly flat, with risk aversion over the bitcoin plunge and the NSA encryption alert."
      },
      {
-      "t": "What is moving the market",
-      "x": "Risk aversion over the bitcoin plunge and the NSA encryption alert was strengthening the dollar: its index rose 0.22%. Today the 19.6533 FIX applies to payments; the one Banxico set yesterday, 19.6127 (−0.21%), according to its Economic Information System, applies tomorrow."
+      "t": "How it is going",
+      "x": "At 11:37 a.m. Mexico City time the peso stood at 19.72 per dollar (dollar +1.02%), its weakest level of the week. At 11:17 a.m. the S&P/BMV IPC was down 0.57% at 71,666.88 points: Walmex −0.9% and Cemex −0.4%, while Grupo México rose 1.0%."
      },
      {
-      "t": "What to expect",
-      "x": "Tomorrow the US jobs report comes out and the 19.6127 FIX applies. The Fed decides on December 9."
+      "t": "What surprised",
+      "x": "The peso extended its weakness even as Wall Street turned positive; Latin American currencies weakened across the board and the 10-year Treasury rose to 5.10%. Today the 19.6533 FIX applies to payments and tomorrow the 19.6127 one."
      }
     ],
-    "scm": "With the peso weaker in the morning, stagger your dollar purchases instead of making them on a single day. If you have payments at the FIX, tomorrow they settle at 19.6127, four cents below today."
+    "scm": "With the peso at 19.72, payments at today’s FIX (19.6533) and tomorrow’s (19.6127) are cheaper than buying dollars in the market: use the FIX for this week’s payments and stagger your December dollar purchases."
    },
    "pt": {
-    "titular": "O peso se enfraquece para 19,64 com a aversão ao risco; o IPC fica estável e hoje vale o FIX de 19,6533",
+    "titular": "O peso se enfraquece 1% para 19,72 e o IPC cai 0,6%; hoje vale o FIX de 19,6533 e amanhã o de 19,6127",
     "esencial": [
-     "Às 9h08 (Cidade do México) o peso estava em 19,64 por dólar (dólar +0,62%); às 8h48 o S&P/BMV IPC caía 0,07% para 72.026,78 pontos.",
-     "Hoje vale para pagamentos o FIX de 19,6533 e amanhã o de 19,6127; o peso de mercado já está perto do FIX de hoje.",
-     "Para supply chain: com o peso mais fraco pela queda das cripto e o temor sobre a criptografia, escalone suas compras de dólares; se puder, pague amanhã ao FIX de 19,6127."
+     "Às 11h37 (Cidade do México) o peso estava em 19,72 por dólar (dólar +1,02%); às 11h17 o S&P/BMV IPC caía 0,57% para 71.666,88 pontos.",
+     "As moedas da região também se enfraqueciam: o dólar subia 1,16% frente ao real e 1,13% frente ao peso colombiano, com seu índice global em alta de 0,18%.",
+     "Para supply chain: com o peso acima dos FIX de hoje (19,6533) e de amanhã (19,6127), os pagamentos ao FIX saem mais baratos que comprar dólares no mercado; não persiga a taxa e escalone compras."
     ],
     "bloques": [
      {
-      "t": "Como abriu",
-      "x": "Às 8h48 (Cidade do México) o S&P/BMV IPC caía 0,07% para 72.026,78 pontos: o Grupo México subia 1,65% com os metais, enquanto a Walmex caía 0,52% e a Cemex subia 0,15%. Às 9h08 o peso estava em 19,64 por dólar (dólar +0,62%), depois de fechar ontem em 19,53."
+      "t": "O que se esperava",
+      "x": "Na abertura, o peso estava em 19,64 e o IPC quase estável, com aversão ao risco pela queda do bitcoin e o alerta da NSA sobre criptografia."
      },
      {
-      "t": "O que move o mercado",
-      "x": "A aversão ao risco pela queda do bitcoin e o alerta da NSA sobre criptografia fortalecia o dólar: seu índice subia 0,22%. Hoje vale para pagamentos o FIX de 19,6533; o definido ontem pelo Banxico, de 19,6127 (−0,21%), segundo seu Sistema de Informação Econômica, vale amanhã."
+      "t": "Como vai",
+      "x": "Às 11h37 (Cidade do México) o peso estava em 19,72 por dólar (dólar +1,02%), seu nível mais fraco da semana. Às 11h17 o S&P/BMV IPC caía 0,57% para 71.666,88 pontos: Walmex −0,9% e Cemex −0,4%, enquanto o Grupo México subia 1,0%."
      },
      {
-      "t": "O que se espera",
-      "x": "Amanhã sai o relatório de emprego dos EUA e vale o FIX de 19,6127. O Fed decide em 9 de dezembro."
+      "t": "O que surpreendeu",
+      "x": "O peso ampliou a fraqueza mesmo com Wall Street passando ao positivo; as moedas da América Latina se enfraqueceram em bloco e o Treasury de 10 anos subiu para 5,10%. Hoje vale para pagamentos o FIX de 19,6533 e amanhã o de 19,6127."
      }
     ],
-    "scm": "Com o peso mais fraco pela manhã, escalone suas compras de dólares em vez de fazê-las num só dia. Se tem pagamentos ao FIX, amanhã eles se liquidam a 19,6127, quatro centavos abaixo de hoje."
+    "scm": "Com o peso em 19,72, os pagamentos ao FIX de hoje (19,6533) e de amanhã (19,6127) saem mais baratos que comprar dólares no mercado: use o FIX para seus pagamentos desta semana e escalone suas compras de dólares de dezembro."
    },
    "fuentes": [
     {
@@ -283,11 +279,7 @@
      "u": "https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?accion=consultarCuadro&idCuadro=CF102&sector=6&locale=es"
     },
     {
-     "t": "Yahoo Finance: Dow, S&P 500 y Nasdaq bajan; las cripto se desploman por el temor sobre el cifrado (3 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (3 dic 2026, 09:08 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (3 dic 2026, 11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -295,8 +287,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "El bitcoin se desploma tras la alerta de la NSA sobre el cifrado; el petróleo cae 2.4% y Wall Street abre a la baja",
-   "resumen": "El jueves trae tres señales para supply chain. La NSA pidió acelerar el cambio a cifrado poscuántico porque la IA podría romper la criptografía actual, y las grandes tecnológicas la respaldaron: ERP, EDI y portales de proveedores tendrán que migrar. El petróleo cae 2.4% y el diésel 3.2% por más inventarios en EE. UU., lo que da margen para bajar recargos de combustible. Y el peso se debilita a 19.64 con la aversión al riesgo; mañana rige un FIX más bajo (19.6127).",
+   "titular": "Los chips suben 4.2% por la escasez de memoria y Huang admite contrabando de chips a China; el peso se debilita a 19.72",
+   "resumen": "A media sesión, el mercado cambió de tono: los chips pasaron de caer a subir 4.2% porque IDC prevé escasez de memoria hasta 2027, con precios de memoria arriba otro 20% a 30% este trimestre. En el Senado, Jensen Huang reconoció que chips de Nvidia han sido contrabandeados a China. El bitcoin seguía 9.7% abajo, el diésel bajaba 4% y el peso se debilitaba a 19.72 por dólar; hoy rige el FIX de 19.6533.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -397,8 +389,8 @@
    ]
   },
   "en": {
-   "titular": "Bitcoin plunges after the NSA encryption alert; oil falls 2.4% and Wall Street opens lower",
-   "resumen": "Thursday brings three signals for supply chain. The NSA urged an accelerated switch to post-quantum encryption because AI could break current cryptography, and Big Tech backed it: ERP, EDI and supplier portals will need to migrate. Oil falls 2.4% and diesel 3.2% on higher US inventories, leaving room to lower fuel surcharges. And the peso weakens to 19.64 on risk aversion; tomorrow a lower FIX applies (19.6127).",
+   "titular": "Chips rise 4.2% on the memory shortage and Huang admits chip smuggling into China; the peso weakens to 19.72",
+   "resumen": "At midday the market changed tone: chips went from falling to rising 4.2% because IDC expects a memory shortage through 2027, with memory prices up another 20% to 30% this quarter. At the Senate, Jensen Huang acknowledged that Nvidia chips have been smuggled into China. Bitcoin was still down 9.7%, diesel fell 4% and the peso weakened to 19.72 per dollar; today the 19.6533 FIX applies.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -499,8 +491,8 @@
    ]
   },
   "pt": {
-   "titular": "O bitcoin despenca após o alerta da NSA sobre criptografia; o petróleo cai 2,4% e Wall Street abre em queda",
-   "resumen": "A quinta traz três sinais para supply chain. A NSA pediu acelerar a mudança para criptografia pós-quântica porque a IA poderia quebrar a criptografia atual, e as grandes empresas de tecnologia a apoiaram: ERP, EDI e portais de fornecedores terão de migrar. O petróleo cai 2,4% e o diesel 3,2% com mais estoques nos EUA, o que dá margem para reduzir sobretaxas de combustível. E o peso se enfraquece para 19,64 com a aversão ao risco; amanhã vale um FIX mais baixo (19,6127).",
+   "titular": "Os chips sobem 4,2% pela escassez de memória e Huang admite contrabando de chips para a China; o peso se enfraquece para 19,72",
+   "resumen": "No meio da sessão o mercado mudou de tom: os chips passaram de cair a subir 4,2% porque a IDC prevê escassez de memória até 2027, com preços de memória em alta de mais 20% a 30% neste trimestre. No Senado, Jensen Huang reconheceu que chips da Nvidia foram contrabandeados para a China. O bitcoin seguia 9,7% abaixo, o diesel caía 4% e o peso se enfraquecia para 19,72 por dólar; hoje vale o FIX de 19,6533.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -606,8 +598,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 72026.78,
-   "cambio": -0.07,
+   "valor": 71666.88,
+   "cambio": -0.57,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -615,8 +607,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7372.81,
-   "cambio": -0.38,
+   "valor": 7410.98,
+   "cambio": 0.13,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -624,8 +616,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 24609.99,
-   "cambio": -0.32,
+   "valor": 24817.26,
+   "cambio": 0.52,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -633,8 +625,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 50990.3,
-   "cambio": -0.52,
+   "valor": 51102.44,
+   "cambio": -0.3,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -642,8 +634,8 @@
    "nombre": "Euro Stoxx 50",
    "name_en": "Euro Stoxx 50",
    "grupo": "bolsa",
-   "valor": 6204.54,
-   "cambio": -0.1,
+   "valor": 6221.01,
+   "cambio": 0.17,
    "unidad": "puntos",
    "name_pt": "Euro Stoxx 50"
   },
@@ -669,8 +661,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.64,
-   "cambio": 0.62,
+   "valor": 19.72,
+   "cambio": 1.02,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -678,8 +670,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0819,
-   "cambio": -0.23,
+   "valor": 1.0817,
+   "cambio": -0.25,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -687,8 +679,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 160.59,
-   "cambio": -0.11,
+   "valor": 160.77,
+   "cambio": 0.01,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -696,8 +688,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 84.66,
-   "cambio": -2.68,
+   "valor": 85.15,
+   "cambio": -2.12,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -705,8 +697,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 93.02,
-   "cambio": -2.42,
+   "valor": 93.57,
+   "cambio": -1.85,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -723,8 +715,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3788.1,
-   "cambio": 2.95,
+   "valor": 3768.1,
+   "cambio": 2.41,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -732,8 +724,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.66,
-   "cambio": -0.2,
+   "valor": 5.68,
+   "cambio": 0.17,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -741,8 +733,8 @@
    "nombre": "Treasury 10 años",
    "name_en": "10-yr Treasury",
    "grupo": "bono",
-   "valor": 5.06,
-   "cambio": -1,
+   "valor": 5.1,
+   "cambio": 2,
    "unidad": "%",
    "name_pt": "Título do Tesouro 10 anos"
   },
@@ -768,8 +760,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 52559.77,
-   "cambio": -10.72,
+   "valor": 53149.27,
+   "cambio": -9.71,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
