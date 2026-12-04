@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-04-premercado-global",
+   "fecha": "2026-12-04",
+   "momento": "premercado",
+   "mercado": "global",
+   "titular_es": "Los futuros del Nasdaq caen 1.9% porque OpenAI quedó 20% abajo de su meta de ingresos; el KOSPI se desploma 5% antes del reporte de empleo",
+   "titular_en": "Nasdaq futures fall 1.9% as OpenAI comes in 20% below its revenue target; the KOSPI plunges 5% ahead of the jobs report",
+   "titular_pt": "Os futuros do Nasdaq caem 1,9% porque a OpenAI ficou 20% abaixo da meta de receita; o KOSPI despenca 5% antes do relatório de emprego"
+  },
+  {
+   "id": "2026-12-04-premercado-latam",
+   "fecha": "2026-12-04",
+   "momento": "premercado",
+   "mercado": "latam",
+   "titular_es": "El real se debilita 1% en la madrugada tras la caída del Ibovespa; el cobre baja 2.1% y la plata 6%",
+   "titular_en": "The real weakens 1% overnight after the Ibovespa’s drop; copper falls 2.1% and silver 6%",
+   "titular_pt": "O real se enfraquece 1% na madrugada após a queda do Ibovespa; o cobre cai 2,1% e a prata 6%"
+  },
+  {
+   "id": "2026-12-04-premercado-mexico",
+   "fecha": "2026-12-04",
+   "momento": "premercado",
+   "mercado": "mexico",
+   "titular_es": "El peso se debilita a 19.83 por la aversión al riesgo; hoy rige el FIX de 19.6127 y el lunes el de 19.6772",
+   "titular_en": "The peso weakens to 19.83 on risk aversion; today the 19.6127 FIX applies and on Monday the 19.6772 one",
+   "titular_pt": "O peso se enfraquece para 19,83 pela aversão ao risco; hoje vale o FIX de 19,6127 e na segunda o de 19,6772"
+  },
+  {
    "id": "2026-12-03-cierre-global",
    "fecha": "2026-12-03",
    "momento": "cierre",
@@ -782,33 +809,6 @@
    "titular_es": "El peso cierra en 19.41, su nivel más débil en semanas, y el IPC termina plano; mañana rige un FIX de 19.1648",
    "titular_en": "The peso closes at 19.41, its weakest in weeks, and the IPC ends flat; a 19.1648 FIX applies tomorrow",
    "titular_pt": "O peso fecha em 19,41, o nível mais fraco em semanas, e o IPC termina estável; amanhã vale um FIX de 19,1648"
-  },
-  {
-   "id": "2026-11-24-mediodia-global",
-   "fecha": "2026-11-24",
-   "momento": "mediodia",
-   "mercado": "global",
-   "titular_es": "Los chips caen 7.4% y la plata 5.7%, pero la confianza del consumidor de EE. UU. sube a su nivel más alto en casi dos años",
-   "titular_en": "Chips fall 7.4% and silver 5.7%, but US consumer confidence rises to its highest in nearly two years",
-   "titular_pt": "Os chips caem 7,4% e a prata 5,7%, mas a confiança do consumidor dos EUA sobe ao maior nível em quase dois anos"
-  },
-  {
-   "id": "2026-11-24-mediodia-latam",
-   "fecha": "2026-11-24",
-   "momento": "mediodia",
-   "mercado": "latam",
-   "titular_es": "El peso colombiano se desploma 3.6% y Chile cae 3.2% con el cobre; el real devuelve su ganancia",
-   "titular_en": "The Colombian peso plunges 3.6% and Chile falls 3.2% with copper; the real gives back its gain",
-   "titular_pt": "O peso colombiano despenca 3,6% e o Chile cai 3,2% com o cobre; o real devolve o ganho"
-  },
-  {
-   "id": "2026-11-24-mediodia-mexico",
-   "fecha": "2026-11-24",
-   "momento": "mediodia",
-   "mercado": "mexico",
-   "titular_es": "El peso se debilita a 19.42 junto con las monedas de la región; el IPC sube 0.5%",
-   "titular_en": "The peso weakens to 19.42 along with regional currencies; the IPC rises 0.5%",
-   "titular_pt": "O peso se enfraquece para 19,42 com as moedas da região; o IPC sobe 0,5%"
   }
  ]
 }
