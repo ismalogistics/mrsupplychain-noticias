@@ -1,48 +1,122 @@
 {
- "actualizado": "2026-12-03T21:19:12Z",
- "fecha": "2026-12-03",
+ "actualizado": "2026-12-04T15:11:42Z",
+ "fecha": "2026-12-04",
  "titular": {
-  "es": "Cierre: los chips suben 3.9% por la memoria, la ciberseguridad hasta 14% y el diésel cae 4.7%",
-  "en": "Close: chips rise 3.9% on memory, cybersecurity up to 14% and diesel falls 4.7%",
-  "pt": "Fechamento: os chips sobem 3,9% pela memória, a cibersegurança até 14% e o diesel cai 4,7%"
+  "es": "Viernes: los chips se desploman por el reporte sobre OpenAI, EE. UU. pierde empleos en mensajería y el diésel sigue a la baja",
+  "en": "Friday: chips plunge on the OpenAI report, the US loses courier jobs and diesel keeps falling",
+  "pt": "Sexta: os chips despencam pelo relatório sobre a OpenAI, os EUA perdem empregos em entregas e o diesel segue em queda"
  },
  "items": [
   {
-   "id": "servidores",
-   "dir": "up",
+   "id": "semis",
+   "dir": "down",
    "calor": 3,
    "mx": true,
-   "latam": true,
-   "es": "Tecnología y ciberseguridad",
-   "en": "Technology and cybersecurity",
-   "pt": "Tecnologia e cibersegurança",
+   "latam": false,
+   "es": "Semiconductores y electrónica",
+   "en": "Semiconductors and electronics",
+   "pt": "Semicondutores e eletrônica",
    "titular": {
-    "es": "Palo Alto sube 14% y Cloudflare 13% por la alerta del cifrado; el bitcoin cae 11.6% a su mínimo en dos años",
-    "en": "Palo Alto rises 14% and Cloudflare 13% on the encryption alert; bitcoin falls 11.6% to a two-year low",
-    "pt": "Palo Alto sobe 14% e Cloudflare 13% pelo alerta de criptografia; o bitcoin cai 11,6% à mínima em dois anos"
+    "es": "Los chips se desploman 6.4% porque OpenAI quedó casi 20% abajo de su meta de ingresos: Nvidia −8%, AMD −9%",
+    "en": "Chips plunge 6.4% as OpenAI came in almost 20% below its revenue target: Nvidia −8%, AMD −9%",
+    "pt": "Os chips despencam 6,4% porque a OpenAI ficou quase 20% abaixo da meta de receita: Nvidia −8%, AMD −9%"
    },
    "x": {
-    "es": "Palo Alto Networks cerró con +14.2% y Cloudflare con +13.3% (15:00 CDMX), después de que empresas de tecnología de EE. UU. pidieron acelerar el cambio a cifrado poscuántico, según Reuters. Dell subió 5.3% porque traslada a sus servidores el alza de la memoria, según TIKR. El bitcoin cayó 11.6% a 52,059 dólares, su nivel más bajo en dos años.",
-    "en": "Palo Alto Networks closed +14.2% and Cloudflare +13.3% (4:00 p.m. ET), after US tech companies urged an accelerated switch to post-quantum encryption, according to Reuters. Dell rose 5.3% as it passes higher memory costs on to its servers, according to TIKR. Bitcoin fell 11.6% to $52,059, its lowest level in two years.",
-    "pt": "A Palo Alto Networks fechou com +14,2% e a Cloudflare com +13,3% (15h00 de Cidade do México), depois que empresas de tecnologia dos EUA pediram acelerar a mudança para criptografia pós-quântica, segundo a Reuters. A Dell subiu 5,3% porque repassa aos servidores a alta da memória, segundo a TIKR. O bitcoin caiu 11,6% para 52.059 dólares, seu nível mais baixo em dois anos."
+    "es": "The Wall Street Journal reportó que los ingresos anualizados de OpenAI se estancaron en 50,000 millones de dólares, casi 20% abajo de su meta interna, según Investing.com. A las 9:08 CDMX el índice de semiconductores caía 6.41%: AMD −8.9%, Nvidia −8.1%, Broadcom −8.0%, Intel −7.6% y Micron −6.4%. En Asia el KOSPI de Corea cayó 5%.",
+    "en": "The Wall Street Journal reported that OpenAI’s annualized revenue stalled at $50 billion, almost 20% below its internal target, according to Investing.com. At 10:08 a.m. ET the semiconductor index fell 6.41%: AMD −8.9%, Nvidia −8.1%, Broadcom −8.0%, Intel −7.6% and Micron −6.4%. In Asia South Korea’s KOSPI fell 5%.",
+    "pt": "O The Wall Street Journal informou que a receita anualizada da OpenAI estagnou em 50 bilhões de dólares, quase 20% abaixo da meta interna, segundo a Investing.com. Às 9h08 (Cidade do México) o índice de semicondutores caía 6,41%: AMD −8,9%, Nvidia −8,1%, Broadcom −8,0%, Intel −7,6% e Micron −6,4%. Na Ásia o KOSPI da Coreia caiu 5%."
    },
    "scm": {
-    "es": "Pide a tus proveedores de software y equipo su plan de migración a cifrado poscuántico, y espera precios de servidores más altos por la memoria.",
-    "en": "Ask your software and equipment suppliers for their post-quantum encryption migration plan, and expect higher server prices because of memory.",
-    "pt": "Peça aos fornecedores de software e equipamentos o plano de migração para criptografia pós-quântica, e espere preços de servidores mais altos pela memória."
+    "es": "La caída en bolsa no abarata la memoria: IDC ve escasez hasta 2027. Mantén tus pedidos de 2027 y vigila si los grandes compradores de IA recortan pedidos, lo que liberaría capacidad.",
+    "en": "The stock drop does not make memory cheaper: IDC sees a shortage through 2027. Keep your 2027 orders and watch whether big AI buyers cut orders, which would free capacity.",
+    "pt": "A queda na bolsa não barateia a memória: a IDC vê escassez até 2027. Mantenha seus pedidos de 2027 e observe se os grandes compradores de IA cortam pedidos, o que liberaria capacidade."
    },
    "fuentes": [
     {
-     "t": "Reuters: Wall Street cierra mixto después de que senadores cuestionan al director de Nvidia (3 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html"
+     "t": "Investing.com: las acciones de chips de IA caen en el mundo tras el reporte de que OpenAI quedó abajo de su meta de ingresos (4 dic 2026)",
+     "u": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html"
     },
     {
-     "t": "Yahoo Finance: el bitcoin cae a su nivel más bajo en dos años tras la alerta sobre el cifrado (3 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
+     "t": "Reuters: los futuros de Wall Street retroceden porque un reporte sobre OpenAI reaviva las dudas sobre la IA (4 dic 2026)",
+     "u": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
     },
     {
-     "t": "TIKR: SK hynix sube 8% porque IDC ve escasez de memoria hasta 2027; Goldman eleva a Micron (3 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-soars-8-idc-164402096.html"
+     "t": "Yahoo Finance: índices, divisas y materias primas (4 dic 2026, 09:08 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
+    }
+   ]
+  },
+  {
+   "id": "servidores",
+   "dir": "down",
+   "calor": 3,
+   "mx": false,
+   "latam": false,
+   "es": "Centros de datos e IA",
+   "en": "Data centers and AI",
+   "pt": "Data centers e IA",
+   "titular": {
+    "es": "Oracle cae 6.6% y Dell 6.4% por las dudas sobre el gasto en IA; Anthropic entrará al Nasdaq-100",
+    "en": "Oracle falls 6.6% and Dell 6.4% on doubts about AI spending; Anthropic will join the Nasdaq-100",
+    "pt": "A Oracle cai 6,6% e a Dell 6,4% pelas dúvidas sobre o gasto em IA; a Anthropic entrará no Nasdaq-100"
+   },
+   "x": {
+    "es": "A las 9:08 CDMX Oracle bajaba 6.6% y Dell 6.4%; las nubes de IA CoreWeave, Nebius e IREN caían entre 6.2% y 7.5% en preapertura, según Reuters. El reporte sobre OpenAI reavivó dudas sobre quién financia la construcción de centros de datos. La Bolsa de Nasdaq anunció que Anthropic entrará al Nasdaq-100 el 21 de diciembre, según Yahoo Finance.",
+    "en": "At 10:08 a.m. ET Oracle was down 6.6% and Dell 6.4%; AI clouds CoreWeave, Nebius and IREN fell between 6.2% and 7.5% before the bell, according to Reuters. The OpenAI report revived doubts about who funds data-center construction. Nasdaq announced that Anthropic will join the Nasdaq-100 on December 21, according to Yahoo Finance.",
+    "pt": "Às 9h08 (Cidade do México) a Oracle caía 6,6% e a Dell 6,4%; as nuvens de IA CoreWeave, Nebius e IREN caíam entre 6,2% e 7,5% no pré-mercado, segundo a Reuters. O relatório sobre a OpenAI reacendeu dúvidas sobre quem financia a construção de data centers. A Nasdaq anunciou que a Anthropic entrará no Nasdaq-100 em 21 de dezembro, segundo o Yahoo Finance."
+   },
+   "scm": {
+    "es": "Si suministras a proyectos de centros de datos (energía, enfriamiento, construcción), confirma calendarios y anticipos de tus clientes antes de comprometer inventario.",
+    "en": "If you supply data-center projects (power, cooling, construction), confirm your customers’ schedules and deposits before committing inventory.",
+    "pt": "Se você fornece para projetos de data centers (energia, refrigeração, construção), confirme cronogramas e adiantamentos dos clientes antes de comprometer estoque."
+   },
+   "fuentes": [
+    {
+     "t": "Reuters: los futuros de Wall Street retroceden porque un reporte sobre OpenAI reaviva las dudas sobre la IA (4 dic 2026)",
+     "u": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
+    },
+    {
+     "t": "Yahoo Finance: Wall Street cae por el reporte sobre OpenAI y un dato de empleo débil (4 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (4 dic 2026, 09:08 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
+    }
+   ]
+  },
+  {
+   "id": "paqueteria",
+   "dir": "down",
+   "calor": 2,
+   "mx": false,
+   "latam": false,
+   "es": "Retail y última milla",
+   "en": "Retail and last mile",
+   "pt": "Varejo e última milha",
+   "titular": {
+    "es": "EE. UU. pierde 6,000 empleos en noviembre y la mensajería recorta 22,000 en plena temporada alta",
+    "en": "The US loses 6,000 jobs in November and couriers cut 22,000 in the peak season",
+    "pt": "Os EUA perdem 6.000 empregos em novembro e as entregas cortam 22.000 em plena alta temporada"
+   },
+   "x": {
+    "es": "EE. UU. perdió 6,000 empleos en noviembre contra 90,000 esperados; octubre se revisó a 144,000 y el desempleo bajó a 4.0%. Las empresas de mensajería y paquetería perdieron 22,000 empleos tras subir en octubre, y la manufactura sumó 13,000, según Stock Titan con datos del BLS.",
+    "en": "The US lost 6,000 jobs in November versus 90,000 expected; October was revised to 144,000 and unemployment fell to 4.0%. Couriers and messengers lost 22,000 jobs after rising in October, and manufacturing added 13,000, according to Stock Titan with BLS data.",
+    "pt": "Os EUA perderam 6.000 empregos em novembro contra 90.000 esperados; outubro foi revisado para 144.000 e o desemprego caiu para 4,0%. As empresas de entregas e encomendas perderam 22.000 empregos após subir em outubro, e a manufatura somou 13.000, segundo a Stock Titan com dados do BLS."
+   },
+   "scm": {
+    "es": "Confirma con tus paqueterías la capacidad de diciembre y las fechas límite de envío navideño; ten un transportista alterno para la última milla.",
+    "en": "Confirm December capacity and holiday shipping cutoffs with your parcel carriers; have a backup last-mile carrier.",
+    "pt": "Confirme com as transportadoras de encomendas a capacidade de dezembro e as datas-limite de envio de Natal; tenha uma transportadora alternativa para a última milha."
+   },
+   "fuentes": [
+    {
+     "t": "Stock Titan: EE. UU. pierde 6,000 empleos en noviembre y el desempleo baja a 4.0% (4 dic 2026)",
+     "u": "https://www.stocktitan.net/articles/november-2026-jobs-report"
+    },
+    {
+     "t": "Yahoo Finance: Wall Street cae por el reporte sobre OpenAI y un dato de empleo débil (4 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
     }
    ]
   },
@@ -56,14 +130,14 @@
    "en": "Energy and fuels",
    "pt": "Energia e combustíveis",
    "titular": {
-    "es": "El Brent cierra en 92.94 (−2.5%) y el diésel cae 4.7% por producción récord en EE. UU.",
-    "en": "Brent settles at $92.94 (−2.5%) and diesel falls 4.7% on record US production",
-    "pt": "O Brent fecha a 92,94 (−2,5%) e o diesel cai 4,7% com produção recorde nos EUA"
+    "es": "El Brent cae 2.2% a 90.87 y el diésel 3.3% por más inventarios en EE. UU.",
+    "en": "Brent falls 2.2% to $90.87 and diesel 3.3% on higher US inventories",
+    "pt": "O Brent cai 2,2% para 90,87 e o diesel 3,3% com mais estoques nos EUA"
    },
    "x": {
-    "es": "El Brent cerró en 92.94 dólares (−2.5%) y el WTI en 84.36 (−3%), por inventarios más altos y producción récord en EE. UU. por sexta semana, según Reuters; el diésel en futuros terminó en 3.59 dólares por galón (−4.7%, 15:05 CDMX). Los ataques a petroleros en Ormuz siguen y ponen un piso a los precios.",
-    "en": "Brent settled at $92.94 (−2.5%) and WTI at $84.36 (−3%), on higher inventories and record US production for a sixth week, according to Reuters; diesel futures ended at $3.59 a gallon (−4.7%, 4:05 p.m. ET). Attacks on tankers in Hormuz continue and put a floor under prices.",
-    "pt": "O Brent fechou a 92,94 dólares (−2,5%) e o WTI a 84,36 (−3%), com estoques maiores e produção recorde nos EUA pela sexta semana, segundo a Reuters; o diesel em futuros terminou a 3,59 dólares por galão (−4,7%, 15h05 de Cidade do México). Os ataques a petroleiros em Ormuz continuam e põem um piso nos preços."
+    "es": "A las 8:57 CDMX el Brent de febrero estaba en 90.87 dólares (−2.23%), el WTI en 82.37 (−2.36%) y el diésel en futuros en 3.47 dólares por galón (−3.25%). Los inventarios de EE. UU. compensan los riesgos por los ataques a petroleros en Ormuz; analistas citados por InvestorsHub ven que el mercado se enfoca en el exceso de oferta de 2027.",
+    "en": "At 9:57 a.m. ET February Brent stood at $90.87 (−2.23%), WTI at $82.37 (−2.36%) and diesel futures at $3.47 a gallon (−3.25%). US inventories offset the risks from tanker attacks in Hormuz; analysts cited by InvestorsHub see the market focusing on the 2027 supply surplus.",
+    "pt": "Às 8h57 (Cidade do México) o Brent de fevereiro estava a 90,87 dólares (−2,23%), o WTI a 82,37 (−2,36%) e o diesel em futuros a 3,47 dólares por galão (−3,25%). Os estoques dos EUA compensam os riscos dos ataques a petroleiros em Ormuz; analistas citados pela InvestorsHub veem o mercado focado no excesso de oferta de 2027."
    },
    "scm": {
     "es": "Pide a tus transportistas que reflejen la baja del diésel en el recargo de la próxima semana; si mueves carga por el Golfo Pérsico, confirma recargos por riesgo de guerra.",
@@ -72,96 +146,18 @@
    },
    "fuentes": [
     {
-     "t": "Reuters: el petróleo cierra 2 dólares abajo por más oferta pese a los ataques a petroleros en el Golfo (3 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html"
+     "t": "InvestorsHub: el petróleo extiende su baja porque los inventarios de EE. UU. compensan los riesgos en Medio Oriente (4 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-prices-extend-losses-rising-094635391.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 3 dic 2026)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (4 dic 2026, 09:08 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
-    }
-   ]
-  },
-  {
-   "id": "semis",
-   "dir": "up",
-   "calor": 3,
-   "mx": false,
-   "latam": false,
-   "es": "Semiconductores y electrónica",
-   "en": "Semiconductors and electronics",
-   "pt": "Semicondutores e eletrônica",
-   "titular": {
-    "es": "Los chips suben 3.9% por la escasez de memoria: AMD +7% y Micron +6%; Nvidia baja tras la audiencia de Huang",
-    "en": "Chips rise 3.9% on the memory shortage: AMD +7% and Micron +6%; Nvidia falls after Huang’s hearing",
-    "pt": "Os chips sobem 3,9% pela escassez de memória: AMD +7% e Micron +6%; a Nvidia cai após o depoimento de Huang"
-   },
-   "x": {
-    "es": "El índice de semiconductores cerró con +3.90%: AMD +7.1% y Micron +5.8%, mientras Nvidia bajó 0.8% (15:00 CDMX). IDC prevé escasez de memoria hasta 2027 con precios arriba otro 20% a 30% este trimestre, según TIKR. En su primera comparecencia pública ante el Senado, Jensen Huang reconoció que chips de Nvidia han sido contrabandeados a China y se comprometió a frenarlo, según Yahoo Finance.",
-    "en": "The semiconductor index closed +3.90%: AMD +7.1% and Micron +5.8%, while Nvidia fell 0.8% (4:00 p.m. ET). IDC expects a memory shortage through 2027 with prices up another 20% to 30% this quarter, according to TIKR. In his first public appearance before the Senate, Jensen Huang acknowledged that Nvidia chips have been smuggled into China and committed to stopping it, according to Yahoo Finance.",
-    "pt": "O índice de semicondutores fechou com +3,90%: AMD +7,1% e Micron +5,8%, enquanto a Nvidia caiu 0,8% (15h00 de Cidade do México). A IDC prevê escassez de memória até 2027 com preços em alta de mais 20% a 30% neste trimestre, segundo a TIKR. Em seu primeiro depoimento público no Senado, Jensen Huang reconheceu que chips da Nvidia foram contrabandeados para a China e se comprometeu a frear isso, segundo o Yahoo Finance."
-   },
-   "scm": {
-    "es": "Presupuesta aumentos de 20% a 30% en memoria y asegura volúmenes de 2027; si compras GPU para operar fuera de EE. UU., pide documentación de cumplimiento de exportación.",
-    "en": "Budget 20% to 30% increases in memory and secure 2027 volumes; if you buy GPUs to operate outside the US, ask for export-compliance documentation.",
-    "pt": "Orce aumentos de 20% a 30% em memória e garanta volumes de 2027; se você compra GPUs para operar fora dos EUA, peça documentação de compliance de exportação."
-   },
-   "fuentes": [
-    {
-     "t": "Reuters: Wall Street cierra mixto después de que senadores cuestionan al director de Nvidia (3 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html"
-    },
-    {
-     "t": "TIKR: SK hynix sube 8% porque IDC ve escasez de memoria hasta 2027; Goldman eleva a Micron (3 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-soars-8-idc-164402096.html"
-    },
-    {
-     "t": "Yahoo Finance: el Dow baja y el S&P 500 y el Nasdaq suben con la audiencia de Nvidia y el desplome del bitcoin (3 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 3 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/"
-    }
-   ]
-  },
-  {
-   "id": "retail",
-   "dir": "mixed",
-   "calor": 2,
-   "mx": true,
-   "latam": false,
-   "es": "Consumo y retail",
-   "en": "Consumer and retail",
-   "pt": "Consumo e varejo",
-   "titular": {
-    "es": "Kroger cierra con +1.2% y Dollar General con +0.5% tras caer en la apertura; Salesforce pierde 4.9%",
-    "en": "Kroger closes +1.2% and Dollar General +0.5% after falling at the open; Salesforce loses 4.9%",
-    "pt": "A Kroger fecha com +1,2% e a Dollar General com +0,5% após cair na abertura; a Salesforce perde 4,9%"
-   },
-   "x": {
-    "es": "Kroger cerró con +1.2% y Dollar General con +0.5% (15:00 CDMX), después de caer cerca de 3% en la apertura; Dollar General decepcionó con su guía del cuarto trimestre porque se frena el crecimiento de ventas, según Proactive. Salesforce perdió 4.9% tras pronosticar ingresos del cuarto trimestre por debajo de lo esperado, según Reuters.",
-    "en": "Kroger closed +1.2% and Dollar General +0.5% (4:00 p.m. ET), after falling about 3% at the open; Dollar General disappointed with its fourth-quarter guidance as sales growth slows, according to Proactive. Salesforce lost 4.9% after forecasting fourth-quarter revenue below expectations, according to Reuters.",
-    "pt": "A Kroger fechou com +1,2% e a Dollar General com +0,5% (15h00 de Cidade do México), depois de cair cerca de 3% na abertura; a Dollar General decepcionou com sua orientação do quarto trimestre porque o crescimento das vendas desacelera, segundo a Proactive. A Salesforce perdeu 4,9% após projetar receita do quarto trimestre abaixo do esperado, segundo a Reuters."
-   },
-   "scm": {
-    "es": "Si surtes a cadenas de descuento en EE. UU., espera pedidos más cautelosos para el primer trimestre y ajusta tu plan de producción.",
-    "en": "If you supply US discount chains, expect more cautious first-quarter orders and adjust your production plan.",
-    "pt": "Se você abastece redes de desconto nos EUA, espere pedidos mais cautelosos para o primeiro trimestre e ajuste seu plano de produção."
-   },
-   "fuentes": [
-    {
-     "t": "Proactive: Dollar General cae porque se frena el crecimiento de ventas y decepciona su guía del cuarto trimestre (3 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/dollar-general-shares-fall-sales-162900867.html"
-    },
-    {
-     "t": "Reuters: Wall Street cierra mixto después de que senadores cuestionan al director de Nvidia (3 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html"
     }
    ]
   },
   {
    "id": "mineria",
-   "dir": "up",
+   "dir": "down",
    "calor": 2,
    "mx": true,
    "latam": true,
@@ -169,28 +165,63 @@
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "La plata cierra con +3.4% y el oro con +2.4% a 3,766 dólares; el cobre, en 5.69",
-    "en": "Silver closes +3.4% and gold +2.4% at $3,766; copper at $5.69",
-    "pt": "A prata fecha com +3,4% e o ouro com +2,4% a 3.766 dólares; o cobre, a 5,69"
+    "es": "El cobre baja 1.2% a 5.63 y la plata 1.8% con un dólar firme y la Fed por subir tasas",
+    "en": "Copper falls 1.2% to $5.63 and silver 1.8% with a firm dollar and the Fed set to hike",
+    "pt": "O cobre cai 1,2% para 5,63 e a prata 1,8% com o dólar firme e o Fed prestes a subir juros"
    },
    "x": {
-    "es": "La plata subió 3.41% a 46.25 dólares, el oro 2.36% a 3,766.30 y el cobre 0.33% a 5.69 dólares por libra (15:05 CDMX). Grupo México cerró con +0.2% y el S&P/TSX de Canadá con +0.18%.",
-    "en": "Silver rose 3.41% to $46.25, gold 2.36% to $3,766.30 and copper 0.33% to $5.69 per pound (4:05 p.m. ET). Grupo México closed +0.2% and Canada’s S&P/TSX +0.18%.",
-    "pt": "A prata subiu 3,41% para 46,25 dólares, o ouro 2,36% para 3.766,30 e o cobre 0,33% para 5,69 dólares por libra (15h05 de Cidade do México). O Grupo México fechou com +0,2% e o S&P/TSX do Canadá com +0,18%."
+    "es": "A las 8:58 CDMX el cobre bajaba 1.18% a 5.63 dólares por libra, la plata 1.82% a 45.54 y el oro 0.50% a 3,752.10, después de caer hasta 6% la plata en la madrugada. Las expectativas de un alza de la Fed pesan sobre los metales, según InvestorsHub. Grupo México bajaba 0.3% en la BMV.",
+    "en": "At 9:58 a.m. ET copper was down 1.18% at $5.63 per pound, silver 1.82% at $45.54 and gold 0.50% at $3,752.10, after silver fell as much as 6% overnight. Expectations of a Fed hike weigh on metals, according to InvestorsHub. Grupo México fell 0.3% on the Mexican exchange.",
+    "pt": "Às 8h58 (Cidade do México) o cobre caía 1,18% para 5,63 dólares por libra, a prata 1,82% para 45,54 e o ouro 0,50% para 3.752,10, depois de a prata cair até 6% na madrugada. As expectativas de alta do Fed pesam sobre os metais, segundo a InvestorsHub. O Grupo México caía 0,3% na bolsa mexicana."
    },
    "scm": {
-    "es": "Con la plata y el oro al alza, revisa precios de insumos electrónicos con metales preciosos; el cobre sigue cerca de máximos.",
-    "en": "With silver and gold rising, check prices of electronic inputs containing precious metals; copper remains near highs.",
-    "pt": "Com a prata e o ouro em alta, revise preços de insumos eletrônicos com metais preciosos; o cobre segue perto das máximas."
+    "es": "Aprovecha la baja para cotizar insumos de cobre y plata para el primer trimestre, con precios fijos o topes.",
+    "en": "Use the dip to quote copper and silver inputs for the first quarter, with fixed prices or caps.",
+    "pt": "Aproveite a queda para cotar insumos de cobre e prata para o primeiro trimestre, com preços fixos ou tetos."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 3 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/"
+     "t": "InvestorsHub: el oro cae 1.8% por las expectativas de tasas de la Fed (4 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/commodities/articles/gold-falls-1-8-federal-095007893.html"
     },
     {
-     "t": "Yahoo Finance: IPC México (^MXX), 3 dic 2026",
-     "u": "https://finance.yahoo.com/quote/%5EMXX/"
+     "t": "Yahoo Finance: índices, divisas y materias primas (4 dic 2026, 09:08 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
+    }
+   ]
+  },
+  {
+   "id": "automotriz",
+   "dir": "down",
+   "calor": 1,
+   "mx": true,
+   "latam": false,
+   "es": "Automotriz",
+   "en": "Automotive",
+   "pt": "Automotivo",
+   "titular": {
+    "es": "Tesla cae 3% porque aún no hay acuerdo de fusión con SpaceX",
+    "en": "Tesla falls 3% as there is still no merger agreement with SpaceX",
+    "pt": "A Tesla cai 3% porque ainda não há acordo de fusão com a SpaceX"
+   },
+   "x": {
+    "es": "A las 9:07 CDMX Tesla bajaba 3.06%. La presidenta de su consejo, Robyn Denholm, dijo que Tesla y SpaceX aún no llegan a un acuerdo sobre una posible fusión, según Reuters.",
+    "en": "At 10:07 a.m. ET Tesla was down 3.06%. Board chair Robyn Denholm said Tesla and SpaceX have yet to reach an agreement on a potential merger, according to Reuters.",
+    "pt": "Às 9h07 (Cidade do México) a Tesla caía 3,06%. A presidente do conselho, Robyn Denholm, disse que Tesla e SpaceX ainda não chegaram a um acordo sobre uma possível fusão, segundo a Reuters."
+   },
+   "scm": {
+    "es": "Si eres proveedor de Tesla, no cambies tus planes por los rumores de fusión hasta que haya un anuncio formal.",
+    "en": "If you supply Tesla, do not change your plans over merger rumors until there is a formal announcement.",
+    "pt": "Se você fornece para a Tesla, não mude seus planos pelos rumores de fusão até haver um anúncio formal."
+   },
+   "fuentes": [
+    {
+     "t": "Reuters: los futuros de Wall Street retroceden porque un reporte sobre OpenAI reaviva las dudas sobre la IA (4 dic 2026)",
+     "u": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (4 dic 2026, 09:08 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
     }
    ]
   }

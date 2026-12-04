@@ -1,91 +1,94 @@
 {
- "actualizado": "2026-12-04T11:11:19Z",
- "momento": "premercado",
+ "actualizado": "2026-12-04T15:11:42Z",
+ "momento": "apertura",
  "briefs": {
   "global": {
-   "id": "2026-12-04-premercado-global",
+   "id": "2026-12-04-apertura-global",
    "fecha": "2026-12-04",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "global",
-   "hora": "05:11 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:10 CDMX",
    "es": {
-    "titular": "Los futuros del Nasdaq caen 1.9% porque OpenAI quedó 20% abajo de su meta de ingresos; el KOSPI se desploma 5% antes del reporte de empleo",
+    "titular": "Los chips se desploman 6.4% por el reporte sobre OpenAI y EE. UU. pierde 6,000 empleos en noviembre; el Nasdaq cae 2.3%",
     "esencial": [
-     "A las 4:58 CDMX los futuros del Nasdaq 100 bajaban 1.92%, los del S&P 500 0.76% y los del Dow 0.09%, después de que The Wall Street Journal reportó que los ingresos anualizados de OpenAI se estancaron en 50,000 millones de dólares, casi 20% abajo de su meta interna.",
-     "En Asia el KOSPI cayó 5.01% y el Nikkei 2.70%; la plata bajaba 6.1%, el oro 2.7% y el Brent de febrero 2.25% a 90.85 dólares.",
-     "Para supply chain: hoy a las 7:30 CDMX sale el reporte de empleo de noviembre en EE. UU. (se esperan unos 90,000 empleos y desempleo de 4.1%), que puede mover al peso; el diésel sigue a la baja, en 3.54 dólares por galón."
+     "A las 9:08 CDMX el Nasdaq bajaba 2.34% a 24,192.12, el S&P 500 1.21% y el Dow 0.06%; el índice de semiconductores caía 6.41%, con Nvidia −8.1% y AMD −8.9%.",
+     "EE. UU. perdió 6,000 empleos en noviembre contra 90,000 esperados, aunque el desempleo bajó a 4.0%; el Treasury a 10 años bajó a 5.02%.",
+     "Para supply chain: las mensajerías perdieron 22,000 empleos y la manufactura sumó 13,000; con el diésel abajo 3.3%, pide que el recargo de combustible refleje la baja."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "Wall Street cerró ayer mixto: el S&P 500 subió 0.06% a 7,405.98, el Nasdaq 0.34% a 24,773.02 y el Dow bajó 0.20% a 51,156.87. En la noche, The Wall Street Journal reportó que OpenAI terminó noviembre con ingresos anualizados de 50,000 millones de dólares, casi igual que dos meses antes y casi 20% abajo de su meta interna, según Investing.com. Las acciones de chips cayeron en preapertura: AMD −6.3%, Intel −5.8%, Broadcom −4.5% y Nvidia −4.3%, según Reuters. Tesla dijo que aún no hay acuerdo para una posible fusión con SpaceX."
+      "t": "Cómo abrió",
+      "x": "Los futuros ya caían por el reporte de The Wall Street Journal de que los ingresos anualizados de OpenAI se estancaron en 50,000 millones de dólares, casi 20% abajo de su meta interna. A las 7:30 CDMX, el reporte de empleo mostró que EE. UU. perdió 6,000 empleos en noviembre contra 90,000 esperados; octubre se revisó a 144,000 desde 165,000, el desempleo bajó a 4.0% y el salario por hora subió 0.2%. A las 9:08 CDMX el Nasdaq bajaba 2.34% a 24,192.12, el S&P 500 1.21% a 7,316.59 y el Dow 0.06% a 51,124.56. El índice de semiconductores caía 6.41%: AMD −8.9%, Nvidia −8.1%, Broadcom −8.0%, Intel −7.6%, Oracle −6.6% y Dell −6.4%. El Treasury a 10 años bajaba a 5.02% y el Brent de febrero 2.23% a 90.87 dólares."
      },
      {
-      "t": "Asia, Europa y futuros",
-      "x": "En Asia el KOSPI de Corea cayó 5.01%, el Nikkei 2.70%, el Hang Seng 1.72% y Shanghái 1.34%. A las 4:53 CDMX el Euro Stoxx 50 bajaba 0.09% y el DAX subía 0.22%; en Europa caían los fabricantes de equipo para chips. A las 4:58 CDMX los futuros del Nasdaq 100 bajaban 1.92%, los del S&P 500 0.76% y los del Dow 0.09%; el VIX subía 11% a 20.5. El Brent de febrero bajaba 2.25% a 90.85 dólares por más inventarios en EE. UU.; el oro caía 2.7% a 3,668 dólares y la plata 6.1% a 43.55, con un dólar más firme y la expectativa de un alza de la Fed."
+      "t": "Asia y Europa",
+      "x": "En Asia el KOSPI de Corea cayó 5.01%, el Nikkei 2.70%, el Hang Seng 1.72% y Shanghái 1.34%, por el reporte sobre OpenAI. En Europa, a las 8:53 CDMX el Euro Stoxx 50 estaba sin cambio (+0.03%), el DAX subía 0.59% y el FTSE 0.77%, mientras caían los fabricantes de equipo para chips."
      },
      {
       "t": "Qué se espera hoy",
-      "x": "A las 7:30 CDMX sale el reporte de empleo de noviembre en EE. UU.: el consenso de Reuters espera 90,000 empleos (165,000 en octubre) y desempleo estable en 4.1%. A las 9:00 CDMX se publica la confianza del consumidor preliminar de diciembre de la Universidad de Michigan (51.5 en noviembre). El mercado da casi por segura un alza de un cuarto de punto de la Fed el 9 de diciembre, según Reuters. Hoy no hay reportes de empresas relevantes."
+      "x": "Hoy también se publica la confianza del consumidor preliminar de diciembre de la Universidad de Michigan (51.5 en noviembre). Pese al dato de empleo, el mercado sigue esperando un alza de la Fed el 9 de diciembre, según Yahoo Finance. Hoy no hay reportes de empresas relevantes; la Bolsa de Nasdaq anunció que Anthropic entrará al Nasdaq-100 el 21 de diciembre."
      }
     ],
-    "scm": "Si el empleo sale fuerte, refuerza el alza de la Fed y encarece el financiamiento de inventario. El diésel en futuros baja a 3.54 dólares por galón: pide a tus transportistas que reflejen la baja en el recargo de la próxima semana."
+    "scm": "El empleo en mensajería cayó 22,000 en noviembre: revisa la capacidad de tus paqueterías para el pico de diciembre. Con el diésel abajo 3.3% en futuros, pide que el recargo de combustible refleje la baja; la memoria y los servidores siguen caros pese a la caída de los chips en bolsa."
    },
    "en": {
-    "titular": "Nasdaq futures fall 1.9% as OpenAI comes in 20% below its revenue target; the KOSPI plunges 5% ahead of the jobs report",
+    "titular": "Chips plunge 6.4% on the OpenAI report and the US loses 6,000 jobs in November; the Nasdaq falls 2.3%",
     "esencial": [
-     "At 5:58 a.m. ET Nasdaq 100 futures were down 1.92%, S&P 500 futures 0.76% and Dow futures 0.09%, after The Wall Street Journal reported that OpenAI’s annualized revenue stalled at $50 billion, almost 20% below its internal target.",
-     "In Asia the KOSPI fell 5.01% and the Nikkei 2.70%; silver was down 6.1%, gold 2.7% and February Brent 2.25% at $90.85.",
-     "For supply chain: the US November jobs report comes out today at 8:30 a.m. ET (about 90,000 jobs and 4.1% unemployment expected) and can move the peso; diesel keeps falling, at $3.54 a gallon."
+     "At 10:08 a.m. ET the Nasdaq was down 2.34% at 24,192.12, the S&P 500 1.21% and the Dow 0.06%; the semiconductor index fell 6.41%, with Nvidia −8.1% and AMD −8.9%.",
+     "The US lost 6,000 jobs in November versus 90,000 expected, although unemployment fell to 4.0%; the 10-year Treasury fell to 5.02%.",
+     "For supply chain: couriers lost 22,000 jobs and manufacturing added 13,000; with diesel down 3.3%, ask for the fuel surcharge to reflect the drop."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "Wall Street closed mixed yesterday: the S&P 500 rose 0.06% to 7,405.98, the Nasdaq 0.34% to 24,773.02 and the Dow fell 0.20% to 51,156.87. Overnight, The Wall Street Journal reported that OpenAI ended November with $50 billion in annualized revenue, about the same as two months earlier and almost 20% below its internal target, according to Investing.com. Chip stocks fell before the bell: AMD −6.3%, Intel −5.8%, Broadcom −4.5% and Nvidia −4.3%, according to Reuters. Tesla said there is still no agreement on a potential merger with SpaceX."
+      "t": "How it opened",
+      "x": "Futures were already falling on The Wall Street Journal report that OpenAI’s annualized revenue stalled at $50 billion, almost 20% below its internal target. At 8:30 a.m. ET, the jobs report showed the US lost 6,000 jobs in November versus 90,000 expected; October was revised to 144,000 from 165,000, unemployment fell to 4.0% and hourly pay rose 0.2%. At 10:08 a.m. ET the Nasdaq was down 2.34% at 24,192.12, the S&P 500 1.21% at 7,316.59 and the Dow 0.06% at 51,124.56. The semiconductor index fell 6.41%: AMD −8.9%, Nvidia −8.1%, Broadcom −8.0%, Intel −7.6%, Oracle −6.6% and Dell −6.4%. The 10-year Treasury fell to 5.02% and February Brent 2.23% to $90.87."
      },
      {
-      "t": "Asia, Europe and futures",
-      "x": "In Asia South Korea’s KOSPI fell 5.01%, the Nikkei 2.70%, the Hang Seng 1.72% and Shanghai 1.34%. At 5:53 a.m. ET the Euro Stoxx 50 was down 0.09% and the DAX up 0.22%; in Europe chip-equipment makers fell. At 5:58 a.m. ET Nasdaq 100 futures were down 1.92%, S&P 500 futures 0.76% and Dow futures 0.09%; the VIX rose 11% to 20.5. February Brent was down 2.25% at $90.85 on higher US inventories; gold fell 2.7% to $3,668 and silver 6.1% to $43.55, with a firmer dollar and expectations of a Fed hike."
+      "t": "Asia and Europe",
+      "x": "In Asia South Korea’s KOSPI fell 5.01%, the Nikkei 2.70%, the Hang Seng 1.72% and Shanghai 1.34% on the OpenAI report. In Europe, at 9:53 a.m. ET the Euro Stoxx 50 was flat (+0.03%), the DAX up 0.59% and the FTSE 0.77%, while chip-equipment makers fell."
      },
      {
       "t": "What to expect today",
-      "x": "At 8:30 a.m. ET the US November jobs report comes out: the Reuters consensus expects 90,000 jobs (165,000 in October) and unemployment steady at 4.1%. At 10:00 a.m. ET the University of Michigan preliminary December consumer sentiment is released (51.5 in November). The market sees a quarter-point Fed hike on December 9 as almost certain, according to Reuters. There are no notable earnings today."
+      "x": "The University of Michigan preliminary December consumer sentiment is also released today (51.5 in November). Despite the jobs data, the market still expects a Fed hike on December 9, according to Yahoo Finance. There are no notable earnings today; Nasdaq announced that Anthropic will join the Nasdaq-100 on December 21."
      }
     ],
-    "scm": "A strong jobs number would reinforce the Fed hike and make inventory financing more expensive. Diesel futures fall to $3.54 a gallon: ask your carriers to reflect the drop in next week’s surcharge."
+    "scm": "Courier employment fell by 22,000 in November: check your parcel carriers’ capacity for the December peak. With diesel futures down 3.3%, ask for the fuel surcharge to reflect the drop; memory and servers remain expensive despite the chip selloff."
    },
    "pt": {
-    "titular": "Os futuros do Nasdaq caem 1,9% porque a OpenAI ficou 20% abaixo da meta de receita; o KOSPI despenca 5% antes do relatório de emprego",
+    "titular": "Os chips despencam 6,4% pelo relatório sobre a OpenAI e os EUA perdem 6.000 empregos em novembro; o Nasdaq cai 2,3%",
     "esencial": [
-     "Às 4h58 (Cidade do México) os futuros do Nasdaq 100 caíam 1,92%, os do S&P 500 0,76% e os do Dow 0,09%, depois que o The Wall Street Journal informou que a receita anualizada da OpenAI estagnou em 50 bilhões de dólares, quase 20% abaixo da meta interna.",
-     "Na Ásia o KOSPI caiu 5,01% e o Nikkei 2,70%; a prata caía 6,1%, o ouro 2,7% e o Brent de fevereiro 2,25% para 90,85 dólares.",
-     "Para supply chain: hoje às 7h30 (Cidade do México) sai o relatório de emprego de novembro nos EUA (espera-se cerca de 90.000 empregos e desemprego de 4,1%), que pode mexer com o peso; o diesel segue em queda, a 3,54 dólares por galão."
+     "Às 9h08 (Cidade do México) o Nasdaq caía 2,34% para 24.192,12, o S&P 500 1,21% e o Dow 0,06%; o índice de semicondutores caía 6,41%, com Nvidia −8,1% e AMD −8,9%.",
+     "Os EUA perderam 6.000 empregos em novembro contra 90.000 esperados, embora o desemprego tenha caído para 4,0%; o Treasury de 10 anos caiu para 5,02%.",
+     "Para supply chain: as empresas de entregas perderam 22.000 empregos e a manufatura somou 13.000; com o diesel 3,3% abaixo, peça que a sobretaxa de combustível reflita a queda."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Wall Street fechou ontem misto: o S&P 500 subiu 0,06% para 7.405,98, o Nasdaq 0,34% para 24.773,02 e o Dow caiu 0,20% para 51.156,87. À noite, o The Wall Street Journal informou que a OpenAI terminou novembro com receita anualizada de 50 bilhões de dólares, quase igual à de dois meses antes e quase 20% abaixo da meta interna, segundo a Investing.com. As ações de chips caíram no pré-mercado: AMD −6,3%, Intel −5,8%, Broadcom −4,5% e Nvidia −4,3%, segundo a Reuters. A Tesla disse que ainda não há acordo para uma possível fusão com a SpaceX."
+      "t": "Como abriu",
+      "x": "Os futuros já caíam pelo relatório do The Wall Street Journal de que a receita anualizada da OpenAI estagnou em 50 bilhões de dólares, quase 20% abaixo da meta interna. Às 7h30 (Cidade do México), o relatório de emprego mostrou que os EUA perderam 6.000 empregos em novembro contra 90.000 esperados; outubro foi revisado para 144.000 desde 165.000, o desemprego caiu para 4,0% e o salário por hora subiu 0,2%. Às 9h08 o Nasdaq caía 2,34% para 24.192,12, o S&P 500 1,21% para 7.316,59 e o Dow 0,06% para 51.124,56. O índice de semicondutores caía 6,41%: AMD −8,9%, Nvidia −8,1%, Broadcom −8,0%, Intel −7,6%, Oracle −6,6% e Dell −6,4%. O Treasury de 10 anos caía para 5,02% e o Brent de fevereiro 2,23% para 90,87 dólares."
      },
      {
-      "t": "Ásia, Europa e futuros",
-      "x": "Na Ásia o KOSPI da Coreia caiu 5,01%, o Nikkei 2,70%, o Hang Seng 1,72% e Xangai 1,34%. Às 4h53 (Cidade do México) o Euro Stoxx 50 caía 0,09% e o DAX subia 0,22%; na Europa caíam os fabricantes de equipamentos para chips. Às 4h58 os futuros do Nasdaq 100 caíam 1,92%, os do S&P 500 0,76% e os do Dow 0,09%; o VIX subia 11% para 20,5. O Brent de fevereiro caía 2,25% para 90,85 dólares com mais estoques nos EUA; o ouro caía 2,7% para 3.668 dólares e a prata 6,1% para 43,55, com um dólar mais firme e a expectativa de alta do Fed."
+      "t": "Ásia e Europa",
+      "x": "Na Ásia o KOSPI da Coreia caiu 5,01%, o Nikkei 2,70%, o Hang Seng 1,72% e Xangai 1,34%, pelo relatório sobre a OpenAI. Na Europa, às 8h53 (Cidade do México) o Euro Stoxx 50 estava estável (+0,03%), o DAX subia 0,59% e o FTSE 0,77%, enquanto caíam os fabricantes de equipamentos para chips."
      },
      {
       "t": "O que se espera hoje",
-      "x": "Às 7h30 (Cidade do México) sai o relatório de emprego de novembro nos EUA: o consenso da Reuters espera 90.000 empregos (165.000 em outubro) e desemprego estável em 4,1%. Às 9h00 sai a confiança do consumidor preliminar de dezembro da Universidade de Michigan (51,5 em novembro). O mercado dá como quase certa uma alta de um quarto de ponto do Fed em 9 de dezembro, segundo a Reuters. Hoje não há balanços relevantes."
+      "x": "Hoje também sai a confiança do consumidor preliminar de dezembro da Universidade de Michigan (51,5 em novembro). Apesar do dado de emprego, o mercado segue esperando uma alta do Fed em 9 de dezembro, segundo o Yahoo Finance. Hoje não há balanços relevantes; a Nasdaq anunciou que a Anthropic entrará no Nasdaq-100 em 21 de dezembro."
      }
     ],
-    "scm": "Se o emprego vier forte, reforça a alta do Fed e encarece o financiamento de estoques. O diesel em futuros cai para 3,54 dólares por galão: peça às transportadoras que reflitam a queda na sobretaxa da próxima semana."
+    "scm": "O emprego em entregas caiu 22.000 em novembro: revise a capacidade das transportadoras de encomendas para o pico de dezembro. Com o diesel em futuros 3,3% abaixo, peça que a sobretaxa de combustível reflita a queda; memória e servidores seguem caros apesar da queda dos chips na bolsa."
    },
    "fuentes": [
     {
-     "t": "Reuters: los futuros de Wall Street retroceden porque un reporte sobre OpenAI reaviva las dudas sobre la IA (4 dic 2026)",
-     "u": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
+     "t": "Yahoo Finance: Wall Street cae por el reporte sobre OpenAI y un dato de empleo débil (4 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
     },
     {
-     "t": "Yahoo Finance: Dow, S&P 500 y Nasdaq bajan por el reporte sobre OpenAI, antes del reporte de empleo (4 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+     "t": "Stock Titan: EE. UU. pierde 6,000 empleos en noviembre y el desempleo baja a 4.0% (4 dic 2026)",
+     "u": "https://www.stocktitan.net/articles/november-2026-jobs-report"
+    },
+    {
+     "t": "Reuters: los futuros de Wall Street retroceden porque un reporte sobre OpenAI reaviva las dudas sobre la IA (4 dic 2026)",
+     "u": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
     },
     {
      "t": "Investing.com: las acciones de chips de IA caen en el mundo tras el reporte de que OpenAI quedó abajo de su meta de ingresos (4 dic 2026)",
@@ -96,99 +99,94 @@
      "u": "https://finance.yahoo.com/energy/articles/oil-prices-extend-losses-rising-094635391.html"
     },
     {
-     "t": "InvestorsHub: el oro cae 1.8% por las expectativas de tasas de la Fed (4 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/commodities/articles/gold-falls-1-8-federal-095007893.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, futuros, divisas y materias primas (4 dic 2026, 05:08 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (4 dic 2026, 09:08 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-04-premercado-latam",
+   "id": "2026-12-04-apertura-latam",
    "fecha": "2026-12-04",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "latam",
-   "hora": "05:11 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:10 CDMX",
    "es": {
-    "titular": "El real se debilita 1% en la madrugada tras la caída del Ibovespa; el cobre baja 2.1% y la plata 6%",
+    "titular": "El Ibovespa sube 0.3% pero el real se debilita 1%; el cobre baja 1.2% y la plata 1.8%",
     "esencial": [
-     "Ayer el Ibovespa cerró en 170,703.08 puntos (−1.11%), su tercer día a la baja, y el S&P/TSX de Canadá en 35,471.63 (+0.18%).",
-     "En la madrugada el dólar subía 1.05% a 5.65 reales, 0.58% a 1,035.42 pesos chilenos y 0.26% a 3,524.53 pesos colombianos.",
-     "Para supply chain: el cobre baja 2.1% a 5.58 dólares por libra y la plata 6.1%; si compras insumos metálicos de Chile, Perú o Canadá, es un buen momento para cotizar."
+     "A las 8:53 CDMX el Ibovespa subía 0.27% a 171,167.10 puntos y a las 9:07 CDMX el S&P/TSX de Canadá 0.08% a 35,499.91.",
+     "El dólar subía 1.03% a 5.71 reales, 0.59% a 1,035.54 pesos chilenos y 0.35% a 3,527.47 pesos colombianos.",
+     "Para supply chain: el cobre baja 1.2% a 5.63 dólares por libra y la plata 1.8%; si compras insumos metálicos de Chile, Perú o Canadá, cotiza ahora."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "Ayer el Ibovespa cerró en 170,703.08 puntos (−1.11%), su tercer día a la baja, y el S&P/TSX de Canadá en 35,471.63 (+0.18%). En la madrugada el dólar subía 1.05% a 5.65 reales, 0.58% a 1,035.42 pesos chilenos y 0.26% a 3,524.53 pesos colombianos (5:00 a 5:08 CDMX)."
+      "t": "Cómo abrió",
+      "x": "A las 8:53 CDMX el Ibovespa subía 0.27% a 171,167.10 puntos, tras tres días a la baja, y a las 9:07 CDMX el S&P/TSX de Canadá subía 0.08% a 35,499.91. El dólar subía 1.03% a 5.71 reales, 0.59% a 1,035.54 pesos chilenos y 0.35% a 3,527.47 pesos colombianos."
      },
      {
-      "t": "Contexto",
-      "x": "El reporte de que los ingresos de OpenAI quedaron casi 20% abajo de su meta hundió a las bolsas de Asia (KOSPI −5%) y a los futuros del Nasdaq (−1.9%), con un dólar más firme. Las materias primas de la región bajaban: el cobre 2.08% a 5.58 dólares por libra, la plata 6.1%, el oro 2.7% y el Brent 2.25% a 90.85 dólares."
+      "t": "Lo que mueve al mercado",
+      "x": "EE. UU. perdió 6,000 empleos en noviembre y el Treasury a 10 años bajó a 5.02%, mientras los chips se desplomaban por el reporte sobre OpenAI. Las materias primas de la región bajaban: el cobre 1.18% a 5.63 dólares por libra, la plata 1.82%, el oro 0.50% y el Brent 2.23% a 90.87 dólares."
      },
      {
-      "t": "Qué se espera hoy",
-      "x": "A las 7:30 CDMX sale el reporte de empleo de noviembre en EE. UU., que mueve a las monedas de la región; la Fed decide el 9 de diciembre y el mercado da casi por segura un alza."
+      "t": "Qué se espera",
+      "x": "Hoy se publica la confianza del consumidor de la Universidad de Michigan; la Fed decide el 9 de diciembre y el mercado sigue esperando un alza."
      }
     ],
     "scm": "Con el cobre y la plata a la baja, cotiza ahora tus compras de insumos metálicos de Chile, Perú y Canadá; con el dólar fuerte frente al real, escalona los pagos en moneda local."
    },
    "en": {
-    "titular": "The real weakens 1% overnight after the Ibovespa’s drop; copper falls 2.1% and silver 6%",
+    "titular": "The Ibovespa rises 0.3% but the real weakens 1%; copper falls 1.2% and silver 1.8%",
     "esencial": [
-     "Yesterday the Ibovespa closed at 170,703.08 points (−1.11%), its third day of losses, and Canada's S&P/TSX at 35,471.63 (+0.18%).",
-     "Overnight the dollar was up 1.05% at 5.65 reais, 0.58% at 1,035.42 Chilean pesos and 0.26% at 3,524.53 Colombian pesos.",
-     "For supply chain: copper falls 2.1% to $5.58 per pound and silver 6.1%; if you buy metal inputs from Chile, Peru or Canada, it is a good time to request quotes."
+     "At 9:53 a.m. ET the Ibovespa was up 0.27% at 171,167.10 points and at 10:07 a.m. ET Canada's S&P/TSX was up 0.08% at 35,499.91.",
+     "The dollar was up 1.03% at 5.71 reais, 0.59% at 1,035.54 Chilean pesos and 0.35% at 3,527.47 Colombian pesos.",
+     "For supply chain: copper falls 1.2% to $5.63 per pound and silver 1.8%; if you buy metal inputs from Chile, Peru or Canada, request quotes now."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "Yesterday the Ibovespa closed at 170,703.08 points (−1.11%), its third day of losses, and Canada's S&P/TSX at 35,471.63 (+0.18%). Overnight the dollar was up 1.05% at 5.65 reais, 0.58% at 1,035.42 Chilean pesos and 0.26% at 3,524.53 Colombian pesos (6:00 to 6:08 a.m. ET)."
+      "t": "How it opened",
+      "x": "At 9:53 a.m. ET the Ibovespa was up 0.27% at 171,167.10 points, after three days of losses, and at 10:07 a.m. ET Canada's S&P/TSX was up 0.08% at 35,499.91. The dollar was up 1.03% at 5.71 reais, 0.59% at 1,035.54 Chilean pesos and 0.35% at 3,527.47 Colombian pesos."
      },
      {
-      "t": "Context",
-      "x": "The report that OpenAI’s revenue came in almost 20% below its target sank Asian stocks (KOSPI −5%) and Nasdaq futures (−1.9%), with a firmer dollar. The region’s commodities were falling: copper 2.08% to $5.58 per pound, silver 6.1%, gold 2.7% and Brent 2.25% to $90.85."
+      "t": "What moves the market",
+      "x": "The US lost 6,000 jobs in November and the 10-year Treasury fell to 5.02%, while chips plunged on the OpenAI report. The region’s commodities were falling: copper 1.18% to $5.63 per pound, silver 1.82%, gold 0.50% and Brent 2.23% to $90.87."
      },
      {
-      "t": "What to expect today",
-      "x": "At 8:30 a.m. ET the US November jobs report comes out, which moves regional currencies; the Fed decides on December 9 and the market sees a hike as almost certain."
+      "t": "What to expect",
+      "x": "The University of Michigan consumer sentiment is released today; the Fed decides on December 9 and the market still expects a hike."
      }
     ],
     "scm": "With copper and silver falling, request quotes now for metal inputs from Chile, Peru and Canada; with the dollar strong against the real, stagger payments in local currency."
    },
    "pt": {
-    "titular": "O real se enfraquece 1% na madrugada após a queda do Ibovespa; o cobre cai 2,1% e a prata 6%",
+    "titular": "O Ibovespa sobe 0,3% mas o real se enfraquece 1%; o cobre cai 1,2% e a prata 1,8%",
     "esencial": [
-     "Ontem o Ibovespa fechou em 170.703,08 pontos (−1,11%), o terceiro dia em queda, e o S&P/TSX do Canadá em 35.471,63 (+0,18%).",
-     "Na madrugada o dólar subia 1,05% para R$ 5,65, 0,58% para 1.035,42 pesos chilenos e 0,26% para 3.524,53 pesos colombianos.",
-     "Para supply chain: o cobre cai 2,1% para 5,58 dólares por libra e a prata 6,1%; se você compra insumos metálicos do Chile, Peru ou Canadá, é um bom momento para cotar."
+     "Às 8h53 (Cidade do México) o Ibovespa subia 0,27% para 171.167,10 pontos e às 9h07 o S&P/TSX do Canadá 0,08% para 35.499,91.",
+     "O dólar subia 1,03% para R$ 5,71, 0,59% para 1.035,54 pesos chilenos e 0,35% para 3.527,47 pesos colombianos.",
+     "Para supply chain: o cobre cai 1,2% para 5,63 dólares por libra e a prata 1,8%; se você compra insumos metálicos do Chile, Peru ou Canadá, cote agora."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Ontem o Ibovespa fechou em 170.703,08 pontos (−1,11%), o terceiro dia em queda, e o S&P/TSX do Canadá em 35.471,63 (+0,18%). Na madrugada o dólar subia 1,05% para R$ 5,65, 0,58% para 1.035,42 pesos chilenos e 0,26% para 3.524,53 pesos colombianos (5h00 a 5h08 de Cidade do México)."
+      "t": "Como abriu",
+      "x": "Às 8h53 (Cidade do México) o Ibovespa subia 0,27% para 171.167,10 pontos, após três dias de queda, e às 9h07 o S&P/TSX do Canadá subia 0,08% para 35.499,91. O dólar subia 1,03% para R$ 5,71, 0,59% para 1.035,54 pesos chilenos e 0,35% para 3.527,47 pesos colombianos."
      },
      {
-      "t": "Contexto",
-      "x": "O relatório de que a receita da OpenAI ficou quase 20% abaixo da meta derrubou as bolsas da Ásia (KOSPI −5%) e os futuros do Nasdaq (−1,9%), com um dólar mais firme. As commodities da região caíam: o cobre 2,08% para 5,58 dólares por libra, a prata 6,1%, o ouro 2,7% e o Brent 2,25% para 90,85 dólares."
+      "t": "O que move o mercado",
+      "x": "Os EUA perderam 6.000 empregos em novembro e o Treasury de 10 anos caiu para 5,02%, enquanto os chips despencavam pelo relatório sobre a OpenAI. As commodities da região caíam: o cobre 1,18% para 5,63 dólares por libra, a prata 1,82%, o ouro 0,50% e o Brent 2,23% para 90,87 dólares."
      },
      {
-      "t": "O que se espera hoje",
-      "x": "Às 7h30 (Cidade do México) sai o relatório de emprego de novembro nos EUA, que mexe com as moedas da região; o Fed decide em 9 de dezembro e o mercado dá uma alta como quase certa."
+      "t": "O que se espera",
+      "x": "Hoje sai a confiança do consumidor da Universidade de Michigan; o Fed decide em 9 de dezembro e o mercado segue esperando uma alta."
      }
     ],
     "scm": "Com o cobre e a prata em queda, cote agora suas compras de insumos metálicos do Chile, Peru e Canadá; com o dólar forte frente ao real, escalone os pagamentos em moeda local."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, futuros, divisas y materias primas (4 dic 2026, 05:08 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (4 dic 2026, 09:08 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
-     "t": "Investing.com: las acciones de chips de IA caen en el mundo tras el reporte de que OpenAI quedó abajo de su meta de ingresos (4 dic 2026)",
-     "u": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html"
+     "t": "Stock Titan: EE. UU. pierde 6,000 empleos en noviembre y el desempleo baja a 4.0% (4 dic 2026)",
+     "u": "https://www.stocktitan.net/articles/november-2026-jobs-report"
     },
     {
      "t": "InvestorsHub: el petróleo extiende su baja porque los inventarios de EE. UU. compensan los riesgos en Medio Oriente (4 dic 2026)",
@@ -201,96 +199,99 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-04-premercado-mexico",
+   "id": "2026-12-04-apertura-mexico",
    "fecha": "2026-12-04",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "mexico",
-   "hora": "05:11 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:10 CDMX",
    "es": {
-    "titular": "El peso se debilita a 19.83 por la aversión al riesgo; hoy rige el FIX de 19.6127 y el lunes el de 19.6772",
+    "titular": "El peso recupera terreno a 19.74 tras el dato de empleo de EE. UU.; el IPC sube 0.3% y hoy rige el FIX de 19.6127",
     "esencial": [
-     "A las 5:08 CDMX el peso estaba en 19.83 por dólar (+0.76% el dólar); ayer el S&P/BMV IPC cerró en 71,732.46 puntos (−0.48%).",
-     "Hoy rige para pagos el FIX de 19.6127 y el lunes 7 el de 19.6772, que Banxico determinó ayer.",
-     "Para supply chain: con el peso en 19.83, el FIX de hoy (19.6127) sale más barato que comprar dólares en el mercado; úsalo para tus pagos y no persigas el tipo de cambio antes del reporte de empleo de EE. UU."
+     "A las 9:08 CDMX el peso estaba en 19.74 por dólar (+0.29% el dólar), después de tocar 19.83 en la madrugada; a las 8:48 CDMX el S&P/BMV IPC subía 0.28% a 71,935 puntos.",
+     "Hoy rige para pagos el FIX de 19.6127 y el lunes 7 el de 19.6772; el Treasury a 10 años bajó a 5.02% tras el dato de empleo.",
+     "Para supply chain: con el peso en 19.74, paga al FIX de hoy (19.6127) en vez de comprar dólares en el mercado y escalona las compras de diciembre."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "Ayer el S&P/BMV IPC cerró en 71,732.46 puntos (−0.48%) y Banxico fijó un FIX de 19.6772 (+0.33%). En la madrugada el peso se debilitó: a las 5:08 CDMX estaba en 19.83 por dólar (+0.76% el dólar), con aversión al riesgo global por el reporte sobre OpenAI y un dólar más firme (su índice global subía 0.23%)."
+      "t": "Cómo abrió",
+      "x": "A las 9:08 CDMX el peso estaba en 19.74 por dólar (+0.29% el dólar), después de tocar 19.83 en la madrugada. A las 8:48 CDMX el S&P/BMV IPC subía 0.28% a 71,935 puntos: América Móvil +0.5% y Cemex +0.4%, mientras Grupo México bajaba 0.3% con los metales. Hoy rige para pagos el FIX de 19.6127."
      },
      {
       "t": "Contexto",
-      "x": "Los futuros del Nasdaq 100 bajaban 1.92% y los del S&P 500 0.76%; el KOSPI cayó 5%. El mercado da casi por segura un alza de la Fed el 9 de diciembre, lo que fortalece al dólar. El petróleo bajaba 2.25% (Brent en 90.85 dólares) y la plata 6.1%."
+      "x": "EE. UU. perdió 6,000 empleos en noviembre contra 90,000 esperados y el Treasury a 10 años bajó a 5.02%, lo que dio un respiro al peso; el índice global del dólar bajaba 0.17%. Afuera, los chips se desplomaban 6.4% por el reporte de que los ingresos de OpenAI quedaron casi 20% abajo de su meta."
      },
      {
       "t": "Qué se espera hoy",
-      "x": "A las 6:00 CDMX el INEGI publica el consumo privado y la inversión fija bruta de septiembre. A las 7:30 CDMX sale el reporte de empleo de noviembre en EE. UU., que puede mover al peso. Hoy rige para pagos el FIX de 19.6127 y el lunes el de 19.6772."
+      "x": "El INEGI publicó hoy el consumo privado y la inversión fija bruta de septiembre. Banxico determina hoy el FIX que regirá el martes 8. El lunes rige el FIX de 19.6772 y la Fed decide el 9 de diciembre."
      }
     ],
-    "scm": "Con el peso en 19.83, paga al FIX de hoy (19.6127) en lugar de comprar dólares en el mercado y escalona las compras de diciembre; espera el reporte de empleo de EE. UU. antes de cerrar montos grandes."
+    "scm": "Con el peso en 19.74, el FIX de hoy (19.6127) sale más barato que comprar dólares en el mercado: úsalo para tus pagos y escalona las compras de dólares de diciembre."
    },
    "en": {
-    "titular": "The peso weakens to 19.83 on risk aversion; today the 19.6127 FIX applies and on Monday the 19.6772 one",
+    "titular": "The peso regains ground at 19.74 after the US jobs data; the IPC rises 0.3% and today the 19.6127 FIX applies",
     "esencial": [
-     "At 5:08 a.m. Mexico City time the peso stood at 19.83 per dollar (dollar +0.76%); yesterday the S&P/BMV IPC closed at 71,732.46 points (−0.48%).",
-     "Today the 19.6127 FIX applies to payments and on Monday the 7th the 19.6772 one, which Banxico set yesterday.",
-     "For supply chain: with the peso at 19.83, today’s FIX (19.6127) is cheaper than buying dollars in the market; use it for your payments and do not chase the rate before the US jobs report."
+     "At 9:08 a.m. Mexico City time the peso stood at 19.74 per dollar (dollar +0.29%), after touching 19.83 overnight; at 8:48 a.m. the S&P/BMV IPC was up 0.28% at 71,935 points.",
+     "Today the 19.6127 FIX applies to payments and on Monday the 7th the 19.6772 one; the 10-year Treasury fell to 5.02% after the jobs data.",
+     "For supply chain: with the peso at 19.74, pay at today’s FIX (19.6127) instead of buying dollars in the market and stagger December purchases."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "Yesterday the S&P/BMV IPC closed at 71,732.46 points (−0.48%) and Banxico set a FIX of 19.6772 (+0.33%). Overnight the peso weakened: at 5:08 a.m. Mexico City time it stood at 19.83 per dollar (dollar +0.76%), with global risk aversion over the OpenAI report and a firmer dollar (its global index was up 0.23%)."
+      "t": "How it opened",
+      "x": "At 9:08 a.m. Mexico City time the peso stood at 19.74 per dollar (dollar +0.29%), after touching 19.83 overnight. At 8:48 a.m. the S&P/BMV IPC was up 0.28% at 71,935 points: América Móvil +0.5% and Cemex +0.4%, while Grupo México fell 0.3% with metals. Today the 19.6127 FIX applies to payments."
      },
      {
       "t": "Context",
-      "x": "Nasdaq 100 futures were down 1.92% and S&P 500 futures 0.76%; the KOSPI fell 5%. The market sees a Fed hike on December 9 as almost certain, which strengthens the dollar. Oil was down 2.25% (Brent at $90.85) and silver 6.1%."
+      "x": "The US lost 6,000 jobs in November versus 90,000 expected and the 10-year Treasury fell to 5.02%, giving the peso some relief; the dollar’s global index was down 0.17%. Abroad, chips plunged 6.4% on the report that OpenAI’s revenue came in almost 20% below its target."
      },
      {
       "t": "What to expect today",
-      "x": "At 6:00 a.m. Mexico City time INEGI publishes September private consumption and gross fixed investment. At 7:30 a.m. the US November jobs report comes out, which can move the peso. Today the 19.6127 FIX applies to payments and on Monday the 19.6772 one."
+      "x": "INEGI published September private consumption and gross fixed investment today. Banxico sets today the FIX that will apply on Tuesday the 8th. On Monday the 19.6772 FIX applies and the Fed decides on December 9."
      }
     ],
-    "scm": "With the peso at 19.83, pay at today’s FIX (19.6127) instead of buying dollars in the market and stagger December purchases; wait for the US jobs report before closing large amounts."
+    "scm": "With the peso at 19.74, today’s FIX (19.6127) is cheaper than buying dollars in the market: use it for your payments and stagger December dollar purchases."
    },
    "pt": {
-    "titular": "O peso se enfraquece para 19,83 pela aversão ao risco; hoje vale o FIX de 19,6127 e na segunda o de 19,6772",
+    "titular": "O peso recupera terreno a 19,74 após o dado de emprego dos EUA; o IPC sobe 0,3% e hoje vale o FIX de 19,6127",
     "esencial": [
-     "Às 5h08 (Cidade do México) o peso estava em 19,83 por dólar (dólar +0,76%); ontem o S&P/BMV IPC fechou em 71.732,46 pontos (−0,48%).",
-     "Hoje vale para pagamentos o FIX de 19,6127 e na segunda, dia 7, o de 19,6772, que o Banxico fixou ontem.",
-     "Para supply chain: com o peso em 19,83, o FIX de hoje (19,6127) sai mais barato que comprar dólares no mercado; use-o para seus pagamentos e não persiga a taxa antes do relatório de emprego dos EUA."
+     "Às 9h08 (Cidade do México) o peso estava em 19,74 por dólar (dólar +0,29%), depois de tocar 19,83 na madrugada; às 8h48 o S&P/BMV IPC subia 0,28% para 71.935 pontos.",
+     "Hoje vale para pagamentos o FIX de 19,6127 e na segunda, dia 7, o de 19,6772; o Treasury de 10 anos caiu para 5,02% após o dado de emprego.",
+     "Para supply chain: com o peso em 19,74, pague ao FIX de hoje (19,6127) em vez de comprar dólares no mercado e escalone as compras de dezembro."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Ontem o S&P/BMV IPC fechou em 71.732,46 pontos (−0,48%) e o Banxico fixou um FIX de 19,6772 (+0,33%). Na madrugada o peso se enfraqueceu: às 5h08 (Cidade do México) estava em 19,83 por dólar (dólar +0,76%), com aversão ao risco global pelo relatório sobre a OpenAI e um dólar mais firme (seu índice global subia 0,23%)."
+      "t": "Como abriu",
+      "x": "Às 9h08 (Cidade do México) o peso estava em 19,74 por dólar (dólar +0,29%), depois de tocar 19,83 na madrugada. Às 8h48 o S&P/BMV IPC subia 0,28% para 71.935 pontos: América Móvil +0,5% e Cemex +0,4%, enquanto o Grupo México caía 0,3% com os metais. Hoje vale para pagamentos o FIX de 19,6127."
      },
      {
       "t": "Contexto",
-      "x": "Os futuros do Nasdaq 100 caíam 1,92% e os do S&P 500 0,76%; o KOSPI caiu 5%. O mercado dá como quase certa uma alta do Fed em 9 de dezembro, o que fortalece o dólar. O petróleo caía 2,25% (Brent a 90,85 dólares) e a prata 6,1%."
+      "x": "Os EUA perderam 6.000 empregos em novembro contra 90.000 esperados e o Treasury de 10 anos caiu para 5,02%, o que deu um alívio ao peso; o índice global do dólar caía 0,17%. Lá fora, os chips despencavam 6,4% pelo relatório de que a receita da OpenAI ficou quase 20% abaixo da meta."
      },
      {
       "t": "O que se espera hoje",
-      "x": "Às 6h00 (Cidade do México) o INEGI publica o consumo privado e o investimento fixo bruto de setembro. Às 7h30 sai o relatório de emprego de novembro nos EUA, que pode mexer com o peso. Hoje vale para pagamentos o FIX de 19,6127 e na segunda o de 19,6772."
+      "x": "O INEGI publicou hoje o consumo privado e o investimento fixo bruto de setembro. O Banxico fixa hoje o FIX que valerá na terça, dia 8. Na segunda vale o FIX de 19,6772 e o Fed decide em 9 de dezembro."
      }
     ],
-    "scm": "Com o peso em 19,83, pague ao FIX de hoje (19,6127) em vez de comprar dólares no mercado e escalone as compras de dezembro; espere o relatório de emprego dos EUA antes de fechar valores grandes."
+    "scm": "Com o peso em 19,74, o FIX de hoje (19,6127) sai mais barato que comprar dólares no mercado: use-o para seus pagamentos e escalone as compras de dólares de dezembro."
    },
    "fuentes": [
     {
+     "t": "Yahoo Finance: IPC México (^MXX), 4 dic 2026",
+     "u": "https://finance.yahoo.com/quote/%5EMXX/"
+    },
+    {
      "t": "Banxico, Sistema de Información Económica: tipo de cambio FIX (3 dic 2026: 19.6772)",
      "u": "https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?accion=consultarCuadro&idCuadro=CF102&sector=6&locale=es"
+    },
+    {
+     "t": "Stock Titan: EE. UU. pierde 6,000 empleos en noviembre y el desempleo baja a 4.0% (4 dic 2026)",
+     "u": "https://www.stocktitan.net/articles/november-2026-jobs-report"
     },
     {
      "t": "INEGI: calendario de difusión de información estadística y geográfica 2026",
      "u": "https://inegi.org.mx/contenidos/saladeprensa/doc/cal_2026.pdf"
     },
     {
-     "t": "Reuters: los futuros de Wall Street retroceden porque un reporte sobre OpenAI reaviva las dudas sobre la IA (4 dic 2026)",
-     "u": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, futuros, divisas y materias primas (4 dic 2026, 05:08 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (4 dic 2026, 09:08 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -298,8 +299,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "Los chips suben 3.9% por la escasez de memoria, el petróleo cae 2.5% y el peso cierra en 19.69 con un FIX de 19.6772",
-   "resumen": "El jueves dejó tres señales para supply chain. La memoria seguirá escasa y cara hasta 2027, según IDC: los chips subieron 3.9% y Dell traslada el alza a sus servidores. El combustible da un respiro: el Brent cerró en 92.94 dólares (−2.5%) y el diésel en futuros cayó 4.7% por más oferta en EE. UU. Y el dinero se encarece: el mercado da casi por segura un alza de la Fed el 9 de diciembre. En México el peso cerró en 19.69 y el FIX subió a 19.6772, que rige el lunes.",
+   "titular": "Los chips se desploman 6.4% por el reporte sobre OpenAI y EE. UU. pierde 6,000 empleos; el peso recupera terreno a 19.74",
+   "resumen": "El viernes abre con dos golpes. The Wall Street Journal reportó que los ingresos anualizados de OpenAI se estancaron en 50,000 millones de dólares, casi 20% abajo de su meta, y los chips caen 6.4% (Nvidia −8%). EE. UU. perdió 6,000 empleos en noviembre contra 90,000 esperados, con 22,000 menos en mensajería, aunque el desempleo bajó a 4.0% y el mercado sigue esperando un alza de la Fed el 9 de diciembre. El Treasury bajó a 5.02%, el peso se recuperó a 19.74 y el diésel cae 3.3%. Hoy rige el FIX de 19.6127.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -400,8 +401,8 @@
    ]
   },
   "en": {
-   "titular": "Chips rise 3.9% on the memory shortage, oil falls 2.5% and the peso closes at 19.69 with a 19.6772 FIX",
-   "resumen": "Thursday left three signals for supply chain. Memory will stay scarce and expensive through 2027, according to IDC: chips rose 3.9% and Dell is passing the increase on to its servers. Fuel gives some relief: Brent settled at $92.94 (−2.5%) and diesel futures fell 4.7% on more US supply. And money is getting more expensive: the market sees a Fed hike on December 9 as almost certain. In Mexico the peso closed at 19.69 and the FIX rose to 19.6772, which applies on Monday.",
+   "titular": "Chips plunge 6.4% on the OpenAI report and the US loses 6,000 jobs; the peso regains ground at 19.74",
+   "resumen": "Friday opens with two blows. The Wall Street Journal reported that OpenAI’s annualized revenue stalled at $50 billion, almost 20% below its target, and chips fall 6.4% (Nvidia −8%). The US lost 6,000 jobs in November versus 90,000 expected, with 22,000 fewer in couriers, although unemployment fell to 4.0% and the market still expects a Fed hike on December 9. The Treasury fell to 5.02%, the peso recovered to 19.74 and diesel falls 3.3%. Today the 19.6127 FIX applies.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -502,8 +503,8 @@
    ]
   },
   "pt": {
-   "titular": "Os chips sobem 3,9% pela escassez de memória, o petróleo cai 2,5% e o peso fecha em 19,69 com um FIX de 19,6772",
-   "resumen": "A quinta deixou três sinais para supply chain. A memória seguirá escassa e cara até 2027, segundo a IDC: os chips subiram 3,9% e a Dell repassa a alta aos servidores. O combustível dá um alívio: o Brent fechou a 92,94 dólares (−2,5%) e o diesel em futuros caiu 4,7% com mais oferta nos EUA. E o dinheiro fica mais caro: o mercado dá como quase certa uma alta do Fed em 9 de dezembro. No México o peso fechou em 19,69 e o FIX subiu para 19,6772, que vale na segunda.",
+   "titular": "Os chips despencam 6,4% pelo relatório sobre a OpenAI e os EUA perdem 6.000 empregos; o peso recupera terreno a 19,74",
+   "resumen": "A sexta abre com dois golpes. O The Wall Street Journal informou que a receita anualizada da OpenAI estagnou em 50 bilhões de dólares, quase 20% abaixo da meta, e os chips caem 6,4% (Nvidia −8%). Os EUA perderam 6.000 empregos em novembro contra 90.000 esperados, com 22.000 a menos em entregas, embora o desemprego tenha caído para 4,0% e o mercado siga esperando uma alta do Fed em 9 de dezembro. O Treasury caiu para 5,02%, o peso se recuperou para 19,74 e o diesel cai 3,3%. Hoje vale o FIX de 19,6127.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -609,8 +610,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 71732.46,
-   "cambio": -0.48,
+   "valor": 71935.0,
+   "cambio": 0.28,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -618,8 +619,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7405.98,
-   "cambio": 0.06,
+   "valor": 7316.59,
+   "cambio": -1.21,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -627,8 +628,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 24773.02,
-   "cambio": 0.34,
+   "valor": 24192.12,
+   "cambio": -2.34,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -636,8 +637,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 51156.87,
-   "cambio": -0.2,
+   "valor": 51124.56,
+   "cambio": -0.06,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -645,8 +646,8 @@
    "nombre": "Euro Stoxx 50",
    "name_en": "Euro Stoxx 50",
    "grupo": "bolsa",
-   "valor": 6215.36,
-   "cambio": -0.09,
+   "valor": 6222.88,
+   "cambio": 0.03,
    "unidad": "puntos",
    "name_pt": "Euro Stoxx 50"
   },
@@ -672,8 +673,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.83,
-   "cambio": 0.76,
+   "valor": 19.74,
+   "cambio": 0.29,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -681,8 +682,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0797,
-   "cambio": -0.22,
+   "valor": 1.0831,
+   "cambio": 0.09,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -690,8 +691,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 161.06,
-   "cambio": 0.15,
+   "valor": 160.54,
+   "cambio": -0.18,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -699,8 +700,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 82.62,
-   "cambio": -2.06,
+   "valor": 82.37,
+   "cambio": -2.36,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -708,8 +709,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 90.85,
-   "cambio": -2.25,
+   "valor": 90.87,
+   "cambio": -2.23,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -726,8 +727,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3668.3,
-   "cambio": -2.72,
+   "valor": 3752.1,
+   "cambio": -0.5,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -735,8 +736,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.58,
-   "cambio": -2.08,
+   "valor": 5.63,
+   "cambio": -1.18,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -744,8 +745,8 @@
    "nombre": "Treasury 10 años",
    "name_en": "10-yr Treasury",
    "grupo": "bono",
-   "valor": 5.08,
-   "cambio": 0,
+   "valor": 5.02,
+   "cambio": -6,
    "unidad": "%",
    "name_pt": "Título do Tesouro 10 anos"
   },
@@ -771,8 +772,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 51127.64,
-   "cambio": -3.1,
+   "valor": 51297.69,
+   "cambio": -2.77,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
