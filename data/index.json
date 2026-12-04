@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-04-cierre-global",
+   "fecha": "2026-12-04",
+   "momento": "cierre",
+   "mercado": "global",
+   "titular_es": "Los chips se hunden 6.4% y el Nasdaq 2.4% por el reporte sobre OpenAI; la próxima semana, la Fed decide el miércoles 9",
+   "titular_en": "Chips sink 6.4% and the Nasdaq 2.4% on the OpenAI report; next week, the Fed decides on Wednesday the 9th",
+   "titular_pt": "Os chips afundam 6,4% e o Nasdaq 2,4% pelo relatório sobre a OpenAI; na próxima semana, o Fed decide na quarta, dia 9"
+  },
+  {
+   "id": "2026-12-04-cierre-latam",
+   "fecha": "2026-12-04",
+   "momento": "cierre",
+   "mercado": "latam",
+   "titular_es": "El real se debilita 1% y el Ibovespa baja 0.2%; el peso colombiano se fortalece 0.5% y el cobre baja 0.8%",
+   "titular_en": "The real weakens 1% and the Ibovespa falls 0.2%; the Colombian peso strengthens 0.5% and copper falls 0.8%",
+   "titular_pt": "O real se enfraquece 1% e o Ibovespa cai 0,2%; o peso colombiano se fortalece 0,5% e o cobre cai 0,8%"
+  },
+  {
+   "id": "2026-12-04-cierre-mexico",
+   "fecha": "2026-12-04",
+   "momento": "cierre",
+   "mercado": "mexico",
+   "titular_es": "El peso cierra la semana en 19.79 y el FIX sube a 19.7427; el IPC baja 0.2%",
+   "titular_en": "The peso ends the week at 19.79 and the FIX rises to 19.7427; the IPC falls 0.2%",
+   "titular_pt": "O peso fecha a semana em 19,79 e o FIX sobe para 19,7427; o IPC cai 0,2%"
+  },
+  {
    "id": "2026-12-04-mediodia-global",
    "fecha": "2026-12-04",
    "momento": "mediodia",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC sube 1.7% y el peso se recupera a 19.64 tras confirmarse que México queda fuera, por ahora, de los aranceles",
    "titular_en": "The IPC rises 1.7% and the peso recovers to 19.64 after it is confirmed Mexico is left out of the tariffs, for now",
    "titular_pt": "O IPC sobe 1,7% e o peso se recupera para 19,64 após a confirmação de que o México fica fora das tarifas, por enquanto"
-  },
-  {
-   "id": "2026-11-25-apertura-global",
-   "fecha": "2026-11-25",
-   "momento": "apertura",
-   "mercado": "global",
-   "titular_es": "Inflación más alta, aranceles de 15% a 35% a 14 economías y otra caída en chips: el Nasdaq abre con −3.1%",
-   "titular_en": "Hotter inflation, tariffs of 15% to 35% on 14 economies and another chip drop: the Nasdaq opens −3.1%",
-   "titular_pt": "Inflação mais alta, tarifas de 15% a 35% para 14 economias e outra queda nos chips: o Nasdaq abre com −3,1%"
-  },
-  {
-   "id": "2026-11-25-apertura-latam",
-   "fecha": "2026-11-25",
-   "momento": "apertura",
-   "mercado": "latam",
-   "titular_es": "Brasil enfrenta un arancel de 10% a los aviones y más arancel al azúcar; el Ibovespa resiste",
-   "titular_en": "Brazil faces a 10% tariff on aircraft and higher sugar duties; the Ibovespa holds up",
-   "titular_pt": "O Brasil enfrenta tarifa de 10% sobre aviões e mais tarifa sobre o açúcar; o Ibovespa resiste"
-  },
-  {
-   "id": "2026-11-25-apertura-mexico",
-   "fecha": "2026-11-25",
-   "momento": "apertura",
-   "mercado": "mexico",
-   "titular_es": "El peso cae a 19.73 con la inflación de EE. UU. y los aranceles; México quedó con su investigación pendiente",
-   "titular_en": "The peso falls to 19.73 on US inflation and tariffs; Mexico’s investigation remains pending",
-   "titular_pt": "O peso cai para 19,73 com a inflação dos EUA e as tarifas; a investigação do México segue pendente"
   }
  ]
 }
