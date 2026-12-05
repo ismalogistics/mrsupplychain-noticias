@@ -9,7 +9,8 @@
     premercado: ['#14244d', '#3b4f8f', '#e9925f', 'dawn'],
     apertura: ['#1d58b8', '#4f8fe0', '#bfe0ff', 'morning'],
     mediodia: ['#0f4aa0', '#2f7fd6', '#9fd2ff', 'noon'],
-    cierre: ['#231a48', '#7a3d6e', '#f0915a', 'dusk']
+    cierre: ['#231a48', '#7a3d6e', '#f0915a', 'dusk'],
+    nocturno: ['#060b20', '#101f4a', '#24386e', 'night']
   };
   var TINT = {
     semis: ['#3a2a8c', '#5b3fb8'], electricidad: ['#0d4f6e', '#1f8aa8'], laboral: ['#164a8a', '#1e5fa8'],
@@ -48,8 +49,8 @@
 
   function hero(momento, mercado) {
     var k = SKY[momento] || SKY.apertura, id = 'nxh' + (++uid);
-    var sunY = { dawn: 200, morning: 120, noon: 62, dusk: 196 }[k[3]], sunX = { dawn: 140, morning: 210, noon: 400, dusk: 640 }[k[3]];
-    var sunC = { dawn: '#ffc18a', morning: '#fff4c7', noon: '#fffbe6', dusk: '#ffb36b' }[k[3]];
+    var sunY = { dawn: 200, morning: 120, noon: 62, dusk: 196, night: 58 }[k[3]], sunX = { dawn: 140, morning: 210, noon: 400, dusk: 640, night: 600 }[k[3]];
+    var sunC = { dawn: '#ffc18a', morning: '#fff4c7', noon: '#fffbe6', dusk: '#ffb36b', night: '#e6ecff' }[k[3]];
     var s = '<svg viewBox="0 0 800 280" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true" focusable="false"><defs>' +
       '<linearGradient id="' + id + 'g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + k[0] + '"/><stop offset=".6" stop-color="' + k[1] + '"/><stop offset="1" stop-color="' + k[2] + '"/></linearGradient>' +
       '<radialGradient id="' + id + 's"><stop offset="0" stop-color="' + sunC + '" stop-opacity=".95"/><stop offset=".35" stop-color="' + sunC + '" stop-opacity=".35"/><stop offset="1" stop-color="' + sunC + '" stop-opacity="0"/></radialGradient>' +
