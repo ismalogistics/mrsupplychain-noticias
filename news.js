@@ -35,7 +35,7 @@
   function lname(o) { return state.lang === 'en' ? o.en : state.lang === 'pt' ? (o.pt || PT_NM[o.en] || o.en) : o.es; }
   function city(r) { return state.lang === 'en' ? (r.ciudad_en || r.ciudad) : state.lang === 'pt' ? (r.ciudad_pt || CITY_PT[r.ciudad] || r.ciudad_en || r.ciudad) : r.ciudad; }
   function loc() { return state.lang === 'en' ? 'en-US' : state.lang === 'pt' ? 'pt-BR' : 'es-MX'; }
-  function fmtDate(iso) { var p = String(iso).slice(0, 10).split('-'); return state.lang === 'en' ? MES.en[+p[1] - 1] + ' ' + (+p[2]) + ', ' + p[0] : (+p[2]) + ' ' + MES[state.lang][+p[1] - 1] + ' ' + p[0]; }
+  function fmtDate(iso) { if (String(iso).length > 10 && !isNaN(new Date(iso))) iso = new Date(new Date(iso).getTime() - 6 * 3600e3).toISOString(); var p = String(iso).slice(0, 10).split('-'); return state.lang === 'en' ? MES.en[+p[1] - 1] + ' ' + (+p[2]) + ', ' + p[0] : (+p[2]) + ' ' + MES[state.lang][+p[1] - 1] + ' ' + p[0]; }
   function num(v, d) { return Number(v).toLocaleString(loc(), { minimumFractionDigits: d, maximumFractionDigits: d }); }
   function sgn(v, d) { return (v > 0 ? '+' : '') + num(v, d); }
   /* ---------- Lectura más ligera: párrafos cortos, "Leer más" e ilustraciones ---------- */

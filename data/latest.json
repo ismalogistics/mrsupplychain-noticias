@@ -1,341 +1,309 @@
 {
- "actualizado": "2026-12-04T21:20:24Z",
- "momento": "cierre",
+ "actualizado": "2026-12-07T02:55:00Z",
+ "momento": "nocturno",
  "briefs": {
   "global": {
-   "id": "2026-12-04-cierre-global",
-   "fecha": "2026-12-04",
-   "momento": "cierre",
+   "id": "2026-12-06-nocturno-global",
+   "fecha": "2026-12-06",
+   "momento": "nocturno",
    "mercado": "global",
-   "hora": "15:19 CDMX",
-   "fin_de_semana": true,
+   "hora": "20:50 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "Los chips se hunden 6.4% y el Nasdaq 2.4% por el reporte sobre OpenAI; la próxima semana, la Fed decide el miércoles 9",
+    "titular": "Arranca la primera noche 23/5 de Nasdaq con futuros a la baja y el petróleo arriba de 84 dólares",
     "esencial": [
-     "El S&P 500 cerró con −1.47% en 7,297.07, el Nasdaq con −2.37% en 24,186.78 y el Dow con −0.77% en 50,760.79; el índice de semiconductores cayó 6.40% y Oracle 9.4%.",
-     "Los ingresos anualizados de OpenAI quedaron casi 20% abajo de su meta, según The Wall Street Journal, y EE. UU. perdió 6,000 empleos en noviembre; el bitcoin bajó de 50,000 dólares por primera vez en dos años.",
-     "Para supply chain: la Fed decide el miércoles 9 y se espera un alza de un cuarto de punto; antes del lunes revisa el costo de financiar inventario y aprovecha el diésel abajo 3.6% para negociar fletes."
+     "A las 20:38 CDMX los futuros del S&P 500 bajaban 0.21% y los del Nasdaq 100 0.35%, en la primera sesión nocturna 23/5.",
+     "El viernes la venta de acciones de IA hundió 2.37% al Nasdaq; el fin de semana sumó amenazas en el Golfo y el petróleo WTI sube 1.27% a 84.21 dólares.",
+     "Para supply chain: con la Fed el miércoles 9, revisa recargos por combustible y no ajustes coberturas por un movimiento nocturno de poca liquidez."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "Wall Street cerró a la baja: el S&P 500 bajó 1.47% a 7,297.07, el Nasdaq 2.37% a 24,186.78 y el Dow 0.77% a 50,760.79. El índice de semiconductores cayó 6.40%: AMD −8.0%, Broadcom −7.8%, Nvidia −7.8%, Intel −7.2% y Micron −4.5%; Oracle cayó 9.4% y Dell 5.6%. El VIX subió 19% a 21.9. Los inversionistas pasaron a sectores defensivos como salud, bienes de consumo básico y materiales, según Yahoo Finance. El bitcoin cayó a 48,203 dólares, abajo de 50,000 por primera vez en dos años. En Europa, el Euro Stoxx 50 cerró con −0.31%."
+      "t": "Arranque de semana",
+      "x": "El viernes 4, al cierre de las 16:00 ET, el Nasdaq cayó 2.37% a 24,186.78 puntos, el S&P 500 1.47% y el Dow 0.77%, por la venta de acciones ligadas a la IA. En la sesión extendida del viernes el QQQ siguió bajando hasta 647.61 dólares a las 18:59 CDMX, contra 654.41 al cierre. El fin de semana trajo amenazas de los hutíes contra Aramco, ataques a buques frente a Fujairah y el anuncio de Barrick de que suspendió su proyecto Reko Diq tras un ataque con ocho muertos."
      },
      {
-      "t": "Por qué",
-      "x": "The Wall Street Journal reportó que los ingresos anualizados de OpenAI se estancaron en 50,000 millones de dólares, casi 20% abajo de su meta interna. Eso golpeó a sus proveedores directos: OpenAI acordó comprar a Oracle unos 300,000 millones de dólares de cómputo en cinco años, unos 60,000 millones al año, más que sus ingresos actuales, según Motley Fool. Además, EE. UU. perdió 6,000 empleos en noviembre contra 90,000 esperados, aunque el desempleo bajó a 4.0%; el dato descartó un alza de medio punto, pero el mercado sigue esperando una de un cuarto de punto el 9 de diciembre, según Yahoo Finance."
+      "t": "Primera hora de la noche de Nasdaq",
+      "x": "Desde las 20:00 CDMX (21:00 ET) Nasdaq y NYSE Arca operan acciones toda la noche por primera vez; sólo aceptan órdenes limitadas y las operaciones cuentan para la sesión del lunes. Las primeras cotizaciones reportadas de Nvidia en la sesión nocturna de Nasdaq iban de 136.80 a 137.60 dólares, por debajo de su cierre de 138.81 del viernes. A las 20:38 CDMX los futuros del S&P 500 bajaban 0.21% a 7,289.75 y los del Nasdaq 100 0.35% a 26,844; el WTI subía 1.27% a 84.21 dólares, el Brent 1.41% a 92.92, el oro 0.28% y el cobre bajaba 0.98% a 5.60 dólares por libra. El bitcoin subía 1.25% a 46,974 dólares (20:48 CDMX)."
      },
      {
-      "t": "Qué se espera",
-      "x": "El lunes Asia abrirá después de la caída de los chips en Wall Street; los futuros del Nasdaq 100 cerraron la sesión con −2.86%. El lunes no hay datos importantes en EE. UU.; el Tesoro subasta notas a 3 años."
+      "t": "Asia abre",
+      "x": "A las 20:30 CDMX el Nikkei 225 estaba prácticamente sin cambio (-0.04%) en 59,918 puntos. El KOSPI de Corea subía 0.87% a 5,286.93 a las 20:28 CDMX."
      },
      {
-      "t": "La próxima semana",
-      "x": "Martes 8: balanza comercial de octubre en EE. UU. (7:30 CDMX) y arranca la reunión de la Fed. Miércoles 9: decisión de la Fed a las 13:00 CDMX, con nuevas proyecciones; se espera un alza de un cuarto de punto, a un rango de 4.00% a 4.25%, según CMC Markets. Ese mismo día reporta Broadcom y decide el Banco de Canadá. Jueves 10: inflación de noviembre en EE. UU. (7:30 CDMX) y decisión del banco central de Suiza."
+      "t": "Qué vigilar antes del premercado",
+      "x": "La liquidez nocturna es baja y los diferenciales amplios: un movimiento de esta noche no es una tendencia. La semana trae la decisión de la Fed el miércoles 9, con el mercado esperando un alza de un cuarto de punto, la inflación de EE. UU. el jueves 10 a las 7:30 CDMX y los resultados de Broadcom y Adobe el miércoles por la tarde. La sesión nocturna de Nasdaq termina a las 2:55 CDMX y el premercado del portal sale a las 5:07."
      }
     ],
-    "scm": "Consejos para el fin de semana: con la Fed por subir tasas el miércoles, revisa cuánto te cuesta financiar inventario y pospone compras que no urjan. El diésel bajó 3.6% en el día: pide a tus transportistas que la baja se refleje en el recargo de la próxima semana. Si surtes a centros de datos ligados a OpenAI u Oracle, confirma calendarios y anticipos el lunes."
+    "scm": "Para esta semana: 1) revisa con transportistas el recargo por combustible con el WTI arriba de 84 dólares; 2) si compras cobre o componentes metálicos, cotiza antes de la Fed; 3) no muevas coberturas cambiarias por precios nocturnos de poca liquidez."
    },
    "en": {
-    "titular": "Chips sink 6.4% and the Nasdaq 2.4% on the OpenAI report; next week, the Fed decides on Wednesday the 9th",
+    "titular": "Nasdaq's first 23/5 night opens with futures lower and oil above $84",
     "esencial": [
-     "The S&P 500 closed −1.47% at 7,297.07, the Nasdaq −2.37% at 24,186.78 and the Dow −0.77% at 50,760.79; the semiconductor index fell 6.40% and Oracle 9.4%.",
-     "OpenAI’s annualized revenue came in almost 20% below its target, according to The Wall Street Journal, and the US lost 6,000 jobs in November; bitcoin fell below $50,000 for the first time in two years.",
-     "For supply chain: the Fed decides on Wednesday the 9th and a quarter-point hike is expected; before Monday review the cost of financing inventory and use diesel down 3.6% to negotiate freight."
+     "At 8:38 p.m. Mexico City time, S&P 500 futures were down 0.21% and Nasdaq 100 futures 0.35%, in the first 23/5 overnight session.",
+     "Friday's AI selloff sank the Nasdaq 2.37%; the weekend added Gulf threats and WTI crude is up 1.27% at $84.21.",
+     "For supply chain: with the Fed on Wednesday the 9th, review fuel surcharges and don't adjust hedges on a thin overnight move."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "Wall Street closed lower: the S&P 500 fell 1.47% to 7,297.07, the Nasdaq 2.37% to 24,186.78 and the Dow 0.77% to 50,760.79. The semiconductor index fell 6.40%: AMD −8.0%, Broadcom −7.8%, Nvidia −7.8%, Intel −7.2% and Micron −4.5%; Oracle fell 9.4% and Dell 5.6%. The VIX rose 19% to 21.9. Investors rotated into defensive sectors such as healthcare, consumer staples and materials, according to Yahoo Finance. Bitcoin fell to $48,203, below $50,000 for the first time in two years. In Europe, the Euro Stoxx 50 closed −0.31%."
+      "t": "Start of the week",
+      "x": "On Friday the 4th, at the 4:00 p.m. ET close, the Nasdaq fell 2.37% to 24,186.78, the S&P 500 1.47% and the Dow 0.77%, on selling in AI-linked stocks. In Friday's extended session QQQ kept falling to $647.61 at 6:59 p.m. Mexico City time, versus $654.41 at the close. The weekend brought Houthi threats against Aramco, attacks on ships off Fujairah and Barrick's announcement that it suspended its Reko Diq project after an attack that killed eight."
      },
      {
-      "t": "Why",
-      "x": "The Wall Street Journal reported that OpenAI’s annualized revenue stalled at $50 billion, almost 20% below its internal target. That hit its direct suppliers: OpenAI agreed to buy about $300 billion of computing power from Oracle over five years, about $60 billion a year, more than its current revenue, according to Motley Fool. In addition, the US lost 6,000 jobs in November versus 90,000 expected, although unemployment fell to 4.0%; the data ruled out a half-point hike, but the market still expects a quarter-point move on December 9, according to Yahoo Finance."
+      "t": "First hour of the Nasdaq night",
+      "x": "Since 8:00 p.m. Mexico City time (9:00 p.m. ET), Nasdaq and NYSE Arca trade stocks overnight for the first time; only limit orders are accepted and trades count toward Monday's session. Early reported prices for Nvidia in the Nasdaq overnight session ranged from $136.80 to $137.60, below Friday's $138.81 close. At 8:38 p.m. Mexico City time S&P 500 futures were down 0.21% at 7,289.75 and Nasdaq 100 futures 0.35% at 26,844; WTI was up 1.27% at $84.21, Brent 1.41% at $92.92, gold 0.28%, and copper fell 0.98% to $5.60 a pound. Bitcoin rose 1.25% to $46,974 (8:48 p.m.)."
      },
      {
-      "t": "What to expect",
-      "x": "On Monday Asia will open after the chip selloff on Wall Street; Nasdaq 100 futures ended the session −2.86%. There is no major US data on Monday; the Treasury auctions 3-year notes."
+      "t": "Asia opens",
+      "x": "At 8:30 p.m. Mexico City time the Nikkei 225 was virtually flat (-0.04%) at 59,918. Korea's KOSPI was up 0.87% at 5,286.93 at 8:28 p.m."
      },
      {
-      "t": "Next week",
-      "x": "Tuesday 8: US October trade balance (8:30 a.m. ET) and the Fed meeting begins. Wednesday 9: Fed decision at 2:00 p.m. ET, with new projections; a quarter-point hike to a 4.00%–4.25% range is expected, according to CMC Markets. Broadcom reports the same day and the Bank of Canada decides. Thursday 10: US November inflation (8:30 a.m. ET) and the Swiss National Bank decision."
+      "t": "What to watch before pre-market",
+      "x": "Overnight liquidity is thin and spreads are wide: a move tonight is not a trend. The week brings the Fed decision on Wednesday the 9th, with markets expecting a quarter-point hike, US inflation on Thursday the 10th at 8:30 a.m. ET, and Broadcom and Adobe earnings Wednesday afternoon. Nasdaq's overnight session ends at 3:55 a.m. ET and the portal's pre-market brief comes out at 5:07 a.m. Mexico City time."
      }
     ],
-    "scm": "Weekend tips: with the Fed set to raise rates on Wednesday, review your inventory financing cost and postpone non-urgent purchases. Diesel fell 3.6% on the day: ask your carriers to reflect the drop in next week’s surcharge. If you supply data centers tied to OpenAI or Oracle, confirm schedules and deposits on Monday."
+    "scm": "For this week: 1) review fuel surcharges with carriers with WTI above $84; 2) if you buy copper or metal components, get quotes before the Fed; 3) don't move currency hedges on thin overnight prices."
    },
    "pt": {
-    "titular": "Os chips afundam 6,4% e o Nasdaq 2,4% pelo relatório sobre a OpenAI; na próxima semana, o Fed decide na quarta, dia 9",
+    "titular": "Começa a primeira noite 23/5 da Nasdaq com futuros em queda e petróleo acima de US$ 84",
     "esencial": [
-     "O S&P 500 fechou com −1,47% em 7.297,07, o Nasdaq com −2,37% em 24.186,78 e o Dow com −0,77% em 50.760,79; o índice de semicondutores caiu 6,40% e a Oracle 9,4%.",
-     "A receita anualizada da OpenAI ficou quase 20% abaixo da meta, segundo o The Wall Street Journal, e os EUA perderam 6.000 empregos em novembro; o bitcoin caiu abaixo de 50.000 dólares pela primeira vez em dois anos.",
-     "Para supply chain: o Fed decide na quarta, dia 9, e se espera uma alta de um quarto de ponto; antes de segunda revise o custo de financiar estoques e aproveite o diesel 3,6% abaixo para negociar fretes."
+     "Às 20h38 da Cidade do México, os futuros do S&P 500 caíam 0,21% e os do Nasdaq 100 0,35%, na primeira sessão noturna 23/5.",
+     "Na sexta, a venda de ações de IA derrubou o Nasdaq 2,37%; o fim de semana somou ameaças no Golfo e o WTI sobe 1,27% a US$ 84,21.",
+     "Para supply chain: com o Fed na quarta, dia 9, revise sobretaxas de combustível e não ajuste hedges por um movimento noturno de pouca liquidez."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "Wall Street fechou em queda: o S&P 500 caiu 1,47% para 7.297,07, o Nasdaq 2,37% para 24.186,78 e o Dow 0,77% para 50.760,79. O índice de semicondutores caiu 6,40%: AMD −8,0%, Broadcom −7,8%, Nvidia −7,8%, Intel −7,2% e Micron −4,5%; a Oracle caiu 9,4% e a Dell 5,6%. O VIX subiu 19% para 21,9. Os investidores migraram para setores defensivos como saúde, bens de consumo básico e materiais, segundo o Yahoo Finance. O bitcoin caiu para 48.203 dólares, abaixo de 50.000 pela primeira vez em dois anos. Na Europa, o Euro Stoxx 50 fechou com −0,31%."
+      "t": "Início da semana",
+      "x": "Na sexta, dia 4, no fechamento das 16h00 ET, o Nasdaq caiu 2,37% a 24.186,78 pontos, o S&P 500 1,47% e o Dow 0,77%, pela venda de ações ligadas à IA. Na sessão estendida de sexta o QQQ seguiu caindo até US$ 647,61 às 18h59 da Cidade do México, contra US$ 654,41 no fechamento. O fim de semana trouxe ameaças dos houthis contra a Aramco, ataques a navios perto de Fujairah e o anúncio da Barrick de que suspendeu o projeto Reko Diq após um ataque com oito mortos."
      },
      {
-      "t": "Por quê",
-      "x": "O The Wall Street Journal informou que a receita anualizada da OpenAI estagnou em 50 bilhões de dólares, quase 20% abaixo da meta interna. Isso atingiu seus fornecedores diretos: a OpenAI acordou comprar da Oracle cerca de 300 bilhões de dólares em computação em cinco anos, uns 60 bilhões por ano, mais que sua receita atual, segundo a Motley Fool. Além disso, os EUA perderam 6.000 empregos em novembro contra 90.000 esperados, embora o desemprego tenha caído para 4,0%; o dado descartou uma alta de meio ponto, mas o mercado segue esperando uma de um quarto de ponto em 9 de dezembro, segundo o Yahoo Finance."
+      "t": "Primeira hora da noite da Nasdaq",
+      "x": "Desde as 20h00 da Cidade do México (21h00 ET), a Nasdaq e a NYSE Arca negociam ações durante a noite pela primeira vez; só aceitam ordens limitadas e os negócios contam para a sessão de segunda. As primeiras cotações informadas da Nvidia na sessão noturna da Nasdaq iam de US$ 136,80 a US$ 137,60, abaixo do fechamento de US$ 138,81 de sexta. Às 20h38 os futuros do S&P 500 caíam 0,21% a 7.289,75 e os do Nasdaq 100 0,35% a 26.844; o WTI subia 1,27% a US$ 84,21, o Brent 1,41% a US$ 92,92, o ouro 0,28% e o cobre caía 0,98% a US$ 5,60 por libra. O bitcoin subia 1,25% a US$ 46.974 (20h48)."
      },
      {
-      "t": "O que se espera",
-      "x": "Na segunda a Ásia abrirá depois da queda dos chips em Wall Street; os futuros do Nasdaq 100 terminaram a sessão com −2,86%. Na segunda não há dados importantes nos EUA; o Tesouro leiloa notas de 3 anos."
+      "t": "A Ásia abre",
+      "x": "Às 20h30 da Cidade do México o Nikkei 225 estava praticamente estável (-0,04%) em 59.918 pontos. O KOSPI da Coreia subia 0,87% a 5.286,93 às 20h28."
      },
      {
-      "t": "A próxima semana",
-      "x": "Terça, 8: balança comercial de outubro nos EUA (7h30 de Cidade do México) e começa a reunião do Fed. Quarta, 9: decisão do Fed às 13h00 (Cidade do México), com novas projeções; espera-se uma alta de um quarto de ponto, para uma faixa de 4,00% a 4,25%, segundo a CMC Markets. No mesmo dia a Broadcom divulga resultados e o Banco do Canadá decide. Quinta, 10: inflação de novembro nos EUA (7h30) e decisão do banco central da Suíça."
+      "t": "O que vigiar antes do pré-mercado",
+      "x": "A liquidez noturna é baixa e os spreads amplos: um movimento desta noite não é tendência. A semana traz a decisão do Fed na quarta, dia 9, com o mercado esperando alta de um quarto de ponto, a inflação dos EUA na quinta, dia 10, às 7h30 da Cidade do México e os resultados de Broadcom e Adobe na quarta à tarde. A sessão noturna da Nasdaq termina às 2h55 da Cidade do México e o pré-mercado do portal sai às 5h07."
      }
     ],
-    "scm": "Dicas para o fim de semana: com o Fed prestes a subir juros na quarta, revise quanto custa financiar estoques e adie compras não urgentes. O diesel caiu 3,6% no dia: peça às transportadoras que a queda se reflita na sobretaxa da próxima semana. Se você fornece para data centers ligados à OpenAI ou à Oracle, confirme cronogramas e adiantamentos na segunda."
+    "scm": "Para esta semana: 1) revise com transportadoras a sobretaxa de combustível com o WTI acima de US$ 84; 2) se compra cobre ou componentes metálicos, cote antes do Fed; 3) não mexa em hedges cambiais por preços noturnos de pouca liquidez."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: Dow, S&P 500 y Nasdaq caen porque se profundiza la venta de IA; el bitcoin baja de 50,000 dólares (4 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
-    },
-    {
-     "t": "Motley Fool: por qué caen Nvidia, Oracle, Micron, Intel, AMD y Broadcom tras el reporte sobre OpenAI (4 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/why-nvidia-oracle-micron-intel-170425805.html"
-    },
-    {
-     "t": "Stock Titan: EE. UU. pierde 6,000 empleos en noviembre y el desempleo baja a 4.0% (4 dic 2026)",
-     "u": "https://www.stocktitan.net/articles/november-2026-jobs-report"
-    },
-    {
-     "t": "CMC Markets: la semana que viene — decisión de la Fed, inflación de EE. UU. y resultados de Broadcom (4 dic 2026)",
-     "u": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings"
-    },
-    {
-     "t": "Jorgai: calendario económico del 7 al 11 de diciembre de 2026",
-     "u": "https://jorgai.com/blog/stock-market-week-december-7-2026"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 4 dic 2026)",
+     "t": "Yahoo Finance: futuros, divisas, materias primas y Asia (6 dic 2026, 20:28–20:48 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
+    },
+    {
+     "t": "CNBC: futuros del domingo y arranque 23/5 (6 dic 2026)",
+     "u": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+    },
+    {
+     "t": "Investing.com: futuros suben tras alivio por Nvidia (6 dic 2026)",
+     "u": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805"
+    },
+    {
+     "t": "TokenPost: arranca la operación 23 horas; Nvidia en la noche (6 dic 2026)",
+     "u": "https://www.tokenpost.com/news/investing/70083"
+    },
+    {
+     "t": "FinancialMarkets.com: fin de semana y primera sesión nocturna (6 dic 2026)",
+     "u": "https://www.financialmarkets.com/article/exchanges-start-trading-us-stocks-through-the-night-at-9-pm-sunday-the-first-ses"
+    },
+    {
+     "t": "JournalArta: cierre del viernes 4 dic 2026",
+     "u": "https://journalarta.com/en/2026/12/05/nasdaq-composite-falls-2-37-as-chip-stocks-slide-at-friday-close/"
+    },
+    {
+     "t": "Kiplinger: qué cambia con la operación 23/5",
+     "u": "https://www.kiplinger.com/investing/23-5-trading-what-to-know"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-04-cierre-latam",
-   "fecha": "2026-12-04",
-   "momento": "cierre",
+   "id": "2026-12-06-nocturno-latam",
+   "fecha": "2026-12-06",
+   "momento": "nocturno",
    "mercado": "latam",
-   "hora": "15:19 CDMX",
-   "fin_de_semana": true,
+   "hora": "20:50 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El real se debilita 1% y el Ibovespa baja 0.2%; el peso colombiano se fortalece 0.5% y el cobre baja 0.8%",
+    "titular": "Monedas de la región estables en la primera noche 23/5; el cobre baja y el ataque en Reko Diq pesa en minería",
     "esencial": [
-     "A las 15:00 CDMX el Ibovespa bajaba 0.23% a 170,312.19 puntos y a las 15:15 CDMX el S&P/TSX de Canadá 0.04% a 35,458.83.",
-     "El dólar subió 0.99% a 5.70 reales y 0.26% a 1,032.10 pesos chilenos, y bajó 0.53% a 3,496.49 pesos colombianos.",
-     "Para supply chain: el cobre bajó 0.8% a 5.65 dólares por libra; antes del lunes cotiza insumos metálicos y escalona los pagos en reales."
+     "A las 20:44 CDMX el dólar estaba en 5.70 reales (-0.05%) y en 3,499.79 pesos colombianos.",
+     "El cobre baja 0.98% a 5.60 dólares por libra y Barrick suspendió su mina Reko Diq tras un ataque con ocho muertos.",
+     "Para supply chain: con Copom, Banco de Canadá y Fed el miércoles 9, escalona pagos en reales y revisa contratos de cobre."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "A las 15:00 CDMX el Ibovespa bajaba 0.23% a 170,312.19 puntos, tras subir en la mañana, y a las 15:15 CDMX el S&P/TSX de Canadá bajaba 0.04% a 35,458.83. El cobre bajó 0.82% a 5.65 dólares por libra, la plata 0.13% y el oro subió 1.03% a 3,809.60 (15:05 CDMX)."
+      "t": "Monedas en la noche",
+      "x": "A las 20:44 CDMX el dólar cotizaba en 5.70 reales (-0.05%) y en 3,499.79 pesos colombianos, mientras el peso mexicano estaba en 19.80. El peso chileno no tenía cotización nueva desde el viernes, cuando cerró en 1,032.10 por dólar."
      },
      {
-      "t": "Monedas",
-      "x": "El dólar subió 0.99% a 5.70 reales, 0.55% a 19.79 pesos mexicanos y 0.26% a 1,032.10 pesos chilenos, y bajó 0.53% a 3,496.49 pesos colombianos."
+      "t": "Contexto",
+      "x": "El viernes la venta de acciones de IA en Wall Street y la caída del bitcoin golpearon a las monedas de la región, con el real como la más débil. El fin de semana, Barrick confirmó ocho muertos en un ataque en su proyecto de cobre y oro Reko Diq y suspendió la obra, y hubo nuevas amenazas contra instalaciones petroleras del Golfo. A las 20:37 CDMX el cobre bajaba 0.98% a 5.60 dólares por libra y el Brent subía 1.41% a 92.92."
      },
      {
-      "t": "Por qué",
-      "x": "La venta de acciones de tecnología en Wall Street por el reporte sobre OpenAI y la caída del bitcoin aumentaron la aversión al riesgo; el real fue la moneda más débil de la región. El petróleo bajó 1.5% por más inventarios en EE. UU."
-     },
-     {
-      "t": "La próxima semana",
-      "x": "La Fed decide el miércoles 9 y el Banco de Canadá ese mismo día; un alza de la Fed tiende a fortalecer al dólar frente a las monedas de la región. El jueves 10 sale la inflación de noviembre en EE. UU."
+      "t": "Qué se espera mañana y en la semana",
+      "x": "El miércoles 9 deciden la Fed, el Banco de Canadá y el Copom de Brasil, un día cargado para el real y el dólar canadiense. Desde esta noche, las acciones de empresas latinoamericanas que cotizan en Nasdaq y NYSE Arca también se pueden operar de noche, aunque con poca liquidez."
      }
     ],
-    "scm": "Consejos para el fin de semana: con el real débil y la Fed por subir tasas, escalona los pagos en moneda local; el cobre y el diésel siguen abajo, buen momento para cotizar insumos metálicos y fletes regionales la próxima semana."
+    "scm": "Para esta semana: 1) escalona pagos en reales antes del Copom del miércoles; 2) revisa contratos y precios de cobre y componentes eléctricos; 3) confirma rutas y seguros de carga que pasen por el Golfo."
    },
    "en": {
-    "titular": "The real weakens 1% and the Ibovespa falls 0.2%; the Colombian peso strengthens 0.5% and copper falls 0.8%",
+    "titular": "Regional currencies steady on the first 23/5 night; copper slips and the Reko Diq attack weighs on mining",
     "esencial": [
-     "At 4:00 p.m. ET the Ibovespa was down 0.23% at 170,312.19 points and at 4:15 p.m. ET Canada's S&P/TSX was down 0.04% at 35,458.83.",
-     "The dollar rose 0.99% to 5.70 reais and 0.26% to 1,032.10 Chilean pesos, and fell 0.53% to 3,496.49 Colombian pesos.",
-     "For supply chain: copper fell 0.8% to $5.65 per pound; before Monday request quotes for metal inputs and stagger payments in reais."
+     "At 8:44 p.m. Mexico City time the dollar stood at 5.70 reais (-0.05%) and 3,499.79 Colombian pesos.",
+     "Copper is down 0.98% at $5.60 a pound and Barrick suspended its Reko Diq mine after an attack that killed eight.",
+     "For supply chain: with Brazil's Copom, the Bank of Canada and the Fed on Wednesday the 9th, stagger real payments and review copper contracts."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "At 4:00 p.m. ET the Ibovespa was down 0.23% at 170,312.19 points, after rising in the morning, and at 4:15 p.m. ET Canada's S&P/TSX was down 0.04% at 35,458.83. Copper fell 0.82% to $5.65 per pound, silver 0.13% and gold rose 1.03% to $3,809.60 (4:05 p.m. ET)."
+      "t": "Currencies overnight",
+      "x": "At 8:44 p.m. Mexico City time the dollar traded at 5.70 reais (-0.05%) and 3,499.79 Colombian pesos, while the Mexican peso was at 19.80. The Chilean peso had no new quote since Friday, when it closed at 1,032.10 per dollar."
      },
      {
-      "t": "Currencies",
-      "x": "The dollar rose 0.99% to 5.70 reais, 0.55% to 19.79 Mexican pesos and 0.26% to 1,032.10 Chilean pesos, and fell 0.53% to 3,496.49 Colombian pesos."
+      "t": "Context",
+      "x": "On Friday the AI selloff on Wall Street and bitcoin's drop hit regional currencies, with the real the weakest. Over the weekend Barrick confirmed eight deaths in an attack at its Reko Diq copper and gold project and suspended work, and there were new threats against Gulf oil facilities. At 8:37 p.m. Mexico City time copper was down 0.98% at $5.60 a pound and Brent up 1.41% at $92.92."
      },
      {
-      "t": "Why",
-      "x": "The Wall Street tech selloff over the OpenAI report and bitcoin’s drop increased risk aversion; the real was the region’s weakest currency. Oil fell 1.5% on higher US inventories."
-     },
-     {
-      "t": "Next week",
-      "x": "The Fed decides on Wednesday the 9th and the Bank of Canada the same day; a Fed hike tends to strengthen the dollar against regional currencies. US November inflation comes out on Thursday the 10th."
+      "t": "What to expect tomorrow and this week",
+      "x": "On Wednesday the 9th the Fed, the Bank of Canada and Brazil's Copom decide, a heavy day for the real and the Canadian dollar. From tonight, shares of Latin American companies listed on Nasdaq and NYSE Arca can also trade overnight, though with thin liquidity."
      }
     ],
-    "scm": "Weekend tips: with the real weak and the Fed set to hike, stagger payments in local currency; copper and diesel remain lower, a good time to request quotes for metal inputs and regional freight next week."
+    "scm": "For this week: 1) stagger real payments before Wednesday's Copom; 2) review copper and electrical component contracts and prices; 3) confirm routes and cargo insurance for shipments through the Gulf."
    },
    "pt": {
-    "titular": "O real se enfraquece 1% e o Ibovespa cai 0,2%; o peso colombiano se fortalece 0,5% e o cobre cai 0,8%",
+    "titular": "Moedas da região estáveis na primeira noite 23/5; o cobre cai e o ataque em Reko Diq pesa na mineração",
     "esencial": [
-     "Às 15h00 (Cidade do México) o Ibovespa caía 0,23% para 170.312,19 pontos e às 15h15 o S&P/TSX do Canadá 0,04% para 35.458,83.",
-     "O dólar subiu 0,99% para R$ 5,70 e 0,26% para 1.032,10 pesos chilenos, e caiu 0,53% para 3.496,49 pesos colombianos.",
-     "Para supply chain: o cobre caiu 0,8% para 5,65 dólares por libra; antes de segunda cote insumos metálicos e escalone os pagamentos em reais."
+     "Às 20h44 da Cidade do México o dólar estava em 5,70 reais (-0,05%) e em 3.499,79 pesos colombianos.",
+     "O cobre cai 0,98% a US$ 5,60 por libra e a Barrick suspendeu a mina Reko Diq após um ataque com oito mortos.",
+     "Para supply chain: com Copom, Banco do Canadá e Fed na quarta, dia 9, escalone pagamentos em reais e revise contratos de cobre."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "Às 15h00 (Cidade do México) o Ibovespa caía 0,23% para 170.312,19 pontos, depois de subir pela manhã, e às 15h15 o S&P/TSX do Canadá caía 0,04% para 35.458,83. O cobre caiu 0,82% para 5,65 dólares por libra, a prata 0,13% e o ouro subiu 1,03% para 3.809,60 (15h05)."
+      "t": "Moedas durante a noite",
+      "x": "Às 20h44 da Cidade do México o dólar era cotado a 5,70 reais (-0,05%) e a 3.499,79 pesos colombianos, enquanto o peso mexicano estava em 19,80. O peso chileno não tinha cotação nova desde sexta, quando fechou em 1.032,10 por dólar."
      },
      {
-      "t": "Moedas",
-      "x": "O dólar subiu 0,99% para R$ 5,70, 0,55% para 19,79 pesos mexicanos e 0,26% para 1.032,10 pesos chilenos, e caiu 0,53% para 3.496,49 pesos colombianos."
+      "t": "Contexto",
+      "x": "Na sexta a venda de ações de IA em Wall Street e a queda do bitcoin atingiram as moedas da região, com o real como a mais fraca. No fim de semana, a Barrick confirmou oito mortos em um ataque em seu projeto de cobre e ouro Reko Diq e suspendeu a obra, e houve novas ameaças contra instalações de petróleo do Golfo. Às 20h37 o cobre caía 0,98% a US$ 5,60 por libra e o Brent subia 1,41% a US$ 92,92."
      },
      {
-      "t": "Por quê",
-      "x": "A venda de ações de tecnologia em Wall Street pelo relatório sobre a OpenAI e a queda do bitcoin aumentaram a aversão ao risco; o real foi a moeda mais fraca da região. O petróleo caiu 1,5% com mais estoques nos EUA."
-     },
-     {
-      "t": "A próxima semana",
-      "x": "O Fed decide na quarta, dia 9, e o Banco do Canadá no mesmo dia; uma alta do Fed tende a fortalecer o dólar frente às moedas da região. Na quinta, dia 10, sai a inflação de novembro nos EUA."
+      "t": "O que se espera amanhã e na semana",
+      "x": "Na quarta, dia 9, decidem o Fed, o Banco do Canadá e o Copom do Brasil, um dia carregado para o real e o dólar canadense. Desde esta noite, ações de empresas latino-americanas listadas na Nasdaq e na NYSE Arca também podem ser negociadas à noite, mas com pouca liquidez."
      }
     ],
-    "scm": "Dicas para o fim de semana: com o real fraco e o Fed prestes a subir juros, escalone os pagamentos em moeda local; o cobre e o diesel seguem em baixa, bom momento para cotar insumos metálicos e fretes regionais na próxima semana."
+    "scm": "Para esta semana: 1) escalone pagamentos em reais antes do Copom de quarta; 2) revise contratos e preços de cobre e componentes elétricos; 3) confirme rotas e seguros de carga que passem pelo Golfo."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 4 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/"
+     "t": "Yahoo Finance: monedas de la región, cobre y petróleo (6 dic 2026, 20:37–20:44 CDMX)",
+     "u": "https://finance.yahoo.com/markets/currencies/"
     },
     {
-     "t": "Yahoo Finance: Dow, S&P 500 y Nasdaq caen porque se profundiza la venta de IA; el bitcoin baja de 50,000 dólares (4 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+     "t": "FinancialMarkets.com: ataque en Reko Diq (Barrick) y amenazas en el Golfo (6 dic 2026)",
+     "u": "https://www.financialmarkets.com/article/exchanges-start-trading-us-stocks-through-the-night-at-9-pm-sunday-the-first-ses"
     },
     {
-     "t": "CMC Markets: la semana que viene — decisión de la Fed, inflación de EE. UU. y resultados de Broadcom (4 dic 2026)",
-     "u": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings"
-    },
-    {
-     "t": "Mr. Supply Chain México: mapa de calor de América",
-     "u": "https://mrsupplychain.ai/noticias/"
+     "t": "El Boletín: agenda de la semana (Fed, Canadá y Brasil el miércoles 9)",
+     "u": "https://www.elboletin.com/la-fed-el-ipc-de-eeuu-y-dos-subastas-del-tesoro-marcan-la-agenda-financiera-de-la-semana/"
     }
    ]
   },
   "mexico": {
-   "id": "2026-12-04-cierre-mexico",
-   "fecha": "2026-12-04",
-   "momento": "cierre",
+   "id": "2026-12-06-nocturno-mexico",
+   "fecha": "2026-12-06",
+   "momento": "nocturno",
    "mercado": "mexico",
-   "hora": "15:19 CDMX",
-   "fin_de_semana": true,
+   "hora": "20:50 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El peso cierra la semana en 19.79 y el FIX sube a 19.7427; el IPC baja 0.2%",
+    "titular": "El peso abre la semana en 19.80 por dólar mientras Nasdaq estrena su sesión nocturna",
     "esencial": [
-     "A las 15:15 CDMX el peso estaba en 19.79 por dólar (+0.55% el dólar) y Banxico fijó un FIX de 19.7427 (+0.33%), que rige para pagos el martes 8 de diciembre.",
-     "El S&P/BMV IPC cerró en 71,583.32 puntos (−0.21%), con Grupo México −1.3%; en el día se publicó que el consumo privado creció 0.7% en septiembre.",
-     "Para supply chain: el lunes rige el FIX de 19.6772 y el martes el de 19.7427; usa el del lunes para tus pagos en dólares y escalona las compras de diciembre antes de la Fed del miércoles."
+     "A las 20:48 CDMX el dólar subía 0.24% a 19.80 pesos, en la primera noche de operación 23/5 de Nasdaq.",
+     "Pesan la venta de acciones de IA del viernes, el petróleo al alza por amenazas en el Golfo y la Fed del miércoles 9.",
+     "Para supply chain: para pagos del lunes rige el FIX de 19.6772; cubre importaciones de diciembre por tramos y vigila la inflación de noviembre."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "A las 15:15 CDMX el peso estaba en 19.79 por dólar (+0.55% el dólar), su segundo día de debilidad. Banxico fijó un FIX de 19.7427, 6.55 centavos arriba del de ayer (+0.33%), según Sinaloa en Línea y Siker; rige para pagos el martes 8. El S&P/BMV IPC cerró en 71,583.32 puntos (−0.21%): Grupo México −1.3% y Walmex −0.1%, mientras América Móvil subió 0.1%."
+      "t": "Peso en la noche",
+      "x": "A las 20:48 CDMX el dólar subía 0.24% a 19.80 pesos, con el índice dólar (DXY) arriba 0.14% en 105.05. El viernes el peso ya se había debilitado frente al dólar, y para pagos del lunes rige el FIX de 19.6772 publicado por Banxico."
      },
      {
-      "t": "Por qué",
-      "x": "El peso se debilitó con la aversión al riesgo por la caída de las acciones de tecnología y del bitcoin; las fuentes consultadas no atribuyen el movimiento a una noticia local. El consumo privado creció 0.7% mensual en septiembre, impulsado por bienes importados (+5.9%), según INEGI citado por Zócalo."
+      "t": "Qué pega mañana al peso y al IPC",
+      "x": "La venta de acciones de IA del viernes hundió 2.37% al Nasdaq y a las 20:38 CDMX los futuros de Wall Street seguían a la baja. El petróleo WTI sube 1.27% a 84.21 dólares tras amenazas contra instalaciones y buques en el Golfo, lo que encarece fletes y combustibles importados. La semana gira en torno a la Fed del miércoles 9, que según el mercado subiría su tasa un cuarto de punto."
      },
      {
-      "t": "Qué se espera",
-      "x": "El lunes rige para pagos el FIX de 19.6772 y el martes el de 19.7427. El lunes 7 el INEGI publica la confianza del consumidor de noviembre y la venta de vehículos ligeros de noviembre."
-     },
-     {
-      "t": "La próxima semana",
-      "x": "Miércoles 9: el INEGI publica la inflación de noviembre, los precios al productor y la balanza comercial de octubre; ese día la Fed decide sus tasas a las 13:00 CDMX. Jueves 10: inflación de noviembre en EE. UU. Viernes 11: actividad industrial de octubre en México."
+      "t": "Agenda local",
+      "x": "El lunes 7 el INEGI publica la confianza del consumidor de noviembre y se conoce la encuesta Citi de expectativas. Banxico da a conocer el martes la subasta semanal de valores gubernamentales y esta semana sale la inflación de noviembre, con la de la primera quincena en 3.96%. El jueves 10 Banxico publica el Reporte sobre las Economías Regionales."
      }
     ],
-    "scm": "Consejos para el fin de semana: paga al FIX del lunes (19.6772) en lugar de comprar dólares en el mercado a 19.79, escalona las compras de dólares de diciembre y evita cerrar montos grandes antes de la decisión de la Fed del miércoles."
+    "scm": "Para esta semana: 1) paga lo urgente del lunes con el FIX de 19.6772; 2) cubre las importaciones de diciembre por tramos en vez de todo de una vez; 3) revisa contratos con cláusulas indexadas a inflación antes del dato de noviembre."
    },
    "en": {
-    "titular": "The peso ends the week at 19.79 and the FIX rises to 19.7427; the IPC falls 0.2%",
+    "titular": "The peso opens the week at 19.80 per dollar as Nasdaq debuts its overnight session",
     "esencial": [
-     "At 3:15 p.m. Mexico City time the peso stood at 19.79 per dollar (dollar +0.55%) and Banxico set a FIX of 19.7427 (+0.33%), which applies to payments on Tuesday, December 8.",
-     "The S&P/BMV IPC closed at 71,583.32 points (−0.21%), with Grupo México −1.3%; today data showed private consumption grew 0.7% in September.",
-     "For supply chain: Monday’s FIX is 19.6772 and Tuesday’s 19.7427; use Monday’s for your dollar payments and stagger December purchases before Wednesday’s Fed decision."
+     "At 8:48 p.m. Mexico City time the dollar rose 0.24% to 19.80 pesos, on Nasdaq's first 23/5 night.",
+     "Friday's AI selloff, oil rising on Gulf threats and Wednesday's Fed decision weigh on the market.",
+     "For supply chain: Monday payments use the 19.6772 FIX; hedge December imports in tranches and watch November inflation."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "At 3:15 p.m. Mexico City time the peso stood at 19.79 per dollar (dollar +0.55%), its second day of weakness. Banxico set a FIX of 19.7427, 6.55 cents above yesterday’s (+0.33%), according to Sinaloa en Línea and Siker; it applies to payments on Tuesday the 8th. The S&P/BMV IPC closed at 71,583.32 points (−0.21%): Grupo México −1.3% and Walmex −0.1%, while América Móvil rose 0.1%."
+      "t": "Peso overnight",
+      "x": "At 8:48 p.m. Mexico City time the dollar rose 0.24% to 19.80 pesos, with the dollar index (DXY) up 0.14% at 105.05. The peso had already weakened against the dollar on Friday, and Monday payments use the 19.6772 FIX published by Banxico."
      },
      {
-      "t": "Why",
-      "x": "The peso weakened with risk aversion over the drop in tech stocks and bitcoin; the sources consulted do not attribute the move to local news. Private consumption grew 0.7% month on month in September, driven by imported goods (+5.9%), according to INEGI as cited by Zócalo."
+      "t": "What hits the peso and the IPC tomorrow",
+      "x": "Friday's AI selloff sank the Nasdaq 2.37%, and at 8:38 p.m. Mexico City time Wall Street futures were still lower. WTI crude is up 1.27% at $84.21 after threats against facilities and ships in the Gulf, which makes freight and imported fuel more expensive. The week centers on Wednesday's Fed decision, where markets expect a quarter-point hike."
      },
      {
-      "t": "What to expect",
-      "x": "On Monday the 19.6772 FIX applies to payments and on Tuesday the 19.7427 one. On Monday the 7th INEGI publishes November consumer confidence and November light-vehicle sales."
-     },
-     {
-      "t": "Next week",
-      "x": "Wednesday 9: INEGI publishes November inflation, producer prices and the October trade balance; that day the Fed decides on rates at 2:00 p.m. ET. Thursday 10: US November inflation. Friday 11: Mexico’s October industrial activity."
+      "t": "Local calendar",
+      "x": "On Monday the 7th INEGI publishes November consumer confidence and the Citi expectations survey comes out. Banxico releases Tuesday's weekly government securities auction, and November inflation comes out this week, after 3.96% in the first half of November. On Thursday the 10th Banxico publishes its Regional Economies Report."
      }
     ],
-    "scm": "Weekend tips: pay at Monday’s FIX (19.6772) instead of buying dollars in the market at 19.79, stagger December dollar purchases and avoid closing large amounts before Wednesday’s Fed decision."
+    "scm": "For this week: 1) pay Monday's urgent items at the 19.6772 FIX; 2) hedge December imports in tranches rather than all at once; 3) review inflation-indexed contract clauses before the November figure."
    },
    "pt": {
-    "titular": "O peso fecha a semana em 19,79 e o FIX sobe para 19,7427; o IPC cai 0,2%",
+    "titular": "O peso abre a semana em 19,80 por dólar enquanto a Nasdaq estreia sua sessão noturna",
     "esencial": [
-     "Às 15h15 (Cidade do México) o peso estava em 19,79 por dólar (dólar +0,55%) e o Banxico fixou um FIX de 19,7427 (+0,33%), que vale para pagamentos na terça-feira, 8 de dezembro.",
-     "O S&P/BMV IPC fechou em 71.583,32 pontos (−0,21%), com o Grupo México −1,3%; hoje saiu que o consumo privado cresceu 0,7% em setembro.",
-     "Para supply chain: na segunda vale o FIX de 19,6772 e na terça o de 19,7427; use o de segunda para seus pagamentos em dólares e escalone as compras de dezembro antes do Fed de quarta."
+     "Às 20h48 da Cidade do México o dólar subia 0,24% a 19,80 pesos, na primeira noite de operação 23/5 da Nasdaq.",
+     "Pesam a venda de ações de IA de sexta, o petróleo em alta por ameaças no Golfo e o Fed de quarta, dia 9.",
+     "Para supply chain: para pagamentos de segunda vale o FIX de 19,6772; faça hedge das importações de dezembro em parcelas e vigie a inflação de novembro."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "Às 15h15 (Cidade do México) o peso estava em 19,79 por dólar (dólar +0,55%), seu segundo dia de fraqueza. O Banxico fixou um FIX de 19,7427, 6,55 centavos acima do de ontem (+0,33%), segundo Sinaloa en Línea e Siker; vale para pagamentos na terça, dia 8. O S&P/BMV IPC fechou em 71.583,32 pontos (−0,21%): Grupo México −1,3% e Walmex −0,1%, enquanto a América Móvil subiu 0,1%."
+      "t": "Peso durante a noite",
+      "x": "Às 20h48 da Cidade do México o dólar subia 0,24% a 19,80 pesos, com o índice dólar (DXY) em alta de 0,14% a 105,05. Na sexta o peso já havia se enfraquecido frente ao dólar, e para pagamentos de segunda vale o FIX de 19,6772 publicado pelo Banxico."
      },
      {
-      "t": "Por quê",
-      "x": "O peso se enfraqueceu com a aversão ao risco pela queda das ações de tecnologia e do bitcoin; as fontes consultadas não atribuem o movimento a uma notícia local. O consumo privado cresceu 0,7% no mês em setembro, impulsionado por bens importados (+5,9%), segundo o INEGI citado pelo Zócalo."
+      "t": "O que afeta o peso e o IPC amanhã",
+      "x": "A venda de ações de IA de sexta derrubou o Nasdaq 2,37% e às 20h38 os futuros de Wall Street seguiam em queda. O WTI sobe 1,27% a US$ 84,21 após ameaças contra instalações e navios no Golfo, o que encarece fretes e combustíveis importados. A semana gira em torno do Fed de quarta, dia 9, que segundo o mercado subiria os juros em um quarto de ponto."
      },
      {
-      "t": "O que se espera",
-      "x": "Na segunda vale para pagamentos o FIX de 19,6772 e na terça o de 19,7427. Na segunda, dia 7, o INEGI publica a confiança do consumidor de novembro e a venda de veículos leves de novembro."
-     },
-     {
-      "t": "A próxima semana",
-      "x": "Quarta, 9: o INEGI publica a inflação de novembro, os preços ao produtor e a balança comercial de outubro; nesse dia o Fed decide os juros às 13h00 (Cidade do México). Quinta, 10: inflação de novembro nos EUA. Sexta, 11: atividade industrial de outubro no México."
+      "t": "Agenda local",
+      "x": "Na segunda, dia 7, o INEGI publica a confiança do consumidor de novembro e sai a pesquisa de expectativas do Citi. O Banxico divulga na terça o leilão semanal de títulos públicos e nesta semana sai a inflação de novembro, depois de 3,96% na primeira quinzena. Na quinta, dia 10, o Banxico publica o Relatório sobre as Economias Regionais."
      }
     ],
-    "scm": "Dicas para o fim de semana: pague ao FIX de segunda (19,6772) em vez de comprar dólares no mercado a 19,79, escalone as compras de dólares de dezembro e evite fechar valores grandes antes da decisão do Fed de quarta."
+    "scm": "Para esta semana: 1) pague o urgente de segunda com o FIX de 19,6772; 2) faça hedge das importações de dezembro em parcelas, não tudo de uma vez; 3) revise cláusulas indexadas à inflação antes do dado de novembro."
    },
    "fuentes": [
     {
-     "t": "Sinaloa en Línea: precio del dólar hoy 4 de diciembre; el FIX sube a 19.74 (4 dic 2026)",
-     "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-4-diciembre/"
+     "t": "Yahoo Finance: USD/MXN y materias primas (6 dic 2026, 20:48 CDMX)",
+     "u": "https://finance.yahoo.com/quote/MXN=X/"
     },
     {
-     "t": "Siker: el dólar sube frente al peso y perfila un cierre semanal al alza (4 dic 2026)",
-     "u": "https://siker.com.mx/dinero/dolar-hoy-sube-frente-al-peso-y-perfila-un-cierre-semanal-al-alza/"
+     "t": "La Jornada: agenda económica de la semana (6 dic 2026)",
+     "u": "https://www.jornada.com.mx/2026/12/06/economia/014n2eco?partner=rss"
     },
     {
-     "t": "Yahoo Finance: IPC México (^MXX), 4 dic 2026",
-     "u": "https://finance.yahoo.com/quote/%5EMXX/"
+     "t": "México, ¿cómo vamos?: agenda del 7 al 11 dic 2026",
+     "u": "https://esnoticia.mx/2026/12/inflacion-empleo-formal-y-tasas-de-interes-centran-la-agenda-economica-semanal-en-mexico/"
     },
     {
-     "t": "Zócalo: el consumo privado creció 0.7% en septiembre y acumula dos meses de avances, según INEGI (4 dic 2026)",
-     "u": "https://www.zocalo.com.mx/consumo-privado-crecio-0-7-en-septiembre-y-acumula-dos-meses-de-avances-inegi/"
-    },
-    {
-     "t": "INEGI: calendario de difusión de información estadística y geográfica 2026",
-     "u": "https://inegi.org.mx/contenidos/saladeprensa/doc/cal_2026.pdf"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 4 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/"
+     "t": "Financial Markets: perspectiva del domingo y la Fed (6 dic 2026)",
+     "u": "https://www.financialmarkets.com/article/financial-market-news-sunday-outlook-7c6d"
     }
    ]
   }
@@ -698,8 +666,8 @@
    "nombre": "Nikkei 225",
    "name_en": "Nikkei 225",
    "grupo": "bolsa",
-   "valor": 59944.73,
-   "cambio": -2.7,
+   "valor": 59918.48,
+   "cambio": -0.04,
    "unidad": "puntos",
    "name_pt": "Nikkei 225"
   },
@@ -707,8 +675,8 @@
    "nombre": "KOSPI",
    "name_en": "KOSPI",
    "grupo": "bolsa",
-   "valor": 5241.55,
-   "cambio": -5.01,
+   "valor": 5286.93,
+   "cambio": 0.87,
    "unidad": "puntos",
    "name_pt": "KOSPI"
   },
@@ -716,8 +684,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.79,
-   "cambio": 0.55,
+   "valor": 19.8001,
+   "cambio": 0.24,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -743,8 +711,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 83.07,
-   "cambio": -1.53,
+   "valor": 84.21,
+   "cambio": 1.27,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -752,8 +720,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 91.52,
-   "cambio": -1.53,
+   "valor": 92.92,
+   "cambio": 1.41,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -770,8 +738,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3809.6,
-   "cambio": 1.03,
+   "valor": 3793.8,
+   "cambio": 0.28,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -779,8 +747,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.65,
-   "cambio": -0.82,
+   "valor": 5.6,
+   "cambio": -0.98,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -815,8 +783,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 48203.4,
-   "cambio": -8.64,
+   "valor": 46973.63,
+   "cambio": 1.25,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }

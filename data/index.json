@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-06-nocturno-global",
+   "fecha": "2026-12-06",
+   "momento": "nocturno",
+   "mercado": "global",
+   "titular_es": "Arranca la primera noche 23/5 de Nasdaq con futuros a la baja y el petróleo arriba de 84 dólares",
+   "titular_en": "Nasdaq's first 23/5 night opens with futures lower and oil above $84",
+   "titular_pt": "Começa a primeira noite 23/5 da Nasdaq com futuros em queda e petróleo acima de US$ 84"
+  },
+  {
+   "id": "2026-12-06-nocturno-latam",
+   "fecha": "2026-12-06",
+   "momento": "nocturno",
+   "mercado": "latam",
+   "titular_es": "Monedas de la región estables en la primera noche 23/5; el cobre baja y el ataque en Reko Diq pesa en minería",
+   "titular_en": "Regional currencies steady on the first 23/5 night; copper slips and the Reko Diq attack weighs on mining",
+   "titular_pt": "Moedas da região estáveis na primeira noite 23/5; o cobre cai e o ataque em Reko Diq pesa na mineração"
+  },
+  {
+   "id": "2026-12-06-nocturno-mexico",
+   "fecha": "2026-12-06",
+   "momento": "nocturno",
+   "mercado": "mexico",
+   "titular_es": "El peso abre la semana en 19.80 por dólar mientras Nasdaq estrena su sesión nocturna",
+   "titular_en": "The peso opens the week at 19.80 per dollar as Nasdaq debuts its overnight session",
+   "titular_pt": "O peso abre a semana em 19,80 por dólar enquanto a Nasdaq estreia sua sessão noturna"
+  },
+  {
    "id": "2026-12-04-cierre-global",
    "fecha": "2026-12-04",
    "momento": "cierre",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC sube 3% y el peso cierra en 19.58 después de que México quedó fuera, por ahora, de los aranceles a 14 economías",
    "titular_en": "The IPC rises 3% and the peso closes at 19.58 after Mexico was left out, for now, of the tariffs on 14 economies",
    "titular_pt": "O IPC sobe 3% e o peso fecha em 19,58 depois que o México ficou fora, por enquanto, das tarifas para 14 economias"
-  },
-  {
-   "id": "2026-11-25-mediodia-global",
-   "fecha": "2026-11-25",
-   "momento": "mediodia",
-   "mercado": "global",
-   "titular_es": "Wall Street recorta pérdidas a media sesión: el Nasdaq cae 2.4% y Anthropic vuelve arriba de su precio de salida",
-   "titular_en": "Wall Street pares losses at midday: the Nasdaq falls 2.4% and Anthropic moves back above its IPO price",
-   "titular_pt": "Wall Street reduz perdas no meio da sessão: o Nasdaq cai 2,4% e a Anthropic volta acima do preço do IPO"
-  },
-  {
-   "id": "2026-11-25-mediodia-latam",
-   "fecha": "2026-11-25",
-   "momento": "mediodia",
-   "mercado": "latam",
-   "titular_es": "La región sube a media sesión: el Ibovespa gana 1.2% y el real y el peso colombiano se fortalecen",
-   "titular_en": "The region rises at midday: the Ibovespa gains 1.2% and the real and Colombian peso strengthen",
-   "titular_pt": "A região sobe no meio da sessão: o Ibovespa ganha 1,2% e o real e o peso colombiano se fortalecem"
-  },
-  {
-   "id": "2026-11-25-mediodia-mexico",
-   "fecha": "2026-11-25",
-   "momento": "mediodia",
-   "mercado": "mexico",
-   "titular_es": "El IPC sube 1.7% y el peso se recupera a 19.64 tras confirmarse que México queda fuera, por ahora, de los aranceles",
-   "titular_en": "The IPC rises 1.7% and the peso recovers to 19.64 after it is confirmed Mexico is left out of the tariffs, for now",
-   "titular_pt": "O IPC sobe 1,7% e o peso se recupera para 19,64 após a confirmação de que o México fica fora das tarifas, por enquanto"
   }
  ]
 }
