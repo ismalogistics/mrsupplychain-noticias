@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-07-premercado-global",
+   "fecha": "2026-12-07",
+   "momento": "premercado",
+   "mercado": "global",
+   "titular_es": "Nvidia cae 4% antes de la apertura tras retrasar su reporte trimestral; los futuros esperan a la Fed del miércoles",
+   "titular_en": "Nvidia falls 4% before the open after delaying its quarterly report; futures await Wednesday’s Fed",
+   "titular_pt": "A Nvidia cai 4% antes da abertura após adiar seu relatório trimestral; os futuros aguardam o Fed de quarta"
+  },
+  {
+   "id": "2026-12-07-premercado-latam",
+   "fecha": "2026-12-07",
+   "momento": "premercado",
+   "mercado": "latam",
+   "titular_es": "Las monedas de la región se fortalecen en la madrugada; el cobre baja 1% tras el ataque en Reko Diq",
+   "titular_en": "Regional currencies strengthen overnight; copper falls 1% after the Reko Diq attack",
+   "titular_pt": "As moedas da região se fortalecem na madrugada; o cobre cai 1% após o ataque em Reko Diq"
+  },
+  {
+   "id": "2026-12-07-premercado-mexico",
+   "fecha": "2026-12-07",
+   "momento": "premercado",
+   "mercado": "mexico",
+   "titular_es": "El peso arranca la semana en 19.78 y hoy rige el FIX de 19.6772; el INEGI publica la confianza del consumidor",
+   "titular_en": "The peso starts the week at 19.78 and today the 19.6772 FIX applies; INEGI publishes consumer confidence",
+   "titular_pt": "O peso começa a semana em 19,78 e hoje vale o FIX de 19,6772; o INEGI publica a confiança do consumidor"
+  },
+  {
    "id": "2026-12-06-nocturno-global",
    "fecha": "2026-12-06",
    "momento": "nocturno",
@@ -50,9 +77,9 @@
    "fecha": "2026-12-04",
    "momento": "cierre",
    "mercado": "mexico",
-   "titular_es": "El peso cierra la semana en 19.79 y el FIX sube a 19.7427; el IPC baja 0.2%",
-   "titular_en": "The peso ends the week at 19.79 and the FIX rises to 19.7427; the IPC falls 0.2%",
-   "titular_pt": "O peso fecha a semana em 19,79 e o FIX sobe para 19,7427; o IPC cai 0,2%"
+   "titular_es": "El peso cierra la semana en 19.79 y el FIX sube a 19.7427; el IPC baja 0.3%",
+   "titular_en": "The peso ends the week at 19.79 and the FIX rises to 19.7427; the IPC falls 0.3%",
+   "titular_pt": "O peso fecha a semana em 19,79 e o FIX sobe para 19,7427; o IPC cai 0,3%"
   },
   {
    "id": "2026-12-04-mediodia-global",
@@ -782,33 +809,6 @@
    "titular_es": "La BMV opera aunque Wall Street cierra; el FIX de ayer fue de 19.7040 y hoy rige el de 19.3668",
    "titular_en": "The BMV is open although Wall Street is closed; yesterday’s FIX was 19.7040 and today the 19.3668 applies",
    "titular_pt": "A BMV opera embora Wall Street feche; o FIX de ontem foi de 19,7040 e hoje vale o de 19,3668"
-  },
-  {
-   "id": "2026-11-25-cierre-global",
-   "fecha": "2026-11-25",
-   "momento": "cierre",
-   "mercado": "global",
-   "titular_es": "Wall Street se recupera antes del feriado: el Dow cierra con +0.33% y el S&P 500 con −0.25%; el Libro Beige ve más costos",
-   "titular_en": "Wall Street recovers before the holiday: the Dow closes +0.33% and the S&P 500 −0.25%; the Beige Book sees higher costs",
-   "titular_pt": "Wall Street se recupera antes do feriado: o Dow fecha com +0,33% e o S&P 500 com −0,25%; o Livro Bege vê mais custos"
-  },
-  {
-   "id": "2026-11-25-cierre-latam",
-   "fecha": "2026-11-25",
-   "momento": "cierre",
-   "mercado": "latam",
-   "titular_es": "La región cierra al alza fuera de la lista de aranceles: el Ibovespa sube 1.6% y el real y el peso colombiano se fortalecen",
-   "titular_en": "The region closes higher off the tariff list: the Ibovespa rises 1.6% and the real and Colombian peso strengthen",
-   "titular_pt": "A região fecha em alta fora da lista de tarifas: o Ibovespa sobe 1,6% e o real e o peso colombiano se fortalecem"
-  },
-  {
-   "id": "2026-11-25-cierre-mexico",
-   "fecha": "2026-11-25",
-   "momento": "cierre",
-   "mercado": "mexico",
-   "titular_es": "El IPC sube 3% y el peso cierra en 19.58 después de que México quedó fuera, por ahora, de los aranceles a 14 economías",
-   "titular_en": "The IPC rises 3% and the peso closes at 19.58 after Mexico was left out, for now, of the tariffs on 14 economies",
-   "titular_pt": "O IPC sobe 3% e o peso fecha em 19,58 depois que o México ficou fora, por enquanto, das tarifas para 14 economias"
   }
  ]
 }
