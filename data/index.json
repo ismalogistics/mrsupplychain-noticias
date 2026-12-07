@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-07-apertura-global",
+   "fecha": "2026-12-07",
+   "momento": "apertura",
+   "mercado": "global",
+   "titular_es": "Los chips caen 4.3% (Micron −8.7%, Nvidia −6.3%) y Tesla 12% al terminar las pláticas de fusión con SpaceX; el Nasdaq baja 1.1%",
+   "titular_en": "Chips fall 4.3% (Micron −8.7%, Nvidia −6.3%) and Tesla 12% as merger talks with SpaceX end; the Nasdaq falls 1.1%",
+   "titular_pt": "Os chips caem 4,3% (Micron −8,7%, Nvidia −6,3%) e a Tesla 12% com o fim das conversas de fusão com a SpaceX; o Nasdaq cai 1,1%"
+  },
+  {
+   "id": "2026-12-07-apertura-latam",
+   "fecha": "2026-12-07",
+   "momento": "apertura",
+   "mercado": "latam",
+   "titular_es": "El real se fortalece 1% y el Ibovespa sube 0.7%; el cobre baja 1.5% tras el ataque en Reko Diq",
+   "titular_en": "The real strengthens 1% and the Ibovespa rises 0.7%; copper falls 1.5% after the Reko Diq attack",
+   "titular_pt": "O real se fortalece 1% e o Ibovespa sobe 0,7%; o cobre cai 1,5% após o ataque em Reko Diq"
+  },
+  {
+   "id": "2026-12-07-apertura-mexico",
+   "fecha": "2026-12-07",
+   "momento": "apertura",
+   "mercado": "mexico",
+   "titular_es": "La confianza del consumidor cae a 43.5 en noviembre; el peso está en 19.77 y el IPC sube 0.2%",
+   "titular_en": "Consumer confidence falls to 43.5 in November; the peso stands at 19.77 and the IPC rises 0.2%",
+   "titular_pt": "A confiança do consumidor cai para 43,5 em novembro; o peso está em 19,77 e o IPC sobe 0,2%"
+  },
+  {
    "id": "2026-12-07-premercado-global",
    "fecha": "2026-12-07",
    "momento": "premercado",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC cae 1.2% y el peso sigue débil en 19.66; el desempleo sube a 3%, su nivel más alto en cuatro años",
    "titular_en": "The IPC falls 1.2% and the peso stays weak at 19.66; unemployment rises to 3%, its highest in four years",
    "titular_pt": "O IPC cai 1,2% e o peso segue fraco em 19,66; o desemprego sobe para 3%, o maior nível em quatro anos"
-  },
-  {
-   "id": "2026-11-26-premercado-global",
-   "fecha": "2026-11-26",
-   "momento": "premercado",
-   "mercado": "global",
-   "titular_es": "Wall Street cierra por Acción de Gracias; Europa sube 1.9%, Corea sube su tasa a 3.25% y el Brent llega a 95 dólares",
-   "titular_en": "Wall Street is closed for Thanksgiving; Europe rises 1.9%, Korea raises its rate to 3.25% and Brent reaches $95",
-   "titular_pt": "Wall Street fecha pelo Dia de Ação de Graças; a Europa sobe 1,9%, a Coreia eleva a taxa para 3,25% e o Brent chega a 95 dólares"
-  },
-  {
-   "id": "2026-11-26-premercado-latam",
-   "fecha": "2026-11-26",
-   "momento": "premercado",
-   "mercado": "latam",
-   "titular_es": "Brasil rechaza los aranceles propuestos a sus aviones y su azúcar; la región opera aunque Wall Street cierra",
-   "titular_en": "Brazil rejects the proposed tariffs on its aircraft and sugar; the region trades although Wall Street is closed",
-   "titular_pt": "O Brasil rejeita as tarifas propostas sobre seus aviões e seu açúcar; a região opera embora Wall Street feche"
-  },
-  {
-   "id": "2026-11-26-premercado-mexico",
-   "fecha": "2026-11-26",
-   "momento": "premercado",
-   "mercado": "mexico",
-   "titular_es": "La BMV opera aunque Wall Street cierra; el FIX de ayer fue de 19.7040 y hoy rige el de 19.3668",
-   "titular_en": "The BMV is open although Wall Street is closed; yesterday’s FIX was 19.7040 and today the 19.3668 applies",
-   "titular_pt": "A BMV opera embora Wall Street feche; o FIX de ontem foi de 19,7040 e hoje vale o de 19,3668"
   }
  ]
 }

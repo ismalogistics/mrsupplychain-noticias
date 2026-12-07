@@ -1,185 +1,211 @@
 {
- "actualizado": "2026-12-07T11:09:45Z",
- "momento": "premercado",
+ "actualizado": "2026-12-07T15:12:21Z",
+ "momento": "apertura",
  "briefs": {
   "global": {
-   "id": "2026-12-07-premercado-global",
+   "id": "2026-12-07-apertura-global",
    "fecha": "2026-12-07",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "global",
-   "hora": "05:09 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:11 CDMX",
    "es": {
-    "titular": "Nvidia cae 4% antes de la apertura tras retrasar su reporte trimestral; los futuros esperan a la Fed del miércoles",
+    "titular": "Los chips caen 4.3% (Micron −8.7%, Nvidia −6.3%) y Tesla 12% al terminar las pláticas de fusión con SpaceX; el Nasdaq baja 1.1%",
     "esencial": [
-     "A las 4:57 CDMX los futuros del Nasdaq 100 bajaban 0.55%, los del S&P 500 0.10% y los del Dow subían 0.17%; Nvidia caía 4.0% en premercado a 133.25 dólares.",
-     "Nvidia pidió más plazo para su reporte trimestral y reconoció debilidades en sus controles internos; tiene hasta el miércoles 9, el mismo día que decide la Fed.",
-     "Para supply chain: el Brent sube 0.7% a 92.24 dólares por los ataques a petroleros en el Golfo; si compras GPU o servidores, pide a tu proveedor la documentación de exportación."
+     "A las 9:09 CDMX el Nasdaq bajaba 1.08% a 23,925.91, el S&P 500 0.69% y el Dow 0.16%; el índice de semiconductores caía 4.29%, con Micron −8.7%, Dell −7.5% y Nvidia −6.3%.",
+     "Bernstein bajó su recomendación de Micron y prevé que los precios de la memoria toquen su máximo en 6 a 12 meses; Taiwán coopera con EE. UU. en una investigación de servidores de IA reenviados a China.",
+     "Para supply chain: la memoria seguiría cara unos meses más, pero ya hay un horizonte de alivio; no amarres precios de memoria más allá de 2027 sin cláusula de revisión."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "El viernes Wall Street cerró con el S&P 500 en 7,297.07 (−1.47%) y el Nasdaq en 24,186.78 (−2.37%) por la venta de acciones de IA. Ese viernes, después del cierre, Nvidia presentó ante la SEC un aviso de que necesita más tiempo para su reporte trimestral y reconoció debilidades en sus controles internos; tiene hasta el 9 de diciembre, según Motley Fool. El fin de semana, Anthropic y OpenAI emitieron un comunicado conjunto para decir que reportaron vulnerabilidades al gobierno y refuerzan sus protecciones, según Yahoo Finance. En el Golfo hubo nuevos ataques a petroleros cerca de Fujairah y Khor Fakkan, y Barrick confirmó un ataque en su proyecto de cobre y oro Reko Diq, en Pakistán."
+      "t": "Cómo abrió",
+      "x": "El fin de semana, Nvidia pidió más plazo para su reporte trimestral y reconoció debilidades en sus controles internos; Anthropic y OpenAI emitieron un comunicado conjunto sobre los riesgos del cifrado, y el bitcoin llegó a caer cerca de 41,000 dólares el sábado. A las 9:09 CDMX el Nasdaq bajaba 1.08% a 23,925.91, el S&P 500 0.69% a 7,246.36 y el Dow 0.16% a 50,678.89. El índice de semiconductores caía 4.29%: Micron −8.7%, Dell −7.5%, Nvidia −6.3%, AMD −5.5% y Broadcom −3.1%. Tesla se hundía 11.8% después de que Tesla y SpaceX terminaron sus pláticas de fusión por no acordar la valuación, según Yahoo Finance. El Treasury a 10 años estaba en 5.02% y el Brent de febrero en 91.88 dólares (+0.27%)."
      },
      {
-      "t": "Asia, Europa y futuros",
-      "x": "Desde el domingo Nasdaq y NYSE Arca operan 23 horas al día. En Asia el Nikkei bajó 0.54%, el KOSPI 0.34% y Shanghái 0.50%, mientras el Hang Seng subió 0.36%. A las 4:52 CDMX el Euro Stoxx 50 subía 0.14% y el DAX estaba sin cambio. A las 4:57 CDMX los futuros del Nasdaq 100 bajaban 0.55% y los del S&P 500 0.10%; Nvidia caía 4.0% en premercado. El Brent de febrero subía 0.67% a 92.24 dólares, el oro 0.35% y el cobre bajaba 0.97% a 5.60 dólares por libra; el bitcoin recuperaba 2.8% a 47,669 dólares."
+      "t": "Asia y Europa",
+      "x": "En Asia el Nikkei cerró con −0.54%, el KOSPI con −0.34% y Shanghái con −0.50%, mientras el Hang Seng subió 0.36%. Taiwán confirmó que coopera con EE. UU. en una investigación sobre servidores de IA reenviados a China por terceros países, según 24/7 Wall St. con datos de Reuters. En Europa, a las 8:54 CDMX el Euro Stoxx 50 subía 0.08%, el DAX bajaba 0.19% y el FTSE subía 0.32%."
      },
      {
       "t": "Qué se espera hoy",
-      "x": "Hoy no hay datos importantes en EE. UU.; Toll Brothers reporta resultados. La semana gira en torno a la Fed del miércoles 9 (13:00 CDMX), con el mercado esperando un alza de al menos un cuarto de punto, y a la inflación de EE. UU. del jueves 10. Broadcom y Adobe reportan el miércoles y Costco el jueves, según Yahoo Finance."
+      "x": "Hoy no hay datos económicos importantes en EE. UU.; Toll Brothers reporta después del cierre. Bernstein bajó la recomendación de Micron y prevé que los precios de la memoria NAND y DRAM toquen su máximo en 6 a 12 meses, según TIKR; los clientes chinos de nube recortaron pedidos por los controles de exportación, según Yahoo Finance."
+     },
+     {
+      "t": "La semana que viene",
+      "x": "Martes 8: balanza comercial de octubre en EE. UU. y arranca la reunión de la Fed. Miércoles 9: decisión de la Fed a las 13:00 CDMX (se espera un alza de al menos un cuarto de punto), decisiones del Banco de Canadá y del Copom de Brasil, plazo de Nvidia para entregar su reporte trimestral y resultados de Broadcom y Adobe; en México, inflación de noviembre y balanza comercial. Jueves 10: inflación de noviembre en EE. UU. y resultados de Costco. Viernes 11: actividad industrial de octubre en México."
      }
     ],
-    "scm": "Si compras GPU o servidores con chips de Nvidia, pide a tu proveedor la documentación de cumplimiento de exportación, porque la empresa revisa envíos en Taiwán. El Brent rebota por los ataques en el Golfo: confirma recargos por riesgo de guerra si mueves carga por la región."
+    "scm": "La memoria seguiría cara unos meses, pero Bernstein ya ve el máximo de precios en 6 a 12 meses: si negocias memoria para 2027, pide cláusulas de revisión de precio. Si compras servidores con GPU fuera de EE. UU., confirma con tu proveedor las licencias de exportación, porque algunos fabricantes de Taiwán pausaron entregas."
    },
    "en": {
-    "titular": "Nvidia falls 4% before the open after delaying its quarterly report; futures await Wednesday’s Fed",
+    "titular": "Chips fall 4.3% (Micron −8.7%, Nvidia −6.3%) and Tesla 12% as merger talks with SpaceX end; the Nasdaq falls 1.1%",
     "esencial": [
-     "At 5:57 a.m. ET Nasdaq 100 futures were down 0.55%, S&P 500 futures 0.10% and Dow futures up 0.17%; Nvidia was down 4.0% premarket at $133.25.",
-     "Nvidia asked for more time for its quarterly report and acknowledged weaknesses in its internal controls; it has until Wednesday the 9th, the same day the Fed decides.",
-     "For supply chain: Brent rises 0.7% to $92.24 on tanker attacks in the Gulf; if you buy GPUs or servers, ask your supplier for export documentation."
+     "At 10:09 a.m. ET the Nasdaq was down 1.08% at 23,925.91, the S&P 500 0.69% and the Dow 0.16%; the semiconductor index fell 4.29%, with Micron −8.7%, Dell −7.5% and Nvidia −6.3%.",
+     "Bernstein downgraded Micron and expects memory prices to peak in 6 to 12 months; Taiwan is cooperating with the US in an investigation into AI servers rerouted to China.",
+     "For supply chain: memory would stay expensive for a few more months, but there is now a horizon of relief; do not lock memory prices beyond 2027 without a review clause."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "On Friday Wall Street closed with the S&P 500 at 7,297.07 (−1.47%) and the Nasdaq at 24,186.78 (−2.37%) on the AI selloff. That Friday, after the close, Nvidia filed a notice with the SEC saying it needs more time for its quarterly report and acknowledged weaknesses in its internal controls; it has until December 9, according to Motley Fool. Over the weekend, Anthropic and OpenAI issued a joint statement saying they reported vulnerabilities to the government and are strengthening safeguards, according to Yahoo Finance. In the Gulf there were new attacks on tankers near Fujairah and Khor Fakkan, and Barrick confirmed an attack at its Reko Diq copper and gold project in Pakistan."
+      "t": "How it opened",
+      "x": "Over the weekend, Nvidia asked for more time for its quarterly report and acknowledged weaknesses in its internal controls; Anthropic and OpenAI issued a joint statement on encryption risks, and bitcoin fell as low as about $41,000 on Saturday. At 10:09 a.m. ET the Nasdaq was down 1.08% at 23,925.91, the S&P 500 0.69% at 7,246.36 and the Dow 0.16% at 50,678.89. The semiconductor index fell 4.29%: Micron −8.7%, Dell −7.5%, Nvidia −6.3%, AMD −5.5% and Broadcom −3.1%. Tesla sank 11.8% after Tesla and SpaceX ended merger talks for failing to agree on valuation, according to Yahoo Finance. The 10-year Treasury stood at 5.02% and February Brent at $91.88 (+0.27%)."
      },
      {
-      "t": "Asia, Europe and futures",
-      "x": "Since Sunday Nasdaq and NYSE Arca trade 23 hours a day. In Asia the Nikkei fell 0.54%, the KOSPI 0.34% and Shanghai 0.50%, while the Hang Seng rose 0.36%. At 5:52 a.m. ET the Euro Stoxx 50 was up 0.14% and the DAX flat. At 5:57 a.m. ET Nasdaq 100 futures were down 0.55% and S&P 500 futures 0.10%; Nvidia fell 4.0% premarket. February Brent was up 0.67% at $92.24, gold 0.35% and copper down 0.97% at $5.60 per pound; bitcoin recovered 2.8% to $47,669."
+      "t": "Asia and Europe",
+      "x": "In Asia the Nikkei closed −0.54%, the KOSPI −0.34% and Shanghai −0.50%, while the Hang Seng rose 0.36%. Taiwan confirmed it is cooperating with the US in an investigation into AI servers rerouted to China through third countries, according to 24/7 Wall St. citing Reuters. In Europe, at 9:54 a.m. ET the Euro Stoxx 50 was up 0.08%, the DAX down 0.19% and the FTSE up 0.32%."
      },
      {
       "t": "What to expect today",
-      "x": "There is no major US data today; Toll Brothers reports earnings. The week revolves around the Fed on Wednesday the 9th (2:00 p.m. ET), with the market expecting a hike of at least a quarter point, and US inflation on Thursday the 10th. Broadcom and Adobe report on Wednesday and Costco on Thursday, according to Yahoo Finance."
+      "x": "There is no major US economic data today; Toll Brothers reports after the close. Bernstein downgraded Micron and expects NAND and DRAM memory prices to peak in 6 to 12 months, according to TIKR; Chinese cloud customers cut orders because of export controls, according to Yahoo Finance."
+     },
+     {
+      "t": "The week ahead",
+      "x": "Tuesday 8: US October trade balance and the Fed meeting begins. Wednesday 9: Fed decision at 2:00 p.m. ET (a hike of at least a quarter point is expected), Bank of Canada and Brazil’s Copom decisions, Nvidia’s deadline to file its quarterly report and Broadcom and Adobe earnings; in Mexico, November inflation and the trade balance. Thursday 10: US November inflation and Costco earnings. Friday 11: Mexico’s October industrial activity."
      }
     ],
-    "scm": "If you buy GPUs or servers with Nvidia chips, ask your supplier for export-compliance documentation, since the company is reviewing shipments in Taiwan. Brent rebounds on the Gulf attacks: confirm war-risk surcharges if you move cargo through the region."
+    "scm": "Memory would stay expensive for a few months, but Bernstein already sees prices peaking in 6 to 12 months: if you are negotiating memory for 2027, ask for price-review clauses. If you buy GPU servers outside the US, confirm export licenses with your supplier, since some Taiwanese makers paused deliveries."
    },
    "pt": {
-    "titular": "A Nvidia cai 4% antes da abertura após adiar seu relatório trimestral; os futuros aguardam o Fed de quarta",
+    "titular": "Os chips caem 4,3% (Micron −8,7%, Nvidia −6,3%) e a Tesla 12% com o fim das conversas de fusão com a SpaceX; o Nasdaq cai 1,1%",
     "esencial": [
-     "Às 4h57 (Cidade do México) os futuros do Nasdaq 100 caíam 0,55%, os do S&P 500 0,10% e os do Dow subiam 0,17%; a Nvidia caía 4,0% no pré-mercado, a 133,25 dólares.",
-     "A Nvidia pediu mais prazo para seu relatório trimestral e reconheceu fraquezas em seus controles internos; tem até quarta, dia 9, o mesmo dia em que o Fed decide.",
-     "Para supply chain: o Brent sobe 0,7% para 92,24 dólares pelos ataques a petroleiros no Golfo; se você compra GPUs ou servidores, peça ao fornecedor a documentação de exportação."
+     "Às 9h09 (Cidade do México) o Nasdaq caía 1,08% para 23.925,91, o S&P 500 0,69% e o Dow 0,16%; o índice de semicondutores caía 4,29%, com Micron −8,7%, Dell −7,5% e Nvidia −6,3%.",
+     "A Bernstein rebaixou a Micron e prevê que os preços da memória atinjam o pico em 6 a 12 meses; Taiwan coopera com os EUA numa investigação de servidores de IA reenviados à China.",
+     "Para supply chain: a memória seguiria cara por mais alguns meses, mas já há um horizonte de alívio; não feche preços de memória além de 2027 sem cláusula de revisão."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Na sexta Wall Street fechou com o S&P 500 em 7.297,07 (−1,47%) e o Nasdaq em 24.186,78 (−2,37%) pela venda de ações de IA. Nessa sexta, após o fechamento, a Nvidia apresentou à SEC um aviso de que precisa de mais tempo para seu relatório trimestral e reconheceu fraquezas em seus controles internos; tem até 9 de dezembro, segundo a Motley Fool. No fim de semana, Anthropic e OpenAI emitiram um comunicado conjunto dizendo que relataram vulnerabilidades ao governo e reforçam suas proteções, segundo o Yahoo Finance. No Golfo houve novos ataques a petroleiros perto de Fujairah e Khor Fakkan, e a Barrick confirmou um ataque em seu projeto de cobre e ouro Reko Diq, no Paquistão."
+      "t": "Como abriu",
+      "x": "No fim de semana, a Nvidia pediu mais prazo para seu relatório trimestral e reconheceu fraquezas em seus controles internos; Anthropic e OpenAI emitiram um comunicado conjunto sobre os riscos de criptografia, e o bitcoin chegou a cair perto de 41.000 dólares no sábado. Às 9h09 (Cidade do México) o Nasdaq caía 1,08% para 23.925,91, o S&P 500 0,69% para 7.246,36 e o Dow 0,16% para 50.678,89. O índice de semicondutores caía 4,29%: Micron −8,7%, Dell −7,5%, Nvidia −6,3%, AMD −5,5% e Broadcom −3,1%. A Tesla afundava 11,8% depois que Tesla e SpaceX encerraram as conversas de fusão por não chegarem a acordo sobre a avaliação, segundo o Yahoo Finance. O Treasury de 10 anos estava em 5,02% e o Brent de fevereiro a 91,88 dólares (+0,27%)."
      },
      {
-      "t": "Ásia, Europa e futuros",
-      "x": "Desde domingo Nasdaq e NYSE Arca operam 23 horas por dia. Na Ásia o Nikkei caiu 0,54%, o KOSPI 0,34% e Xangai 0,50%, enquanto o Hang Seng subiu 0,36%. Às 4h52 (Cidade do México) o Euro Stoxx 50 subia 0,14% e o DAX estava estável. Às 4h57 os futuros do Nasdaq 100 caíam 0,55% e os do S&P 500 0,10%; a Nvidia caía 4,0% no pré-mercado. O Brent de fevereiro subia 0,67% para 92,24 dólares, o ouro 0,35% e o cobre caía 0,97% para 5,60 dólares por libra; o bitcoin recuperava 2,8% para 47.669 dólares."
+      "t": "Ásia e Europa",
+      "x": "Na Ásia o Nikkei fechou com −0,54%, o KOSPI com −0,34% e Xangai com −0,50%, enquanto o Hang Seng subiu 0,36%. Taiwan confirmou que coopera com os EUA numa investigação sobre servidores de IA reenviados à China por terceiros países, segundo a 24/7 Wall St. com dados da Reuters. Na Europa, às 8h54 (Cidade do México) o Euro Stoxx 50 subia 0,08%, o DAX caía 0,19% e o FTSE subia 0,32%."
      },
      {
       "t": "O que se espera hoje",
-      "x": "Hoje não há dados importantes nos EUA; a Toll Brothers divulga resultados. A semana gira em torno do Fed de quarta, dia 9 (13h00 de Cidade do México), com o mercado esperando uma alta de pelo menos um quarto de ponto, e da inflação dos EUA de quinta, dia 10. Broadcom e Adobe divulgam resultados na quarta e a Costco na quinta, segundo o Yahoo Finance."
+      "x": "Hoje não há dados econômicos importantes nos EUA; a Toll Brothers divulga resultados após o fechamento. A Bernstein rebaixou a Micron e prevê que os preços das memórias NAND e DRAM atinjam o pico em 6 a 12 meses, segundo a TIKR; clientes chineses de nuvem cortaram pedidos pelos controles de exportação, segundo o Yahoo Finance."
+     },
+     {
+      "t": "A semana que vem",
+      "x": "Terça, 8: balança comercial de outubro nos EUA e começa a reunião do Fed. Quarta, 9: decisão do Fed às 13h00 (Cidade do México), com uma alta de pelo menos um quarto de ponto esperada, decisões do Banco do Canadá e do Copom, prazo da Nvidia para entregar seu relatório trimestral e resultados de Broadcom e Adobe; no México, inflação de novembro e balança comercial. Quinta, 10: inflação de novembro nos EUA e resultados da Costco. Sexta, 11: atividade industrial de outubro no México."
      }
     ],
-    "scm": "Se você compra GPUs ou servidores com chips da Nvidia, peça ao fornecedor a documentação de compliance de exportação, porque a empresa revisa envios em Taiwan. O Brent sobe pelos ataques no Golfo: confirme sobretaxas de risco de guerra se você movimenta carga pela região."
+    "scm": "A memória seguiria cara por alguns meses, mas a Bernstein já vê o pico de preços em 6 a 12 meses: se você negocia memória para 2027, peça cláusulas de revisão de preço. Se você compra servidores com GPU fora dos EUA, confirme as licenças de exportação com o fornecedor, porque alguns fabricantes de Taiwan pausaram entregas."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: los futuros de Wall Street bajan antes de una semana cargada; el bitcoin se estabiliza (7 dic 2026)",
+     "t": "Yahoo Finance: el Nasdaq y el S&P 500 bajan por la caída de los chips; Tesla y SpaceX terminan sus pláticas de fusión (7 dic 2026)",
      "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"
+    },
+    {
+     "t": "Yahoo Finance: Nvidia encabeza la caída de los chips y Micron recibe una baja de recomendación (7 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html"
+    },
+    {
+     "t": "TIKR: Sandisk cae 12% porque Bernstein prevé que los precios de memoria toquen su máximo en 6 a 12 meses (7 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sinks-12-bernstein-warns-145030098.html"
+    },
+    {
+     "t": "24/7 Wall St.: Taiwán coopera con EE. UU. en la investigación de servidores de IA enviados a China (7 dic 2026)",
+     "u": "https://finance.yahoo.com/technology/ai/articles/taiwan-works-us-probe-ai-124858038.html"
     },
     {
      "t": "Yahoo Finance: la Fed, los reportes de chips y más secuelas para Nvidia, lo que hay que vigilar esta semana (7 dic 2026)",
      "u": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html"
     },
     {
-     "t": "Motley Fool: Nvidia tiene hasta el 9 de diciembre para entregar su reporte trimestral (7 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/nvidia-until-dec-9-show-105502774.html"
-    },
-    {
-     "t": "Securities.io: Barrick confirma el ataque en Reko Diq mientras sigue la revisión de seguridad (dic 2026)",
-     "u": "https://www.securities.io/barrick-confirms-reko-diq-attack-as-security-review-continues/"
-    },
-    {
-     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (7 dic 2026, 04:52–05:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (7 dic 2026, 09:09 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-07-premercado-latam",
+   "id": "2026-12-07-apertura-latam",
    "fecha": "2026-12-07",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "latam",
-   "hora": "05:09 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:11 CDMX",
    "es": {
-    "titular": "Las monedas de la región se fortalecen en la madrugada; el cobre baja 1% tras el ataque en Reko Diq",
+    "titular": "El real se fortalece 1% y el Ibovespa sube 0.7%; el cobre baja 1.5% tras el ataque en Reko Diq",
     "esencial": [
-     "El viernes el Ibovespa cerró en 170,284.48 puntos (−0.25%) y el S&P/TSX de Canadá en 35,458.83 (−0.04%).",
-     "En la madrugada el dólar bajaba 0.38% a 1,028.20 pesos chilenos, 0.33% a 5.68 reales y 0.24% a 3,491.49 pesos colombianos.",
-     "Para supply chain: el cobre baja 0.97% a 5.60 dólares por libra; el miércoles 9 deciden la Fed, el Banco de Canadá y el Copom de Brasil, así que escalona los pagos en moneda local."
+     "A las 8:54 CDMX el Ibovespa subía 0.65% a 171,385.19 puntos y a las 9:09 CDMX el S&P/TSX de Canadá 0.31% a 35,568.39.",
+     "El dólar bajaba 0.99% a 5.65 reales, 0.61% a 1,025.82 pesos chilenos y 0.40% a 3,485.87 pesos colombianos.",
+     "Para supply chain: el cobre baja 1.5% a 5.57 dólares por libra; cotiza insumos de cobre del primer trimestre y escalona pagos antes de las decisiones del miércoles en EE. UU., Canadá y Brasil."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "El viernes el Ibovespa cerró en 170,284.48 puntos (−0.25%) y el S&P/TSX de Canadá en 35,458.83 (−0.04%). En la madrugada el dólar bajaba 0.38% a 1,028.20 pesos chilenos, 0.33% a 5.68 reales y 0.24% a 3,491.49 pesos colombianos (5:00 a 5:07 CDMX)."
+      "t": "Cómo abrió",
+      "x": "A las 8:54 CDMX el Ibovespa subía 0.65% a 171,385.19 puntos y a las 9:09 CDMX el S&P/TSX de Canadá 0.31% a 35,568.39. El dólar bajaba 0.99% a 5.65 reales, 0.61% a 1,025.82 pesos chilenos y 0.40% a 3,485.87 pesos colombianos."
      },
      {
       "t": "Contexto",
-      "x": "Barrick confirmó un ataque en su proyecto de cobre y oro Reko Diq, en Pakistán, según Securities.io. A las 4:57 CDMX el cobre bajaba 0.97% a 5.60 dólares por libra, la plata 0.56% y el oro subía 0.35%; el Brent subía 0.67% a 92.24 dólares por los ataques a petroleros en el Golfo. El índice global del dólar bajaba 0.25%."
+      "x": "Barrick confirmó un ataque en su proyecto de cobre y oro Reko Diq, en Pakistán, según Securities.io. A las 8:59 CDMX el cobre bajaba 1.48% a 5.57 dólares por libra, la plata 1.24% y el oro subía 0.66% a 3,808.30. El índice global del dólar bajaba 0.22%, lo que ayudó a las monedas de la región."
      },
      {
       "t": "Qué se espera hoy",
-      "x": "El miércoles 9 deciden la Fed, el Banco de Canadá y el Copom de Brasil, un día clave para el real y el dólar canadiense. Hoy no hay datos importantes en la región."
+      "x": "Hoy no hay datos importantes en la región. El miércoles 9 deciden la Fed, el Banco de Canadá y el Copom de Brasil."
+     },
+     {
+      "t": "La semana que viene",
+      "x": "Miércoles 9: decisiones de la Fed (13:00 CDMX), el Banco de Canadá y el Copom de Brasil. Jueves 10: inflación de noviembre en EE. UU., que mueve a las monedas de la región."
      }
     ],
-    "scm": "Con el cobre a la baja, cotiza tus insumos de cobre para el primer trimestre; con tres bancos centrales decidiendo el miércoles, escalona los pagos en reales y dólares canadienses."
+    "scm": "Con el cobre a la baja, cotiza tus insumos de cobre del primer trimestre; con tres bancos centrales decidiendo el miércoles, escalona los pagos en reales y dólares canadienses."
    },
    "en": {
-    "titular": "Regional currencies strengthen overnight; copper falls 1% after the Reko Diq attack",
+    "titular": "The real strengthens 1% and the Ibovespa rises 0.7%; copper falls 1.5% after the Reko Diq attack",
     "esencial": [
-     "On Friday the Ibovespa closed at 170,284.48 points (−0.25%) and Canada's S&P/TSX at 35,458.83 (−0.04%).",
-     "Overnight the dollar was down 0.38% at 1,028.20 Chilean pesos, 0.33% at 5.68 reais and 0.24% at 3,491.49 Colombian pesos.",
-     "For supply chain: copper falls 0.97% to $5.60 per pound; on Wednesday the 9th the Fed, the Bank of Canada and Brazil’s Copom decide, so stagger payments in local currency."
+     "At 9:54 a.m. ET the Ibovespa was up 0.65% at 171,385.19 points and at 10:09 a.m. ET Canada's S&P/TSX was up 0.31% at 35,568.39.",
+     "The dollar was down 0.99% at 5.65 reais, 0.61% at 1,025.82 Chilean pesos and 0.40% at 3,485.87 Colombian pesos.",
+     "For supply chain: copper falls 1.5% to $5.57 per pound; request quotes for first-quarter copper inputs and stagger payments before Wednesday’s decisions in the US, Canada and Brazil."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "On Friday the Ibovespa closed at 170,284.48 points (−0.25%) and Canada's S&P/TSX at 35,458.83 (−0.04%). Overnight the dollar was down 0.38% at 1,028.20 Chilean pesos, 0.33% at 5.68 reais and 0.24% at 3,491.49 Colombian pesos (6:00 to 6:07 a.m. ET)."
+      "t": "How it opened",
+      "x": "At 9:54 a.m. ET the Ibovespa was up 0.65% at 171,385.19 points and at 10:09 a.m. ET Canada's S&P/TSX was up 0.31% at 35,568.39. The dollar was down 0.99% at 5.65 reais, 0.61% at 1,025.82 Chilean pesos and 0.40% at 3,485.87 Colombian pesos."
      },
      {
       "t": "Context",
-      "x": "Barrick confirmed an attack at its Reko Diq copper and gold project in Pakistan, according to Securities.io. At 5:57 a.m. ET copper was down 0.97% at $5.60 per pound, silver 0.56% and gold up 0.35%; Brent rose 0.67% to $92.24 on tanker attacks in the Gulf. The dollar’s global index was down 0.25%."
+      "x": "Barrick confirmed an attack at its Reko Diq copper and gold project in Pakistan, according to Securities.io. At 9:59 a.m. ET copper was down 1.48% at $5.57 per pound, silver 1.24% and gold up 0.66% at $3,808.30. The dollar’s global index was down 0.22%, which helped regional currencies."
      },
      {
       "t": "What to expect today",
-      "x": "On Wednesday the 9th the Fed, the Bank of Canada and Brazil’s Copom decide, a key day for the real and the Canadian dollar. There is no major regional data today."
+      "x": "There is no major regional data today. On Wednesday the 9th the Fed, the Bank of Canada and Brazil’s Copom decide."
+     },
+     {
+      "t": "The week ahead",
+      "x": "Wednesday 9: decisions by the Fed (2:00 p.m. ET), the Bank of Canada and Brazil’s Copom. Thursday 10: US November inflation, which moves regional currencies."
      }
     ],
     "scm": "With copper lower, request quotes for first-quarter copper inputs; with three central banks deciding on Wednesday, stagger payments in reais and Canadian dollars."
    },
    "pt": {
-    "titular": "As moedas da região se fortalecem na madrugada; o cobre cai 1% após o ataque em Reko Diq",
+    "titular": "O real se fortalece 1% e o Ibovespa sobe 0,7%; o cobre cai 1,5% após o ataque em Reko Diq",
     "esencial": [
-     "Na sexta o Ibovespa fechou em 170.284,48 pontos (−0,25%) e o S&P/TSX do Canadá em 35.458,83 (−0,04%).",
-     "Na madrugada o dólar caía 0,38% para 1.028,20 pesos chilenos, 0,33% para R$ 5,68 e 0,24% para 3.491,49 pesos colombianos.",
-     "Para supply chain: o cobre cai 0,97% para 5,60 dólares por libra; na quarta, dia 9, decidem o Fed, o Banco do Canadá e o Copom, então escalone os pagamentos em moeda local."
+     "Às 8h54 (Cidade do México) o Ibovespa subia 0,65% para 171.385,19 pontos e às 9h09 o S&P/TSX do Canadá 0,31% para 35.568,39.",
+     "O dólar caía 0,99% para R$ 5,65, 0,61% para 1.025,82 pesos chilenos e 0,40% para 3.485,87 pesos colombianos.",
+     "Para supply chain: o cobre cai 1,5% para 5,57 dólares por libra; cote insumos de cobre do primeiro trimestre e escalone pagamentos antes das decisões de quarta nos EUA, Canadá e Brasil."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Na sexta o Ibovespa fechou em 170.284,48 pontos (−0,25%) e o S&P/TSX do Canadá em 35.458,83 (−0,04%). Na madrugada o dólar caía 0,38% para 1.028,20 pesos chilenos, 0,33% para R$ 5,68 e 0,24% para 3.491,49 pesos colombianos (5h00 a 5h07 de Cidade do México)."
+      "t": "Como abriu",
+      "x": "Às 8h54 (Cidade do México) o Ibovespa subia 0,65% para 171.385,19 pontos e às 9h09 o S&P/TSX do Canadá 0,31% para 35.568,39. O dólar caía 0,99% para R$ 5,65, 0,61% para 1.025,82 pesos chilenos e 0,40% para 3.485,87 pesos colombianos."
      },
      {
       "t": "Contexto",
-      "x": "A Barrick confirmou um ataque em seu projeto de cobre e ouro Reko Diq, no Paquistão, segundo a Securities.io. Às 4h57 (Cidade do México) o cobre caía 0,97% para 5,60 dólares por libra, a prata 0,56% e o ouro subia 0,35%; o Brent subia 0,67% para 92,24 dólares pelos ataques a petroleiros no Golfo. O índice global do dólar caía 0,25%."
+      "x": "A Barrick confirmou um ataque em seu projeto de cobre e ouro Reko Diq, no Paquistão, segundo a Securities.io. Às 8h59 (Cidade do México) o cobre caía 1,48% para 5,57 dólares por libra, a prata 1,24% e o ouro subia 0,66% para 3.808,30. O índice global do dólar caía 0,22%, o que ajudou as moedas da região."
      },
      {
       "t": "O que se espera hoje",
-      "x": "Na quarta, dia 9, decidem o Fed, o Banco do Canadá e o Copom, um dia-chave para o real e o dólar canadense. Hoje não há dados importantes na região."
+      "x": "Hoje não há dados importantes na região. Na quarta, dia 9, decidem o Fed, o Banco do Canadá e o Copom."
+     },
+     {
+      "t": "A semana que vem",
+      "x": "Quarta, 9: decisões do Fed (13h00 de Cidade do México), do Banco do Canadá e do Copom. Quinta, 10: inflação de novembro nos EUA, que mexe com as moedas da região."
      }
     ],
-    "scm": "Com o cobre em queda, cote seus insumos de cobre para o primeiro trimestre; com três bancos centrais decidindo na quarta, escalone os pagamentos em reais e dólares canadenses."
+    "scm": "Com o cobre em queda, cote seus insumos de cobre do primeiro trimestre; com três bancos centrais decidindo na quarta, escalone os pagamentos em reais e dólares canadenses."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (7 dic 2026, 04:52–05:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (7 dic 2026, 09:09 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
@@ -197,96 +223,115 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-07-premercado-mexico",
+   "id": "2026-12-07-apertura-mexico",
    "fecha": "2026-12-07",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "mexico",
-   "hora": "05:09 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:11 CDMX",
    "es": {
-    "titular": "El peso arranca la semana en 19.78 y hoy rige el FIX de 19.6772; el INEGI publica la confianza del consumidor",
+    "titular": "La confianza del consumidor cae a 43.5 en noviembre; el peso está en 19.77 y el IPC sube 0.2%",
     "esencial": [
-     "A las 5:07 CDMX el peso estaba en 19.78 por dólar (+0.15% el dólar); el viernes el S&P/BMV IPC cerró en 71,555.67 puntos (−0.25%).",
-     "Hoy rige para pagos el FIX de 19.6772 y mañana el de 19.7427; el índice global del dólar bajaba 0.25%.",
-     "Para supply chain: el FIX de hoy (19.6772) sale más barato que comprar dólares en el mercado a 19.78; úsalo para tus pagos y escalona compras antes de la Fed del miércoles."
+     "La confianza del consumidor bajó 1.1 puntos a 43.5 en noviembre, según INEGI, y cinco de sus componentes retrocedieron.",
+     "A las 9:09 CDMX el peso estaba en 19.77 por dólar (+0.06% el dólar) y a las 8:49 CDMX el S&P/BMV IPC subía 0.17% a 71,678 puntos.",
+     "Para supply chain: con el consumidor más cauteloso, ajusta los pronósticos de bienes durables para diciembre y enero; hoy rige el FIX de 19.6772, más barato que el de mañana (19.7427)."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "El viernes el S&P/BMV IPC cerró en 71,555.67 puntos (−0.25%) y Banxico fijó un FIX de 19.7427. A las 5:07 CDMX el peso estaba en 19.78 por dólar (+0.15% el dólar), casi igual que el viernes."
+      "t": "Cómo abrió",
+      "x": "A las 9:09 CDMX el peso estaba en 19.77 por dólar (+0.06% el dólar), casi igual que el viernes. A las 8:49 CDMX el S&P/BMV IPC subía 0.17% a 71,678 puntos: América Móvil +1.7% y Walmex +0.8%, mientras Cemex bajaba 1.5% y Grupo México 0.9%. Hoy rige para pagos el FIX de 19.6772."
      },
      {
       "t": "Contexto",
-      "x": "Los futuros del Nasdaq 100 bajaban 0.55% y Nvidia caía 4% en premercado por el retraso de su reporte trimestral. El índice global del dólar bajaba 0.25% y el Brent subía 0.67% por los ataques a petroleros en el Golfo. La Fed decide el miércoles 9 y el mercado espera un alza de al menos un cuarto de punto."
+      "x": "La confianza del consumidor bajó 1.1 puntos a 43.5 en noviembre y 0.8 puntos frente a un año antes, con caídas en cinco de sus componentes, incluida la percepción para comprar bienes durables, según INEGI citado por 88.9 Noticias. Afuera, los chips caían 4.3% y Tesla 12%; el índice global del dólar bajaba 0.22%."
      },
      {
       "t": "Qué se espera hoy",
-      "x": "A las 6:00 CDMX el INEGI publica la confianza del consumidor de noviembre y la venta de vehículos ligeros de noviembre. Hoy rige para pagos el FIX de 19.6772 y mañana el de 19.7427. El miércoles 9 el INEGI publica la inflación de noviembre."
+      "x": "Banxico determina hoy el FIX que regirá el miércoles 9; mañana rige el de 19.7427. El miércoles 9 el INEGI publica la inflación de noviembre y la balanza comercial de octubre."
+     },
+     {
+      "t": "La semana que viene",
+      "x": "Miércoles 9: inflación de noviembre y balanza comercial de octubre del INEGI, y decisión de la Fed a las 13:00 CDMX. Jueves 10: inflación de noviembre en EE. UU. Viernes 11: actividad industrial de octubre."
      }
     ],
-    "scm": "Paga hoy al FIX de 19.6772 en lugar de comprar dólares a 19.78 en el mercado; mañana rige uno más alto (19.7427). Escalona las compras de dólares de diciembre antes de la Fed del miércoles."
+    "scm": "La confianza del consumidor cayó a 43.5: ajusta los pronósticos de bienes durables (electrónicos, muebles, línea blanca) para diciembre y enero. Paga hoy al FIX de 19.6772, más barato que el de mañana."
    },
    "en": {
-    "titular": "The peso starts the week at 19.78 and today the 19.6772 FIX applies; INEGI publishes consumer confidence",
+    "titular": "Consumer confidence falls to 43.5 in November; the peso stands at 19.77 and the IPC rises 0.2%",
     "esencial": [
-     "At 5:07 a.m. Mexico City time the peso stood at 19.78 per dollar (dollar +0.15%); on Friday the S&P/BMV IPC closed at 71,555.67 points (−0.25%).",
-     "Today the 19.6772 FIX applies to payments and tomorrow the 19.7427 one; the dollar’s global index was down 0.25%.",
-     "For supply chain: today’s FIX (19.6772) is cheaper than buying dollars in the market at 19.78; use it for your payments and stagger purchases before Wednesday’s Fed."
+     "Consumer confidence fell 1.1 points to 43.5 in November, according to INEGI, and five of its components declined.",
+     "At 9:09 a.m. Mexico City time the peso stood at 19.77 per dollar (dollar +0.06%) and at 8:49 a.m. the S&P/BMV IPC was up 0.17% at 71,678 points.",
+     "For supply chain: with consumers more cautious, adjust durable-goods forecasts for December and January; today the 19.6772 FIX applies, cheaper than tomorrow’s (19.7427)."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "On Friday the S&P/BMV IPC closed at 71,555.67 points (−0.25%) and Banxico set a FIX of 19.7427. At 5:07 a.m. Mexico City time the peso stood at 19.78 per dollar (dollar +0.15%), almost unchanged from Friday."
+      "t": "How it opened",
+      "x": "At 9:09 a.m. Mexico City time the peso stood at 19.77 per dollar (dollar +0.06%), almost unchanged from Friday. At 8:49 a.m. the S&P/BMV IPC was up 0.17% at 71,678 points: América Móvil +1.7% and Walmex +0.8%, while Cemex fell 1.5% and Grupo México 0.9%. Today the 19.6772 FIX applies to payments."
      },
      {
       "t": "Context",
-      "x": "Nasdaq 100 futures were down 0.55% and Nvidia fell 4% premarket over the delay of its quarterly report. The dollar’s global index was down 0.25% and Brent rose 0.67% on tanker attacks in the Gulf. The Fed decides on Wednesday the 9th and the market expects a hike of at least a quarter point."
+      "x": "Consumer confidence fell 1.1 points to 43.5 in November and 0.8 points from a year earlier, with declines in five of its components, including the perception for buying durable goods, according to INEGI as cited by 88.9 Noticias. Abroad, chips fell 4.3% and Tesla 12%; the dollar’s global index was down 0.22%."
      },
      {
       "t": "What to expect today",
-      "x": "At 6:00 a.m. Mexico City time INEGI publishes November consumer confidence and November light-vehicle sales. Today the 19.6772 FIX applies to payments and tomorrow the 19.7427 one. On Wednesday the 9th INEGI publishes November inflation."
+      "x": "Banxico sets today the FIX that will apply on Wednesday the 9th; tomorrow the 19.7427 one applies. On Wednesday the 9th INEGI publishes November inflation and the October trade balance."
+     },
+     {
+      "t": "The week ahead",
+      "x": "Wednesday 9: INEGI’s November inflation and October trade balance, and the Fed decision at 2:00 p.m. ET. Thursday 10: US November inflation. Friday 11: October industrial activity."
      }
     ],
-    "scm": "Pay today at the 19.6772 FIX instead of buying dollars at 19.78 in the market; tomorrow a higher one applies (19.7427). Stagger December dollar purchases before Wednesday’s Fed."
+    "scm": "Consumer confidence fell to 43.5: adjust durable-goods forecasts (electronics, furniture, appliances) for December and January. Pay today at the 19.6772 FIX, cheaper than tomorrow’s."
    },
    "pt": {
-    "titular": "O peso começa a semana em 19,78 e hoje vale o FIX de 19,6772; o INEGI publica a confiança do consumidor",
+    "titular": "A confiança do consumidor cai para 43,5 em novembro; o peso está em 19,77 e o IPC sobe 0,2%",
     "esencial": [
-     "Às 5h07 (Cidade do México) o peso estava em 19,78 por dólar (dólar +0,15%); na sexta o S&P/BMV IPC fechou em 71.555,67 pontos (−0,25%).",
-     "Hoje vale para pagamentos o FIX de 19,6772 e amanhã o de 19,7427; o índice global do dólar caía 0,25%.",
-     "Para supply chain: o FIX de hoje (19,6772) sai mais barato que comprar dólares no mercado a 19,78; use-o para seus pagamentos e escalone compras antes do Fed de quarta."
+     "A confiança do consumidor caiu 1,1 ponto para 43,5 em novembro, segundo o INEGI, e cinco de seus componentes recuaram.",
+     "Às 9h09 (Cidade do México) o peso estava em 19,77 por dólar (dólar +0,06%) e às 8h49 o S&P/BMV IPC subia 0,17% para 71.678 pontos.",
+     "Para supply chain: com o consumidor mais cauteloso, ajuste as previsões de bens duráveis para dezembro e janeiro; hoje vale o FIX de 19,6772, mais barato que o de amanhã (19,7427)."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Na sexta o S&P/BMV IPC fechou em 71.555,67 pontos (−0,25%) e o Banxico fixou um FIX de 19,7427. Às 5h07 (Cidade do México) o peso estava em 19,78 por dólar (dólar +0,15%), quase igual à sexta."
+      "t": "Como abriu",
+      "x": "Às 9h09 (Cidade do México) o peso estava em 19,77 por dólar (dólar +0,06%), quase igual à sexta. Às 8h49 o S&P/BMV IPC subia 0,17% para 71.678 pontos: América Móvil +1,7% e Walmex +0,8%, enquanto a Cemex caía 1,5% e o Grupo México 0,9%. Hoje vale para pagamentos o FIX de 19,6772."
      },
      {
       "t": "Contexto",
-      "x": "Os futuros do Nasdaq 100 caíam 0,55% e a Nvidia caía 4% no pré-mercado pelo adiamento de seu relatório trimestral. O índice global do dólar caía 0,25% e o Brent subia 0,67% pelos ataques a petroleiros no Golfo. O Fed decide na quarta, dia 9, e o mercado espera uma alta de pelo menos um quarto de ponto."
+      "x": "A confiança do consumidor caiu 1,1 ponto para 43,5 em novembro e 0,8 ponto frente a um ano antes, com quedas em cinco de seus componentes, incluída a percepção para comprar bens duráveis, segundo o INEGI citado pela 88.9 Noticias. Lá fora, os chips caíam 4,3% e a Tesla 12%; o índice global do dólar caía 0,22%."
      },
      {
       "t": "O que se espera hoje",
-      "x": "Às 6h00 (Cidade do México) o INEGI publica a confiança do consumidor de novembro e a venda de veículos leves de novembro. Hoje vale para pagamentos o FIX de 19,6772 e amanhã o de 19,7427. Na quarta, dia 9, o INEGI publica a inflação de novembro."
+      "x": "O Banxico fixa hoje o FIX que valerá na quarta, dia 9; amanhã vale o de 19,7427. Na quarta, dia 9, o INEGI publica a inflação de novembro e a balança comercial de outubro."
+     },
+     {
+      "t": "A semana que vem",
+      "x": "Quarta, 9: inflação de novembro e balança comercial de outubro do INEGI, e decisão do Fed às 13h00 (Cidade do México). Quinta, 10: inflação de novembro nos EUA. Sexta, 11: atividade industrial de outubro."
      }
     ],
-    "scm": "Pague hoje ao FIX de 19,6772 em vez de comprar dólares a 19,78 no mercado; amanhã vale um mais alto (19,7427). Escalone as compras de dólares de dezembro antes do Fed de quarta."
+    "scm": "A confiança do consumidor caiu para 43,5: ajuste as previsões de bens duráveis (eletrônicos, móveis, linha branca) para dezembro e janeiro. Pague hoje ao FIX de 19,6772, mais barato que o de amanhã."
    },
    "fuentes": [
     {
-     "t": "Banxico, Sistema de Información Económica: tipo de cambio FIX",
-     "u": "https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?accion=consultarCuadro&idCuadro=CF102&sector=6&locale=es"
+     "t": "88.9 Noticias: la confianza del consumidor cae 1.1 puntos en noviembre, según INEGI (7 dic 2026)",
+     "u": "https://889noticias.mx/noticias/finanzas/la-percepcion-de-los-mexicanos-en-materia-economica-cayo-en-noviembre-inegi/"
+    },
+    {
+     "t": "ENfoque: la confianza del consumidor en México cae 1.1 puntos en noviembre de 2026 (7 dic 2026)",
+     "u": "https://enfoquenoticias.com.mx/noticias/confianza-consumidor-mexico-noviembre-2026-inegi-caida"
+    },
+    {
+     "t": "Yahoo Finance: IPC México (^MXX), 7 dic 2026",
+     "u": "https://finance.yahoo.com/quote/%5EMXX/"
+    },
+    {
+     "t": "Banxico: tipo de cambio FIX (4 dic 2026: 19.7427)",
+     "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-4-diciembre/"
     },
     {
      "t": "INEGI: calendario de difusión de información estadística y geográfica 2026",
      "u": "https://inegi.org.mx/contenidos/saladeprensa/doc/cal_2026.pdf"
     },
     {
-     "t": "Yahoo Finance: los futuros de Wall Street bajan antes de una semana cargada; el bitcoin se estabiliza (7 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"
-    },
-    {
-     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (7 dic 2026, 04:52–05:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (7 dic 2026, 09:09 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -294,8 +339,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "Semana cerrada con la venta de IA: los chips caen 6.4% y Oracle 9.4% por el reporte sobre OpenAI; la Fed decide el miércoles",
-   "resumen": "El viernes cerró con la venta más fuerte de la semana en tecnología: el reporte de que los ingresos de OpenAI quedaron casi 20% abajo de su meta hundió a los chips (−6.4%) y a Oracle (−9.4%), y el bitcoin bajó de 50,000 dólares. EE. UU. perdió 6,000 empleos en noviembre, pero el mercado sigue esperando un alza de un cuarto de punto de la Fed el miércoles 9. El diésel bajó 3.6% y da margen para negociar fletes. En México el peso cerró en 19.79, el FIX subió a 19.7427 y el consumo privado creció 0.7% en septiembre con los importados al alza.",
+   "titular": "Los chips caen 4.3% con Micron −8.7% y Nvidia −6.3%; Bernstein ve el máximo de precios de memoria en 6 a 12 meses",
+   "resumen": "La semana abre con más presión sobre los chips: Nvidia cae 6.3% tras retrasar su reporte trimestral, y Micron 8.7% porque Bernstein bajó su recomendación y prevé que los precios de la memoria toquen su máximo en 6 a 12 meses. Taiwán coopera con EE. UU. en una investigación de servidores de IA reenviados a China, y algunos fabricantes pausaron entregas. Tesla se hunde 12% al terminar las pláticas de fusión con SpaceX. En México la confianza del consumidor cayó a 43.5 y el peso está en 19.77; la Fed decide el miércoles.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -396,8 +441,8 @@
    ]
   },
   "en": {
-   "titular": "A week closed by the AI selloff: chips fall 6.4% and Oracle 9.4% on the OpenAI report; the Fed decides on Wednesday",
-   "resumen": "Friday closed with the week’s sharpest tech selloff: the report that OpenAI’s revenue came in almost 20% below its target sank chips (−6.4%) and Oracle (−9.4%), and bitcoin fell below $50,000. The US lost 6,000 jobs in November, but the market still expects a quarter-point Fed hike on Wednesday the 9th. Diesel fell 3.6%, leaving room to negotiate freight. In Mexico the peso closed at 19.79, the FIX rose to 19.7427 and private consumption grew 0.7% in September with imports rising.",
+   "titular": "Chips fall 4.3% with Micron −8.7% and Nvidia −6.3%; Bernstein sees memory prices peaking in 6 to 12 months",
+   "resumen": "The week opens with more pressure on chips: Nvidia falls 6.3% after delaying its quarterly report, and Micron 8.7% because Bernstein downgraded it and expects memory prices to peak in 6 to 12 months. Taiwan is cooperating with the US in an investigation into AI servers rerouted to China, and some makers paused deliveries. Tesla sinks 12% as merger talks with SpaceX end. In Mexico consumer confidence fell to 43.5 and the peso stands at 19.77; the Fed decides on Wednesday.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -498,8 +543,8 @@
    ]
   },
   "pt": {
-   "titular": "Semana fechada com a venda de IA: os chips caem 6,4% e a Oracle 9,4% pelo relatório sobre a OpenAI; o Fed decide na quarta",
-   "resumen": "A sexta fechou com a venda mais forte da semana em tecnologia: o relatório de que a receita da OpenAI ficou quase 20% abaixo da meta derrubou os chips (−6,4%) e a Oracle (−9,4%), e o bitcoin caiu abaixo de 50.000 dólares. Os EUA perderam 6.000 empregos em novembro, mas o mercado segue esperando uma alta de um quarto de ponto do Fed na quarta, dia 9. O diesel caiu 3,6% e dá margem para negociar fretes. No México o peso fechou em 19,79, o FIX subiu para 19,7427 e o consumo privado cresceu 0,7% em setembro com os importados em alta.",
+   "titular": "Os chips caem 4,3% com Micron −8,7% e Nvidia −6,3%; a Bernstein vê o pico de preços de memória em 6 a 12 meses",
+   "resumen": "A semana abre com mais pressão sobre os chips: a Nvidia cai 6,3% após adiar seu relatório trimestral, e a Micron 8,7% porque a Bernstein a rebaixou e prevê que os preços da memória atinjam o pico em 6 a 12 meses. Taiwan coopera com os EUA numa investigação de servidores de IA reenviados à China, e alguns fabricantes pausaram entregas. A Tesla afunda 12% com o fim das conversas de fusão com a SpaceX. No México a confiança do consumidor caiu para 43,5 e o peso está em 19,77; o Fed decide na quarta.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -605,8 +650,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 71555.67,
-   "cambio": -0.25,
+   "valor": 71678.0,
+   "cambio": 0.17,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -614,8 +659,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7297.07,
-   "cambio": -1.47,
+   "valor": 7246.36,
+   "cambio": -0.69,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -623,8 +668,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 24186.78,
-   "cambio": -2.37,
+   "valor": 23925.91,
+   "cambio": -1.08,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -632,8 +677,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 50760.79,
-   "cambio": -0.77,
+   "valor": 50678.89,
+   "cambio": -0.16,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -641,8 +686,8 @@
    "nombre": "Euro Stoxx 50",
    "name_en": "Euro Stoxx 50",
    "grupo": "bolsa",
-   "valor": 6210.09,
-   "cambio": 0.14,
+   "valor": 6206.79,
+   "cambio": 0.08,
    "unidad": "puntos",
    "name_pt": "Euro Stoxx 50"
   },
@@ -668,8 +713,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.78,
-   "cambio": 0.15,
+   "valor": 19.77,
+   "cambio": 0.06,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -677,8 +722,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0871,
-   "cambio": 0.38,
+   "valor": 1.0861,
+   "cambio": 0.29,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -686,8 +731,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 160.36,
-   "cambio": -0.21,
+   "valor": 160.29,
+   "cambio": -0.26,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -695,8 +740,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 83.58,
-   "cambio": 0.52,
+   "valor": 83.17,
+   "cambio": 0.02,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -704,8 +749,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 92.24,
-   "cambio": 0.67,
+   "valor": 91.88,
+   "cambio": 0.27,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -722,8 +767,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3796.7,
-   "cambio": 0.35,
+   "valor": 3808.3,
+   "cambio": 0.66,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -731,8 +776,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.6,
-   "cambio": -0.97,
+   "valor": 5.57,
+   "cambio": -1.48,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -741,7 +786,7 @@
    "name_en": "10-yr Treasury",
    "grupo": "bono",
    "valor": 5.02,
-   "cambio": -5,
+   "cambio": 0,
    "unidad": "%",
    "name_pt": "Título do Tesouro 10 anos"
   },
@@ -767,8 +812,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 47669.36,
-   "cambio": 2.75,
+   "valor": 46834.91,
+   "cambio": 0.95,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
