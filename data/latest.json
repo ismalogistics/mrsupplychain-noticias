@@ -1,188 +1,206 @@
 {
- "actualizado": "2026-12-07T17:39:46Z",
- "momento": "mediodia",
+ "actualizado": "2026-12-07T21:18:14Z",
+ "momento": "cierre",
  "briefs": {
   "global": {
-   "id": "2026-12-07-mediodia-global",
+   "id": "2026-12-07-cierre-global",
    "fecha": "2026-12-07",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "global",
-   "hora": "11:39 CDMX",
+   "hora": "15:17 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "Bloomberg Intelligence recorta 40% su pronóstico de inversión en centros de datos por retrasos de energía y proveedores; los chips caen 4.6%",
+    "titular": "Wall Street cae a su nivel más bajo desde noviembre por Nvidia y Tesla; el petróleo cierra en 89.89 y el diésel baja 2.9%",
     "esencial": [
-     "A las 11:37 CDMX el Nasdaq bajaba 1.88% a 23,732.40, el S&P 500 1.27% y el Dow 0.73%; el índice de semiconductores caía 4.56%, con Micron −7.7% y Nvidia −6.5%.",
-     "Bloomberg Intelligence recortó cerca de 40%, a 754,800 millones de dólares para 2027–2030, su pronóstico de inversión de nubes de IA y desarrolladores de centros de datos, por costo de capital, permisos y retrasos de energía y proveedores.",
-     "Para supply chain: si surtes equipo eléctrico, enfriamiento o construcción a centros de datos, revisa tu cartera de pedidos de 2027 y pide anticipos; el diésel baja 1.5%."
+     "El S&P 500 cerró con −1.02% en 7,222.56, el Nasdaq con −1.49% en 23,827.35 y el Dow con −0.65% en 50,431.01, según cifras preliminares de Reuters; los chips cayeron 4.0%.",
+     "El Brent cerró en 89.89 dólares (−1.9%) porque la Agencia Internacional de Energía prevé que el mercado vuelva a tener exceso de oferta este trimestre, pese a nuevos ataques a petroleros.",
+     "Para supply chain: el diésel bajó 2.9% a 3.36 dólares por galón; pide que el recargo de combustible de esta semana refleje la baja antes de la decisión de la Fed del miércoles."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura los chips caían 4.3% por la baja de recomendación de Micron y el retraso del reporte trimestral de Nvidia, y Tesla se hundía 12% al terminar las pláticas de fusión con SpaceX; el mercado esperaba a la Fed del miércoles."
+      "t": "Qué pasó",
+      "x": "Wall Street cerró en su nivel más bajo desde finales de noviembre: el S&P 500 bajó 1.02% a 7,222.56, el Nasdaq 1.49% a 23,827.35 y el Dow 0.65% a 50,431.01, según cifras preliminares de Reuters. El índice de semiconductores cayó 3.96%: Micron −6.7%, Dell −5.9%, Nvidia −5.7% y AMD −5.0%; Sandisk se hundió 11.4% y Tesla 10.4%. El VIX subió 8% a 23.5. En Europa, el Euro Stoxx 50 cerró con −0.21%."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:37 CDMX el Nasdaq bajaba 1.88% a 23,732.40, el S&P 500 1.27% a 7,204.66 y el Dow 0.73% a 50,390.03; el VIX subía 10% a 23.9. El índice de semiconductores caía 4.56%: Micron −7.7%, Nvidia −6.5%, Dell −6.2% y AMD −5.6%; Sandisk −12% y Tesla −10.9%. El Treasury a 10 años estaba en 5.01%, el Brent de febrero bajaba 1.06% a 90.66 dólares y el diésel 1.5%."
+      "t": "Por qué",
+      "x": "Nvidia cayó por segundo día después de retrasar su reporte trimestral y reconocer que no tenía controles internos efectivos, según Reuters. Bernstein bajó la recomendación de Micron y prevé que los precios de la memoria toquen su máximo en 6 a 12 meses, y Bloomberg Intelligence recortó cerca de 40% su pronóstico de inversión en centros de datos para 2027–2030. Tesla se hundió porque terminaron las pláticas de fusión con SpaceX. Meta y Alphabet subieron y los servicios de comunicación fueron el mejor sector, según Reuters."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "Bloomberg Intelligence recortó cerca de 40%, a 754,800 millones de dólares entre 2027 y 2030, su pronóstico de inversión de las nubes de IA y los desarrolladores de centros de datos, por mayor costo de capital, permisos y proyectos retrasados por problemas de energía, proveedores y puesta en marcha, según Yahoo Finance. CoreWeave anunció financiamientos por más de 9,500 millones de dólares, incluida una inversión de 3,000 millones de Jane Street, según GuruFocus. El Dow pasó de terreno positivo a perder 0.7%."
+      "t": "Qué se espera",
+      "x": "Mañana arranca la reunión de la Fed y a las 7:30 CDMX sale la balanza comercial de octubre en EE. UU. El miércoles 9 la Fed decide (se espera un alza de un cuarto de punto, según datos de LSEG citados por Reuters), vence el plazo del reporte de Nvidia y reportan Broadcom y Adobe; el jueves 10 sale la inflación de EE. UU. y Jensen Huang comparece en una audiencia clasificada del Comité de Inteligencia de la Cámara."
      }
     ],
-    "scm": "Si surtes equipo eléctrico, enfriamiento, construcción o servidores a centros de datos, revisa tu cartera de pedidos de 2027, pide anticipos y confirma calendarios: los retrasos de energía y proveedores ya están recortando la inversión. El diésel baja 1.5%: revisa el recargo de combustible."
+    "scm": "El diésel bajó 2.9% en el día: pide que el recargo de combustible de esta semana refleje la baja. Si surtes a centros de datos, revisa tu cartera de pedidos de 2027 y pide anticipos; si negocias memoria para 2027, incluye cláusulas de revisión de precio."
    },
    "en": {
-    "titular": "Bloomberg Intelligence cuts its data-center investment forecast 40% on power and supplier delays; chips fall 4.6%",
+    "titular": "Wall Street falls to its lowest since November on Nvidia and Tesla; oil settles at $89.89 and diesel falls 2.9%",
     "esencial": [
-     "At 12:37 p.m. ET the Nasdaq was down 1.88% at 23,732.40, the S&P 500 1.27% and the Dow 0.73%; the semiconductor index fell 4.56%, with Micron −7.7% and Nvidia −6.5%.",
-     "Bloomberg Intelligence cut by about 40%, to $754.8 billion for 2027–2030, its forecast for investment by AI clouds and data-center developers, citing cost of capital, permitting and power and supplier delays.",
-     "For supply chain: if you supply electrical equipment, cooling or construction to data centers, review your 2027 order book and ask for deposits; diesel falls 1.5%."
+     "The S&P 500 closed −1.02% at 7,222.56, the Nasdaq −1.49% at 23,827.35 and the Dow −0.65% at 50,431.01, according to preliminary Reuters figures; chips fell 4.0%.",
+     "Brent settled at $89.89 (−1.9%) because the International Energy Agency expects the market to return to a surplus this quarter, despite new attacks on tankers.",
+     "For supply chain: diesel fell 2.9% to $3.36 a gallon; ask for this week’s fuel surcharge to reflect the drop before Wednesday’s Fed decision."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open chips were falling 4.3% on Micron’s downgrade and the delay of Nvidia’s quarterly report, and Tesla was sinking 12% as merger talks with SpaceX ended; the market was waiting for Wednesday’s Fed."
+      "t": "What happened",
+      "x": "Wall Street closed at its lowest level since late November: the S&P 500 fell 1.02% to 7,222.56, the Nasdaq 1.49% to 23,827.35 and the Dow 0.65% to 50,431.01, according to preliminary Reuters figures. The semiconductor index fell 3.96%: Micron −6.7%, Dell −5.9%, Nvidia −5.7% and AMD −5.0%; Sandisk sank 11.4% and Tesla 10.4%. The VIX rose 8% to 23.5. In Europe, the Euro Stoxx 50 closed −0.21%."
      },
      {
-      "t": "How it is going",
-      "x": "At 12:37 p.m. ET the Nasdaq was down 1.88% at 23,732.40, the S&P 500 1.27% at 7,204.66 and the Dow 0.73% at 50,390.03; the VIX rose 10% to 23.9. The semiconductor index fell 4.56%: Micron −7.7%, Nvidia −6.5%, Dell −6.2% and AMD −5.6%; Sandisk −12% and Tesla −10.9%. The 10-year Treasury stood at 5.01%, February Brent fell 1.06% to $90.66 and diesel 1.5%."
+      "t": "Why",
+      "x": "Nvidia fell for a second day after delaying its quarterly report and acknowledging it lacked effective internal controls, according to Reuters. Bernstein downgraded Micron and expects memory prices to peak in 6 to 12 months, and Bloomberg Intelligence cut its 2027–2030 data-center investment forecast by about 40%. Tesla sank because merger talks with SpaceX ended. Meta and Alphabet rose and communication services was the best sector, according to Reuters."
      },
      {
-      "t": "What surprised",
-      "x": "Bloomberg Intelligence cut by about 40%, to $754.8 billion between 2027 and 2030, its investment forecast for AI clouds and data-center developers, citing higher cost of capital, permitting and projects delayed by power, supplier and commissioning problems, according to Yahoo Finance. CoreWeave announced financing of more than $9.5 billion, including a $3 billion investment from Jane Street, according to GuruFocus. The Dow went from positive territory to a 0.7% loss."
+      "t": "What to expect",
+      "x": "Tomorrow the Fed meeting begins and at 8:30 a.m. ET the US October trade balance comes out. On Wednesday the 9th the Fed decides (a quarter-point hike is expected, according to LSEG data cited by Reuters), Nvidia’s filing deadline expires and Broadcom and Adobe report; on Thursday the 10th US inflation comes out and Jensen Huang appears at a classified House Intelligence Committee hearing."
      }
     ],
-    "scm": "If you supply electrical equipment, cooling, construction or servers to data centers, review your 2027 order book, ask for deposits and confirm schedules: power and supplier delays are already cutting investment. Diesel falls 1.5%: review the fuel surcharge."
+    "scm": "Diesel fell 2.9% on the day: ask for this week’s fuel surcharge to reflect the drop. If you supply data centers, review your 2027 order book and ask for deposits; if you are negotiating memory for 2027, include price-review clauses."
    },
    "pt": {
-    "titular": "A Bloomberg Intelligence corta 40% sua previsão de investimento em data centers por atrasos de energia e fornecedores; os chips caem 4,6%",
+    "titular": "Wall Street cai ao menor nível desde novembro por Nvidia e Tesla; o petróleo fecha a 89,89 e o diesel cai 2,9%",
     "esencial": [
-     "Às 11h37 (Cidade do México) o Nasdaq caía 1,88% para 23.732,40, o S&P 500 1,27% e o Dow 0,73%; o índice de semicondutores caía 4,56%, com Micron −7,7% e Nvidia −6,5%.",
-     "A Bloomberg Intelligence cortou cerca de 40%, para 754,8 bilhões de dólares em 2027–2030, sua previsão de investimento de nuvens de IA e desenvolvedores de data centers, por custo de capital, licenças e atrasos de energia e fornecedores.",
-     "Para supply chain: se você fornece equipamentos elétricos, refrigeração ou construção para data centers, revise sua carteira de pedidos de 2027 e peça adiantamentos; o diesel cai 1,5%."
+     "O S&P 500 fechou com −1,02% em 7.222,56, o Nasdaq com −1,49% em 23.827,35 e o Dow com −0,65% em 50.431,01, segundo números preliminares da Reuters; os chips caíram 4,0%.",
+     "O Brent fechou a 89,89 dólares (−1,9%) porque a Agência Internacional de Energia prevê que o mercado volte a ter excesso de oferta neste trimestre, apesar de novos ataques a petroleiros.",
+     "Para supply chain: o diesel caiu 2,9% para 3,36 dólares por galão; peça que a sobretaxa de combustível desta semana reflita a queda antes da decisão do Fed de quarta."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura os chips caíam 4,3% pelo rebaixamento da Micron e pelo adiamento do relatório trimestral da Nvidia, e a Tesla afundava 12% com o fim das conversas de fusão com a SpaceX; o mercado esperava o Fed de quarta."
+      "t": "O que aconteceu",
+      "x": "Wall Street fechou no menor nível desde o fim de novembro: o S&P 500 caiu 1,02% para 7.222,56, o Nasdaq 1,49% para 23.827,35 e o Dow 0,65% para 50.431,01, segundo números preliminares da Reuters. O índice de semicondutores caiu 3,96%: Micron −6,7%, Dell −5,9%, Nvidia −5,7% e AMD −5,0%; a Sandisk afundou 11,4% e a Tesla 10,4%. O VIX subiu 8% para 23,5. Na Europa, o Euro Stoxx 50 fechou com −0,21%."
      },
      {
-      "t": "Como vai",
-      "x": "Às 11h37 (Cidade do México) o Nasdaq caía 1,88% para 23.732,40, o S&P 500 1,27% para 7.204,66 e o Dow 0,73% para 50.390,03; o VIX subia 10% para 23,9. O índice de semicondutores caía 4,56%: Micron −7,7%, Nvidia −6,5%, Dell −6,2% e AMD −5,6%; Sandisk −12% e Tesla −10,9%. O Treasury de 10 anos estava em 5,01%, o Brent de fevereiro caía 1,06% para 90,66 dólares e o diesel 1,5%."
+      "t": "Por quê",
+      "x": "A Nvidia caiu pelo segundo dia após adiar seu relatório trimestral e reconhecer que não tinha controles internos efetivos, segundo a Reuters. A Bernstein rebaixou a Micron e prevê que os preços da memória atinjam o pico em 6 a 12 meses, e a Bloomberg Intelligence cortou cerca de 40% sua previsão de investimento em data centers para 2027–2030. A Tesla afundou porque terminaram as conversas de fusão com a SpaceX. Meta e Alphabet subiram e serviços de comunicação foi o melhor setor, segundo a Reuters."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "A Bloomberg Intelligence cortou cerca de 40%, para 754,8 bilhões de dólares entre 2027 e 2030, sua previsão de investimento de nuvens de IA e desenvolvedores de data centers, por maior custo de capital, licenças e projetos atrasados por problemas de energia, fornecedores e comissionamento, segundo o Yahoo Finance. A CoreWeave anunciou financiamentos de mais de 9,5 bilhões de dólares, incluído um investimento de 3 bilhões da Jane Street, segundo a GuruFocus. O Dow passou do positivo a uma perda de 0,7%."
+      "t": "O que se espera",
+      "x": "Amanhã começa a reunião do Fed e às 7h30 (Cidade do México) sai a balança comercial de outubro nos EUA. Na quarta, dia 9, o Fed decide (espera-se uma alta de um quarto de ponto, segundo dados da LSEG citados pela Reuters), vence o prazo do relatório da Nvidia e Broadcom e Adobe divulgam resultados; na quinta, dia 10, sai a inflação dos EUA e Jensen Huang comparece a uma audiência sigilosa do Comitê de Inteligência da Câmara."
      }
     ],
-    "scm": "Se você fornece equipamentos elétricos, refrigeração, construção ou servidores para data centers, revise sua carteira de pedidos de 2027, peça adiantamentos e confirme cronogramas: os atrasos de energia e fornecedores já estão cortando o investimento. O diesel cai 1,5%: revise a sobretaxa de combustível."
+    "scm": "O diesel caiu 2,9% no dia: peça que a sobretaxa de combustível desta semana reflita a queda. Se você fornece para data centers, revise sua carteira de pedidos de 2027 e peça adiantamentos; se negocia memória para 2027, inclua cláusulas de revisão de preço."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: el Nasdaq, el S&P 500 y el Dow bajan por la caída de los chips; Bloomberg Intelligence recorta su pronóstico de gasto en centros de datos (7 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
+     "t": "Reuters: Wall Street cae por las dudas sobre la IA y Tesla se desploma (7 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html"
     },
     {
-     "t": "Yahoo Finance: Nvidia encabeza la caída de los chips y Micron recibe una baja de recomendación (7 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html"
+     "t": "Reuters: el petróleo cierra casi 2% abajo por un panorama de oferta mixto (7 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-slips-third-session-concerns-005405197.html"
+    },
+    {
+     "t": "Yahoo Finance: Dow, S&P 500 y Nasdaq caen con Nvidia y Tesla; Bloomberg Intelligence recorta su pronóstico de inversión en centros de datos (7 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
     },
     {
      "t": "TIKR: Sandisk cae 12% porque Bernstein prevé que los precios de memoria toquen su máximo en 6 a 12 meses (7 dic 2026)",
      "u": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sinks-12-bernstein-warns-145030098.html"
     },
     {
-     "t": "GuruFocus: CoreWeave anuncia financiamientos por más de 9,500 millones de dólares (7 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/coreweave-addresses-wall-streets-biggest-173152826.html"
-    },
-    {
      "t": "24/7 Wall St.: Taiwán coopera con EE. UU. en la investigación de servidores de IA enviados a China (7 dic 2026)",
      "u": "https://finance.yahoo.com/technology/ai/articles/taiwan-works-us-probe-ai-124858038.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (7 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 7 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-07-mediodia-latam",
+   "id": "2026-12-07-cierre-latam",
    "fecha": "2026-12-07",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "latam",
-   "hora": "11:39 CDMX",
+   "hora": "15:17 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El real se fortalece 0.8% y el Ibovespa sube 0.2%; el cobre baja 1.8% y la plata 2.8%",
+    "titular": "El Ibovespa cae 0.8% y el TSX 0.5% con los metales; el real y el peso chileno se fortalecen",
     "esencial": [
-     "A las 11:22 CDMX el Ibovespa subía 0.17% a 170,575.62 puntos y a las 11:37 CDMX el S&P/TSX de Canadá bajaba 0.40% a 35,315.71.",
-     "El dólar bajaba 0.83% a 5.66 reales, 0.53% a 1,026.65 pesos chilenos y 0.29% a 3,489.49 pesos colombianos.",
-     "Para supply chain: el cobre baja 1.8% a 5.55 dólares por libra; cotiza insumos de cobre del primer trimestre con precio fijo o tope."
+     "A las 15:00 CDMX el Ibovespa bajaba 0.84% a 168,861.52 puntos y a las 15:15 CDMX el S&P/TSX de Canadá 0.45% a 35,298.12.",
+     "El dólar bajó 0.39% a 1,028.05 pesos chilenos, 0.36% a 5.68 reales y 0.21% a 3,492.49 pesos colombianos.",
+     "Para supply chain: el cobre bajó 1.4% a 5.58 dólares por libra y el diésel 2.9%; cotiza insumos de cobre y fletes regionales antes de las decisiones del miércoles."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura el Ibovespa subía 0.7% y el real se fortalecía 1%; el cobre bajaba 1.5% tras el ataque en Reko Diq."
+      "t": "Qué pasó",
+      "x": "A las 15:00 CDMX el Ibovespa bajaba 0.84% a 168,861.52 puntos, después de subir en la mañana, y a las 15:15 CDMX el S&P/TSX de Canadá bajaba 0.45% a 35,298.12. El cobre bajó 1.38% a 5.58 dólares por libra y la plata 1.52%, mientras el oro subió 0.53% a 3,803.40 (15:05 CDMX)."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:22 CDMX el Ibovespa subía 0.17% a 170,575.62 puntos y a las 11:37 CDMX el S&P/TSX de Canadá bajaba 0.40% a 35,315.71. El dólar bajaba 0.83% a 5.66 reales, 0.53% a 1,026.65 pesos chilenos y 0.29% a 3,489.49 pesos colombianos. El cobre bajaba 1.80% a 5.55 dólares por libra y la plata 2.84%."
+      "t": "Monedas",
+      "x": "El dólar bajó 0.39% a 1,028.05 pesos chilenos, 0.36% a 5.68 reales y 0.21% a 3,492.49 pesos colombianos, y subió 0.34% a 19.82 pesos mexicanos."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "El S&P/TSX de Canadá pasó de subir 0.3% a bajar 0.4% con la caída de los metales, y el Ibovespa recortó su alza. El peso mexicano se debilitó mientras el resto de las monedas de la región se fortalecía."
+      "t": "Por qué",
+      "x": "Las bolsas de la región siguieron la caída de Wall Street por las dudas sobre la IA, y el TSX resintió la baja de los metales y del petróleo (Brent −1.9%). El índice global del dólar bajó 0.22%, lo que sostuvo a la mayoría de las monedas de la región."
+     },
+     {
+      "t": "Qué se espera",
+      "x": "El miércoles 9 deciden la Fed, el Banco de Canadá y el Copom de Brasil; el jueves 10 sale la inflación de EE. UU., que mueve a las monedas de la región."
      }
     ],
-    "scm": "Con el cobre y la plata a la baja, cotiza ahora tus insumos metálicos de Chile, Perú y Canadá; con el real fuerte, revisa si conviene adelantar pagos en dólares a proveedores de Brasil."
+    "scm": "Con el cobre y el diésel a la baja, cotiza insumos de cobre del primer trimestre y renegocia recargos de combustible en fletes regionales; escalona los pagos en reales y dólares canadienses antes del miércoles."
    },
    "en": {
-    "titular": "The real strengthens 0.8% and the Ibovespa rises 0.2%; copper falls 1.8% and silver 2.8%",
+    "titular": "The Ibovespa falls 0.8% and the TSX 0.5% with metals; the real and Chilean peso strengthen",
     "esencial": [
-     "At 12:22 p.m. ET the Ibovespa was up 0.17% at 170,575.62 points and at 12:37 p.m. ET Canada's S&P/TSX was down 0.40% at 35,315.71.",
-     "The dollar was down 0.83% at 5.66 reais, 0.53% at 1,026.65 Chilean pesos and 0.29% at 3,489.49 Colombian pesos.",
-     "For supply chain: copper falls 1.8% to $5.55 per pound; quote first-quarter copper inputs with a fixed price or cap."
+     "At 4:00 p.m. ET the Ibovespa was down 0.84% at 168,861.52 points and at 4:15 p.m. ET Canada's S&P/TSX was down 0.45% at 35,298.12.",
+     "The dollar fell 0.39% to 1,028.05 Chilean pesos, 0.36% to 5.68 reais and 0.21% to 3,492.49 Colombian pesos.",
+     "For supply chain: copper fell 1.4% to $5.58 per pound and diesel 2.9%; request quotes for copper inputs and regional freight before Wednesday’s decisions."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open the Ibovespa was up 0.7% and the real was strengthening 1%; copper was down 1.5% after the Reko Diq attack."
+      "t": "What happened",
+      "x": "At 4:00 p.m. ET the Ibovespa was down 0.84% at 168,861.52 points, after rising in the morning, and at 4:15 p.m. ET Canada's S&P/TSX was down 0.45% at 35,298.12. Copper fell 1.38% to $5.58 per pound and silver 1.52%, while gold rose 0.53% to $3,803.40 (4:05 p.m. ET)."
      },
      {
-      "t": "How it is going",
-      "x": "At 12:22 p.m. ET the Ibovespa was up 0.17% at 170,575.62 points and at 12:37 p.m. ET Canada's S&P/TSX was down 0.40% at 35,315.71. The dollar was down 0.83% at 5.66 reais, 0.53% at 1,026.65 Chilean pesos and 0.29% at 3,489.49 Colombian pesos. Copper was down 1.80% at $5.55 per pound and silver 2.84%."
+      "t": "Currencies",
+      "x": "The dollar fell 0.39% to 1,028.05 Chilean pesos, 0.36% to 5.68 reais and 0.21% to 3,492.49 Colombian pesos, and rose 0.34% to 19.82 Mexican pesos."
      },
      {
-      "t": "What surprised",
-      "x": "Canada’s S&P/TSX went from rising 0.3% to falling 0.4% with the drop in metals, and the Ibovespa trimmed its gain. The Mexican peso weakened while the rest of the region’s currencies strengthened."
+      "t": "Why",
+      "x": "Regional stocks followed Wall Street lower on AI doubts, and the TSX felt the drop in metals and oil (Brent −1.9%). The dollar’s global index fell 0.22%, which supported most regional currencies."
+     },
+     {
+      "t": "What to expect",
+      "x": "On Wednesday the 9th the Fed, the Bank of Canada and Brazil’s Copom decide; on Thursday the 10th US inflation comes out, which moves regional currencies."
      }
     ],
-    "scm": "With copper and silver falling, request quotes now for metal inputs from Chile, Peru and Canada; with the real strong, check whether it pays to bring forward dollar payments to Brazilian suppliers."
+    "scm": "With copper and diesel lower, request quotes for first-quarter copper inputs and renegotiate fuel surcharges on regional freight; stagger payments in reais and Canadian dollars before Wednesday."
    },
    "pt": {
-    "titular": "O real se fortalece 0,8% e o Ibovespa sobe 0,2%; o cobre cai 1,8% e a prata 2,8%",
+    "titular": "O Ibovespa cai 0,8% e o TSX 0,5% com os metais; o real e o peso chileno se fortalecem",
     "esencial": [
-     "Às 11h22 (Cidade do México) o Ibovespa subia 0,17% para 170.575,62 pontos e às 11h37 o S&P/TSX do Canadá caía 0,40% para 35.315,71.",
-     "O dólar caía 0,83% para R$ 5,66, 0,53% para 1.026,65 pesos chilenos e 0,29% para 3.489,49 pesos colombianos.",
-     "Para supply chain: o cobre cai 1,8% para 5,55 dólares por libra; cote insumos de cobre do primeiro trimestre com preço fixo ou teto."
+     "Às 15h00 (Cidade do México) o Ibovespa caía 0,84% para 168.861,52 pontos e às 15h15 o S&P/TSX do Canadá 0,45% para 35.298,12.",
+     "O dólar caiu 0,39% para 1.028,05 pesos chilenos, 0,36% para R$ 5,68 e 0,21% para 3.492,49 pesos colombianos.",
+     "Para supply chain: o cobre caiu 1,4% para 5,58 dólares por libra e o diesel 2,9%; cote insumos de cobre e fretes regionais antes das decisões de quarta."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura o Ibovespa subia 0,7% e o real se fortalecia 1%; o cobre caía 1,5% após o ataque em Reko Diq."
+      "t": "O que aconteceu",
+      "x": "Às 15h00 (Cidade do México) o Ibovespa caía 0,84% para 168.861,52 pontos, depois de subir pela manhã, e às 15h15 o S&P/TSX do Canadá caía 0,45% para 35.298,12. O cobre caiu 1,38% para 5,58 dólares por libra e a prata 1,52%, enquanto o ouro subiu 0,53% para 3.803,40 (15h05)."
      },
      {
-      "t": "Como vai",
-      "x": "Às 11h22 (Cidade do México) o Ibovespa subia 0,17% para 170.575,62 pontos e às 11h37 o S&P/TSX do Canadá caía 0,40% para 35.315,71. O dólar caía 0,83% para R$ 5,66, 0,53% para 1.026,65 pesos chilenos e 0,29% para 3.489,49 pesos colombianos. O cobre caía 1,80% para 5,55 dólares por libra e a prata 2,84%."
+      "t": "Moedas",
+      "x": "O dólar caiu 0,39% para 1.028,05 pesos chilenos, 0,36% para R$ 5,68 e 0,21% para 3.492,49 pesos colombianos, e subiu 0,34% para 19,82 pesos mexicanos."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O S&P/TSX do Canadá passou de subir 0,3% a cair 0,4% com a queda dos metais, e o Ibovespa reduziu a alta. O peso mexicano se enfraqueceu enquanto as demais moedas da região se fortaleciam."
+      "t": "Por quê",
+      "x": "As bolsas da região acompanharam a queda de Wall Street pelas dúvidas sobre a IA, e o TSX sentiu a queda dos metais e do petróleo (Brent −1,9%). O índice global do dólar caiu 0,22%, o que sustentou a maioria das moedas da região."
+     },
+     {
+      "t": "O que se espera",
+      "x": "Na quarta, dia 9, decidem o Fed, o Banco do Canadá e o Copom; na quinta, dia 10, sai a inflação dos EUA, que mexe com as moedas da região."
      }
     ],
-    "scm": "Com o cobre e a prata em queda, cote agora seus insumos metálicos do Chile, Peru e Canadá; com o real forte, avalie se convém antecipar pagamentos em dólares a fornecedores do Brasil."
+    "scm": "Com o cobre e o diesel em queda, cote insumos de cobre do primeiro trimestre e renegocie sobretaxas de combustível nos fretes regionais; escalone os pagamentos em reais e dólares canadenses antes de quarta."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (7 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 7 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
+    },
+    {
+     "t": "Reuters: el petróleo cierra casi 2% abajo por un panorama de oferta mixto (7 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-slips-third-session-concerns-005405197.html"
     },
     {
      "t": "Securities.io: Barrick confirma el ataque en Reko Diq mientras sigue la revisión de seguridad (dic 2026)",
@@ -195,79 +213,80 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-07-mediodia-mexico",
+   "id": "2026-12-07-cierre-mexico",
    "fecha": "2026-12-07",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "mexico",
-   "hora": "11:39 CDMX",
+   "hora": "15:17 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El peso se debilita a 19.85 y el IPC baja 0.4% con Cemex; hoy rige el FIX de 19.6772",
+    "titular": "El IPC cae 0.8% con Cemex −4.4% y el peso cierra en 19.82; mañana rige el FIX de 19.7427",
     "esencial": [
-     "A las 11:37 CDMX el peso estaba en 19.85 por dólar (+0.47% el dólar) y a las 11:17 CDMX el S&P/BMV IPC bajaba 0.39% a 71,273.96 puntos.",
-     "Cemex bajaba 2.7% y Walmex 0.9%, mientras América Móvil subía 1.3%; la confianza del consumidor cayó a 43.5 en noviembre.",
-     "Para supply chain: con el peso en 19.85, el FIX de hoy (19.6772) sale casi 17 centavos más barato que el mercado; úsalo para tus pagos y escalona compras antes de la Fed del miércoles."
+     "El S&P/BMV IPC cerró en 70,994.57 puntos (−0.78%), con Cemex −4.4% y Walmex −1.5%; a las 15:15 CDMX el peso estaba en 19.82 por dólar (+0.34% el dólar).",
+     "El peso suma tres semanas de debilidad ante la expectativa de un alza de la Fed el miércoles, según El Mañana; la confianza del consumidor cayó a 43.5 en noviembre.",
+     "Para supply chain: mañana rige el FIX de 19.7427, más barato que el mercado (19.82); úsalo para tus pagos y escalona las compras de dólares antes de la Fed."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura el peso estaba en 19.77 y el IPC subía 0.2%; el INEGI reportó que la confianza del consumidor cayó 1.1 puntos a 43.5 en noviembre."
+      "t": "Qué pasó",
+      "x": "El S&P/BMV IPC cerró en 70,994.57 puntos (−0.78%): Cemex −4.4%, Walmex −1.5% y Grupo México −0.8%, mientras América Móvil subió 0.6%. A las 15:15 CDMX el peso estaba en 19.82 por dólar (+0.34% el dólar). El INEGI reportó que la confianza del consumidor cayó 1.1 puntos a 43.5 en noviembre."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:37 CDMX el peso estaba en 19.85 por dólar (+0.47% el dólar). A las 11:17 CDMX el S&P/BMV IPC bajaba 0.39% a 71,273.96 puntos: Cemex −2.7%, Walmex −0.9% y Grupo México −0.7%, mientras América Móvil subía 1.3%. Hoy rige para pagos el FIX de 19.6772."
+      "t": "Por qué",
+      "x": "El IPC siguió la caída de Wall Street. El peso suma tres semanas de debilidad ante la expectativa de un alza de un cuarto de punto de la Fed el miércoles 9, según El Mañana, aunque hoy el índice global del dólar bajó 0.22% y el resto de las monedas de la región se fortaleció."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "El peso se debilitó aunque el índice global del dólar bajaba 0.20% y las monedas de Brasil, Chile y Colombia se fortalecían; las fuentes consultadas no atribuyen el movimiento a una noticia local. El IPC pasó de subir 0.2% a bajar 0.4%, en línea con la caída de Wall Street."
+      "t": "Qué se espera",
+      "x": "Mañana rige para pagos el FIX de 19.7427. El miércoles 9 el INEGI publica la inflación de noviembre y la balanza comercial de octubre, y la Fed decide a las 13:00 CDMX. El viernes 11 sale la actividad industrial de octubre."
      }
     ],
-    "scm": "Con el peso en 19.85, paga al FIX de hoy (19.6772) en lugar de comprar dólares en el mercado y escalona las compras de dólares de diciembre antes de la decisión de la Fed del miércoles."
+    "scm": "Paga mañana al FIX de 19.7427 en lugar de comprar dólares a 19.82 en el mercado y escalona las compras de dólares de diciembre; con la confianza del consumidor a la baja, ajusta tus pronósticos de bienes durables."
    },
    "en": {
-    "titular": "The peso weakens to 19.85 and the IPC falls 0.4% with Cemex; today the 19.6772 FIX applies",
+    "titular": "The IPC falls 0.8% with Cemex −4.4% and the peso closes at 19.82; tomorrow the 19.7427 FIX applies",
     "esencial": [
-     "At 11:37 a.m. Mexico City time the peso stood at 19.85 per dollar (dollar +0.47%) and at 11:17 a.m. the S&P/BMV IPC was down 0.39% at 71,273.96 points.",
-     "Cemex fell 2.7% and Walmex 0.9%, while América Móvil rose 1.3%; consumer confidence fell to 43.5 in November.",
-     "For supply chain: with the peso at 19.85, today’s FIX (19.6772) is almost 17 cents cheaper than the market; use it for your payments and stagger purchases before Wednesday’s Fed."
+     "The S&P/BMV IPC closed at 70,994.57 points (−0.78%), with Cemex −4.4% and Walmex −1.5%; at 3:15 p.m. Mexico City time the peso stood at 19.82 per dollar (dollar +0.34%).",
+     "The peso has weakened for three weeks on expectations of a Fed hike on Wednesday, according to El Mañana; consumer confidence fell to 43.5 in November.",
+     "For supply chain: tomorrow the 19.7427 FIX applies, cheaper than the market (19.82); use it for your payments and stagger dollar purchases before the Fed."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open the peso stood at 19.77 and the IPC was up 0.2%; INEGI reported that consumer confidence fell 1.1 points to 43.5 in November."
+      "t": "What happened",
+      "x": "The S&P/BMV IPC closed at 70,994.57 points (−0.78%): Cemex −4.4%, Walmex −1.5% and Grupo México −0.8%, while América Móvil rose 0.6%. At 3:15 p.m. Mexico City time the peso stood at 19.82 per dollar (dollar +0.34%). INEGI reported that consumer confidence fell 1.1 points to 43.5 in November."
      },
      {
-      "t": "How it is going",
-      "x": "At 11:37 a.m. Mexico City time the peso stood at 19.85 per dollar (dollar +0.47%). At 11:17 a.m. the S&P/BMV IPC was down 0.39% at 71,273.96 points: Cemex −2.7%, Walmex −0.9% and Grupo México −0.7%, while América Móvil rose 1.3%. Today the 19.6772 FIX applies to payments."
+      "t": "Why",
+      "x": "The IPC followed Wall Street lower. The peso has weakened for three weeks on expectations of a quarter-point Fed hike on Wednesday the 9th, according to El Mañana, although today the dollar’s global index fell 0.22% and the rest of the region’s currencies strengthened."
      },
      {
-      "t": "What surprised",
-      "x": "The peso weakened even though the dollar’s global index was down 0.20% and the currencies of Brazil, Chile and Colombia were strengthening; the sources consulted do not attribute the move to local news. The IPC went from rising 0.2% to falling 0.4%, in line with Wall Street’s decline."
+      "t": "What to expect",
+      "x": "Tomorrow the 19.7427 FIX applies to payments. On Wednesday the 9th INEGI publishes November inflation and the October trade balance, and the Fed decides at 2:00 p.m. ET. On Friday the 11th October industrial activity comes out."
      }
     ],
-    "scm": "With the peso at 19.85, pay at today’s FIX (19.6772) instead of buying dollars in the market and stagger December dollar purchases before Wednesday’s Fed decision."
+    "scm": "Pay tomorrow at the 19.7427 FIX instead of buying dollars at 19.82 in the market and stagger December dollar purchases; with consumer confidence falling, adjust your durable-goods forecasts."
    },
    "pt": {
-    "titular": "O peso se enfraquece para 19,85 e o IPC cai 0,4% com a Cemex; hoje vale o FIX de 19,6772",
+    "titular": "O IPC cai 0,8% com a Cemex −4,4% e o peso fecha em 19,82; amanhã vale o FIX de 19,7427",
     "esencial": [
-     "Às 11h37 (Cidade do México) o peso estava em 19,85 por dólar (dólar +0,47%) e às 11h17 o S&P/BMV IPC caía 0,39% para 71.273,96 pontos.",
-     "A Cemex caía 2,7% e o Walmex 0,9%, enquanto a América Móvil subia 1,3%; a confiança do consumidor caiu para 43,5 em novembro.",
-     "Para supply chain: com o peso em 19,85, o FIX de hoje (19,6772) sai quase 17 centavos mais barato que o mercado; use-o para seus pagamentos e escalone compras antes do Fed de quarta."
+     "O S&P/BMV IPC fechou em 70.994,57 pontos (−0,78%), com Cemex −4,4% e Walmex −1,5%; às 15h15 (Cidade do México) o peso estava em 19,82 por dólar (dólar +0,34%).",
+     "O peso soma três semanas de fraqueza diante da expectativa de uma alta do Fed na quarta, segundo o El Mañana; a confiança do consumidor caiu para 43,5 em novembro.",
+     "Para supply chain: amanhã vale o FIX de 19,7427, mais barato que o mercado (19,82); use-o para seus pagamentos e escalone as compras de dólares antes do Fed."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura o peso estava em 19,77 e o IPC subia 0,2%; o INEGI informou que a confiança do consumidor caiu 1,1 ponto para 43,5 em novembro."
+      "t": "O que aconteceu",
+      "x": "O S&P/BMV IPC fechou em 70.994,57 pontos (−0,78%): Cemex −4,4%, Walmex −1,5% e Grupo México −0,8%, enquanto a América Móvil subiu 0,6%. Às 15h15 (Cidade do México) o peso estava em 19,82 por dólar (dólar +0,34%). O INEGI informou que a confiança do consumidor caiu 1,1 ponto para 43,5 em novembro."
      },
      {
-      "t": "Como vai",
-      "x": "Às 11h37 (Cidade do México) o peso estava em 19,85 por dólar (dólar +0,47%). Às 11h17 o S&P/BMV IPC caía 0,39% para 71.273,96 pontos: Cemex −2,7%, Walmex −0,9% e Grupo México −0,7%, enquanto a América Móvil subia 1,3%. Hoje vale para pagamentos o FIX de 19,6772."
+      "t": "Por quê",
+      "x": "O IPC acompanhou a queda de Wall Street. O peso soma três semanas de fraqueza diante da expectativa de uma alta de um quarto de ponto do Fed na quarta, dia 9, segundo o El Mañana, embora hoje o índice global do dólar tenha caído 0,22% e as demais moedas da região tenham se fortalecido."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O peso se enfraqueceu mesmo com o índice global do dólar em queda de 0,20% e as moedas do Brasil, Chile e Colômbia se fortalecendo; as fontes consultadas não atribuem o movimento a uma notícia local. O IPC passou de subir 0,2% a cair 0,4%, em linha com a queda de Wall Street."
+      "t": "O que se espera",
+      "x": "Amanhã vale para pagamentos o FIX de 19,7427. Na quarta, dia 9, o INEGI publica a inflação de novembro e a balança comercial de outubro, e o Fed decide às 13h00 (Cidade do México). Na sexta, dia 11, sai a atividade industrial de outubro."
      }
     ],
-    "scm": "Com o peso em 19,85, pague ao FIX de hoje (19,6772) em vez de comprar dólares no mercado e escalone as compras de dólares de dezembro antes da decisão do Fed de quarta."
+    "scm": "Pague amanhã ao FIX de 19,7427 em vez de comprar dólares a 19,82 no mercado e escalone as compras de dólares de dezembro; com a confiança do consumidor em queda, ajuste suas previsões de bens duráveis."
    },
    "fuentes": [
     {
@@ -275,15 +294,15 @@
      "u": "https://finance.yahoo.com/quote/%5EMXX/"
     },
     {
+     "t": "El Mañana: el peso mexicano vuelve a caer frente al dólar (7 dic 2026)",
+     "u": "https://elmanana.com.mx/nacional/2026/12/7/tipo-de-cambio-del-dolar-hoy-7-de-diciembre-de-2026-185687.html"
+    },
+    {
      "t": "88.9 Noticias: la confianza del consumidor cae 1.1 puntos en noviembre, según INEGI (7 dic 2026)",
      "u": "https://889noticias.mx/noticias/finanzas/la-percepcion-de-los-mexicanos-en-materia-economica-cayo-en-noviembre-inegi/"
     },
     {
-     "t": "Banxico: tipo de cambio FIX (4 dic 2026: 19.7427)",
-     "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-4-diciembre/"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (7 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 7 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -291,8 +310,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "Bloomberg Intelligence recorta 40% su pronóstico de inversión en centros de datos; los chips caen 4.6% y el peso se debilita a 19.85",
-   "resumen": "A media sesión la venta de IA se profundiza: Bloomberg Intelligence recortó cerca de 40% su pronóstico de inversión de nubes de IA y centros de datos para 2027–2030 por costo de capital, permisos y retrasos de energía y proveedores. Los chips caen 4.6% (Micron −7.7%, Nvidia −6.5%) y Bernstein ya ve el máximo de precios de memoria en 6 a 12 meses. Tesla cae 11%. El peso se debilita a 19.85 y el IPC baja 0.4%; hoy rige el FIX de 19.6772 y la Fed decide el miércoles.",
+   "titular": "Wall Street toca su nivel más bajo desde noviembre por los chips y Tesla; el diésel baja 2.9% y la Fed decide el miércoles",
+   "resumen": "El lunes dejó tres señales para supply chain. La inversión en IA pierde impulso: Bloomberg Intelligence recortó cerca de 40% su pronóstico de inversión en centros de datos para 2027–2030 por energía, permisos y proveedores, y Bernstein ya ve el máximo de precios de memoria en 6 a 12 meses. El combustible sigue bajando: el Brent cerró en 89.89 dólares y el diésel cayó 2.9%, porque la AIE prevé exceso de oferta pese a los ataques a petroleros. Y el peso cerró en 19.82 con la Fed por subir tasas el miércoles; mañana rige el FIX de 19.7427.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -393,8 +412,8 @@
    ]
   },
   "en": {
-   "titular": "Bloomberg Intelligence cuts its data-center investment forecast 40%; chips fall 4.6% and the peso weakens to 19.85",
-   "resumen": "By midday the AI selloff deepens: Bloomberg Intelligence cut its 2027–2030 investment forecast for AI clouds and data centers by about 40%, citing cost of capital, permitting and power and supplier delays. Chips fall 4.6% (Micron −7.7%, Nvidia −6.5%) and Bernstein already sees memory prices peaking in 6 to 12 months. Tesla falls 11%. The peso weakens to 19.85 and the IPC falls 0.4%; today the 19.6772 FIX applies and the Fed decides on Wednesday.",
+   "titular": "Wall Street hits its lowest since November on chips and Tesla; diesel falls 2.9% and the Fed decides on Wednesday",
+   "resumen": "Monday left three signals for supply chain. AI investment is losing momentum: Bloomberg Intelligence cut its 2027–2030 data-center investment forecast by about 40% over power, permitting and suppliers, and Bernstein already sees memory prices peaking in 6 to 12 months. Fuel keeps falling: Brent settled at $89.89 and diesel fell 2.9%, as the IEA expects a surplus despite tanker attacks. And the peso closed at 19.82 with the Fed set to hike on Wednesday; tomorrow the 19.7427 FIX applies.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -495,8 +514,8 @@
    ]
   },
   "pt": {
-   "titular": "A Bloomberg Intelligence corta 40% sua previsão de investimento em data centers; os chips caem 4,6% e o peso se enfraquece para 19,85",
-   "resumen": "No meio da sessão a venda de IA se aprofunda: a Bloomberg Intelligence cortou cerca de 40% sua previsão de investimento de nuvens de IA e data centers para 2027–2030, por custo de capital, licenças e atrasos de energia e fornecedores. Os chips caem 4,6% (Micron −7,7%, Nvidia −6,5%) e a Bernstein já vê o pico de preços de memória em 6 a 12 meses. A Tesla cai 11%. O peso se enfraquece para 19,85 e o IPC cai 0,4%; hoje vale o FIX de 19,6772 e o Fed decide na quarta.",
+   "titular": "Wall Street atinge o menor nível desde novembro pelos chips e pela Tesla; o diesel cai 2,9% e o Fed decide na quarta",
+   "resumen": "A segunda deixou três sinais para supply chain. O investimento em IA perde impulso: a Bloomberg Intelligence cortou cerca de 40% sua previsão de investimento em data centers para 2027–2030 por energia, licenças e fornecedores, e a Bernstein já vê o pico de preços de memória em 6 a 12 meses. O combustível segue caindo: o Brent fechou a 89,89 dólares e o diesel caiu 2,9%, porque a AIE prevê excesso de oferta apesar dos ataques a petroleiros. E o peso fechou em 19,82 com o Fed prestes a subir juros na quarta; amanhã vale o FIX de 19,7427.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -602,8 +621,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 71273.96,
-   "cambio": -0.39,
+   "valor": 70994.57,
+   "cambio": -0.78,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -611,8 +630,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7204.66,
-   "cambio": -1.27,
+   "valor": 7222.56,
+   "cambio": -1.02,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -620,8 +639,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 23732.4,
-   "cambio": -1.88,
+   "valor": 23827.35,
+   "cambio": -1.49,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -629,8 +648,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 50390.03,
-   "cambio": -0.73,
+   "valor": 50431.01,
+   "cambio": -0.65,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -665,8 +684,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.85,
-   "cambio": 0.47,
+   "valor": 19.82,
+   "cambio": 0.34,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -674,8 +693,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0871,
-   "cambio": 0.38,
+   "valor": 1.0872,
+   "cambio": 0.39,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -683,8 +702,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 160.33,
-   "cambio": -0.23,
+   "valor": 160.39,
+   "cambio": -0.2,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -692,8 +711,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 82.08,
-   "cambio": -1.29,
+   "valor": 81.59,
+   "cambio": -1.88,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -701,8 +720,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 90.66,
-   "cambio": -1.06,
+   "valor": 89.89,
+   "cambio": -1.9,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -719,8 +738,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3777.9,
-   "cambio": -0.14,
+   "valor": 3803.4,
+   "cambio": 0.53,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -728,8 +747,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.55,
-   "cambio": -1.8,
+   "valor": 5.58,
+   "cambio": -1.38,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -737,8 +756,8 @@
    "nombre": "Treasury 10 años",
    "name_en": "10-yr Treasury",
    "grupo": "bono",
-   "valor": 5.01,
-   "cambio": -1,
+   "valor": 5.0,
+   "cambio": -2,
    "unidad": "%",
    "name_pt": "Título do Tesouro 10 anos"
   },
@@ -764,25 +783,13 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 47288.54,
-   "cambio": 1.93,
+   "valor": 47567.53,
+   "cambio": 2.53,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
  ],
  "agenda": [
-  {
-   "fecha": "2026-12-07",
-   "es": "Rige para pagos el FIX de 19.6772",
-   "en": "The 19.6772 FIX applies to payments",
-   "pt": "Vale para pagamentos o FIX de 19,6772"
-  },
-  {
-   "fecha": "2026-12-07",
-   "es": "INEGI: confianza del consumidor y venta de vehículos ligeros de noviembre",
-   "en": "INEGI: November consumer confidence and light-vehicle sales",
-   "pt": "INEGI: confiança do consumidor e venda de veículos leves de novembro"
-  },
   {
    "fecha": "2026-12-08",
    "es": "Rige para pagos el FIX de 19.7427",
