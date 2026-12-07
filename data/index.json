@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-07-mediodia-global",
+   "fecha": "2026-12-07",
+   "momento": "mediodia",
+   "mercado": "global",
+   "titular_es": "Bloomberg Intelligence recorta 40% su pronóstico de inversión en centros de datos por retrasos de energía y proveedores; los chips caen 4.6%",
+   "titular_en": "Bloomberg Intelligence cuts its data-center investment forecast 40% on power and supplier delays; chips fall 4.6%",
+   "titular_pt": "A Bloomberg Intelligence corta 40% sua previsão de investimento em data centers por atrasos de energia e fornecedores; os chips caem 4,6%"
+  },
+  {
+   "id": "2026-12-07-mediodia-latam",
+   "fecha": "2026-12-07",
+   "momento": "mediodia",
+   "mercado": "latam",
+   "titular_es": "El real se fortalece 0.8% y el Ibovespa sube 0.2%; el cobre baja 1.8% y la plata 2.8%",
+   "titular_en": "The real strengthens 0.8% and the Ibovespa rises 0.2%; copper falls 1.8% and silver 2.8%",
+   "titular_pt": "O real se fortalece 0,8% e o Ibovespa sobe 0,2%; o cobre cai 1,8% e a prata 2,8%"
+  },
+  {
+   "id": "2026-12-07-mediodia-mexico",
+   "fecha": "2026-12-07",
+   "momento": "mediodia",
+   "mercado": "mexico",
+   "titular_es": "El peso se debilita a 19.85 y el IPC baja 0.4% con Cemex; hoy rige el FIX de 19.6772",
+   "titular_en": "The peso weakens to 19.85 and the IPC falls 0.4% with Cemex; today the 19.6772 FIX applies",
+   "titular_pt": "O peso se enfraquece para 19,85 e o IPC cai 0,4% com a Cemex; hoje vale o FIX de 19,6772"
+  },
+  {
    "id": "2026-12-07-apertura-global",
    "fecha": "2026-12-07",
    "momento": "apertura",
@@ -782,33 +809,6 @@
    "titular_es": "El peso se debilita a 19.72 y el IPC cae 1.0%; el desempleo de octubre pesa sobre el consumo",
    "titular_en": "The peso weakens to 19.72 and the IPC falls 1.0%; October unemployment weighs on consumption",
    "titular_pt": "O peso se enfraquece para 19,72 e o IPC cai 1,0%; o desemprego de outubro pesa sobre o consumo"
-  },
-  {
-   "id": "2026-11-26-apertura-global",
-   "fecha": "2026-11-26",
-   "momento": "apertura",
-   "mercado": "global",
-   "titular_es": "Sin Wall Street por Acción de Gracias, Europa sube 2.2% y el Brent llega a 96 dólares por los ataques en Ormuz",
-   "titular_en": "With Wall Street closed for Thanksgiving, Europe rises 2.2% and Brent reaches $96 on the Hormuz attacks",
-   "titular_pt": "Sem Wall Street pelo Dia de Ação de Graças, a Europa sobe 2,2% e o Brent chega a 96 dólares pelos ataques em Ormuz"
-  },
-  {
-   "id": "2026-11-26-apertura-latam",
-   "fecha": "2026-11-26",
-   "momento": "apertura",
-   "mercado": "latam",
-   "titular_es": "El Ibovespa sube 4% con el alivio por los aranceles y una inflación menor; el real se fortalece a 5.73",
-   "titular_en": "The Ibovespa rises 4% on tariff relief and lower inflation; the real strengthens to 5.73",
-   "titular_pt": "O Ibovespa sobe 4% com o alívio pelas tarifas e uma inflação menor; o real se fortalece para 5,73"
-  },
-  {
-   "id": "2026-11-26-apertura-mexico",
-   "fecha": "2026-11-26",
-   "momento": "apertura",
-   "mercado": "mexico",
-   "titular_es": "El IPC cae 1.2% y el peso sigue débil en 19.66; el desempleo sube a 3%, su nivel más alto en cuatro años",
-   "titular_en": "The IPC falls 1.2% and the peso stays weak at 19.66; unemployment rises to 3%, its highest in four years",
-   "titular_pt": "O IPC cai 1,2% e o peso segue fraco em 19,66; o desemprego sobe para 3%, o maior nível em quatro anos"
   }
  ]
 }
