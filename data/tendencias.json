@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-08T17:41:04Z",
+ "actualizado": "2026-12-08T21:18:58Z",
  "fecha": "2026-12-08",
  "titular": {
-  "es": "Mediodía: el diésel minorista toca su mínimo desde agosto, el peso se debilita a 19.92 y Super Micro cae 4.6%",
-  "en": "Midday: retail diesel hits its lowest since August, the peso weakens to 19.92 and Super Micro falls 4.6%",
-  "pt": "Meio-dia: o diesel no varejo atinge o menor nível desde agosto, o peso se enfraquece para 19,92 e a Super Micro cai 4,6%"
+  "es": "Cierre: Wall Street rebota con la tecnología, el diésel minorista baja y el FIX sube a 19.9158 antes de la Fed",
+  "en": "Close: Wall Street rebounds with tech, retail diesel falls and the FIX rises to 19.9158 ahead of the Fed",
+  "pt": "Fechamento: Wall Street sobe com a tecnologia, o diesel no varejo cai e o FIX sobe para 19,9158 antes do Fed"
  },
  "items": [
   {
@@ -52,14 +52,14 @@
    "en": "Semiconductors and servers",
    "pt": "Semicondutores e servidores",
    "titular": {
-    "es": "Los chips bajan 0.7%: Super Micro −4.6% tras el reporte de que Nvidia bloqueó algunas ventas",
-    "en": "Chips fall 0.7%: Super Micro −4.6% after the report that Nvidia blocked some sales",
-    "pt": "Os chips caem 0,7%: Super Micro −4,6% após a notícia de que a Nvidia bloqueou algumas vendas"
+    "es": "Los chips bajan 0.65% y Nvidia suma cinco días de baja; EE. UU. acusa a un empresario de desviar servidores a China",
+    "en": "Chips fall 0.65% and Nvidia posts five days of losses; the US charges a businessman with diverting servers to China",
+    "pt": "Os chips caem 0,65% e a Nvidia soma cinco dias de queda; os EUA acusam um empresário de desviar servidores para a China"
    },
    "x": {
-    "es": "A las 11:37 CDMX el índice de semiconductores bajaba 0.72%: Super Micro −4.6%, Micron −1.9% y AMD −1.8%, mientras Nvidia estaba casi sin cambio (−0.4%). Nvidia bloqueó algunas ventas a Super Micro por dudas sobre el destino final de sus chips, según Bloomberg.",
-    "en": "At 12:37 p.m. ET the semiconductor index was down 0.72%: Super Micro −4.6%, Micron −1.9% and AMD −1.8%, while Nvidia was nearly flat (−0.4%). Nvidia blocked some sales to Super Micro over doubts about the final destination of its chips, according to Bloomberg.",
-    "pt": "Às 11h37 (Cidade do México) o índice de semicondutores caía 0,72%: Super Micro −4,6%, Micron −1,9% e AMD −1,8%, enquanto a Nvidia estava quase estável (−0,4%). A Nvidia bloqueou algumas vendas à Super Micro por dúvidas sobre o destino final de seus chips, segundo a Bloomberg."
+    "es": "El índice de semiconductores cerró con −0.65%: AMD −2.3%, Micron −1.9%, Super Micro −3.2% y Nvidia −0.8%, su quinto día de baja. El Departamento de Justicia de EE. UU. acusó a un empresario chino de desviar a China servidores con chips de Nvidia por más de 2,500 millones de dólares a través de Megaspeed, con personas ligadas a Super Micro; Nvidia coopera con la investigación, según International Business Times.",
+    "en": "The semiconductor index closed −0.65%: AMD −2.3%, Micron −1.9%, Super Micro −3.2% and Nvidia −0.8%, its fifth day of losses. The US Justice Department charged a Chinese businessman with diverting to China more than $2.5 billion of servers with Nvidia chips through Megaspeed, with people linked to Super Micro; Nvidia is cooperating with the investigation, according to International Business Times.",
+    "pt": "O índice de semicondutores fechou com −0,65%: AMD −2,3%, Micron −1,9%, Super Micro −3,2% e Nvidia −0,8%, seu quinto dia de queda. O Departamento de Justiça dos EUA acusou um empresário chinês de desviar para a China servidores com chips da Nvidia por mais de 2,5 bilhões de dólares por meio da Megaspeed, com pessoas ligadas à Super Micro; a Nvidia coopera com a investigação, segundo o International Business Times."
    },
    "scm": {
     "es": "Si compras servidores con GPU, ten lista la documentación de uso final: los proveedores la están revisando más.",
@@ -68,11 +68,15 @@
    },
    "fuentes": [
     {
-     "t": "Bloomberg: Nvidia bloqueó algunas ventas a Super Micro por dudas sobre el destino final de sus chips (7 dic 2026)",
-     "u": "https://finance.yahoo.com/technology/ai/articles/nvidia-blocked-super-micro-deals-232335426.html"
+     "t": "International Business Times: las bolsas cortan tres días de pérdidas; EE. UU. acusa a un empresario de desviar servidores con chips a China (8 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stocks-break-three-day-losing-210234885.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (8 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: Nvidia suma cinco días de baja y se desvanece el rebote de los chips (8 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 8 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -87,19 +91,19 @@
    "en": "Energy and shipping",
    "pt": "Energia e transporte marítimo",
    "titular": {
-    "es": "El diésel minorista en EE. UU. cae 18.8 centavos a 5.286 dólares, su nivel más bajo desde agosto",
-    "en": "US retail diesel falls 18.8 cents to $5.286, its lowest since August",
-    "pt": "O diesel no varejo dos EUA cai 18,8 centavos para 5,286 dólares, o menor nível desde agosto"
+    "es": "El diésel minorista en EE. UU. toca su mínimo desde agosto aunque el Brent cierra en 90.75",
+    "en": "US retail diesel hits its lowest since August even as Brent settles at $90.75",
+    "pt": "O diesel no varejo dos EUA atinge o menor nível desde agosto embora o Brent feche em 90,75"
    },
    "x": {
-    "es": "El promedio minorista del diésel del Departamento de Energía de EE. UU. bajó 18.8 centavos a 5.286 dólares por galón, su nivel más bajo desde el 10 de agosto y más de un dólar abajo en cinco semanas, según FreightWaves. A las 11:37 CDMX el Brent de febrero estaba en 89.68 dólares (−0.23%) y el diésel en futuros en 3.39 por galón (+0.61%). Aramco recortó sus precios de enero para Asia y superpetroleros japoneses evitan entrar al Golfo tras los ataques en Fujairah, según Oilprice.com.",
-    "en": "The US Department of Energy retail diesel average fell 18.8 cents to $5.286 a gallon, its lowest since August 10 and more than a dollar lower in five weeks, according to FreightWaves. At 12:37 p.m. ET February Brent stood at $89.68 (−0.23%) and diesel futures at $3.39 a gallon (+0.61%). Aramco cut its January prices for Asia and Japanese supertankers are avoiding the Gulf after the attacks at Fujairah, according to Oilprice.com.",
-    "pt": "A média do diesel no varejo do Departamento de Energia dos EUA caiu 18,8 centavos para 5,286 dólares por galão, o menor nível desde 10 de agosto e mais de um dólar abaixo em cinco semanas, segundo a FreightWaves. Às 11h37 (Cidade do México) o Brent de fevereiro estava em 89,68 dólares (−0,23%) e o diesel em futuros em 3,39 por galão (+0,61%). A Aramco cortou seus preços de janeiro para a Ásia e superpetroleiros japoneses evitam entrar no Golfo após os ataques em Fujairah, segundo a Oilprice.com."
+    "es": "El promedio minorista del diésel del Departamento de Energía de EE. UU. bajó 18.8 centavos a 5.286 dólares por galón, su nivel más bajo desde el 10 de agosto, según FreightWaves. El Brent cerró en 90.75 dólares (+1.0%) y el WTI en 82.29 (+0.9%) por un ataque con dron a una planta de gas en Arabia Saudita y nuevas sanciones de EE. UU. a una red que transporta petróleo iraní, según Reuters. La EIA recortó su pronóstico de gasolina en EE. UU. para 2027 a 3.52 dólares por galón y prevé un Brent promedio de 85 dólares, según Investing.com.",
+    "en": "The US Department of Energy retail diesel average fell 18.8 cents to $5.286 a gallon, its lowest since August 10, according to FreightWaves. Brent settled at $90.75 (+1.0%) and WTI at $82.29 (+0.9%) on a drone attack on a gas plant in Saudi Arabia and new US sanctions on a network shipping Iranian oil, according to Reuters. The EIA cut its 2027 US gasoline forecast to $3.52 a gallon and expects Brent to average $85, according to Investing.com.",
+    "pt": "A média do diesel no varejo do Departamento de Energia dos EUA caiu 18,8 centavos para 5,286 dólares por galão, o menor nível desde 10 de agosto, segundo a FreightWaves. O Brent fechou em 90,75 dólares (+1,0%) e o WTI em 82,29 (+0,9%) por um ataque com drone a uma planta de gás na Arábia Saudita e novas sanções dos EUA a uma rede que transporta petróleo iraniano, segundo a Reuters. A EIA cortou sua previsão de gasolina nos EUA para 2027 para 3,52 dólares por galão e prevê um Brent médio de 85 dólares, segundo a Investing.com."
    },
    "scm": {
-    "es": "El promedio del DOE es la base de casi todos los recargos de combustible: exige que el de esta semana baje.",
-    "en": "The DOE average is the basis for almost all fuel surcharges: insist that this week’s goes down.",
-    "pt": "A média do DOE é a base de quase todas as sobretaxas de combustível: exija que a desta semana baixe."
+    "es": "Exige que el recargo de combustible de esta semana baje y usa el pronóstico de la EIA para presupuestar el transporte de 2027.",
+    "en": "Insist that this week’s fuel surcharge goes down and use the EIA forecast to budget 2027 transport.",
+    "pt": "Exija que a sobretaxa de combustível desta semana baixe e use a previsão da EIA para orçar o transporte de 2027."
    },
    "fuentes": [
     {
@@ -107,15 +111,15 @@
      "u": "https://finance.yahoo.com/markets/commodities/articles/diesel-prices-continue-fall-chevron-155656877.html"
     },
     {
-     "t": "Oilprice.com: el Brent baja de 90 dólares porque se oscurece el panorama de demanda de 2027 (8 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/brent-breaks-below-90-2027-163000764.html"
-    },
-    {
-     "t": "Reuters: el petróleo se mantiene cerca de su mínimo en dos semanas por preocupaciones económicas (8 dic 2026)",
+     "t": "Reuters: el petróleo sube porque los riesgos de oferta en Medio Oriente compensan los temores de demanda (8 dic 2026)",
      "u": "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (8 dic 2026, 11:37 CDMX)",
+     "t": "Investing.com: la EIA recorta a 3.52 dólares por galón su pronóstico de gasolina en EE. UU. para 2027 (8 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/eia-cuts-2027-u-gasoline-184037070.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 8 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -130,14 +134,14 @@
    "en": "Automotive",
    "pt": "Automotivo",
    "titular": {
-    "es": "Tesla cae 3.1% por segundo día",
-    "en": "Tesla falls 3.1% for a second day",
-    "pt": "A Tesla cai 3,1% pelo segundo dia"
+    "es": "Tesla cierra con −0.9% tras la baja de BNP Paribas",
+    "en": "Tesla closes −0.9% after BNP Paribas downgrade",
+    "pt": "A Tesla fecha com −0,9% após rebaixamento do BNP Paribas"
    },
    "x": {
-    "es": "A las 11:37 CDMX Tesla bajaba 3.1%, después de caer cerca de 11% el lunes cuando terminaron sus pláticas de fusión con SpaceX.",
-    "en": "At 12:37 p.m. ET Tesla was down 3.1%, after falling about 11% on Monday when its merger talks with SpaceX ended.",
-    "pt": "Às 11h37 (Cidade do México) a Tesla caía 3,1%, depois de cair cerca de 11% na segunda quando terminaram suas conversas de fusão com a SpaceX."
+    "es": "Tesla cerró con −0.9%, después de caer más de 10% el lunes; BNP Paribas bajó su recomendación a \"bajo rendimiento\", según Reuters. En China, la venta de autos, incluidas exportaciones, cayó 10.7% en noviembre.",
+    "en": "Tesla closed −0.9%, after falling more than 10% on Monday; BNP Paribas downgraded it to \"underperform\", according to Reuters. In China, car sales including exports fell 10.7% in November.",
+    "pt": "A Tesla fechou com −0,9%, depois de cair mais de 10% na segunda; o BNP Paribas rebaixou sua recomendação para \"desempenho inferior\", segundo a Reuters. Na China, as vendas de carros, incluindo exportações, caíram 10,7% em novembro."
    },
    "scm": {
     "es": "Si eres proveedor de Tesla, sigue con tu plan: la caída de la acción no cambia sus programas de producción.",
@@ -146,7 +150,15 @@
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (8 dic 2026, 11:37 CDMX)",
+     "t": "Reuters: Wall Street sube con el regreso a la tecnología mientras espera la decisión de la Fed (8 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-edge-ai-110211920.html"
+    },
+    {
+     "t": "Reuters: el petróleo sube porque los riesgos de oferta en Medio Oriente compensan los temores de demanda (8 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 8 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -161,14 +173,14 @@
    "en": "Construction and housing",
    "pt": "Construção e habitação",
    "titular": {
-    "es": "Toll Brothers cae 5.2% y Cemex 0.7%",
-    "en": "Toll Brothers falls 5.2% and Cemex 0.7%",
-    "pt": "A Toll Brothers cai 5,2% e a Cemex 0,7%"
+    "es": "Toll Brothers cae 5.4% por menor utilidad y arrastra a las constructoras de vivienda",
+    "en": "Toll Brothers falls 5.4% on lower profit and drags homebuilders",
+    "pt": "A Toll Brothers cai 5,4% por lucro menor e arrasta as construtoras de casas"
    },
    "x": {
-    "es": "A las 11:37 CDMX la constructora de vivienda Toll Brothers bajaba 5.2% en Nueva York y Cemex 0.7% en la BMV, con el Treasury a 10 años en 4.98% un día antes de la decisión de la Fed.",
-    "en": "At 12:37 p.m. ET homebuilder Toll Brothers was down 5.2% in New York and Cemex 0.7% on the Mexican exchange, with the 10-year Treasury at 4.98% a day before the Fed decision.",
-    "pt": "Às 11h37 (Cidade do México) a construtora de casas Toll Brothers caía 5,2% em Nova York e a Cemex 0,7% na bolsa mexicana, com o Treasury de 10 anos em 4,98% um dia antes da decisão do Fed."
+    "es": "Toll Brothers cerró con −5.4% tras reportar menor utilidad en su cuarto trimestre, lo que presionó a D.R. Horton y Lennar; el índice de vivienda PHLX tocó su nivel más bajo en dos semanas, según Reuters. Cemex cerró con −0.6% en la BMV.",
+    "en": "Toll Brothers closed −5.4% after reporting lower fourth-quarter net income, which pressured D.R. Horton and Lennar; the PHLX Housing Index hit a two-week low, according to Reuters. Cemex closed −0.6% on the Mexican exchange.",
+    "pt": "A Toll Brothers fechou com −5,4% após reportar lucro menor no quarto trimestre, o que pressionou D.R. Horton e Lennar; o índice de habitação PHLX atingiu a mínima em duas semanas, segundo a Reuters. A Cemex fechou com −0,6% na bolsa mexicana."
    },
    "scm": {
     "es": "Si surtes a constructoras de vivienda en EE. UU., confirma sus pedidos del primer trimestre antes de producir.",
@@ -177,7 +189,11 @@
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (8 dic 2026, 11:37 CDMX)",
+     "t": "Reuters: Wall Street sube con el regreso a la tecnología mientras espera la decisión de la Fed (8 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-edge-ai-110211920.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 8 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
@@ -196,14 +212,14 @@
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "El cobre sube 0.6% a 5.58; First Quantum prepara el posible reinicio de Cobre Panamá",
-    "en": "Copper rises 0.6% to $5.58; First Quantum prepares a possible Cobre Panama restart",
-    "pt": "O cobre sobe 0,6% para 5,58; a First Quantum prepara a possível retomada da Cobre Panamá"
+    "es": "El cobre sube 0.7% a 5.58; First Quantum prepara el posible reinicio de Cobre Panamá",
+    "en": "Copper rises 0.7% to $5.58; First Quantum prepares a possible Cobre Panama restart",
+    "pt": "O cobre sobe 0,7% para 5,58; a First Quantum prepara a possível retomada da Cobre Panamá"
    },
    "x": {
-    "es": "A las 11:37 CDMX el cobre subía 0.60% a 5.58 dólares por libra, el oro 0.43% y la plata 0.46%; Grupo México subía 0.4% en la BMV. First Quantum mueve personal a Panamá para un posible reinicio de Cobre Panamá, que aportaba 1% del cobre mundial, aunque necesita la aprobación del gobierno, según Oilprice.com.",
-    "en": "At 12:37 p.m. ET copper was up 0.60% at $5.58 per pound, gold 0.43% and silver 0.46%; Grupo México rose 0.4% on the Mexican exchange. First Quantum is moving staff to Panama for a possible restart of Cobre Panama, which supplied 1% of world copper, although it needs government approval, according to Oilprice.com.",
-    "pt": "Às 11h37 (Cidade do México) o cobre subia 0,60% para 5,58 dólares por libra, o ouro 0,43% e a prata 0,46%; o Grupo México subia 0,4% na bolsa mexicana. A First Quantum leva pessoal ao Panamá para uma possível retomada da Cobre Panamá, que fornecia 1% do cobre mundial, embora precise de aprovação do governo, segundo a Oilprice.com."
+    "es": "El cobre cerró con +0.69% en 5.58 dólares por libra, la plata con +0.3% y el oro sin cambio; Grupo México subió 0.8% en la BMV. First Quantum mueve personal a Panamá para un posible reinicio de Cobre Panamá, que aportaba 1% del cobre mundial, aunque necesita la aprobación del gobierno, según Oilprice.com.",
+    "en": "Copper closed +0.69% at $5.58 per pound, silver +0.3% and gold flat; Grupo México rose 0.8% on the Mexican exchange. First Quantum is moving staff to Panama for a possible restart of Cobre Panama, which supplied 1% of world copper, although it needs government approval, according to Oilprice.com.",
+    "pt": "O cobre fechou com +0,69% em 5,58 dólares por libra, a prata com +0,3% e o ouro estável; o Grupo México subiu 0,8% na bolsa mexicana. A First Quantum leva pessoal ao Panamá para uma possível retomada da Cobre Panamá, que fornecia 1% do cobre mundial, embora precise de aprovação do governo, segundo a Oilprice.com."
    },
    "scm": {
     "es": "Evita amarrar cobre a muy largo plazo sin cláusula de revisión: la oferta podría mejorar en 2027.",
