@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-08-mediodia-global",
+   "fecha": "2026-12-08",
+   "momento": "mediodia",
+   "mercado": "global",
+   "titular_es": "El diésel minorista en EE. UU. cae 18.8 centavos a su nivel más bajo desde agosto; Wall Street sube poco antes de la Fed",
+   "titular_en": "US retail diesel falls 18.8 cents to its lowest since August; Wall Street edges up ahead of the Fed",
+   "titular_pt": "O diesel no varejo dos EUA cai 18,8 centavos ao menor nível desde agosto; Wall Street sobe pouco antes do Fed"
+  },
+  {
+   "id": "2026-12-08-mediodia-latam",
+   "fecha": "2026-12-08",
+   "momento": "mediodia",
+   "mercado": "latam",
+   "titular_es": "El real recorta su caída a 0.9% y el Ibovespa a 0.7%; First Quantum prepara el posible reinicio de Cobre Panamá",
+   "titular_en": "The real trims its loss to 0.9% and the Ibovespa to 0.7%; First Quantum prepares a possible Cobre Panama restart",
+   "titular_pt": "O real reduz a queda para 0,9% e o Ibovespa para 0,7%; a First Quantum prepara a possível retomada da Cobre Panamá"
+  },
+  {
+   "id": "2026-12-08-mediodia-mexico",
+   "fecha": "2026-12-08",
+   "momento": "mediodia",
+   "mercado": "mexico",
+   "titular_es": "El peso se debilita a 19.92 antes de la Fed; el IPC está sin cambio y Walmex cae 1.2%",
+   "titular_en": "The peso weakens to 19.92 ahead of the Fed; the IPC is flat and Walmex falls 1.2%",
+   "titular_pt": "O peso se enfraquece para 19,92 antes do Fed; o IPC está estável e o Walmex cai 1,2%"
+  },
+  {
    "id": "2026-12-08-apertura-global",
    "fecha": "2026-12-08",
    "momento": "apertura",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC gana 4.3% en la semana con exportaciones récord; el peso cierra en 19.66 y el lunes rige un FIX de 19.7203",
    "titular_en": "The IPC gains 4.3% for the week on record exports; the peso closes at 19.66 and a 19.7203 FIX applies Monday",
    "titular_pt": "O IPC ganha 4,3% na semana com exportações recorde; o peso fecha em 19,66 e na segunda vale um FIX de 19,7203"
-  },
-  {
-   "id": "2026-11-27-mediodia-global",
-   "fecha": "2026-11-27",
-   "momento": "mediodia",
-   "mercado": "global",
-   "titular_es": "Wall Street amplía sus alzas antes del cierre anticipado: el Nasdaq sube 1.9%, Micron 6% y Anthropic 11%",
-   "titular_en": "Wall Street extends gains ahead of the early close: the Nasdaq rises 1.9%, Micron 6% and Anthropic 11%",
-   "titular_pt": "Wall Street amplia as altas antes do fechamento antecipado: o Nasdaq sobe 1,9%, a Micron 6% e a Anthropic 11%"
-  },
-  {
-   "id": "2026-11-27-mediodia-latam",
-   "fecha": "2026-11-27",
-   "momento": "mediodia",
-   "mercado": "latam",
-   "titular_es": "El Ibovespa toma utilidades (−0.2%) tras su salto, pero el real sigue fortaleciéndose a 5.53",
-   "titular_en": "The Ibovespa takes profits (−0.2%) after its jump, but the real keeps strengthening to 5.53",
-   "titular_pt": "O Ibovespa realiza lucros (−0,2%) após o salto, mas o real segue se fortalecendo para 5,53"
-  },
-  {
-   "id": "2026-11-27-mediodia-mexico",
-   "fecha": "2026-11-27",
-   "momento": "mediodia",
-   "mercado": "mexico",
-   "titular_es": "El IPC sube 1.8% tras el récord exportador y el peso se mantiene en 19.67",
-   "titular_en": "The IPC rises 1.8% after the export record and the peso holds at 19.67",
-   "titular_pt": "O IPC sobe 1,8% após o recorde exportador e o peso se mantém em 19,67"
   }
  ]
 }
