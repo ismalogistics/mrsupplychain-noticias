@@ -1,301 +1,285 @@
 {
- "actualizado": "2026-12-07T20:55:00-06:00",
- "momento": "nocturno",
+ "actualizado": "2026-12-08T11:09:48Z",
+ "momento": "premercado",
  "briefs": {
   "global": {
-   "id": "2026-12-07-nocturno-global",
-   "fecha": "2026-12-07",
-   "momento": "nocturno",
+   "id": "2026-12-08-premercado-global",
+   "fecha": "2026-12-08",
+   "momento": "premercado",
    "mercado": "global",
-   "hora": "20:50 CDMX",
+   "hora": "05:12 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "Futuros del Nasdaq rebotan 0.6% en la noche tras dos días de caídas; Toll Brothers se hunde 10% fuera de horario",
+    "titular": "Los futuros rebotan y el KOSPI sube 2% el día que arranca la Fed; Irán reporta minas en Ormuz y el Brent sube 0.8%",
     "esencial": [
-     "A las 20:37 CDMX los futuros del Nasdaq 100 subían 0.63% y los del S&P 500 0.13%, tras el cierre del lunes en su nivel más bajo desde noviembre.",
-     "En la sesión extendida Toll Brothers cayó a 130.48 dólares (−9.8% frente a su cierre) por resultados débiles y tasas que frenan la vivienda.",
-     "Para supply chain: el cobre sube 1.9% y el WTI baja a 81 dólares; con la Fed el miércoles, cierra compras de metales antes de la decisión."
+     "A las 4:57 CDMX los futuros del Nasdaq 100 subían 0.40% y los del S&P 500 0.20%, después de que el S&P 500 cerró el lunes con −1.02% en 7,222.54; en Asia el KOSPI subió 2.00%.",
+     "Cuatro petroleros explotaron al chocar con minas navales en el estrecho de Ormuz, según la Guardia Revolucionaria de Irán citada por Reuters; el Brent de febrero subía 0.77% a 90.58 dólares.",
+     "Para supply chain: hoy arranca la reunión de la Fed y a las 7:30 CDMX sale la balanza comercial de EE. UU.; si mueves carga por el Golfo, confirma rutas y recargos por riesgo de guerra."
     ],
     "bloques": [
      {
-      "t": "Del cierre a la noche",
-      "x": "Al cierre de las 16:00 ET el S&P 500 bajó 1.02% a 7,222.54 y el Nasdaq 1.49%, con Nvidia y Tesla a la cabeza de las pérdidas. En la sesión extendida, hasta las 18:59 CDMX, el QQQ bajó poco más a 643.37 dólares (cierre: 644.16) y Nvidia a 130.32 (cierre: 130.87). La primera noche 23/5, la del domingo, dejó a Nvidia como la acción más operada por valor, con cerca de 900 millones de dólares, según Bloomberg citado por Yahoo Finance."
+      "t": "Lo que pasó desde el cierre",
+      "x": "El lunes Wall Street cerró en su nivel más bajo desde finales de noviembre: el S&P 500 bajó 1.02% a 7,222.54, el Nasdaq 1.49% a 23,826.04 y el Dow 0.67% a 50,420.61, con Nvidia y Tesla a la cabeza de las pérdidas. Nvidia dijo ante comités de la Cámara de Representantes que bloqueó algunas ventas a Super Micro por dudas sobre los clientes finales de sus chips, según Bloomberg. En el Golfo, cuatro petroleros explotaron al chocar con minas navales en Ormuz, según la Guardia Revolucionaria de Irán, y un buque de gas natural licuado fue alcanzado por un proyectil cerca de Omán, según Reuters."
      },
      {
-      "t": "Primera hora de la noche",
-      "x": "A las 20:37 CDMX los futuros del Nasdaq 100 subían 0.63% a 26,656.50, los del S&P 500 0.13% a 7,240.75 y los del Dow bajaban 0.12%. Nvidia cotizaba cerca de 131.49 dólares fuera de horario, poco arriba de su cierre, según The Company Chronicle. Toll Brothers, que se opera de noche en NYSE Arca, cayó a 130.48 dólares en la sesión extendida desde 144.64 al cierre, tras reportar una utilidad menor a la esperada y decir que las tasas altas frenan la demanda de vivienda. El WTI bajaba 0.58% a 81.12 dólares, el cobre subía 1.94% a 5.65 por libra, el oro 0.76% y el bitcoin bajaba 0.97% a 46,943 dólares (20:47 CDMX)."
+      "t": "Asia, Europa y futuros",
+      "x": "En Asia el KOSPI subió 2.00%, el Hang Seng 1.26%, el Nikkei 0.65% y Shanghái 0.58%; China importó 12.24 millones de barriles diarios de crudo en noviembre, su mayor ritmo desde febrero, según Reuters. A las 4:52 CDMX el Euro Stoxx 50 subía 0.41% y el DAX estaba sin cambio. A las 4:57 CDMX los futuros del Nasdaq 100 subían 0.40%, los del S&P 500 0.20% y los del Dow estaban sin cambio. El Brent de febrero subía 0.77% a 90.58 dólares, el cobre 1.10% a 5.61 dólares por libra y el oro 0.53%."
      },
      {
-      "t": "Asia abre",
-      "x": "A las 20:30 CDMX el Nikkei 225 bajaba 0.45% a 59,357.21 puntos y el KOSPI de Corea subía 0.65% a 5,257.80 (20:27 CDMX)."
-     },
-     {
-      "t": "Qué vigilar antes del premercado",
-      "x": "De noche sólo hay órdenes limitadas y poca liquidez: el rebote de los futuros puede no sostenerse. Mañana martes arranca la reunión de dos días de la Fed, que el mercado ve casi segura de subir la tasa el miércoles 9; a las 7:30 CDMX sale la balanza comercial de EE. UU. de octubre. El miércoles vence el plazo del reporte trimestral de Nvidia y reportan Broadcom y Adobe. La sesión nocturna de Nasdaq termina a las 2:55 CDMX y el premercado del portal sale a las 5:07."
+      "t": "Qué se espera hoy",
+      "x": "Hoy arranca la reunión de dos días de la Fed, que decide el miércoles 9 a las 13:00 CDMX con un alza esperada de un cuarto de punto. A las 7:30 CDMX sale la balanza comercial de octubre en EE. UU. El miércoles vence el plazo del reporte trimestral de Nvidia y reportan Broadcom y Adobe."
      }
     ],
-    "scm": "Para esta semana: 1) el cobre rebota 1.9%: cierra precios de cable, motores y componentes eléctricos antes de la Fed; 2) el WTI en 81 dólares da margen para negociar recargos de combustible; 3) si compras materiales de construcción, la debilidad de la vivienda en EE. UU. puede abrir mejores precios."
+    "scm": "Si mueves carga por el Golfo Pérsico, confirma rutas y recargos por riesgo de guerra tras los reportes de minas en Ormuz. Si compras servidores con GPU, pide a tu proveedor el destino final declarado y la licencia de exportación: Nvidia ya bloquea ventas cuando duda del cliente final."
    },
    "en": {
-    "titular": "Nasdaq futures bounce 0.6% overnight after two down days; Toll Brothers sinks 10% after hours",
+    "titular": "Futures rebound and the KOSPI rises 2% as the Fed meeting begins; Iran reports mines in Hormuz and Brent rises 0.8%",
     "esencial": [
-     "At 8:37 p.m. Mexico City time Nasdaq 100 futures were up 0.63% and S&P 500 futures 0.13%, after Monday's close at the lowest level since November.",
-     "In the extended session Toll Brothers fell to $130.48 (−9.8% from its close) on weak results and rates holding back housing.",
-     "For supply chain: copper is up 1.9% and WTI is down to $81; with the Fed on Wednesday, lock in metal purchases before the decision."
+     "At 5:57 a.m. ET Nasdaq 100 futures were up 0.40% and S&P 500 futures 0.20%, after the S&P 500 closed Monday −1.02% at 7,222.54; in Asia the KOSPI rose 2.00%.",
+     "Four tankers exploded after hitting naval mines in the Strait of Hormuz, according to Iran’s Revolutionary Guards as cited by Reuters; February Brent was up 0.77% at $90.58.",
+     "For supply chain: the Fed meeting begins today and the US trade balance comes out at 8:30 a.m. ET; if you move cargo through the Gulf, confirm routes and war-risk surcharges."
     ],
     "bloques": [
      {
-      "t": "From the close into the night",
-      "x": "At the 4:00 p.m. ET close the S&P 500 fell 1.02% to 7,222.54 and the Nasdaq 1.49%, with Nvidia and Tesla leading losses. In the extended session, through 6:59 p.m. Mexico City time, QQQ slipped a bit more to $643.37 (close: $644.16) and Nvidia to $130.32 (close: $130.87). Sunday's first 23/5 night left Nvidia as the most traded stock by value, with about $900 million, according to Bloomberg as cited by Yahoo Finance."
+      "t": "What happened since the close",
+      "x": "On Monday Wall Street closed at its lowest since late November: the S&P 500 fell 1.02% to 7,222.54, the Nasdaq 1.49% to 23,826.04 and the Dow 0.67% to 50,420.61, with Nvidia and Tesla leading the losses. Nvidia told House committees that it blocked some sales to Super Micro over doubts about the end customers of its chips, according to Bloomberg. In the Gulf, four tankers exploded after hitting naval mines in Hormuz, according to Iran’s Revolutionary Guards, and an LNG carrier was struck by a projectile near Oman, according to Reuters."
      },
      {
-      "t": "First hour of the night",
-      "x": "At 8:37 p.m. Mexico City time Nasdaq 100 futures were up 0.63% at 26,656.50, S&P 500 futures 0.13% at 7,240.75, and Dow futures were down 0.12%. Nvidia traded near $131.49 after hours, slightly above its close, according to The Company Chronicle. Toll Brothers, which trades overnight on NYSE Arca, fell to $130.48 in the extended session from $144.64 at the close, after reporting lower-than-expected earnings and saying high rates are holding back housing demand. WTI was down 0.58% at $81.12, copper up 1.94% at $5.65 a pound, gold 0.76%, and bitcoin fell 0.97% to $46,943 (8:47 p.m.)."
+      "t": "Asia, Europe and futures",
+      "x": "In Asia the KOSPI rose 2.00%, the Hang Seng 1.26%, the Nikkei 0.65% and Shanghai 0.58%; China imported 12.24 million barrels a day of crude in November, its highest rate since February, according to Reuters. At 5:52 a.m. ET the Euro Stoxx 50 was up 0.41% and the DAX flat. At 5:57 a.m. ET Nasdaq 100 futures were up 0.40%, S&P 500 futures 0.20% and Dow futures flat. February Brent was up 0.77% at $90.58, copper 1.10% at $5.61 per pound and gold 0.53%."
      },
      {
-      "t": "Asia opens",
-      "x": "At 8:30 p.m. Mexico City time the Nikkei 225 was down 0.45% at 59,357.21 and Korea's KOSPI up 0.65% at 5,257.80 (8:27 p.m.)."
-     },
-     {
-      "t": "What to watch before pre-market",
-      "x": "Overnight there are only limit orders and thin liquidity: the futures bounce may not hold. On Tuesday the Fed begins its two-day meeting, which markets see as almost certain to raise rates on Wednesday the 9th; the US October trade balance comes out at 8:30 a.m. ET. On Wednesday Nvidia's quarterly report deadline expires and Broadcom and Adobe report. Nasdaq's overnight session ends at 3:55 a.m. ET and the portal's pre-market brief comes out at 5:07 a.m. Mexico City time."
+      "t": "What to expect today",
+      "x": "The Fed’s two-day meeting begins today; it decides on Wednesday the 9th at 2:00 p.m. ET with a quarter-point hike expected. At 8:30 a.m. ET the US October trade balance comes out. On Wednesday Nvidia’s filing deadline expires and Broadcom and Adobe report."
      }
     ],
-    "scm": "For this week: 1) copper is rebounding 1.9%: lock in prices for cable, motors and electrical components before the Fed; 2) WTI at $81 gives room to negotiate fuel surcharges; 3) if you buy construction materials, weak US housing may open better prices."
+    "scm": "If you move cargo through the Persian Gulf, confirm routes and war-risk surcharges after the reports of mines in Hormuz. If you buy GPU servers, ask your supplier for the declared end destination and export license: Nvidia already blocks sales when it doubts the end customer."
    },
    "pt": {
-    "titular": "Futuros do Nasdaq sobem 0,6% à noite após dois dias de queda; Toll Brothers despenca 10% fora do horário",
+    "titular": "Os futuros sobem e o KOSPI avança 2% no dia em que começa o Fed; o Irã relata minas em Ormuz e o Brent sobe 0,8%",
     "esencial": [
-     "Às 20h37 da Cidade do México os futuros do Nasdaq 100 subiam 0,63% e os do S&P 500 0,13%, após o fechamento de segunda no menor nível desde novembro.",
-     "Na sessão estendida a Toll Brothers caiu a US$ 130,48 (−9,8% frente ao fechamento) por resultados fracos e juros que freiam a habitação.",
-     "Para supply chain: o cobre sobe 1,9% e o WTI cai a US$ 81; com o Fed na quarta, feche compras de metais antes da decisão."
+     "Às 4h57 (Cidade do México) os futuros do Nasdaq 100 subiam 0,40% e os do S&P 500 0,20%, depois que o S&P 500 fechou a segunda com −1,02% em 7.222,54; na Ásia o KOSPI subiu 2,00%.",
+     "Quatro petroleiros explodiram ao colidir com minas navais no estreito de Ormuz, segundo a Guarda Revolucionária do Irã citada pela Reuters; o Brent de fevereiro subia 0,77% para 90,58 dólares.",
+     "Para supply chain: hoje começa a reunião do Fed e às 7h30 (Cidade do México) sai a balança comercial dos EUA; se você movimenta carga pelo Golfo, confirme rotas e sobretaxas de risco de guerra."
     ],
     "bloques": [
      {
-      "t": "Do fechamento à noite",
-      "x": "No fechamento das 16h00 ET o S&P 500 caiu 1,02% a 7.222,54 e o Nasdaq 1,49%, com Nvidia e Tesla liderando as perdas. Na sessão estendida, até as 18h59 da Cidade do México, o QQQ caiu um pouco mais a US$ 643,37 (fechamento: US$ 644,16) e a Nvidia a US$ 130,32 (fechamento: US$ 130,87). A primeira noite 23/5, a de domingo, deixou a Nvidia como a ação mais negociada em valor, com cerca de US$ 900 milhões, segundo a Bloomberg citada pelo Yahoo Finance."
+      "t": "O que aconteceu desde o fechamento",
+      "x": "Na segunda Wall Street fechou no menor nível desde o fim de novembro: o S&P 500 caiu 1,02% para 7.222,54, o Nasdaq 1,49% para 23.826,04 e o Dow 0,67% para 50.420,61, com Nvidia e Tesla liderando as perdas. A Nvidia disse a comitês da Câmara que bloqueou algumas vendas à Super Micro por dúvidas sobre os clientes finais de seus chips, segundo a Bloomberg. No Golfo, quatro petroleiros explodiram ao colidir com minas navais em Ormuz, segundo a Guarda Revolucionária do Irã, e um navio de gás natural liquefeito foi atingido por um projétil perto de Omã, segundo a Reuters."
      },
      {
-      "t": "Primeira hora da noite",
-      "x": "Às 20h37 da Cidade do México os futuros do Nasdaq 100 subiam 0,63% a 26.656,50, os do S&P 500 0,13% a 7.240,75 e os do Dow caíam 0,12%. A Nvidia era cotada perto de US$ 131,49 fora do horário, pouco acima do fechamento, segundo o The Company Chronicle. A Toll Brothers, negociada à noite na NYSE Arca, caiu a US$ 130,48 na sessão estendida desde US$ 144,64 no fechamento, após lucro abaixo do esperado e dizer que juros altos freiam a demanda por moradia. O WTI caía 0,58% a US$ 81,12, o cobre subia 1,94% a US$ 5,65 por libra, o ouro 0,76% e o bitcoin caía 0,97% a US$ 46.943 (20h47)."
+      "t": "Ásia, Europa e futuros",
+      "x": "Na Ásia o KOSPI subiu 2,00%, o Hang Seng 1,26%, o Nikkei 0,65% e Xangai 0,58%; a China importou 12,24 milhões de barris diários de petróleo em novembro, seu maior ritmo desde fevereiro, segundo a Reuters. Às 4h52 (Cidade do México) o Euro Stoxx 50 subia 0,41% e o DAX estava estável. Às 4h57 os futuros do Nasdaq 100 subiam 0,40%, os do S&P 500 0,20% e os do Dow estavam estáveis. O Brent de fevereiro subia 0,77% para 90,58 dólares, o cobre 1,10% para 5,61 dólares por libra e o ouro 0,53%."
      },
      {
-      "t": "A Ásia abre",
-      "x": "Às 20h30 da Cidade do México o Nikkei 225 caía 0,45% a 59.357,21 pontos e o KOSPI da Coreia subia 0,65% a 5.257,80 (20h27)."
-     },
-     {
-      "t": "O que vigiar antes do pré-mercado",
-      "x": "À noite só há ordens limitadas e pouca liquidez: a alta dos futuros pode não se sustentar. Na terça começa a reunião de dois dias do Fed, que o mercado vê como quase certa para subir os juros na quarta, dia 9; às 7h30 da Cidade do México sai a balança comercial dos EUA de outubro. Na quarta vence o prazo do relatório trimestral da Nvidia e reportam Broadcom e Adobe. A sessão noturna da Nasdaq termina às 2h55 da Cidade do México e o pré-mercado do portal sai às 5h07."
+      "t": "O que se espera hoje",
+      "x": "Hoje começa a reunião de dois dias do Fed, que decide na quarta, dia 9, às 13h00 (Cidade do México), com uma alta de um quarto de ponto esperada. Às 7h30 sai a balança comercial de outubro nos EUA. Na quarta vence o prazo do relatório trimestral da Nvidia e Broadcom e Adobe divulgam resultados."
      }
     ],
-    "scm": "Para esta semana: 1) o cobre sobe 1,9%: feche preços de cabos, motores e componentes elétricos antes do Fed; 2) o WTI em US$ 81 dá margem para negociar sobretaxas de combustível; 3) se compra materiais de construção, a fraqueza da habitação nos EUA pode abrir preços melhores."
+    "scm": "Se você movimenta carga pelo Golfo Pérsico, confirme rotas e sobretaxas de risco de guerra após os relatos de minas em Ormuz. Se você compra servidores com GPU, peça ao fornecedor o destino final declarado e a licença de exportação: a Nvidia já bloqueia vendas quando duvida do cliente final."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: futuros, divisas, materias primas, Asia y sesión extendida (7 dic 2026, 18:59–20:47 CDMX)",
+     "t": "Reuters: Wall Street cae por las dudas sobre la IA y Tesla se desploma (7 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html"
+    },
+    {
+     "t": "Bloomberg: Nvidia bloqueó algunas ventas a Super Micro por dudas sobre el destino final de sus chips (7 dic 2026)",
+     "u": "https://finance.yahoo.com/technology/ai/articles/nvidia-blocked-super-micro-deals-232335426.html"
+    },
+    {
+     "t": "Reuters: el petróleo se estabiliza porque la preocupación por el exceso de oferta pesa más que el riesgo en Ormuz (8 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html"
+    },
+    {
+     "t": "Mr. Supply Chain México: brief nocturno del 7 dic 2026",
+     "u": "https://mrsupplychain.ai/noticias/brief/2026-12-07-nocturno-global/"
+    },
+    {
+     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (8 dic 2026, 04:52–05:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
-    },
-    {
-     "t": "CNBC: los futuros bajan tras dos días de pérdidas del S&P 500 (7 dic 2026)",
-     "u": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
-    },
-    {
-     "t": "The Company Chronicle: The Nightcap, futuros y Nvidia fuera de horario (7 dic 2026)",
-     "u": "https://thecompanychronicle.com/story/the-nightcap-december-7-2026"
-    },
-    {
-     "t": "Yahoo Finance: Nvidia, la acción más operada en la primera noche (7 dic 2026)",
-     "u": "https://finance.yahoo.com/video/overnight-stock-trading-is-here-and-nvidia-is-still-getting-traded-the-most-144748467.html"
-    },
-    {
-     "t": "Investing.com: Toll Brothers cae 9% por utilidad por debajo de lo esperado (7 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/toll-brothers-stock-sinks-9-225321802.html"
-    },
-    {
-     "t": "Investing.com: futuros a la baja por dudas sobre IA y la Fed (7 dic 2026)",
-     "u": "https://ca.investing.com/news/stock-market-news/us-stock-futures-edge-lower-as-ai-uncertainty-fed-jitters-persist-5000455"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-07-nocturno-latam",
-   "fecha": "2026-12-07",
-   "momento": "nocturno",
+   "id": "2026-12-08-premercado-latam",
+   "fecha": "2026-12-08",
+   "momento": "premercado",
    "mercado": "latam",
-   "hora": "20:50 CDMX",
+   "hora": "05:12 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "El real y el peso chileno firmes en la noche y el cobre sube 1.9% antes de la Fed, el Banco de Canadá y el Copom",
+    "titular": "El cobre sube 1.1% y el real se fortalece en la madrugada; el miércoles deciden la Fed, Canadá y Brasil",
     "esencial": [
-     "A las 20:06 CDMX el dólar bajaba 0.24% a 5.69 reales; el peso chileno cerró en 1,028.05 y el colombiano en 3,492.49.",
-     "El cobre sube 1.94% a 5.65 dólares por libra en la noche, tras caer 1.4% el lunes.",
-     "Para supply chain: con tres bancos centrales el miércoles 9, escalona pagos en reales y dólares canadienses."
+     "El lunes el Ibovespa cerró en 168,866.78 puntos (−0.83%) y el S&P/TSX de Canadá en 35,298.12 (−0.45%).",
+     "En la madrugada el dólar bajaba 0.43% a 5.66 reales y subía 0.15% a 3,497.90 pesos colombianos; el cobre subía 1.10% a 5.61 dólares por libra.",
+     "Para supply chain: el miércoles deciden la Fed, el Banco de Canadá y el Copom de Brasil; escalona los pagos en reales y dólares canadienses y cotiza el cobre antes de que rebote más."
     ],
     "bloques": [
      {
-      "t": "Monedas en la noche",
-      "x": "A las 20:06 CDMX el dólar bajaba 0.24% a 5.69 reales. El peso chileno no tenía cotización nueva desde las 16:00 CDMX, cuando el dólar estaba en 1,028.05, y el colombiano cerró en 3,492.49 por dólar. El peso mexicano estaba en 19.81 a las 20:47 CDMX."
+      "t": "Lo que pasó desde el cierre",
+      "x": "El lunes el Ibovespa cerró en 168,866.78 puntos (−0.83%) y el S&P/TSX de Canadá en 35,298.12 (−0.45%). En la madrugada el dólar bajaba 0.43% a 5.66 reales y subía 0.15% a 3,497.90 pesos colombianos (5:00 CDMX)."
      },
      {
       "t": "Contexto",
-      "x": "El lunes el Ibovespa bajó 0.84% y el TSX de Canadá 0.45% por la caída de Wall Street y de los metales. En la noche el cobre rebota 1.94% a 5.65 dólares por libra (20:37 CDMX), buena noticia para Chile y Perú, mientras el WTI baja 0.58% a 81.12. Los futuros del Nasdaq 100 suben 0.63%."
+      "x": "El cobre subía 1.10% a 5.61 dólares por libra, la plata 1.44% y el oro 0.53% a las 4:57 CDMX, y el Brent 0.77% a 90.58 dólares por los reportes de minas en Ormuz. China importó 12.24 millones de barriles diarios de crudo en noviembre, su mayor ritmo desde febrero, según Reuters."
      },
      {
-      "t": "Qué se espera mañana y en la semana",
-      "x": "El miércoles 9 deciden la Fed, el Banco de Canadá y el Copom de Brasil. Las acciones latinoamericanas que cotizan en EE. UU. se pueden operar de noche en Nasdaq y NYSE Arca, pero con poca liquidez: sus movimientos nocturnos no anticipan la apertura de las bolsas locales."
+      "t": "Qué se espera hoy",
+      "x": "Hoy no hay datos importantes en la región. El miércoles 9 deciden la Fed, el Banco de Canadá y el Copom de Brasil."
      }
     ],
-    "scm": "Para esta semana: 1) escalona pagos en reales y dólares canadienses antes del miércoles; 2) aprovecha el rebote del cobre para revisar contratos con proveedores chilenos y peruanos; 3) confirma tarifas de flete con el WTI en 81 dólares."
+    "scm": "Con el cobre rebotando, cotiza hoy tus insumos de cobre del primer trimestre; escalona los pagos en reales y dólares canadienses antes de las decisiones del miércoles."
    },
    "en": {
-    "titular": "The real and Chilean peso hold firm overnight and copper rises 1.9% ahead of the Fed, the Bank of Canada and Copom",
+    "titular": "Copper rises 1.1% and the real strengthens overnight; the Fed, Canada and Brazil decide on Wednesday",
     "esencial": [
-     "At 8:06 p.m. Mexico City time the dollar fell 0.24% to 5.69 reais; the Chilean peso closed at 1,028.05 and the Colombian at 3,492.49.",
-     "Copper is up 1.94% at $5.65 a pound overnight, after falling 1.4% on Monday.",
-     "For supply chain: with three central banks on Wednesday the 9th, stagger payments in reais and Canadian dollars."
+     "On Monday the Ibovespa closed at 168,866.78 points (−0.83%) and Canada's S&P/TSX at 35,298.12 (−0.45%).",
+     "Overnight the dollar was down 0.43% at 5.66 reais and up 0.15% at 3,497.90 Colombian pesos; copper was up 1.10% at $5.61 per pound.",
+     "For supply chain: on Wednesday the Fed, the Bank of Canada and Brazil’s Copom decide; stagger payments in reais and Canadian dollars and quote copper before it rebounds further."
     ],
     "bloques": [
      {
-      "t": "Currencies overnight",
-      "x": "At 8:06 p.m. Mexico City time the dollar fell 0.24% to 5.69 reais. The Chilean peso had no new quote since 4:00 p.m., when the dollar stood at 1,028.05, and the Colombian peso closed at 3,492.49 per dollar. The Mexican peso was at 19.81 at 8:47 p.m."
+      "t": "What happened since the close",
+      "x": "On Monday the Ibovespa closed at 168,866.78 points (−0.83%) and Canada's S&P/TSX at 35,298.12 (−0.45%). Overnight the dollar was down 0.43% at 5.66 reais and up 0.15% at 3,497.90 Colombian pesos (6:00 a.m. ET)."
      },
      {
       "t": "Context",
-      "x": "On Monday the Ibovespa fell 0.84% and Canada's TSX 0.45% on Wall Street's drop and weaker metals. Overnight copper is rebounding 1.94% to $5.65 a pound (8:37 p.m.), good news for Chile and Peru, while WTI is down 0.58% at $81.12. Nasdaq 100 futures are up 0.63%."
+      "x": "Copper was up 1.10% at $5.61 per pound, silver 1.44% and gold 0.53% at 5:57 a.m. ET, and Brent 0.77% at $90.58 on reports of mines in Hormuz. China imported 12.24 million barrels a day of crude in November, its highest rate since February, according to Reuters."
      },
      {
-      "t": "What to expect tomorrow and this week",
-      "x": "On Wednesday the 9th the Fed, the Bank of Canada and Brazil's Copom decide. Latin American stocks listed in the US can trade overnight on Nasdaq and NYSE Arca, but with thin liquidity: their overnight moves don't predict the opening of local exchanges."
+      "t": "What to expect today",
+      "x": "There is no major regional data today. On Wednesday the 9th the Fed, the Bank of Canada and Brazil’s Copom decide."
      }
     ],
-    "scm": "For this week: 1) stagger payments in reais and Canadian dollars before Wednesday; 2) use the copper rebound to review contracts with Chilean and Peruvian suppliers; 3) confirm freight rates with WTI at $81."
+    "scm": "With copper rebounding, request quotes today for first-quarter copper inputs; stagger payments in reais and Canadian dollars before Wednesday’s decisions."
    },
    "pt": {
-    "titular": "O real e o peso chileno firmes à noite e o cobre sobe 1,9% antes do Fed, do Banco do Canadá e do Copom",
+    "titular": "O cobre sobe 1,1% e o real se fortalece na madrugada; na quarta decidem o Fed, o Canadá e o Brasil",
     "esencial": [
-     "Às 20h06 da Cidade do México o dólar caía 0,24% a 5,69 reais; o peso chileno fechou em 1.028,05 e o colombiano em 3.492,49.",
-     "O cobre sobe 1,94% a US$ 5,65 por libra à noite, após cair 1,4% na segunda.",
-     "Para supply chain: com três bancos centrais na quarta, dia 9, escalone pagamentos em reais e dólares canadenses."
+     "Na segunda o Ibovespa fechou em 168.866,78 pontos (−0,83%) e o S&P/TSX do Canadá em 35.298,12 (−0,45%).",
+     "Na madrugada o dólar caía 0,43% para R$ 5,66 e subia 0,15% para 3.497,90 pesos colombianos; o cobre subia 1,10% para 5,61 dólares por libra.",
+     "Para supply chain: na quarta decidem o Fed, o Banco do Canadá e o Copom; escalone os pagamentos em reais e dólares canadenses e cote o cobre antes que suba mais."
     ],
     "bloques": [
      {
-      "t": "Moedas durante a noite",
-      "x": "Às 20h06 da Cidade do México o dólar caía 0,24% a 5,69 reais. O peso chileno não tinha cotação nova desde as 16h00, quando o dólar estava em 1.028,05, e o colombiano fechou em 3.492,49 por dólar. O peso mexicano estava em 19,81 às 20h47."
+      "t": "O que aconteceu desde o fechamento",
+      "x": "Na segunda o Ibovespa fechou em 168.866,78 pontos (−0,83%) e o S&P/TSX do Canadá em 35.298,12 (−0,45%). Na madrugada o dólar caía 0,43% para R$ 5,66 e subia 0,15% para 3.497,90 pesos colombianos (5h00 de Cidade do México)."
      },
      {
       "t": "Contexto",
-      "x": "Na segunda o Ibovespa caiu 0,84% e o TSX do Canadá 0,45% pela queda de Wall Street e dos metais. À noite o cobre sobe 1,94% a US$ 5,65 por libra (20h37), boa notícia para Chile e Peru, enquanto o WTI cai 0,58% a US$ 81,12. Os futuros do Nasdaq 100 sobem 0,63%."
+      "x": "O cobre subia 1,10% para 5,61 dólares por libra, a prata 1,44% e o ouro 0,53% às 4h57 (Cidade do México), e o Brent 0,77% para 90,58 dólares pelos relatos de minas em Ormuz. A China importou 12,24 milhões de barris diários de petróleo em novembro, seu maior ritmo desde fevereiro, segundo a Reuters."
      },
      {
-      "t": "O que se espera amanhã e na semana",
-      "x": "Na quarta, dia 9, decidem o Fed, o Banco do Canadá e o Copom do Brasil. As ações latino-americanas listadas nos EUA podem ser negociadas à noite na Nasdaq e na NYSE Arca, mas com pouca liquidez: seus movimentos noturnos não antecipam a abertura das bolsas locais."
+      "t": "O que se espera hoje",
+      "x": "Hoje não há dados importantes na região. Na quarta, dia 9, decidem o Fed, o Banco do Canadá e o Copom."
      }
     ],
-    "scm": "Para esta semana: 1) escalone pagamentos em reais e dólares canadenses antes de quarta; 2) aproveite a alta do cobre para revisar contratos com fornecedores chilenos e peruanos; 3) confirme tarifas de frete com o WTI em US$ 81."
+    "scm": "Com o cobre subindo, cote hoje seus insumos de cobre do primeiro trimestre; escalone os pagamentos em reais e dólares canadenses antes das decisões de quarta."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: monedas de la región y cobre (7 dic 2026, 20:06–20:37 CDMX)",
-     "u": "https://finance.yahoo.com/markets/currencies/"
+     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (8 dic 2026, 04:52–05:07 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
     },
     {
-     "t": "El Boletín: agenda de la semana (Fed, Canadá y Brasil el miércoles 9)",
-     "u": "https://www.elboletin.com/la-fed-el-ipc-de-eeuu-y-dos-subastas-del-tesoro-marcan-la-agenda-financiera-de-la-semana/"
+     "t": "Reuters: el petróleo se estabiliza porque la preocupación por el exceso de oferta pesa más que el riesgo en Ormuz (8 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html"
     },
     {
-     "t": "Unusual Whales: reglas de la sesión nocturna; las acciones del NYSE se operan en NYSE Arca",
-     "u": "https://unusualwhales.com/news/us-stocks-23-hour-trading-december-6-nasdaq-nyse-arca"
+     "t": "Mr. Supply Chain México: mapa de calor de América",
+     "u": "https://mrsupplychain.ai/noticias/"
     }
    ]
   },
   "mexico": {
-   "id": "2026-12-07-nocturno-mexico",
-   "fecha": "2026-12-07",
-   "momento": "nocturno",
+   "id": "2026-12-08-premercado-mexico",
+   "fecha": "2026-12-08",
+   "momento": "premercado",
    "mercado": "mexico",
-   "hora": "20:50 CDMX",
+   "hora": "05:12 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "El peso se mantiene en 19.81 en la noche; el rebote de los futuros y el cobre dan un respiro antes de la Fed",
+    "titular": "El peso se debilita a 19.87 en la madrugada; hoy rige el FIX de 19.7427 y Banxico subasta Cetes",
     "esencial": [
-     "A las 20:47 CDMX el dólar estaba en 19.81 pesos (−0.04%), sin cambios relevantes frente al cierre.",
-     "Los futuros del Nasdaq suben 0.63% tras la caída del lunes, y el IPC cerró en 70,994.57 (−0.78%).",
-     "Para supply chain: mañana rige el FIX de 19.7427; programa pagos en dólares antes de la Fed del miércoles 9."
+     "A las 5:07 CDMX el peso estaba en 19.87 por dólar (+0.24% el dólar); el lunes el S&P/BMV IPC cerró en 70,972.50 puntos (−0.82%).",
+     "Hoy rige para pagos el FIX de 19.7427; el índice global del dólar subía 0.14% antes de la decisión de la Fed del miércoles.",
+     "Para supply chain: con el peso en 19.87, el FIX de hoy (19.7427) sale más barato que comprar dólares en el mercado; úsalo para tus pagos y escalona las compras antes de la Fed."
     ],
     "bloques": [
      {
-      "t": "Peso en la noche",
-      "x": "A las 20:47 CDMX el dólar estaba en 19.81 pesos (−0.04%), con el índice dólar (DXY) arriba 0.08% en 104.72. El peso suma tres semanas de debilidad ante la expectativa de un alza de la Fed el miércoles."
+      "t": "Lo que pasó desde el cierre",
+      "x": "El lunes el S&P/BMV IPC cerró en 70,972.50 puntos (−0.82%), con Cemex −4.4%, y el peso cerró cerca de 19.82. En la madrugada se debilitó: a las 5:07 CDMX estaba en 19.87 por dólar (+0.24% el dólar)."
      },
      {
-      "t": "Qué pega mañana al peso y al IPC",
-      "x": "El IPC cerró el lunes en 70,994.57 (−0.78%), arrastrado por Wall Street. En la noche los futuros del Nasdaq 100 suben 0.63% y los del S&P 500 0.13%, lo que da un respiro, aunque con poca liquidez. El cobre sube 1.94%, bueno para Grupo México, y el WTI baja 0.58% a 81.12 dólares. Toll Brothers se hundió casi 10% fuera de horario porque las tasas altas frenan la vivienda en EE. UU., una señal para cementeras con exposición a ese mercado como Cemex, que ya cayó 4.4% el lunes."
+      "t": "Contexto",
+      "x": "El índice global del dólar subía 0.14% y el mercado espera un alza de un cuarto de punto de la Fed el miércoles 9, lo que suele fortalecer al dólar. Los futuros de Wall Street rebotaban y el Brent subía 0.77% por los reportes de minas en Ormuz."
      },
      {
-      "t": "Agenda local",
-      "x": "Mañana martes rige para pagos el FIX de 19.7427 y Banxico subasta valores gubernamentales (Cetes). La Fed empieza su reunión y a las 7:30 CDMX sale la balanza comercial de EE. UU. El miércoles 9 el INEGI publica la inflación de noviembre y la balanza comercial de octubre, y la Fed decide a las 13:00 CDMX."
+      "t": "Qué se espera hoy",
+      "x": "Hoy rige para pagos el FIX de 19.7427. Banxico realiza su subasta semanal de Cetes, como cada martes. Mañana, miércoles 9, el INEGI publica la inflación de noviembre y la balanza comercial de octubre, y la Fed decide a las 13:00 CDMX."
      }
     ],
-    "scm": "Para esta semana: 1) programa pagos en dólares antes de la Fed del miércoles; 2) si compras cobre, cable o componentes eléctricos, cotiza ya; 3) revisa la demanda de clientes ligados a construcción en EE. UU."
+    "scm": "Paga hoy al FIX de 19.7427 en lugar de comprar dólares a 19.87 en el mercado; escalona las compras de dólares de diciembre y evita cerrar montos grandes antes de la Fed del miércoles."
    },
    "en": {
-    "titular": "The peso holds at 19.81 overnight; the futures bounce and copper give a breather before the Fed",
+    "titular": "The peso weakens to 19.87 overnight; today the 19.7427 FIX applies and Banxico auctions Cetes",
     "esencial": [
-     "At 8:47 p.m. Mexico City time the dollar stood at 19.81 pesos (−0.04%), little changed from the close.",
-     "Nasdaq futures are up 0.63% after Monday's drop, and the IPC closed at 70,994.57 (−0.78%).",
-     "For supply chain: tomorrow the 19.7427 FIX applies; schedule dollar payments before Wednesday's Fed decision."
+     "At 5:07 a.m. Mexico City time the peso stood at 19.87 per dollar (dollar +0.24%); on Monday the S&P/BMV IPC closed at 70,972.50 points (−0.82%).",
+     "Today the 19.7427 FIX applies to payments; the dollar’s global index was up 0.14% ahead of Wednesday’s Fed decision.",
+     "For supply chain: with the peso at 19.87, today’s FIX (19.7427) is cheaper than buying dollars in the market; use it for your payments and stagger purchases before the Fed."
     ],
     "bloques": [
      {
-      "t": "Peso overnight",
-      "x": "At 8:47 p.m. Mexico City time the dollar stood at 19.81 pesos (−0.04%), with the dollar index (DXY) up 0.08% at 104.72. The peso has weakened for three weeks on expectations of a Fed hike on Wednesday."
+      "t": "What happened since the close",
+      "x": "On Monday the S&P/BMV IPC closed at 70,972.50 points (−0.82%), with Cemex −4.4%, and the peso closed near 19.82. It weakened overnight: at 5:07 a.m. Mexico City time it stood at 19.87 per dollar (dollar +0.24%)."
      },
      {
-      "t": "What hits the peso and the IPC tomorrow",
-      "x": "The IPC closed Monday at 70,994.57 (−0.78%), dragged by Wall Street. Overnight, Nasdaq 100 futures are up 0.63% and S&P 500 futures 0.13%, a breather, though with thin liquidity. Copper is up 1.94%, good for Grupo México, and WTI is down 0.58% at $81.12. Toll Brothers sank almost 10% after hours because high rates are holding back US housing, a signal for cement makers exposed to that market such as Cemex, which already fell 4.4% on Monday."
+      "t": "Context",
+      "x": "The dollar’s global index was up 0.14% and the market expects a quarter-point Fed hike on Wednesday the 9th, which usually strengthens the dollar. Wall Street futures were rebounding and Brent rose 0.77% on reports of mines in Hormuz."
      },
      {
-      "t": "Local calendar",
-      "x": "On Tuesday the 19.7427 FIX applies to payments and Banxico auctions government securities (Cetes). The Fed begins its meeting and the US trade balance comes out at 8:30 a.m. ET. On Wednesday the 9th INEGI publishes November inflation and the October trade balance, and the Fed decides at 2:00 p.m. ET."
+      "t": "What to expect today",
+      "x": "Today the 19.7427 FIX applies to payments. Banxico holds its weekly Cetes auction, as every Tuesday. Tomorrow, Wednesday the 9th, INEGI publishes November inflation and the October trade balance, and the Fed decides at 2:00 p.m. ET."
      }
     ],
-    "scm": "For this week: 1) schedule dollar payments before Wednesday's Fed; 2) if you buy copper, cable or electrical components, get quotes now; 3) review demand from customers tied to US construction."
+    "scm": "Pay today at the 19.7427 FIX instead of buying dollars at 19.87 in the market; stagger December dollar purchases and avoid closing large amounts before Wednesday’s Fed."
    },
    "pt": {
-    "titular": "O peso se mantém em 19,81 à noite; a alta dos futuros e o cobre dão um alívio antes do Fed",
+    "titular": "O peso se enfraquece para 19,87 na madrugada; hoje vale o FIX de 19,7427 e o Banxico leiloa Cetes",
     "esencial": [
-     "Às 20h47 da Cidade do México o dólar estava em 19,81 pesos (−0,04%), quase sem mudança frente ao fechamento.",
-     "Os futuros do Nasdaq sobem 0,63% após a queda de segunda, e o IPC fechou em 70.994,57 (−0,78%).",
-     "Para supply chain: amanhã vale o FIX de 19,7427; programe pagamentos em dólares antes do Fed de quarta, dia 9."
+     "Às 5h07 (Cidade do México) o peso estava em 19,87 por dólar (dólar +0,24%); na segunda o S&P/BMV IPC fechou em 70.972,50 pontos (−0,82%).",
+     "Hoje vale para pagamentos o FIX de 19,7427; o índice global do dólar subia 0,14% antes da decisão do Fed de quarta.",
+     "Para supply chain: com o peso em 19,87, o FIX de hoje (19,7427) sai mais barato que comprar dólares no mercado; use-o para seus pagamentos e escalone as compras antes do Fed."
     ],
     "bloques": [
      {
-      "t": "Peso durante a noite",
-      "x": "Às 20h47 da Cidade do México o dólar estava em 19,81 pesos (−0,04%), com o índice dólar (DXY) em alta de 0,08% a 104,72. O peso acumula três semanas de fraqueza diante da expectativa de alta do Fed na quarta."
+      "t": "O que aconteceu desde o fechamento",
+      "x": "Na segunda o S&P/BMV IPC fechou em 70.972,50 pontos (−0,82%), com a Cemex −4,4%, e o peso fechou perto de 19,82. Na madrugada se enfraqueceu: às 5h07 (Cidade do México) estava em 19,87 por dólar (dólar +0,24%)."
      },
      {
-      "t": "O que afeta o peso e o IPC amanhã",
-      "x": "O IPC fechou a segunda em 70.994,57 (−0,78%), puxado por Wall Street. À noite os futuros do Nasdaq 100 sobem 0,63% e os do S&P 500 0,13%, um alívio, mas com pouca liquidez. O cobre sobe 1,94%, bom para o Grupo México, e o WTI cai 0,58% a US$ 81,12. A Toll Brothers despencou quase 10% fora do horário porque os juros altos freiam a habitação nos EUA, um sinal para cimenteiras expostas a esse mercado como a Cemex, que já caiu 4,4% na segunda."
+      "t": "Contexto",
+      "x": "O índice global do dólar subia 0,14% e o mercado espera uma alta de um quarto de ponto do Fed na quarta, dia 9, o que costuma fortalecer o dólar. Os futuros de Wall Street subiam e o Brent avançava 0,77% pelos relatos de minas em Ormuz."
      },
      {
-      "t": "Agenda local",
-      "x": "Na terça vale para pagamentos o FIX de 19,7427 e o Banxico leiloa títulos públicos (Cetes). O Fed começa sua reunião e às 7h30 da Cidade do México sai a balança comercial dos EUA. Na quarta, dia 9, o INEGI publica a inflação de novembro e a balança comercial de outubro, e o Fed decide às 13h00 da Cidade do México."
+      "t": "O que se espera hoje",
+      "x": "Hoje vale para pagamentos o FIX de 19,7427. O Banxico realiza seu leilão semanal de Cetes, como toda terça. Amanhã, quarta, dia 9, o INEGI publica a inflação de novembro e a balança comercial de outubro, e o Fed decide às 13h00 (Cidade do México)."
      }
     ],
-    "scm": "Para esta semana: 1) programe pagamentos em dólares antes do Fed de quarta; 2) se compra cobre, cabos ou componentes elétricos, cote já; 3) revise a demanda de clientes ligados à construção nos EUA."
+    "scm": "Pague hoje ao FIX de 19,7427 em vez de comprar dólares a 19,87 no mercado; escalone as compras de dólares de dezembro e evite fechar valores grandes antes do Fed de quarta."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: USD/MXN, petróleo y cobre (7 dic 2026, 20:37–20:47 CDMX)",
-     "u": "https://finance.yahoo.com/quote/MXN=X/"
+     "t": "Banxico: tipo de cambio FIX (4 dic 2026: 19.7427)",
+     "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-4-diciembre/"
     },
     {
-     "t": "La Jornada: agenda económica de la semana (6 dic 2026)",
-     "u": "https://www.jornada.com.mx/2026/12/06/economia/014n2eco?partner=rss"
+     "t": "INEGI: calendario de difusión de información estadística y geográfica 2026",
+     "u": "https://inegi.org.mx/contenidos/saladeprensa/doc/cal_2026.pdf"
     },
     {
-     "t": "CNBC: los futuros bajan tras dos días de pérdidas del S&P 500 (7 dic 2026)",
-     "u": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (8 dic 2026, 04:52–05:07 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
     }
    ]
   }
@@ -613,8 +597,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 70994.57,
-   "cambio": -0.78,
+   "valor": 70972.5,
+   "cambio": -0.82,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -622,7 +606,7 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7222.56,
+   "valor": 7222.54,
    "cambio": -1.02,
    "unidad": "puntos",
    "name_pt": "S&P 500"
@@ -631,7 +615,7 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 23827.35,
+   "valor": 23826.04,
    "cambio": -1.49,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
@@ -640,8 +624,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 50431.01,
-   "cambio": -0.65,
+   "valor": 50420.61,
+   "cambio": -0.67,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -649,8 +633,8 @@
    "nombre": "Euro Stoxx 50",
    "name_en": "Euro Stoxx 50",
    "grupo": "bolsa",
-   "valor": 6188.39,
-   "cambio": -0.21,
+   "valor": 6213.92,
+   "cambio": 0.41,
    "unidad": "puntos",
    "name_pt": "Euro Stoxx 50"
   },
@@ -658,8 +642,8 @@
    "nombre": "Nikkei 225",
    "name_en": "Nikkei 225",
    "grupo": "bolsa",
-   "valor": 59357.21,
-   "cambio": -0.45,
+   "valor": 60012.33,
+   "cambio": 0.65,
    "unidad": "puntos",
    "name_pt": "Nikkei 225"
   },
@@ -667,8 +651,8 @@
    "nombre": "KOSPI",
    "name_en": "KOSPI",
    "grupo": "bolsa",
-   "valor": 5257.8,
-   "cambio": 0.65,
+   "valor": 5328.41,
+   "cambio": 2.0,
    "unidad": "puntos",
    "name_pt": "KOSPI"
   },
@@ -676,8 +660,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.8119,
-   "cambio": -0.04,
+   "valor": 19.87,
+   "cambio": 0.24,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -685,8 +669,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0872,
-   "cambio": 0.39,
+   "valor": 1.086,
+   "cambio": -0.1,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -694,8 +678,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 160.39,
-   "cambio": -0.2,
+   "valor": 160.55,
+   "cambio": 0.14,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -703,8 +687,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 81.12,
-   "cambio": -0.58,
+   "valor": 82.38,
+   "cambio": 0.97,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -712,8 +696,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 89.46,
-   "cambio": -0.48,
+   "valor": 90.58,
+   "cambio": 0.77,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -730,8 +714,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3813.6,
-   "cambio": 0.76,
+   "valor": 3805.0,
+   "cambio": 0.53,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -739,8 +723,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.654,
-   "cambio": 1.94,
+   "valor": 5.61,
+   "cambio": 1.1,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -775,8 +759,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 46943.17,
-   "cambio": -0.97,
+   "valor": 47754.22,
+   "cambio": 0.74,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
