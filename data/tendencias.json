@@ -1,87 +1,114 @@
 {
- "actualizado": "2026-12-07T21:18:14Z",
- "fecha": "2026-12-07",
+ "actualizado": "2026-12-08T15:11:10Z",
+ "fecha": "2026-12-08",
  "titular": {
-  "es": "Cierre: centros de datos y memoria bajo presión, Tesla se hunde y el diésel cae 2.9% antes de la Fed",
-  "en": "Close: data centers and memory under pressure, Tesla sinks and diesel falls 2.9% ahead of the Fed",
-  "pt": "Fechamento: data centers e memória sob pressão, a Tesla afunda e o diesel cai 2,9% antes do Fed"
+  "es": "Martes: las importaciones de IA disparan el déficit de EE. UU., Nvidia vigila a sus clientes finales y Ormuz reporta minas",
+  "en": "Tuesday: AI imports push up the US deficit, Nvidia watches its end customers and Hormuz reports mines",
+  "pt": "Terça: as importações de IA elevam o déficit dos EUA, a Nvidia vigia seus clientes finais e Ormuz relata minas"
  },
  "items": [
   {
-   "id": "semis",
-   "dir": "down",
+   "id": "comercio",
+   "dir": "up",
    "calor": 3,
    "mx": true,
-   "latam": false,
-   "es": "Semiconductores y memoria",
-   "en": "Semiconductors and memory",
-   "pt": "Semicondutores e memória",
+   "latam": true,
+   "es": "Comercio exterior",
+   "en": "Foreign trade",
+   "pt": "Comércio exterior",
    "titular": {
-    "es": "Los chips cierran con −4.0%: Micron −6.7% y Nvidia −5.7%; Sandisk −11%",
-    "en": "Chips close −4.0%: Micron −6.7% and Nvidia −5.7%; Sandisk −11%",
-    "pt": "Os chips fecham com −4,0%: Micron −6,7% e Nvidia −5,7%; Sandisk −11%"
+    "es": "El déficit comercial de EE. UU. sube 15% a 120,300 millones; las importaciones de equipo de IA ya superan 30% del total de bienes",
+    "en": "The US trade deficit rises 15% to $120.3 billion; AI equipment imports now exceed 30% of goods",
+    "pt": "O déficit comercial dos EUA sobe 15% para 120,3 bilhões; as importações de equipamentos de IA já superam 30% dos bens"
    },
    "x": {
-    "es": "El índice de semiconductores cerró con −3.96%: Micron −6.7%, Nvidia −5.7% y AMD −5.0% (15:00 CDMX); Sandisk cayó 11.4%. Bernstein prevé que los precios de la memoria NAND y DRAM toquen su máximo en 6 a 12 meses, según TIKR. Nvidia cayó por segundo día tras retrasar su reporte trimestral y reconocer que no tenía controles internos efectivos; su plazo vence el miércoles 9, según Reuters.",
-    "en": "The semiconductor index closed −3.96%: Micron −6.7%, Nvidia −5.7% and AMD −5.0% (4:00 p.m. ET); Sandisk fell 11.4%. Bernstein expects NAND and DRAM memory prices to peak in 6 to 12 months, according to TIKR. Nvidia fell for a second day after delaying its quarterly report and acknowledging it lacked effective internal controls; its deadline is Wednesday the 9th, according to Reuters.",
-    "pt": "O índice de semicondutores fechou com −3,96%: Micron −6,7%, Nvidia −5,7% e AMD −5,0% (15h00 de Cidade do México); a Sandisk caiu 11,4%. A Bernstein prevê que os preços das memórias NAND e DRAM atinjam o pico em 6 a 12 meses, segundo a TIKR. A Nvidia caiu pelo segundo dia após adiar seu relatório trimestral e reconhecer que não tinha controles internos efetivos; seu prazo vence na quarta, dia 9, segundo a Reuters."
+    "es": "El déficit comercial de bienes y servicios de EE. UU. subió 15% a 120,300 millones de dólares en octubre, desde 104,500 millones en septiembre y arriba de los 119,500 millones esperados. Las importaciones subieron 5.8% y las exportaciones 2.8%; las importaciones de computadoras, semiconductores y equipo de telecomunicaciones subieron 11,800 millones y ya son más de 30% de las importaciones de bienes, según Transport Topics.",
+    "en": "The US goods and services trade deficit rose 15% to $120.3 billion in October, from $104.5 billion in September and above the $119.5 billion expected. Imports rose 5.8% and exports 2.8%; imports of computers, semiconductors and telecom equipment rose $11.8 billion and now exceed 30% of goods imports, according to Transport Topics.",
+    "pt": "O déficit comercial de bens e serviços dos EUA subiu 15% para 120,3 bilhões de dólares em outubro, de 104,5 bilhões em setembro e acima dos 119,5 bilhões esperados. As importações subiram 5,8% e as exportações 2,8%; as importações de computadores, semicondutores e equipamentos de telecomunicações subiram 11,8 bilhões e já são mais de 30% das importações de bens, segundo a Transport Topics."
    },
    "scm": {
-    "es": "Si negocias memoria para 2027, pide cláusulas de revisión de precio: el máximo podría llegar en 6 a 12 meses.",
-    "en": "If you are negotiating memory for 2027, ask for price-review clauses: the peak could come in 6 to 12 months.",
-    "pt": "Se você negocia memória para 2027, peça cláusulas de revisão de preço: o pico pode chegar em 6 a 12 meses."
+    "es": "Si exportas a EE. UU. productos no ligados a IA, compites por capacidad de transporte con el auge de importaciones tecnológicas: reserva espacio de flete con anticipación.",
+    "en": "If you export non-AI products to the US, you compete for transport capacity with the tech import boom: book freight space in advance.",
+    "pt": "Se você exporta para os EUA produtos não ligados à IA, disputa capacidade de transporte com o boom de importações de tecnologia: reserve espaço de frete com antecedência."
    },
    "fuentes": [
     {
-     "t": "TIKR: Sandisk cae 12% porque Bernstein prevé que los precios de memoria toquen su máximo en 6 a 12 meses (7 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sinks-12-bernstein-warns-145030098.html"
+     "t": "Transport Topics: el déficit comercial de EE. UU. se amplía por el auge de importaciones de tecnología (8 dic 2026)",
+     "u": "https://www.ttnews.com/articles/trade-deficit-widens-october"
     },
     {
-     "t": "Reuters: Wall Street cae por las dudas sobre la IA y Tesla se desploma (7 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html"
+     "t": "The Tribune: el déficit comercial de bienes y servicios de EE. UU. sube 15% a 120,300 millones de dólares en octubre (8 dic 2026)",
+     "u": "https://www.tribuneindia.com/news/business/us-goods-and-services-trade-deficit-rises-by-15-mom-to-usd-120-3-billion-in-october-2026"
+    }
+   ]
+  },
+  {
+   "id": "semis",
+   "dir": "mixed",
+   "calor": 3,
+   "mx": false,
+   "latam": false,
+   "es": "Semiconductores y servidores",
+   "en": "Semiconductors and servers",
+   "pt": "Semicondutores e servidores",
+   "titular": {
+    "es": "Nvidia bloquea ventas a Super Micro cuando duda del cliente final; Super Micro cae 2.8%",
+    "en": "Nvidia blocks sales to Super Micro when it doubts the end customer; Super Micro falls 2.8%",
+    "pt": "A Nvidia bloqueia vendas à Super Micro quando duvida do cliente final; a Super Micro cai 2,8%"
+   },
+   "x": {
+    "es": "El abogado general de Nvidia dijo ante comités de la Cámara de Representantes que la empresa sigue al cliente final de sus chips, normalmente un desarrollador de centros de datos, y que así bloqueó varias ventas a Super Micro, según Bloomberg. A las 9:07 CDMX Super Micro bajaba 2.8%, AMD 2.0% y Nvidia estaba casi sin cambio; el índice de semiconductores bajaba 0.2%.",
+    "en": "Nvidia’s general counsel told House committees that the company tracks the end customer of its chips, typically a data-center developer, and that this is how it blocked several sales to Super Micro, according to Bloomberg. At 10:07 a.m. ET Super Micro was down 2.8%, AMD 2.0% and Nvidia nearly flat; the semiconductor index was down 0.2%.",
+    "pt": "O advogado-geral da Nvidia disse a comitês da Câmara que a empresa acompanha o cliente final de seus chips, normalmente um desenvolvedor de data centers, e que assim bloqueou várias vendas à Super Micro, segundo a Bloomberg. Às 9h07 (Cidade do México) a Super Micro caía 2,8%, a AMD 2,0% e a Nvidia estava quase estável; o índice de semicondutores caía 0,2%."
+   },
+   "scm": {
+    "es": "Si compras servidores con GPU, documenta tu uso final y el centro de datos de destino: los fabricantes ya frenan pedidos cuando el cliente final no es claro.",
+    "en": "If you buy GPU servers, document your end use and destination data center: makers already halt orders when the end customer is unclear.",
+    "pt": "Se você compra servidores com GPU, documente seu uso final e o data center de destino: os fabricantes já travam pedidos quando o cliente final não é claro."
+   },
+   "fuentes": [
+    {
+     "t": "Bloomberg: Nvidia bloqueó algunas ventas a Super Micro por dudas sobre el destino final de sus chips (7 dic 2026)",
+     "u": "https://finance.yahoo.com/technology/ai/articles/nvidia-blocked-super-micro-deals-232335426.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 7 dic 2026)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (8 dic 2026, 09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
-   "id": "servidores",
-   "dir": "down",
-   "calor": 3,
-   "mx": false,
-   "latam": false,
-   "es": "Centros de datos e IA",
-   "en": "Data centers and AI",
-   "pt": "Data centers e IA",
+   "id": "energia",
+   "dir": "up",
+   "calor": 2,
+   "mx": true,
+   "latam": true,
+   "es": "Energía y marítimo",
+   "en": "Energy and shipping",
+   "pt": "Energia e transporte marítimo",
    "titular": {
-    "es": "Bloomberg Intelligence recorta 40% su pronóstico de inversión en centros de datos por retrasos de energía y proveedores",
-    "en": "Bloomberg Intelligence cuts its data-center investment forecast 40% on power and supplier delays",
-    "pt": "A Bloomberg Intelligence corta 40% sua previsão de investimento em data centers por atrasos de energia e fornecedores"
+    "es": "Irán reporta cuatro petroleros dañados por minas en Ormuz; el Brent se mantiene cerca de 90 dólares",
+    "en": "Iran reports four tankers damaged by mines in Hormuz; Brent holds near $90",
+    "pt": "O Irã relata quatro petroleiros danificados por minas em Ormuz; o Brent se mantém perto de 90 dólares"
    },
    "x": {
-    "es": "Bloomberg Intelligence recortó cerca de 40%, a 754,800 millones de dólares entre 2027 y 2030, su pronóstico de inversión de nubes de IA y desarrolladores de centros de datos, por mayor costo de capital, permisos y retrasos de energía, proveedores y puesta en marcha, según Yahoo Finance. Dell cerró con −5.9% y CoreWeave con −5.7% (15:00 CDMX), pese a que CoreWeave anunció financiamientos por más de 9,500 millones de dólares.",
-    "en": "Bloomberg Intelligence cut by about 40%, to $754.8 billion between 2027 and 2030, its investment forecast for AI clouds and data-center developers, citing higher cost of capital, permitting and power, supplier and commissioning delays, according to Yahoo Finance. Dell closed −5.9% and CoreWeave −5.7% (4:00 p.m. ET), even though CoreWeave announced financing of more than $9.5 billion.",
-    "pt": "A Bloomberg Intelligence cortou cerca de 40%, para 754,8 bilhões de dólares entre 2027 e 2030, sua previsão de investimento de nuvens de IA e desenvolvedores de data centers, por maior custo de capital, licenças e atrasos de energia, fornecedores e comissionamento, segundo o Yahoo Finance. A Dell fechou com −5,9% e a CoreWeave com −5,7% (15h00 de Cidade do México), embora a CoreWeave tenha anunciado financiamentos de mais de 9,5 bilhões de dólares."
+    "es": "Cuatro petroleros explotaron e incendiaron al chocar con minas navales en el estrecho de Ormuz, según la Guardia Revolucionaria de Irán citada por Reuters, y un buque de gas natural licuado fue alcanzado por un proyectil cerca de Omán. Aun así, el mercado pesa más el exceso de oferta: a las 8:57 CDMX el Brent de febrero estaba en 89.97 dólares (+0.09%) y el diésel en futuros subía 1.15% a 3.40 dólares por galón. China importó 12.24 millones de barriles diarios en noviembre.",
+    "en": "Four tankers exploded and caught fire after hitting naval mines in the Strait of Hormuz, according to Iran’s Revolutionary Guards as cited by Reuters, and an LNG carrier was struck by a projectile near Oman. Even so, the market weighs the supply surplus more: at 9:57 a.m. ET February Brent stood at $89.97 (+0.09%) and diesel futures rose 1.15% to $3.40 a gallon. China imported 12.24 million barrels a day in November.",
+    "pt": "Quatro petroleiros explodiram e pegaram fogo ao colidir com minas navais no estreito de Ormuz, segundo a Guarda Revolucionária do Irã citada pela Reuters, e um navio de gás natural liquefeito foi atingido por um projétil perto de Omã. Mesmo assim, o mercado pesa mais o excesso de oferta: às 8h57 (Cidade do México) o Brent de fevereiro estava a 89,97 dólares (+0,09%) e o diesel em futuros subia 1,15% para 3,40 dólares por galão. A China importou 12,24 milhões de barris diários em novembro."
    },
    "scm": {
-    "es": "Si surtes equipo eléctrico, enfriamiento o construcción a centros de datos, revisa tu cartera de pedidos de 2027 y pide anticipos antes de comprometer inventario.",
-    "en": "If you supply electrical equipment, cooling or construction to data centers, review your 2027 order book and ask for deposits before committing inventory.",
-    "pt": "Se você fornece equipamentos elétricos, refrigeração ou construção para data centers, revise sua carteira de pedidos de 2027 e peça adiantamentos antes de comprometer estoque."
+    "es": "Si mueves carga por el Golfo Pérsico, confirma con tu naviera rutas alternas y recargos por riesgo de guerra; los seguros marítimos pueden subir.",
+    "en": "If you move cargo through the Persian Gulf, confirm alternative routes and war-risk surcharges with your carrier; marine insurance may rise.",
+    "pt": "Se você movimenta carga pelo Golfo Pérsico, confirme com o armador rotas alternativas e sobretaxas de risco de guerra; os seguros marítimos podem subir."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: el Nasdaq, el S&P 500 y el Dow bajan por la caída de los chips; Bloomberg Intelligence recorta su pronóstico de gasto en centros de datos (7 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
+     "t": "Reuters: el petróleo se estabiliza porque la preocupación por el exceso de oferta pesa más que el riesgo en Ormuz (8 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html"
     },
     {
-     "t": "GuruFocus: CoreWeave anuncia financiamientos por más de 9,500 millones de dólares (7 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/coreweave-addresses-wall-streets-biggest-173152826.html"
-    },
-    {
-     "t": "24/7 Wall St.: Taiwán coopera con EE. UU. en la investigación de servidores de IA enviados a China (7 dic 2026)",
-     "u": "https://finance.yahoo.com/technology/ai/articles/taiwan-works-us-probe-ai-124858038.html"
+     "t": "Yahoo Finance: índices, divisas y materias primas (8 dic 2026, 09:07 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
@@ -95,132 +122,93 @@
    "en": "Automotive",
    "pt": "Automotivo",
    "titular": {
-    "es": "Tesla cierra con −10.4% tras terminar las pláticas de fusión con SpaceX",
-    "en": "Tesla closes −10.4% after ending merger talks with SpaceX",
-    "pt": "A Tesla fecha com −10,4% após encerrar as conversas de fusão com a SpaceX"
+    "es": "Tesla cae 3% más: BNP Paribas la baja a desempeño inferior y la UE vota su conducción autónoma el 15 de diciembre",
+    "en": "Tesla falls 3% more: BNP Paribas cuts it to underperform and the EU votes on its self-driving on December 15",
+    "pt": "A Tesla cai mais 3%: o BNP Paribas a rebaixa e a UE vota sua direção autônoma em 15 de dezembro"
    },
    "x": {
-    "es": "Tesla cerró con −10.4% (15:00 CDMX) y SpaceX también bajó, después de que no acordaron la valuación y otros términos de una posible fusión, según Reuters.",
-    "en": "Tesla closed −10.4% (4:00 p.m. ET) and SpaceX also fell, after they could not agree on valuation and other terms of a possible merger, according to Reuters.",
-    "pt": "A Tesla fechou com −10,4% (15h00 de Cidade do México) e a SpaceX também caiu, depois de não chegarem a acordo sobre a avaliação e outros termos de uma possível fusão, segundo a Reuters."
+    "es": "A las 9:07 CDMX Tesla bajaba 3.0%, después de caer 10.4% el lunes. BNP Paribas la bajó a desempeño inferior porque ya no ve una fusión con SpaceX en varios años y estima un consumo de efectivo de unos 29,000 millones de dólares hasta 2028; el 15 de diciembre la Unión Europea vota si aprueba su sistema de conducción autónoma, según Investing.com.",
+    "en": "At 10:07 a.m. ET Tesla was down 3.0%, after falling 10.4% on Monday. BNP Paribas cut it to underperform because it no longer sees a SpaceX merger for several years and estimates cash burn of about $29 billion through 2028; on December 15 the European Union votes on whether to approve its self-driving system, according to Investing.com.",
+    "pt": "Às 9h07 (Cidade do México) a Tesla caía 3,0%, depois de cair 10,4% na segunda. O BNP Paribas a rebaixou porque já não vê uma fusão com a SpaceX por vários anos e estima um consumo de caixa de cerca de 29 bilhões de dólares até 2028; em 15 de dezembro a União Europeia vota se aprova seu sistema de direção autônoma, segundo a Investing.com."
    },
    "scm": {
-    "es": "Si eres proveedor de Tesla, sigue con tu plan actual: el fin de las pláticas no cambia sus programas de producción.",
-    "en": "If you supply Tesla, stick with your current plan: the end of the talks does not change its production schedules.",
-    "pt": "Se você fornece para a Tesla, siga com seu plano atual: o fim das conversas não muda seus programas de produção."
+    "es": "Si eres proveedor de Tesla, revisa tus términos de pago: un mayor consumo de efectivo puede alargar plazos.",
+    "en": "If you supply Tesla, review your payment terms: higher cash burn can lengthen terms.",
+    "pt": "Se você fornece para a Tesla, revise seus prazos de pagamento: um maior consumo de caixa pode alongar prazos."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: el Nasdaq, el S&P 500 y el Dow bajan por la caída de los chips; Bloomberg Intelligence recorta su pronóstico de gasto en centros de datos (7 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
+     "t": "Investing.com: BNP Paribas baja a Tesla a desempeño inferior tras el fin de las pláticas con SpaceX (8 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-cuts-tesla-underperform-145132198.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (7 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (8 dic 2026, 09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
-   "id": "retail",
+   "id": "construccion",
    "dir": "down",
-   "calor": 2,
-   "mx": true,
+   "calor": 1,
+   "mx": false,
    "latam": false,
-   "es": "Retail y consumo",
-   "en": "Retail and consumer",
-   "pt": "Varejo e consumo",
+   "es": "Construcción y vivienda",
+   "en": "Construction and housing",
+   "pt": "Construção e habitação",
    "titular": {
-    "es": "La confianza del consumidor en México cae a 43.5 en noviembre",
-    "en": "Mexican consumer confidence falls to 43.5 in November",
-    "pt": "A confiança do consumidor no México cai para 43,5 em novembro"
+    "es": "Toll Brothers cae 4.6% tras reportar una utilidad menor y decir que las tasas altas frenan la demanda",
+    "en": "Toll Brothers falls 4.6% after reporting lower profit and saying high rates curb demand",
+    "pt": "A Toll Brothers cai 4,6% após informar lucro menor e dizer que os juros altos freiam a demanda"
    },
    "x": {
-    "es": "La confianza del consumidor bajó 1.1 puntos a 43.5 en noviembre y 0.8 puntos frente a un año antes, con caídas en sus cinco componentes, incluida la percepción para comprar bienes durables, según INEGI citado por 88.9 Noticias y ENfoque.",
-    "en": "Consumer confidence fell 1.1 points to 43.5 in November and 0.8 points from a year earlier, with declines in all five components, including the perception for buying durable goods, according to INEGI as cited by 88.9 Noticias and ENfoque.",
-    "pt": "A confiança do consumidor caiu 1,1 ponto para 43,5 em novembro e 0,8 ponto frente a um ano antes, com quedas nos cinco componentes, incluída a percepção para comprar bens duráveis, segundo o INEGI citado pela 88.9 Noticias e pela ENfoque."
+    "es": "Toll Brothers reportó el lunes una utilidad menor a la esperada y dijo que las tasas altas frenan la demanda de vivienda, según el brief nocturno de Mr. Supply Chain México. A las 9:08 CDMX bajaba 4.6% a 138.03 dólares; la Fed decide mañana con un alza esperada.",
+    "en": "Toll Brothers reported lower-than-expected profit on Monday and said high rates are curbing housing demand, according to Mr. Supply Chain México’s overnight brief. At 10:08 a.m. ET it was down 4.6% at $138.03; the Fed decides tomorrow with a hike expected.",
+    "pt": "A Toll Brothers informou na segunda lucro abaixo do esperado e disse que os juros altos freiam a demanda por moradia, segundo o brief noturno do Mr. Supply Chain México. Às 9h08 (Cidade do México) caía 4,6% para 138,03 dólares; o Fed decide amanhã com uma alta esperada."
    },
    "scm": {
-    "es": "Ajusta los pronósticos de bienes durables (electrónicos, muebles, línea blanca) para diciembre y enero y evita sobreinventario después de la temporada.",
-    "en": "Adjust durable-goods forecasts (electronics, furniture, appliances) for December and January and avoid post-season overstock.",
-    "pt": "Ajuste as previsões de bens duráveis (eletrônicos, móveis, linha branca) para dezembro e janeiro e evite excesso de estoque após a temporada."
+    "es": "Si surtes materiales de construcción a EE. UU., ajusta tus pronósticos del primer trimestre a una demanda de vivienda más lenta.",
+    "en": "If you supply building materials to the US, adjust first-quarter forecasts to slower housing demand.",
+    "pt": "Se você fornece materiais de construção para os EUA, ajuste as previsões do primeiro trimestre a uma demanda por moradia mais lenta."
    },
    "fuentes": [
     {
-     "t": "88.9 Noticias: la confianza del consumidor cae 1.1 puntos en noviembre, según INEGI (7 dic 2026)",
-     "u": "https://889noticias.mx/noticias/finanzas/la-percepcion-de-los-mexicanos-en-materia-economica-cayo-en-noviembre-inegi/"
+     "t": "Mr. Supply Chain México: brief nocturno del 7 dic 2026",
+     "u": "https://mrsupplychain.ai/noticias/brief/2026-12-07-nocturno-global/"
     },
     {
-     "t": "ENfoque: la confianza del consumidor en México cae 1.1 puntos en noviembre de 2026 (7 dic 2026)",
-     "u": "https://enfoquenoticias.com.mx/noticias/confianza-consumidor-mexico-noviembre-2026-inegi-caida"
-    }
-   ]
-  },
-  {
-   "id": "energia",
-   "dir": "down",
-   "calor": 2,
-   "mx": true,
-   "latam": true,
-   "es": "Energía y combustibles",
-   "en": "Energy and fuels",
-   "pt": "Energia e combustíveis",
-   "titular": {
-    "es": "El Brent cierra en 89.89 (−1.9%) y el diésel baja 2.9%: la AIE prevé exceso de oferta",
-    "en": "Brent settles at $89.89 (−1.9%) and diesel falls 2.9%: the IEA expects a surplus",
-    "pt": "O Brent fecha a 89,89 (−1,9%) e o diesel cai 2,9%: a AIE prevê excesso de oferta"
-   },
-   "x": {
-    "es": "El Brent cerró en 89.89 dólares (−1.9%) y el WTI en 81.59 (−1.88%), y el diésel en futuros bajó 2.89% a 3.36 dólares por galón (15:05 CDMX). La Agencia Internacional de Energía prevé que el mercado vuelva a tener exceso de oferta este trimestre, y Aramco recortó sus precios de enero para Asia a su nivel más bajo desde al menos 2003, pese a los ataques a petroleros cerca de Emiratos, según Reuters.",
-    "en": "Brent settled at $89.89 (−1.9%) and WTI at $81.59 (−1.88%), and diesel futures fell 2.89% to $3.36 a gallon (4:05 p.m. ET). The International Energy Agency expects the market to return to a surplus this quarter, and Aramco cut its January prices for Asia to the lowest since at least 2003, despite tanker attacks off the UAE, according to Reuters.",
-    "pt": "O Brent fechou a 89,89 dólares (−1,9%) e o WTI a 81,59 (−1,88%), e o diesel em futuros caiu 2,89% para 3,36 dólares por galão (15h05 de Cidade do México). A Agência Internacional de Energia prevê que o mercado volte a ter excesso de oferta neste trimestre, e a Aramco cortou seus preços de janeiro para a Ásia ao menor nível desde pelo menos 2003, apesar dos ataques a petroleiros perto dos Emirados, segundo a Reuters."
-   },
-   "scm": {
-    "es": "El diésel sigue a la baja: pide a tus transportistas que lo reflejen en el recargo de combustible de esta semana.",
-    "en": "Diesel keeps falling: ask your carriers to reflect it in this week’s fuel surcharge.",
-    "pt": "O diesel segue em queda: peça às transportadoras que reflitam isso na sobretaxa de combustível desta semana."
-   },
-   "fuentes": [
-    {
-     "t": "Reuters: el petróleo cierra casi 2% abajo por un panorama de oferta mixto (7 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-slips-third-session-concerns-005405197.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 7 dic 2026)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (8 dic 2026, 09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
    "id": "mineria",
-   "dir": "down",
-   "calor": 2,
+   "dir": "up",
+   "calor": 1,
    "mx": true,
    "latam": true,
    "es": "Minería y metales",
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "El cobre cierra con −1.4% a 5.58 y la plata −1.5%; el oro sube 0.5%",
-    "en": "Copper closes −1.4% at $5.58 and silver −1.5%; gold rises 0.5%",
-    "pt": "O cobre fecha com −1,4% a 5,58 e a prata −1,5%; o ouro sobe 0,5%"
+    "es": "El cobre sube 0.6% a 5.58 y el oro 0.8%; Grupo México gana 0.8%",
+    "en": "Copper rises 0.6% to $5.58 and gold 0.8%; Grupo México gains 0.8%",
+    "pt": "O cobre sobe 0,6% para 5,58 e o ouro 0,8%; o Grupo México ganha 0,8%"
    },
    "x": {
-    "es": "A las 15:05 CDMX el cobre bajaba 1.38% a 5.58 dólares por libra, la plata 1.52% a 45.42 y el oro subía 0.53% a 3,803.40. Barrick confirmó un ataque en su proyecto Reko Diq, en Pakistán, según Securities.io. Grupo México cerró con −0.8% en la BMV.",
-    "en": "At 4:05 p.m. ET copper was down 1.38% at $5.58 per pound, silver 1.52% at $45.42 and gold up 0.53% at $3,803.40. Barrick confirmed an attack at its Reko Diq project in Pakistan, according to Securities.io. Grupo México closed −0.8% on the Mexican exchange.",
-    "pt": "Às 15h05 (Cidade do México) o cobre caía 1,38% para 5,58 dólares por libra, a prata 1,52% para 45,42 e o ouro subia 0,53% para 3.803,40. A Barrick confirmou um ataque em seu projeto Reko Diq, no Paquistão, segundo a Securities.io. O Grupo México fechou com −0,8% na bolsa mexicana."
+    "es": "A las 8:57 CDMX el cobre subía 0.60% a 5.58 dólares por libra, la plata 1.07% a 45.55 y el oro 0.75% a 3,813.00. Grupo México subía 0.8% en la BMV.",
+    "en": "At 9:57 a.m. ET copper was up 0.60% at $5.58 per pound, silver 1.07% at $45.55 and gold 0.75% at $3,813.00. Grupo México rose 0.8% on the Mexican exchange.",
+    "pt": "Às 8h57 (Cidade do México) o cobre subia 0,60% para 5,58 dólares por libra, a prata 1,07% para 45,55 e o ouro 0,75% para 3.813,00. O Grupo México subia 0,8% na bolsa mexicana."
    },
    "scm": {
-    "es": "Aprovecha la baja del cobre y la plata para cotizar insumos del primer trimestre con precio fijo o tope.",
-    "en": "Use the copper and silver dip to quote first-quarter inputs with a fixed price or cap.",
-    "pt": "Aproveite a queda do cobre e da prata para cotar insumos do primeiro trimestre com preço fixo ou teto."
+    "es": "El cobre rebota tras dos días de baja: si no cotizaste ayer, hazlo hoy para el primer trimestre.",
+    "en": "Copper rebounds after two days of losses: if you did not quote yesterday, do it today for the first quarter.",
+    "pt": "O cobre sobe após dois dias de queda: se não cotou ontem, faça hoje para o primeiro trimestre."
    },
    "fuentes": [
     {
-     "t": "Securities.io: Barrick confirma el ataque en Reko Diq mientras sigue la revisión de seguridad (dic 2026)",
-     "u": "https://www.securities.io/barrick-confirms-reko-diq-attack-as-security-review-continues/"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (7 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (8 dic 2026, 09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]

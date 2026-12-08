@@ -1,185 +1,187 @@
 {
- "actualizado": "2026-12-08T11:09:48Z",
- "momento": "premercado",
+ "actualizado": "2026-12-08T15:11:10Z",
+ "momento": "apertura",
  "briefs": {
   "global": {
-   "id": "2026-12-08-premercado-global",
+   "id": "2026-12-08-apertura-global",
    "fecha": "2026-12-08",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "global",
-   "hora": "05:12 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:10 CDMX",
    "es": {
-    "titular": "Los futuros rebotan y el KOSPI sube 2% el día que arranca la Fed; Irán reporta minas en Ormuz y el Brent sube 0.8%",
+    "titular": "El déficit comercial de EE. UU. sube 15% a 120,300 millones por las importaciones de IA; Wall Street rebota el día que arranca la Fed",
     "esencial": [
-     "A las 4:57 CDMX los futuros del Nasdaq 100 subían 0.40% y los del S&P 500 0.20%, después de que el S&P 500 cerró el lunes con −1.02% en 7,222.54; en Asia el KOSPI subió 2.00%.",
-     "Cuatro petroleros explotaron al chocar con minas navales en el estrecho de Ormuz, según la Guardia Revolucionaria de Irán citada por Reuters; el Brent de febrero subía 0.77% a 90.58 dólares.",
-     "Para supply chain: hoy arranca la reunión de la Fed y a las 7:30 CDMX sale la balanza comercial de EE. UU.; si mueves carga por el Golfo, confirma rutas y recargos por riesgo de guerra."
+     "A las 9:07 CDMX el Nasdaq subía 0.40% a 23,920.76, el S&P 500 0.21% y el Dow 0.17%; Tesla bajaba 3.0% y Toll Brothers 4.6%.",
+     "El déficit comercial de EE. UU. subió 15% a 120,300 millones de dólares en octubre, arriba de los 119,500 millones esperados, porque las importaciones de computadoras, chips y equipo de telecomunicaciones subieron 11,800 millones.",
+     "Para supply chain: las importaciones de equipo de IA ya son más de 30% de las importaciones de bienes de EE. UU.; si compites por capacidad de servidores o componentes, asegura tus pedidos de 2027."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "El lunes Wall Street cerró en su nivel más bajo desde finales de noviembre: el S&P 500 bajó 1.02% a 7,222.54, el Nasdaq 1.49% a 23,826.04 y el Dow 0.67% a 50,420.61, con Nvidia y Tesla a la cabeza de las pérdidas. Nvidia dijo ante comités de la Cámara de Representantes que bloqueó algunas ventas a Super Micro por dudas sobre los clientes finales de sus chips, según Bloomberg. En el Golfo, cuatro petroleros explotaron al chocar con minas navales en Ormuz, según la Guardia Revolucionaria de Irán, y un buque de gas natural licuado fue alcanzado por un proyectil cerca de Omán, según Reuters."
+      "t": "Cómo abrió",
+      "x": "Los futuros rebotaban desde la noche, después de que el lunes Wall Street cerró en su nivel más bajo desde finales de noviembre. A las 7:30 CDMX el Departamento de Comercio informó que el déficit comercial subió 15% a 120,300 millones de dólares en octubre, desde 104,500 millones en septiembre y arriba de los 119,500 millones esperados; las importaciones subieron 5.8% y las exportaciones 2.8%, según Transport Topics. A las 9:07 CDMX el Nasdaq subía 0.40% a 23,920.76, el S&P 500 0.21% a 7,237.72 y el Dow 0.17% a 50,508.14. Nvidia estaba casi sin cambio, AMD bajaba 2.0% y Super Micro 2.8%, después de que Nvidia dijo ante la Cámara de Representantes que bloqueó algunas ventas a esa empresa. Tesla bajaba 3.0% tras una baja de recomendación de BNP Paribas. El Treasury a 10 años estaba en 5.01% y el Brent de febrero en 89.97 dólares."
      },
      {
-      "t": "Asia, Europa y futuros",
-      "x": "En Asia el KOSPI subió 2.00%, el Hang Seng 1.26%, el Nikkei 0.65% y Shanghái 0.58%; China importó 12.24 millones de barriles diarios de crudo en noviembre, su mayor ritmo desde febrero, según Reuters. A las 4:52 CDMX el Euro Stoxx 50 subía 0.41% y el DAX estaba sin cambio. A las 4:57 CDMX los futuros del Nasdaq 100 subían 0.40%, los del S&P 500 0.20% y los del Dow estaban sin cambio. El Brent de febrero subía 0.77% a 90.58 dólares, el cobre 1.10% a 5.61 dólares por libra y el oro 0.53%."
+      "t": "Asia y Europa",
+      "x": "En Asia el KOSPI subió 2.00%, el Hang Seng 1.26%, el Nikkei 0.65% y Shanghái 0.58%. En Europa, a las 8:52 CDMX el Euro Stoxx 50 subía 0.25%, el DAX 0.07% y el FTSE bajaba 0.14%."
      },
      {
       "t": "Qué se espera hoy",
-      "x": "Hoy arranca la reunión de dos días de la Fed, que decide el miércoles 9 a las 13:00 CDMX con un alza esperada de un cuarto de punto. A las 7:30 CDMX sale la balanza comercial de octubre en EE. UU. El miércoles vence el plazo del reporte trimestral de Nvidia y reportan Broadcom y Adobe."
+      "x": "Hoy arranca la reunión de dos días de la Fed, que decide mañana a las 13:00 CDMX con un alza esperada de un cuarto de punto. Mañana vence el plazo del reporte trimestral de Nvidia y reportan Broadcom y Adobe. El 15 de diciembre la Unión Europea vota la aprobación del sistema de conducción autónoma de Tesla, según BNP Paribas."
      }
     ],
-    "scm": "Si mueves carga por el Golfo Pérsico, confirma rutas y recargos por riesgo de guerra tras los reportes de minas en Ormuz. Si compras servidores con GPU, pide a tu proveedor el destino final declarado y la licencia de exportación: Nvidia ya bloquea ventas cuando duda del cliente final."
+    "scm": "Las importaciones de computadoras, chips y equipo de telecomunicaciones ya superan 30% de las importaciones de bienes de EE. UU.: si compites por capacidad de servidores o componentes electrónicos, asegura tus pedidos de 2027. Si mueves carga por Ormuz, confirma rutas y recargos por riesgo de guerra."
    },
    "en": {
-    "titular": "Futures rebound and the KOSPI rises 2% as the Fed meeting begins; Iran reports mines in Hormuz and Brent rises 0.8%",
+    "titular": "The US trade deficit rises 15% to $120.3 billion on AI imports; Wall Street rebounds as the Fed meeting begins",
     "esencial": [
-     "At 5:57 a.m. ET Nasdaq 100 futures were up 0.40% and S&P 500 futures 0.20%, after the S&P 500 closed Monday −1.02% at 7,222.54; in Asia the KOSPI rose 2.00%.",
-     "Four tankers exploded after hitting naval mines in the Strait of Hormuz, according to Iran’s Revolutionary Guards as cited by Reuters; February Brent was up 0.77% at $90.58.",
-     "For supply chain: the Fed meeting begins today and the US trade balance comes out at 8:30 a.m. ET; if you move cargo through the Gulf, confirm routes and war-risk surcharges."
+     "At 10:07 a.m. ET the Nasdaq was up 0.40% at 23,920.76, the S&P 500 0.21% and the Dow 0.17%; Tesla was down 3.0% and Toll Brothers 4.6%.",
+     "The US trade deficit rose 15% to $120.3 billion in October, above the $119.5 billion expected, because imports of computers, chips and telecom equipment rose $11.8 billion.",
+     "For supply chain: imports of AI equipment are now more than 30% of US goods imports; if you compete for server or component capacity, secure your 2027 orders."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "On Monday Wall Street closed at its lowest since late November: the S&P 500 fell 1.02% to 7,222.54, the Nasdaq 1.49% to 23,826.04 and the Dow 0.67% to 50,420.61, with Nvidia and Tesla leading the losses. Nvidia told House committees that it blocked some sales to Super Micro over doubts about the end customers of its chips, according to Bloomberg. In the Gulf, four tankers exploded after hitting naval mines in Hormuz, according to Iran’s Revolutionary Guards, and an LNG carrier was struck by a projectile near Oman, according to Reuters."
+      "t": "How it opened",
+      "x": "Futures had been rebounding since the night, after Wall Street closed Monday at its lowest since late November. At 8:30 a.m. ET the Commerce Department reported that the trade deficit rose 15% to $120.3 billion in October, from $104.5 billion in September and above the $119.5 billion expected; imports rose 5.8% and exports 2.8%, according to Transport Topics. At 10:07 a.m. ET the Nasdaq was up 0.40% at 23,920.76, the S&P 500 0.21% at 7,237.72 and the Dow 0.17% at 50,508.14. Nvidia was nearly flat, AMD fell 2.0% and Super Micro 2.8%, after Nvidia told the House it blocked some sales to that company. Tesla fell 3.0% after a BNP Paribas downgrade. The 10-year Treasury stood at 5.01% and February Brent at $89.97."
      },
      {
-      "t": "Asia, Europe and futures",
-      "x": "In Asia the KOSPI rose 2.00%, the Hang Seng 1.26%, the Nikkei 0.65% and Shanghai 0.58%; China imported 12.24 million barrels a day of crude in November, its highest rate since February, according to Reuters. At 5:52 a.m. ET the Euro Stoxx 50 was up 0.41% and the DAX flat. At 5:57 a.m. ET Nasdaq 100 futures were up 0.40%, S&P 500 futures 0.20% and Dow futures flat. February Brent was up 0.77% at $90.58, copper 1.10% at $5.61 per pound and gold 0.53%."
+      "t": "Asia and Europe",
+      "x": "In Asia the KOSPI rose 2.00%, the Hang Seng 1.26%, the Nikkei 0.65% and Shanghai 0.58%. In Europe, at 9:52 a.m. ET the Euro Stoxx 50 was up 0.25%, the DAX 0.07% and the FTSE down 0.14%."
      },
      {
       "t": "What to expect today",
-      "x": "The Fed’s two-day meeting begins today; it decides on Wednesday the 9th at 2:00 p.m. ET with a quarter-point hike expected. At 8:30 a.m. ET the US October trade balance comes out. On Wednesday Nvidia’s filing deadline expires and Broadcom and Adobe report."
+      "x": "The Fed’s two-day meeting begins today; it decides tomorrow at 2:00 p.m. ET with a quarter-point hike expected. Tomorrow Nvidia’s filing deadline expires and Broadcom and Adobe report. On December 15 the European Union votes on approving Tesla’s self-driving system, according to BNP Paribas."
      }
     ],
-    "scm": "If you move cargo through the Persian Gulf, confirm routes and war-risk surcharges after the reports of mines in Hormuz. If you buy GPU servers, ask your supplier for the declared end destination and export license: Nvidia already blocks sales when it doubts the end customer."
+    "scm": "Imports of computers, chips and telecom equipment now exceed 30% of US goods imports: if you compete for server or electronic component capacity, secure your 2027 orders. If you move cargo through Hormuz, confirm routes and war-risk surcharges."
    },
    "pt": {
-    "titular": "Os futuros sobem e o KOSPI avança 2% no dia em que começa o Fed; o Irã relata minas em Ormuz e o Brent sobe 0,8%",
+    "titular": "O déficit comercial dos EUA sobe 15% para 120,3 bilhões pelas importações de IA; Wall Street sobe no dia em que começa o Fed",
     "esencial": [
-     "Às 4h57 (Cidade do México) os futuros do Nasdaq 100 subiam 0,40% e os do S&P 500 0,20%, depois que o S&P 500 fechou a segunda com −1,02% em 7.222,54; na Ásia o KOSPI subiu 2,00%.",
-     "Quatro petroleiros explodiram ao colidir com minas navais no estreito de Ormuz, segundo a Guarda Revolucionária do Irã citada pela Reuters; o Brent de fevereiro subia 0,77% para 90,58 dólares.",
-     "Para supply chain: hoje começa a reunião do Fed e às 7h30 (Cidade do México) sai a balança comercial dos EUA; se você movimenta carga pelo Golfo, confirme rotas e sobretaxas de risco de guerra."
+     "Às 9h07 (Cidade do México) o Nasdaq subia 0,40% para 23.920,76, o S&P 500 0,21% e o Dow 0,17%; a Tesla caía 3,0% e a Toll Brothers 4,6%.",
+     "O déficit comercial dos EUA subiu 15% para 120,3 bilhões de dólares em outubro, acima dos 119,5 bilhões esperados, porque as importações de computadores, chips e equipamentos de telecomunicações subiram 11,8 bilhões.",
+     "Para supply chain: as importações de equipamentos de IA já são mais de 30% das importações de bens dos EUA; se você disputa capacidade de servidores ou componentes, garanta seus pedidos de 2027."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Na segunda Wall Street fechou no menor nível desde o fim de novembro: o S&P 500 caiu 1,02% para 7.222,54, o Nasdaq 1,49% para 23.826,04 e o Dow 0,67% para 50.420,61, com Nvidia e Tesla liderando as perdas. A Nvidia disse a comitês da Câmara que bloqueou algumas vendas à Super Micro por dúvidas sobre os clientes finais de seus chips, segundo a Bloomberg. No Golfo, quatro petroleiros explodiram ao colidir com minas navais em Ormuz, segundo a Guarda Revolucionária do Irã, e um navio de gás natural liquefeito foi atingido por um projétil perto de Omã, segundo a Reuters."
+      "t": "Como abriu",
+      "x": "Os futuros vinham subindo desde a noite, depois que Wall Street fechou a segunda no menor nível desde o fim de novembro. Às 7h30 (Cidade do México) o Departamento de Comércio informou que o déficit comercial subiu 15% para 120,3 bilhões de dólares em outubro, de 104,5 bilhões em setembro e acima dos 119,5 bilhões esperados; as importações subiram 5,8% e as exportações 2,8%, segundo a Transport Topics. Às 9h07 o Nasdaq subia 0,40% para 23.920,76, o S&P 500 0,21% para 7.237,72 e o Dow 0,17% para 50.508,14. A Nvidia estava quase estável, a AMD caía 2,0% e a Super Micro 2,8%, depois que a Nvidia disse à Câmara que bloqueou algumas vendas a essa empresa. A Tesla caía 3,0% após um rebaixamento do BNP Paribas. O Treasury de 10 anos estava em 5,01% e o Brent de fevereiro a 89,97 dólares."
      },
      {
-      "t": "Ásia, Europa e futuros",
-      "x": "Na Ásia o KOSPI subiu 2,00%, o Hang Seng 1,26%, o Nikkei 0,65% e Xangai 0,58%; a China importou 12,24 milhões de barris diários de petróleo em novembro, seu maior ritmo desde fevereiro, segundo a Reuters. Às 4h52 (Cidade do México) o Euro Stoxx 50 subia 0,41% e o DAX estava estável. Às 4h57 os futuros do Nasdaq 100 subiam 0,40%, os do S&P 500 0,20% e os do Dow estavam estáveis. O Brent de fevereiro subia 0,77% para 90,58 dólares, o cobre 1,10% para 5,61 dólares por libra e o ouro 0,53%."
+      "t": "Ásia e Europa",
+      "x": "Na Ásia o KOSPI subiu 2,00%, o Hang Seng 1,26%, o Nikkei 0,65% e Xangai 0,58%. Na Europa, às 8h52 (Cidade do México) o Euro Stoxx 50 subia 0,25%, o DAX 0,07% e o FTSE caía 0,14%."
      },
      {
       "t": "O que se espera hoje",
-      "x": "Hoje começa a reunião de dois dias do Fed, que decide na quarta, dia 9, às 13h00 (Cidade do México), com uma alta de um quarto de ponto esperada. Às 7h30 sai a balança comercial de outubro nos EUA. Na quarta vence o prazo do relatório trimestral da Nvidia e Broadcom e Adobe divulgam resultados."
+      "x": "Hoje começa a reunião de dois dias do Fed, que decide amanhã às 13h00 (Cidade do México) com uma alta de um quarto de ponto esperada. Amanhã vence o prazo do relatório trimestral da Nvidia e Broadcom e Adobe divulgam resultados. Em 15 de dezembro a União Europeia vota a aprovação do sistema de direção autônoma da Tesla, segundo o BNP Paribas."
      }
     ],
-    "scm": "Se você movimenta carga pelo Golfo Pérsico, confirme rotas e sobretaxas de risco de guerra após os relatos de minas em Ormuz. Se você compra servidores com GPU, peça ao fornecedor o destino final declarado e a licença de exportação: a Nvidia já bloqueia vendas quando duvida do cliente final."
+    "scm": "As importações de computadores, chips e equipamentos de telecomunicações já superam 30% das importações de bens dos EUA: se você disputa capacidade de servidores ou componentes eletrônicos, garanta seus pedidos de 2027. Se você movimenta carga por Ormuz, confirme rotas e sobretaxas de risco de guerra."
    },
    "fuentes": [
     {
-     "t": "Reuters: Wall Street cae por las dudas sobre la IA y Tesla se desploma (7 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html"
+     "t": "Transport Topics: el déficit comercial de EE. UU. se amplía por el auge de importaciones de tecnología (8 dic 2026)",
+     "u": "https://www.ttnews.com/articles/trade-deficit-widens-october"
+    },
+    {
+     "t": "The Tribune: el déficit comercial de bienes y servicios de EE. UU. sube 15% a 120,300 millones de dólares en octubre (8 dic 2026)",
+     "u": "https://www.tribuneindia.com/news/business/us-goods-and-services-trade-deficit-rises-by-15-mom-to-usd-120-3-billion-in-october-2026"
     },
     {
      "t": "Bloomberg: Nvidia bloqueó algunas ventas a Super Micro por dudas sobre el destino final de sus chips (7 dic 2026)",
      "u": "https://finance.yahoo.com/technology/ai/articles/nvidia-blocked-super-micro-deals-232335426.html"
     },
     {
+     "t": "Investing.com: BNP Paribas baja a Tesla a desempeño inferior tras el fin de las pláticas con SpaceX (8 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-cuts-tesla-underperform-145132198.html"
+    },
+    {
      "t": "Reuters: el petróleo se estabiliza porque la preocupación por el exceso de oferta pesa más que el riesgo en Ormuz (8 dic 2026)",
      "u": "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html"
     },
     {
-     "t": "Mr. Supply Chain México: brief nocturno del 7 dic 2026",
-     "u": "https://mrsupplychain.ai/noticias/brief/2026-12-07-nocturno-global/"
-    },
-    {
-     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (8 dic 2026, 04:52–05:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (8 dic 2026, 09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-08-premercado-latam",
+   "id": "2026-12-08-apertura-latam",
    "fecha": "2026-12-08",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "latam",
-   "hora": "05:12 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:10 CDMX",
    "es": {
-    "titular": "El cobre sube 1.1% y el real se fortalece en la madrugada; el miércoles deciden la Fed, Canadá y Brasil",
+    "titular": "El real se debilita 1.5% y el Ibovespa cae 1.1%; el cobre sube 0.6% y el TSX 0.3%",
     "esencial": [
-     "El lunes el Ibovespa cerró en 168,866.78 puntos (−0.83%) y el S&P/TSX de Canadá en 35,298.12 (−0.45%).",
-     "En la madrugada el dólar bajaba 0.43% a 5.66 reales y subía 0.15% a 3,497.90 pesos colombianos; el cobre subía 1.10% a 5.61 dólares por libra.",
-     "Para supply chain: el miércoles deciden la Fed, el Banco de Canadá y el Copom de Brasil; escalona los pagos en reales y dólares canadienses y cotiza el cobre antes de que rebote más."
+     "A las 8:52 CDMX el Ibovespa bajaba 1.05% a 167,092.48 puntos y a las 9:07 CDMX el S&P/TSX de Canadá subía 0.27% a 35,392.96.",
+     "El dólar subía 1.45% a 5.77 reales y 0.36% a 3,505.18 pesos colombianos.",
+     "Para supply chain: con el real en 5.77, revisa tus pagos en reales antes de la decisión del Copom de mañana; el cobre sube 0.6% a 5.58 dólares por libra."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "El lunes el Ibovespa cerró en 168,866.78 puntos (−0.83%) y el S&P/TSX de Canadá en 35,298.12 (−0.45%). En la madrugada el dólar bajaba 0.43% a 5.66 reales y subía 0.15% a 3,497.90 pesos colombianos (5:00 CDMX)."
+      "t": "Cómo abrió",
+      "x": "A las 8:52 CDMX el Ibovespa bajaba 1.05% a 167,092.48 puntos y a las 9:07 CDMX el S&P/TSX de Canadá subía 0.27% a 35,392.96. El dólar subía 1.45% a 5.77 reales y 0.36% a 3,505.18 pesos colombianos."
      },
      {
       "t": "Contexto",
-      "x": "El cobre subía 1.10% a 5.61 dólares por libra, la plata 1.44% y el oro 0.53% a las 4:57 CDMX, y el Brent 0.77% a 90.58 dólares por los reportes de minas en Ormuz. China importó 12.24 millones de barriles diarios de crudo en noviembre, su mayor ritmo desde febrero, según Reuters."
+      "x": "El real fue la moneda más débil de la región, un día antes de las decisiones del Copom de Brasil y de la Fed; las fuentes consultadas no detallan una causa local. El cobre subía 0.60% a 5.58 dólares por libra, la plata 1.07% y el oro 0.75%, y el Brent estaba en 89.97 dólares."
      },
      {
-      "t": "Qué se espera hoy",
-      "x": "Hoy no hay datos importantes en la región. El miércoles 9 deciden la Fed, el Banco de Canadá y el Copom de Brasil."
+      "t": "Qué se espera",
+      "x": "Mañana deciden la Fed (13:00 CDMX), el Banco de Canadá y el Copom de Brasil."
      }
     ],
-    "scm": "Con el cobre rebotando, cotiza hoy tus insumos de cobre del primer trimestre; escalona los pagos en reales y dólares canadienses antes de las decisiones del miércoles."
+    "scm": "Con el real débil, si pagas a proveedores de Brasil en reales, este nivel te favorece; si cobras en reales, cubre el tipo de cambio antes del Copom de mañana."
    },
    "en": {
-    "titular": "Copper rises 1.1% and the real strengthens overnight; the Fed, Canada and Brazil decide on Wednesday",
+    "titular": "The real weakens 1.5% and the Ibovespa falls 1.1%; copper rises 0.6% and the TSX 0.3%",
     "esencial": [
-     "On Monday the Ibovespa closed at 168,866.78 points (−0.83%) and Canada's S&P/TSX at 35,298.12 (−0.45%).",
-     "Overnight the dollar was down 0.43% at 5.66 reais and up 0.15% at 3,497.90 Colombian pesos; copper was up 1.10% at $5.61 per pound.",
-     "For supply chain: on Wednesday the Fed, the Bank of Canada and Brazil’s Copom decide; stagger payments in reais and Canadian dollars and quote copper before it rebounds further."
+     "At 9:52 a.m. ET the Ibovespa was down 1.05% at 167,092.48 points and at 10:07 a.m. ET Canada's S&P/TSX was up 0.27% at 35,392.96.",
+     "The dollar was up 1.45% at 5.77 reais and 0.36% at 3,505.18 Colombian pesos.",
+     "For supply chain: with the real at 5.77, review your payments in reais before tomorrow’s Copom decision; copper rises 0.6% to $5.58 per pound."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "On Monday the Ibovespa closed at 168,866.78 points (−0.83%) and Canada's S&P/TSX at 35,298.12 (−0.45%). Overnight the dollar was down 0.43% at 5.66 reais and up 0.15% at 3,497.90 Colombian pesos (6:00 a.m. ET)."
+      "t": "How it opened",
+      "x": "At 9:52 a.m. ET the Ibovespa was down 1.05% at 167,092.48 points and at 10:07 a.m. ET Canada's S&P/TSX was up 0.27% at 35,392.96. The dollar was up 1.45% at 5.77 reais and 0.36% at 3,505.18 Colombian pesos."
      },
      {
       "t": "Context",
-      "x": "Copper was up 1.10% at $5.61 per pound, silver 1.44% and gold 0.53% at 5:57 a.m. ET, and Brent 0.77% at $90.58 on reports of mines in Hormuz. China imported 12.24 million barrels a day of crude in November, its highest rate since February, according to Reuters."
+      "x": "The real was the region’s weakest currency, one day before the decisions by Brazil’s Copom and the Fed; the sources consulted do not detail a local cause. Copper was up 0.60% at $5.58 per pound, silver 1.07% and gold 0.75%, and Brent stood at $89.97."
      },
      {
-      "t": "What to expect today",
-      "x": "There is no major regional data today. On Wednesday the 9th the Fed, the Bank of Canada and Brazil’s Copom decide."
+      "t": "What to expect",
+      "x": "Tomorrow the Fed (2:00 p.m. ET), the Bank of Canada and Brazil’s Copom decide."
      }
     ],
-    "scm": "With copper rebounding, request quotes today for first-quarter copper inputs; stagger payments in reais and Canadian dollars before Wednesday’s decisions."
+    "scm": "With the real weak, if you pay Brazilian suppliers in reais this level favors you; if you collect in reais, hedge the exchange rate before tomorrow’s Copom."
    },
    "pt": {
-    "titular": "O cobre sobe 1,1% e o real se fortalece na madrugada; na quarta decidem o Fed, o Canadá e o Brasil",
+    "titular": "O real se enfraquece 1,5% e o Ibovespa cai 1,1%; o cobre sobe 0,6% e o TSX 0,3%",
     "esencial": [
-     "Na segunda o Ibovespa fechou em 168.866,78 pontos (−0,83%) e o S&P/TSX do Canadá em 35.298,12 (−0,45%).",
-     "Na madrugada o dólar caía 0,43% para R$ 5,66 e subia 0,15% para 3.497,90 pesos colombianos; o cobre subia 1,10% para 5,61 dólares por libra.",
-     "Para supply chain: na quarta decidem o Fed, o Banco do Canadá e o Copom; escalone os pagamentos em reais e dólares canadenses e cote o cobre antes que suba mais."
+     "Às 8h52 (Cidade do México) o Ibovespa caía 1,05% para 167.092,48 pontos e às 9h07 o S&P/TSX do Canadá subia 0,27% para 35.392,96.",
+     "O dólar subia 1,45% para R$ 5,77 e 0,36% para 3.505,18 pesos colombianos.",
+     "Para supply chain: com o real em 5,77, revise seus pagamentos em reais antes da decisão do Copom de amanhã; o cobre sobe 0,6% para 5,58 dólares por libra."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Na segunda o Ibovespa fechou em 168.866,78 pontos (−0,83%) e o S&P/TSX do Canadá em 35.298,12 (−0,45%). Na madrugada o dólar caía 0,43% para R$ 5,66 e subia 0,15% para 3.497,90 pesos colombianos (5h00 de Cidade do México)."
+      "t": "Como abriu",
+      "x": "Às 8h52 (Cidade do México) o Ibovespa caía 1,05% para 167.092,48 pontos e às 9h07 o S&P/TSX do Canadá subia 0,27% para 35.392,96. O dólar subia 1,45% para R$ 5,77 e 0,36% para 3.505,18 pesos colombianos."
      },
      {
       "t": "Contexto",
-      "x": "O cobre subia 1,10% para 5,61 dólares por libra, a prata 1,44% e o ouro 0,53% às 4h57 (Cidade do México), e o Brent 0,77% para 90,58 dólares pelos relatos de minas em Ormuz. A China importou 12,24 milhões de barris diários de petróleo em novembro, seu maior ritmo desde fevereiro, segundo a Reuters."
+      "x": "O real foi a moeda mais fraca da região, um dia antes das decisões do Copom e do Fed; as fontes consultadas não detalham uma causa local. O cobre subia 0,60% para 5,58 dólares por libra, a prata 1,07% e o ouro 0,75%, e o Brent estava a 89,97 dólares."
      },
      {
-      "t": "O que se espera hoje",
-      "x": "Hoje não há dados importantes na região. Na quarta, dia 9, decidem o Fed, o Banco do Canadá e o Copom."
+      "t": "O que se espera",
+      "x": "Amanhã decidem o Fed (13h00 de Cidade do México), o Banco do Canadá e o Copom."
      }
     ],
-    "scm": "Com o cobre subindo, cote hoje seus insumos de cobre do primeiro trimestre; escalone os pagamentos em reais e dólares canadenses antes das decisões de quarta."
+    "scm": "Com o real fraco, se você paga fornecedores do Brasil em reais, este nível o favorece; se recebe em reais, proteja o câmbio antes do Copom de amanhã."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (8 dic 2026, 04:52–05:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (8 dic 2026, 09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
@@ -193,92 +195,95 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-08-premercado-mexico",
+   "id": "2026-12-08-apertura-mexico",
    "fecha": "2026-12-08",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "mexico",
-   "hora": "05:12 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:10 CDMX",
    "es": {
-    "titular": "El peso se debilita a 19.87 en la madrugada; hoy rige el FIX de 19.7427 y Banxico subasta Cetes",
+    "titular": "El peso abre en 19.89 y el FIX sube a 19.8195; el IPC sube 0.3% con Grupo México",
     "esencial": [
-     "A las 5:07 CDMX el peso estaba en 19.87 por dólar (+0.24% el dólar); el lunes el S&P/BMV IPC cerró en 70,972.50 puntos (−0.82%).",
-     "Hoy rige para pagos el FIX de 19.7427; el índice global del dólar subía 0.14% antes de la decisión de la Fed del miércoles.",
-     "Para supply chain: con el peso en 19.87, el FIX de hoy (19.7427) sale más barato que comprar dólares en el mercado; úsalo para tus pagos y escalona las compras antes de la Fed."
+     "A las 9:07 CDMX el peso estaba en 19.89 por dólar (+0.33% el dólar) y a las 8:47 CDMX el S&P/BMV IPC subía 0.28% a 71,173.55 puntos.",
+     "Banxico fijó el lunes un FIX de 19.8195 (+0.39%), que rige para pagos mañana; hoy rige el de 19.7427.",
+     "Para supply chain: hoy rige el FIX de 19.7427, más barato que el de mañana (19.8195); úsalo para tus pagos en dólares antes de que la Fed decida."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "El lunes el S&P/BMV IPC cerró en 70,972.50 puntos (−0.82%), con Cemex −4.4%, y el peso cerró cerca de 19.82. En la madrugada se debilitó: a las 5:07 CDMX estaba en 19.87 por dólar (+0.24% el dólar)."
+      "t": "Cómo abrió",
+      "x": "A las 9:07 CDMX el peso estaba en 19.89 por dólar (+0.33% el dólar). A las 8:47 CDMX el S&P/BMV IPC subía 0.28% a 71,173.55 puntos: Grupo México +0.8%, mientras Walmex bajaba 0.7% y Cemex 0.3%. Hoy rige para pagos el FIX de 19.7427."
      },
      {
       "t": "Contexto",
-      "x": "El índice global del dólar subía 0.14% y el mercado espera un alza de un cuarto de punto de la Fed el miércoles 9, lo que suele fortalecer al dólar. Los futuros de Wall Street rebotaban y el Brent subía 0.77% por los reportes de minas en Ormuz."
+      "x": "Banxico fijó el lunes un FIX de 19.8195, 7.68 centavos arriba del anterior (+0.39%); el dólar suma tres sesiones al alza frente al peso, según Siker. El índice global del dólar estaba cerca de 104.8, y Siker cita como factores la reunión de la Fed, el petróleo por los riesgos en Ormuz y la incertidumbre sobre el T-MEC."
      },
      {
       "t": "Qué se espera hoy",
-      "x": "Hoy rige para pagos el FIX de 19.7427. Banxico realiza su subasta semanal de Cetes, como cada martes. Mañana, miércoles 9, el INEGI publica la inflación de noviembre y la balanza comercial de octubre, y la Fed decide a las 13:00 CDMX."
+      "x": "Banxico realiza su subasta semanal de Cetes. Mañana rige el FIX de 19.8195, el INEGI publica la inflación de noviembre y la balanza comercial de octubre, y la Fed decide a las 13:00 CDMX."
      }
     ],
-    "scm": "Paga hoy al FIX de 19.7427 en lugar de comprar dólares a 19.87 en el mercado; escalona las compras de dólares de diciembre y evita cerrar montos grandes antes de la Fed del miércoles."
+    "scm": "Hoy rige el FIX de 19.7427 y mañana el de 19.8195: si tienes pagos en dólares esta semana, hazlos hoy al FIX y escalona el resto de las compras de diciembre después de la Fed."
    },
    "en": {
-    "titular": "The peso weakens to 19.87 overnight; today the 19.7427 FIX applies and Banxico auctions Cetes",
+    "titular": "The peso opens at 19.89 and the FIX rises to 19.8195; the IPC rises 0.3% with Grupo México",
     "esencial": [
-     "At 5:07 a.m. Mexico City time the peso stood at 19.87 per dollar (dollar +0.24%); on Monday the S&P/BMV IPC closed at 70,972.50 points (−0.82%).",
-     "Today the 19.7427 FIX applies to payments; the dollar’s global index was up 0.14% ahead of Wednesday’s Fed decision.",
-     "For supply chain: with the peso at 19.87, today’s FIX (19.7427) is cheaper than buying dollars in the market; use it for your payments and stagger purchases before the Fed."
+     "At 9:07 a.m. Mexico City time the peso stood at 19.89 per dollar (dollar +0.33%) and at 8:47 a.m. the S&P/BMV IPC was up 0.28% at 71,173.55 points.",
+     "On Monday Banxico set a FIX of 19.8195 (+0.39%), which applies to payments tomorrow; today the 19.7427 one applies.",
+     "For supply chain: today the 19.7427 FIX applies, cheaper than tomorrow’s (19.8195); use it for your dollar payments before the Fed decides."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "On Monday the S&P/BMV IPC closed at 70,972.50 points (−0.82%), with Cemex −4.4%, and the peso closed near 19.82. It weakened overnight: at 5:07 a.m. Mexico City time it stood at 19.87 per dollar (dollar +0.24%)."
+      "t": "How it opened",
+      "x": "At 9:07 a.m. Mexico City time the peso stood at 19.89 per dollar (dollar +0.33%). At 8:47 a.m. the S&P/BMV IPC was up 0.28% at 71,173.55 points: Grupo México +0.8%, while Walmex fell 0.7% and Cemex 0.3%. Today the 19.7427 FIX applies to payments."
      },
      {
       "t": "Context",
-      "x": "The dollar’s global index was up 0.14% and the market expects a quarter-point Fed hike on Wednesday the 9th, which usually strengthens the dollar. Wall Street futures were rebounding and Brent rose 0.77% on reports of mines in Hormuz."
+      "x": "On Monday Banxico set a FIX of 19.8195, 7.68 cents above the previous one (+0.39%); the dollar has risen for three sessions against the peso, according to Siker. The dollar’s global index stood near 104.8, and Siker cites the Fed meeting, oil on Hormuz risks and uncertainty over the USMCA as factors."
      },
      {
       "t": "What to expect today",
-      "x": "Today the 19.7427 FIX applies to payments. Banxico holds its weekly Cetes auction, as every Tuesday. Tomorrow, Wednesday the 9th, INEGI publishes November inflation and the October trade balance, and the Fed decides at 2:00 p.m. ET."
+      "x": "Banxico holds its weekly Cetes auction. Tomorrow the 19.8195 FIX applies, INEGI publishes November inflation and the October trade balance, and the Fed decides at 2:00 p.m. ET."
      }
     ],
-    "scm": "Pay today at the 19.7427 FIX instead of buying dollars at 19.87 in the market; stagger December dollar purchases and avoid closing large amounts before Wednesday’s Fed."
+    "scm": "Today the 19.7427 FIX applies and tomorrow the 19.8195 one: if you have dollar payments this week, make them today at the FIX and stagger the rest of December purchases after the Fed."
    },
    "pt": {
-    "titular": "O peso se enfraquece para 19,87 na madrugada; hoje vale o FIX de 19,7427 e o Banxico leiloa Cetes",
+    "titular": "O peso abre em 19,89 e o FIX sobe para 19,8195; o IPC sobe 0,3% com o Grupo México",
     "esencial": [
-     "Às 5h07 (Cidade do México) o peso estava em 19,87 por dólar (dólar +0,24%); na segunda o S&P/BMV IPC fechou em 70.972,50 pontos (−0,82%).",
-     "Hoje vale para pagamentos o FIX de 19,7427; o índice global do dólar subia 0,14% antes da decisão do Fed de quarta.",
-     "Para supply chain: com o peso em 19,87, o FIX de hoje (19,7427) sai mais barato que comprar dólares no mercado; use-o para seus pagamentos e escalone as compras antes do Fed."
+     "Às 9h07 (Cidade do México) o peso estava em 19,89 por dólar (dólar +0,33%) e às 8h47 o S&P/BMV IPC subia 0,28% para 71.173,55 pontos.",
+     "Na segunda o Banxico fixou um FIX de 19,8195 (+0,39%), que vale para pagamentos amanhã; hoje vale o de 19,7427.",
+     "Para supply chain: hoje vale o FIX de 19,7427, mais barato que o de amanhã (19,8195); use-o para seus pagamentos em dólares antes que o Fed decida."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Na segunda o S&P/BMV IPC fechou em 70.972,50 pontos (−0,82%), com a Cemex −4,4%, e o peso fechou perto de 19,82. Na madrugada se enfraqueceu: às 5h07 (Cidade do México) estava em 19,87 por dólar (dólar +0,24%)."
+      "t": "Como abriu",
+      "x": "Às 9h07 (Cidade do México) o peso estava em 19,89 por dólar (dólar +0,33%). Às 8h47 o S&P/BMV IPC subia 0,28% para 71.173,55 pontos: Grupo México +0,8%, enquanto o Walmex caía 0,7% e a Cemex 0,3%. Hoje vale para pagamentos o FIX de 19,7427."
      },
      {
       "t": "Contexto",
-      "x": "O índice global do dólar subia 0,14% e o mercado espera uma alta de um quarto de ponto do Fed na quarta, dia 9, o que costuma fortalecer o dólar. Os futuros de Wall Street subiam e o Brent avançava 0,77% pelos relatos de minas em Ormuz."
+      "x": "Na segunda o Banxico fixou um FIX de 19,8195, 7,68 centavos acima do anterior (+0,39%); o dólar soma três sessões em alta frente ao peso, segundo a Siker. O índice global do dólar estava perto de 104,8, e a Siker cita como fatores a reunião do Fed, o petróleo pelos riscos em Ormuz e a incerteza sobre o T-MEC."
      },
      {
       "t": "O que se espera hoje",
-      "x": "Hoje vale para pagamentos o FIX de 19,7427. O Banxico realiza seu leilão semanal de Cetes, como toda terça. Amanhã, quarta, dia 9, o INEGI publica a inflação de novembro e a balança comercial de outubro, e o Fed decide às 13h00 (Cidade do México)."
+      "x": "O Banxico realiza seu leilão semanal de Cetes. Amanhã vale o FIX de 19,8195, o INEGI publica a inflação de novembro e a balança comercial de outubro, e o Fed decide às 13h00 (Cidade do México)."
      }
     ],
-    "scm": "Pague hoje ao FIX de 19,7427 em vez de comprar dólares a 19,87 no mercado; escalone as compras de dólares de dezembro e evite fechar valores grandes antes do Fed de quarta."
+    "scm": "Hoje vale o FIX de 19,7427 e amanhã o de 19,8195: se você tem pagamentos em dólares nesta semana, faça-os hoje ao FIX e escalone o resto das compras de dezembro depois do Fed."
    },
    "fuentes": [
     {
-     "t": "Banxico: tipo de cambio FIX (4 dic 2026: 19.7427)",
-     "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-4-diciembre/"
+     "t": "Siker: el dólar avanza frente al peso al iniciar la reunión de la Fed; FIX del 7 dic de 19.8195 (8 dic 2026)",
+     "u": "https://siker.com.mx/dinero/dolar-hoy-dolar-avanza-frente-al-peso-fed-inicia-reunion/"
     },
     {
-     "t": "INEGI: calendario de difusión de información estadística y geográfica 2026",
-     "u": "https://inegi.org.mx/contenidos/saladeprensa/doc/cal_2026.pdf"
+     "t": "Sinaloa en Línea: precio del dólar hoy 7 de diciembre; el FIX sube a 19.82 (7 dic 2026)",
+     "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-7-diciembre/"
     },
     {
-     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (8 dic 2026, 04:52–05:07 CDMX)",
+     "t": "Yahoo Finance: IPC México (^MXX), 8 dic 2026",
+     "u": "https://finance.yahoo.com/quote/%5EMXX/"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (8 dic 2026, 09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -286,8 +291,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "Wall Street toca su nivel más bajo desde noviembre por los chips y Tesla; el diésel baja 2.9% y la Fed decide el miércoles",
-   "resumen": "El lunes dejó tres señales para supply chain. La inversión en IA pierde impulso: Bloomberg Intelligence recortó cerca de 40% su pronóstico de inversión en centros de datos para 2027–2030 por energía, permisos y proveedores, y Bernstein ya ve el máximo de precios de memoria en 6 a 12 meses. El combustible sigue bajando: el Brent cerró en 89.89 dólares y el diésel cayó 2.9%, porque la AIE prevé exceso de oferta pese a los ataques a petroleros. Y el peso cerró en 19.82 con la Fed por subir tasas el miércoles; mañana rige el FIX de 19.7427.",
+   "titular": "El déficit comercial de EE. UU. sube 15% por las importaciones de IA; el peso abre en 19.89 y el FIX sube a 19.8195",
+   "resumen": "El martes arranca la reunión de la Fed con un rebote moderado en Wall Street. El dato del día para supply chain: el déficit comercial de EE. UU. subió 15% a 120,300 millones de dólares en octubre porque las importaciones de computadoras, chips y equipo de telecomunicaciones subieron 11,800 millones y ya superan 30% de las importaciones de bienes. Nvidia dijo que bloquea ventas cuando duda del cliente final, y en Ormuz hay reportes de minas. En México el peso abre en 19.89, el FIX del lunes fue de 19.8195 y hoy rige el de 19.7427.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -388,8 +393,8 @@
    ]
   },
   "en": {
-   "titular": "Wall Street hits its lowest since November on chips and Tesla; diesel falls 2.9% and the Fed decides on Wednesday",
-   "resumen": "Monday left three signals for supply chain. AI investment is losing momentum: Bloomberg Intelligence cut its 2027–2030 data-center investment forecast by about 40% over power, permitting and suppliers, and Bernstein already sees memory prices peaking in 6 to 12 months. Fuel keeps falling: Brent settled at $89.89 and diesel fell 2.9%, as the IEA expects a surplus despite tanker attacks. And the peso closed at 19.82 with the Fed set to hike on Wednesday; tomorrow the 19.7427 FIX applies.",
+   "titular": "The US trade deficit rises 15% on AI imports; the peso opens at 19.89 and the FIX rises to 19.8195",
+   "resumen": "The Fed meeting starts on Tuesday with a moderate rebound on Wall Street. The supply chain data point of the day: the US trade deficit rose 15% to $120.3 billion in October because imports of computers, chips and telecom equipment rose $11.8 billion and now exceed 30% of goods imports. Nvidia said it blocks sales when it doubts the end customer, and there are reports of mines in Hormuz. In Mexico the peso opens at 19.89, Monday’s FIX was 19.8195 and today the 19.7427 one applies.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -490,8 +495,8 @@
    ]
   },
   "pt": {
-   "titular": "Wall Street atinge o menor nível desde novembro pelos chips e pela Tesla; o diesel cai 2,9% e o Fed decide na quarta",
-   "resumen": "A segunda deixou três sinais para supply chain. O investimento em IA perde impulso: a Bloomberg Intelligence cortou cerca de 40% sua previsão de investimento em data centers para 2027–2030 por energia, licenças e fornecedores, e a Bernstein já vê o pico de preços de memória em 6 a 12 meses. O combustível segue caindo: o Brent fechou a 89,89 dólares e o diesel caiu 2,9%, porque a AIE prevê excesso de oferta apesar dos ataques a petroleiros. E o peso fechou em 19,82 com o Fed prestes a subir juros na quarta; amanhã vale o FIX de 19,7427.",
+   "titular": "O déficit comercial dos EUA sobe 15% pelas importações de IA; o peso abre em 19,89 e o FIX sobe para 19,8195",
+   "resumen": "A reunião do Fed começa na terça com uma alta moderada em Wall Street. O dado do dia para supply chain: o déficit comercial dos EUA subiu 15% para 120,3 bilhões de dólares em outubro porque as importações de computadores, chips e equipamentos de telecomunicações subiram 11,8 bilhões e já superam 30% das importações de bens. A Nvidia disse que bloqueia vendas quando duvida do cliente final, e há relatos de minas em Ormuz. No México o peso abre em 19,89, o FIX de segunda foi de 19,8195 e hoje vale o de 19,7427.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -597,8 +602,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 70972.5,
-   "cambio": -0.82,
+   "valor": 71173.55,
+   "cambio": 0.28,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -606,8 +611,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7222.54,
-   "cambio": -1.02,
+   "valor": 7237.72,
+   "cambio": 0.21,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -615,8 +620,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 23826.04,
-   "cambio": -1.49,
+   "valor": 23920.76,
+   "cambio": 0.4,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -624,8 +629,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 50420.61,
-   "cambio": -0.67,
+   "valor": 50508.14,
+   "cambio": 0.17,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -633,8 +638,8 @@
    "nombre": "Euro Stoxx 50",
    "name_en": "Euro Stoxx 50",
    "grupo": "bolsa",
-   "valor": 6213.92,
-   "cambio": 0.41,
+   "valor": 6203.69,
+   "cambio": 0.25,
    "unidad": "puntos",
    "name_pt": "Euro Stoxx 50"
   },
@@ -660,8 +665,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.87,
-   "cambio": 0.24,
+   "valor": 19.89,
+   "cambio": 0.33,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -669,8 +674,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.086,
-   "cambio": -0.1,
+   "valor": 1.0851,
+   "cambio": -0.18,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -678,8 +683,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 160.55,
-   "cambio": 0.14,
+   "valor": 160.75,
+   "cambio": 0.27,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -687,8 +692,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 82.38,
-   "cambio": 0.97,
+   "valor": 81.8,
+   "cambio": 0.26,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -696,8 +701,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 90.58,
-   "cambio": 0.77,
+   "valor": 89.97,
+   "cambio": 0.09,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -714,8 +719,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3805.0,
-   "cambio": 0.53,
+   "valor": 3813.0,
+   "cambio": 0.75,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -723,8 +728,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.61,
-   "cambio": 1.1,
+   "valor": 5.58,
+   "cambio": 0.6,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -732,8 +737,8 @@
    "nombre": "Treasury 10 años",
    "name_en": "10-yr Treasury",
    "grupo": "bono",
-   "valor": 5.0,
-   "cambio": -2,
+   "valor": 5.01,
+   "cambio": 0,
    "unidad": "%",
    "name_pt": "Título do Tesouro 10 anos"
   },
@@ -759,8 +764,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 47754.22,
-   "cambio": 0.74,
+   "valor": 46839.33,
+   "cambio": -1.19,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
@@ -783,6 +788,12 @@
    "es": "INEGI: inflación de noviembre y balanza comercial de octubre; resultados de Broadcom",
    "en": "INEGI: November inflation and October trade balance; Broadcom earnings",
    "pt": "INEGI: inflação de novembro e balança comercial de outubro; resultados da Broadcom"
+  },
+  {
+   "fecha": "2026-12-09",
+   "es": "Rige para pagos el FIX de 19.8195",
+   "en": "The 19.8195 FIX applies to payments",
+   "pt": "Vale para pagamentos o FIX de 19,8195"
   },
   {
    "fecha": "2026-12-10",
