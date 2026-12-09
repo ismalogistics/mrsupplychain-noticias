@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-08-nocturno-global",
+   "fecha": "2026-12-08",
+   "momento": "nocturno",
+   "mercado": "global",
+   "titular_es": "Futuros a la baja en la víspera de la Fed; Lululemon cae 7% y Synopsys sube 6.5% fuera de horario",
+   "titular_en": "Futures slip on the eve of the Fed; Lululemon falls 7% and Synopsys rises 6.5% after hours",
+   "titular_pt": "Futuros em queda na véspera do Fed; Lululemon cai 7% e Synopsys sobe 6,5% fora do horário"
+  },
+  {
+   "id": "2026-12-08-nocturno-latam",
+   "fecha": "2026-12-08",
+   "momento": "nocturno",
+   "mercado": "latam",
+   "titular_es": "El real se debilita a 5.71 en la víspera del Copom, el Banco de Canadá y la Fed",
+   "titular_en": "The real weakens to 5.71 on the eve of Copom, the Bank of Canada and the Fed",
+   "titular_pt": "O real se enfraquece a 5,71 na véspera do Copom, do Banco do Canadá e do Fed"
+  },
+  {
+   "id": "2026-12-08-nocturno-mexico",
+   "fecha": "2026-12-08",
+   "momento": "nocturno",
+   "mercado": "mexico",
+   "titular_es": "El peso en 19.84 en la víspera de la Fed; a las 6:00 sale la inflación de noviembre",
+   "titular_en": "The peso at 19.84 on the eve of the Fed; November inflation comes out at 6:00 a.m.",
+   "titular_pt": "O peso em 19,84 na véspera do Fed; às 6h00 sai a inflação de novembro"
+  },
+  {
    "id": "2026-12-08-cierre-global",
    "fecha": "2026-12-08",
    "momento": "cierre",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC sube 0.2% y el peso opera en 19.72; hoy rige el FIX de 19.7203 y mañana el de 19.6598",
    "titular_en": "The IPC rises 0.2% and the peso trades at 19.72; today the 19.7203 FIX applies and tomorrow the 19.6598 one",
    "titular_pt": "O IPC sobe 0,2% e o peso opera em 19,72; hoje vale o FIX de 19,7203 e amanhã o de 19,6598"
-  },
-  {
-   "id": "2026-11-30-premercado-global",
-   "fecha": "2026-11-30",
-   "momento": "premercado",
-   "mercado": "global",
-   "titular_es": "Asia vuela con la IA (Corea +6.2%, Nikkei arriba de 60,000) y la OPEP+ deja para junio sus cuotas de 2027",
-   "titular_en": "Asia soars on AI (Korea +6.2%, Nikkei above 60,000) and OPEC+ pushes its 2027 quotas to June",
-   "titular_pt": "A Ásia dispara com a IA (Coreia +6,2%, Nikkei acima de 60.000) e a OPEP+ deixa para junho suas cotas de 2027"
-  },
-  {
-   "id": "2026-11-30-premercado-latam",
-   "fecha": "2026-11-30",
-   "momento": "premercado",
-   "mercado": "latam",
-   "titular_es": "América Latina abre la semana con el dólar fuerte y la OPEP+ sin acuerdo de cuotas para 2027",
-   "titular_en": "Latin America opens the week with a strong dollar and OPEC+ without a 2027 quota deal",
-   "titular_pt": "A América Latina abre a semana com o dólar forte e a OPEP+ sem acordo de cotas para 2027"
-  },
-  {
-   "id": "2026-11-30-premercado-mexico",
-   "fecha": "2026-11-30",
-   "momento": "premercado",
-   "mercado": "mexico",
-   "titular_es": "El peso abre la semana en 19.71; hoy rige el FIX de 19.7203 y el del viernes bajó a 19.6598",
-   "titular_en": "The peso opens the week at 19.71; today the 19.7203 FIX applies and Friday’s fell to 19.6598",
-   "titular_pt": "O peso abre a semana em 19,71; hoje vale o FIX de 19,7203 e o de sexta caiu para 19,6598"
   }
  ]
 }
