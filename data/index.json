@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-09-apertura-global",
+   "fecha": "2026-12-09",
+   "momento": "apertura",
+   "mercado": "global",
+   "titular_es": "Los chips rebotan 2.5% y Wall Street abre arriba el día de la Fed; Micron sube más de 8% y el Banco de Canadá sube a 2.75%",
+   "titular_en": "Chips rebound 2.5% and Wall Street opens higher on Fed day; Micron rises more than 8% and the Bank of Canada hikes to 2.75%",
+   "titular_pt": "Os chips sobem 2,5% e Wall Street abre em alta no dia do Fed; a Micron sobe mais de 8% e o Banco do Canadá eleva para 2,75%"
+  },
+  {
+   "id": "2026-12-09-apertura-latam",
+   "fecha": "2026-12-09",
+   "momento": "apertura",
+   "mercado": "latam",
+   "titular_es": "El Banco de Canadá sube a 2.75% y señala pausa; el Ibovespa sube 0.6% y el real se fortalece a 5.68 antes del Copom",
+   "titular_en": "The Bank of Canada hikes to 2.75% and signals a pause; the Ibovespa rises 0.6% and the real firms to 5.68 ahead of Copom",
+   "titular_pt": "O Banco do Canadá sobe para 2,75% e sinaliza pausa; o Ibovespa sobe 0,6% e o real se fortalece para 5,68 antes do Copom"
+  },
+  {
+   "id": "2026-12-09-apertura-mexico",
+   "fecha": "2026-12-09",
+   "momento": "apertura",
+   "mercado": "mexico",
+   "titular_es": "La inflación sube a 3.88% en noviembre por la luz y el jitomate, pero la subyacente baja a 3.65%; el peso se fortalece a 19.77",
+   "titular_en": "Inflation rises to 3.88% in November on electricity and tomatoes, but core falls to 3.65%; the peso firms to 19.77",
+   "titular_pt": "A inflação sobe para 3,88% em novembro pela energia elétrica e pelo tomate, mas o núcleo cai para 3,65%; o peso se fortalece para 19,77"
+  },
+  {
    "id": "2026-12-09-premercado-global",
    "fecha": "2026-12-09",
    "momento": "premercado",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC cierra con +0.40% y el peso en 19.68; el FIX sube a 19.7268, su nivel más alto en 12 meses",
    "titular_en": "The IPC closes +0.40% and the peso at 19.68; the FIX rises to 19.7268, its highest in 12 months",
    "titular_pt": "O IPC fecha com +0,40% e o peso em 19,68; o FIX sobe para 19,7268, maior nível em 12 meses"
-  },
-  {
-   "id": "2026-11-30-mediodia-global",
-   "fecha": "2026-11-30",
-   "momento": "mediodia",
-   "mercado": "global",
-   "titular_es": "Los chips amplían su rebote (+3.6%) y Nvidia pasa a terreno positivo; el Brent va por una caída de 18% en noviembre",
-   "titular_en": "Chips extend their rebound (+3.6%) and Nvidia turns positive; Brent heads for an 18% drop in November",
-   "titular_pt": "Os chips ampliam o repique (+3,6%) e a Nvidia passa ao positivo; o Brent caminha para queda de 18% em novembro"
-  },
-  {
-   "id": "2026-11-30-mediodia-latam",
-   "fecha": "2026-11-30",
-   "momento": "mediodia",
-   "mercado": "latam",
-   "titular_es": "El Ibovespa amplía su alza a 0.6%, pero el real se debilita a 5.57; el peso colombiano cede 0.9%",
-   "titular_en": "The Ibovespa extends its gain to 0.6%, but the real weakens to 5.57; the Colombian peso slips 0.9%",
-   "titular_pt": "O Ibovespa amplia a alta para 0,6%, mas o real se enfraquece para 5,57; o peso colombiano cede 0,9%"
-  },
-  {
-   "id": "2026-11-30-mediodia-mexico",
-   "fecha": "2026-11-30",
-   "momento": "mediodia",
-   "mercado": "mexico",
-   "titular_es": "El IPC pasa a terreno negativo (−0.2%) con Grupo México y Walmex; el peso se debilita a 19.73",
-   "titular_en": "The IPC turns negative (−0.2%) on Grupo México and Walmex; the peso weakens to 19.73",
-   "titular_pt": "O IPC passa ao negativo (−0,2%) com Grupo México e Walmex; o peso se enfraquece para 19,73"
   }
  ]
 }

@@ -1,198 +1,204 @@
 {
- "actualizado": "2026-12-09T11:10:56Z",
- "momento": "premercado",
+ "actualizado": "2026-12-09T15:10:53Z",
+ "momento": "apertura",
  "briefs": {
   "global": {
-   "id": "2026-12-09-premercado-global",
+   "id": "2026-12-09-apertura-global",
    "fecha": "2026-12-09",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "global",
-   "hora": "05:07 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:10 CDMX",
    "es": {
-    "titular": "Los futuros del Nasdaq caen 0.9% y los chips vuelven a la venta el día de la Fed; el Nikkei baja 1.1%",
+    "titular": "Los chips rebotan 2.5% y Wall Street abre arriba el día de la Fed; Micron sube más de 8% y el Banco de Canadá sube a 2.75%",
     "esencial": [
-     "A las 4:57 CDMX los futuros del Nasdaq 100 bajaban 0.91%, los del S&P 500 0.53% y los del Dow 0.41%; en Asia el Nikkei cerró con −1.10% y el KOSPI con −1.27%.",
-     "Hoy a las 13:00 CDMX la Fed decide y se espera un alza de un cuarto de punto; antes, a las 8:45 CDMX, el Banco de Canadá, con un alza esperada a 2.75%.",
-     "Para supply chain: los inventarios de crudo, gasolina y diésel en EE. UU. subieron más de lo esperado según el API y el diésel en futuros baja 1.4%; mantén la presión para que bajen los recargos de combustible."
+     "A las 9:07 CDMX el S&P 500 subía 0.30% a 7,278.81, el Nasdaq 0.43% y el Dow 0.25%; el índice de semiconductores subía 2.54%, con Nvidia +2.0% y Micron más de 8%.",
+     "El Banco de Canadá subió su tasa un cuarto de punto a 2.75% y quitó la frase de que podría subirla más; la Fed decide a las 13:00 CDMX con un alza esperada de un cuarto de punto.",
+     "Para supply chain: los futuros traían caídas de casi 1% y el mercado abrió al alza; no tomes decisiones de compra de dólares o de inventario antes de las 13:00 CDMX."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "El martes el S&P 500 cerró con +0.48% en 7,257.08, el Nasdaq con +0.84% en 24,026.11 y el Dow con +0.63% en 50,738.80. Después del cierre Lululemon cayó 6% en operaciones fuera de horario tras bajar 9% sus ventas y recortar su pronóstico anual, según Yahoo Finance. El Instituto Americano del Petróleo (API) reportó alzas de 2.23 millones de barriles en crudo, 5.15 millones en gasolina y 5.06 millones en destilados, más de lo esperado. FedEx pidió un reembolso de 3,300 millones de dólares en aranceles que la Suprema Corte invalidó, según Simply Wall St. Trump criticó a la Fed en la víspera de la decisión, según Bloomberg citado por Yahoo Finance."
+      "t": "Cómo abrió",
+      "x": "Los futuros y la noche de Nasdaq traían caídas (Nasdaq 100 −0.91% a las 4:57 CDMX), pero el mercado abrió arriba: a las 9:07 CDMX el S&P 500 subía 0.30% a 7,278.81, el Nasdaq 0.43% a 24,129.03 y el Dow 0.25% a 50,865.24; el VIX bajaba 4.4% a 20.9. El índice de semiconductores subía 2.54%: Nvidia +2.0% antes de entregar hoy su reporte trimestral 10-Q, que va en camino para antes de las 16:30 CDMX, y Micron más de 8% porque venció la restricción de dos años a sus recompras de acciones ligada a los apoyos de la Ley CHIPS, según Yahoo Finance. Adobe bajaba 3.8% y Lululemon 1.5%. El bitcoin subía 7% a 50,639 dólares. El Treasury a 10 años bajaba a 4.98% y el Brent de febrero subía 0.54% a 91.24 dólares. El Banco de Canadá subió su tasa a 2.75%."
      },
      {
-      "t": "La noche en EE. UU., Asia, Europa y futuros",
-      "x": "En la sesión nocturna volvió la rotación fuera de la tecnología: el ETF de semiconductores SOXX bajaba cerca de 2%, según Yahoo Finance (con poco volumen, como toda la noche). A las 4:57 CDMX los futuros del Nasdaq 100 bajaban 0.91%, los del S&P 500 0.53% y los del Dow 0.41%; el VIX subía a 22.8. En Asia el Nikkei cerró con −1.10% en 59,354.99, el KOSPI con −1.27%, el Hang Seng con +0.41% y Shanghái con +0.96%. A las 4:52 CDMX el Euro Stoxx 50 subía 0.18% y el DAX 0.59%. El Brent de febrero bajaba 0.57% a 90.23 dólares, el WTI 0.29% a 82.05 y el diésel en futuros 1.42% a 3.36 dólares por galón; el oro subía 0.20% y el cobre 0.65% a 5.62 dólares por libra. El Treasury a 10 años seguía abajo de 5% y el bitcoin subía 2.7% a 48,578 dólares."
+      "t": "Asia y Europa",
+      "x": "En Asia el Nikkei cerró con −1.10% en 59,354.99 y el KOSPI con −1.27% en 5,260.88, mientras el Hang Seng subió 0.41% y Shanghái 0.96%. A las 8:52 CDMX el Euro Stoxx 50 subía 0.73% a 6,219.12, el DAX 1.10% y el CAC 40 0.83%."
      },
      {
       "t": "Qué se espera hoy",
-      "x": "A las 8:45 CDMX decide el Banco de Canadá (tasa en 2.50%; se espera alza a 2.75%). A las 9:30 CDMX salen los inventarios oficiales de petróleo de la EIA. A las 13:00 CDMX la Fed anuncia su decisión, con un alza esperada de un cuarto de punto a un rango de 4.00% a 4.25%, y luego habla Kevin Warsh; el mercado vigilará sus proyecciones de tasas para 2027. Hoy vence el plazo de Nvidia para entregar su reporte trimestral y por la tarde reportan Broadcom y Adobe. El Copom de Brasil decide al cierre. Mañana sale la inflación de noviembre en EE. UU."
+      "x": "A las 9:30 CDMX salen los inventarios oficiales de petróleo de la EIA. A las 13:00 CDMX la Fed anuncia su decisión, con un alza esperada de un cuarto de punto a un rango de 4.00% a 4.25%, y a las 13:30 habla Kevin Warsh. Nvidia debe entregar hoy su 10-Q y Broadcom reporta después del cierre. El Copom de Brasil decide al cierre. Mañana sale la inflación de noviembre en EE. UU."
      }
     ],
-    "scm": "Los inventarios de diésel en EE. UU. subieron 5.06 millones de barriles según el API y el diésel en futuros baja 1.4%: mantén la presión para que bajen los recargos de combustible. Si importaste bajo los aranceles que invalidó la Suprema Corte, revisa con tu agente aduanal si te toca reembolso, como pidió FedEx."
+    "scm": "El Banco de Canadá subió a 2.75% y quitó la señal de más alzas; la Fed decide a las 13:00 CDMX. Espera a la decisión para cerrar compras de dólares o de inventario financiado. Si compras memoria, Micron tiene caja para recompras pero eso no cambia la escasez: mantén tus contratos de 2027."
    },
    "en": {
-    "titular": "Nasdaq futures fall 0.9% and chips are sold again on Fed day; the Nikkei falls 1.1%",
+    "titular": "Chips rebound 2.5% and Wall Street opens higher on Fed day; Micron rises more than 8% and the Bank of Canada hikes to 2.75%",
     "esencial": [
-     "At 5:57 a.m. ET Nasdaq 100 futures were down 0.91%, S&P 500 futures 0.53% and Dow futures 0.41%; in Asia the Nikkei closed −1.10% and the KOSPI −1.27%.",
-     "Today at 2:00 p.m. ET the Fed decides and a quarter-point hike is expected; earlier, at 9:45 a.m. ET, the Bank of Canada, with a hike to 2.75% expected.",
-     "For supply chain: US crude, gasoline and diesel inventories rose more than expected according to the API and diesel futures fall 1.4%; keep pushing for lower fuel surcharges."
+     "At 10:07 a.m. ET the S&P 500 was up 0.30% at 7,278.81, the Nasdaq 0.43% and the Dow 0.25%; the semiconductor index rose 2.54%, with Nvidia +2.0% and Micron more than 8%.",
+     "The Bank of Canada raised its rate a quarter point to 2.75% and dropped the line that it could raise it further; the Fed decides at 2:00 p.m. ET with a quarter-point hike expected.",
+     "For supply chain: futures pointed to losses of almost 1% and the market opened higher; do not make dollar-buying or inventory decisions before 2:00 p.m. ET."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "On Tuesday the S&P 500 closed +0.48% at 7,257.08, the Nasdaq +0.84% at 24,026.11 and the Dow +0.63% at 50,738.80. After the close Lululemon fell 6% in extended trading after its sales dropped 9% and it cut its full-year outlook, according to Yahoo Finance. The American Petroleum Institute (API) reported builds of 2.23 million barrels in crude, 5.15 million in gasoline and 5.06 million in distillates, more than expected. FedEx sought a $3.3 billion refund of tariffs the Supreme Court invalidated, according to Simply Wall St. Trump criticized the Fed on the eve of the decision, according to Bloomberg as cited by Yahoo Finance."
+      "t": "How it opened",
+      "x": "Futures and the Nasdaq overnight session pointed lower (Nasdaq 100 −0.91% at 5:57 a.m. ET), but the market opened higher: at 10:07 a.m. ET the S&P 500 was up 0.30% at 7,278.81, the Nasdaq 0.43% at 24,129.03 and the Dow 0.25% at 50,865.24; the VIX fell 4.4% to 20.9. The semiconductor index rose 2.54%: Nvidia +2.0% ahead of filing its 10-Q quarterly report today, which is on track for before 5:30 p.m. ET, and Micron more than 8% because a two-year restriction on its share buybacks tied to CHIPS Act funding expired, according to Yahoo Finance. Adobe fell 3.8% and Lululemon 1.5%. Bitcoin rose 7% to $50,639. The 10-year Treasury fell to 4.98% and February Brent rose 0.54% to $91.24. The Bank of Canada raised its rate to 2.75%."
      },
      {
-      "t": "The US overnight, Asia, Europe and futures",
-      "x": "In the overnight session the rotation out of tech returned: the SOXX semiconductor ETF was down nearly 2%, according to Yahoo Finance (on thin volume, like the whole night). At 5:57 a.m. ET Nasdaq 100 futures were down 0.91%, S&P 500 futures 0.53% and Dow futures 0.41%; the VIX rose to 22.8. In Asia the Nikkei closed −1.10% at 59,354.99, the KOSPI −1.27%, the Hang Seng +0.41% and Shanghai +0.96%. At 5:52 a.m. ET the Euro Stoxx 50 was up 0.18% and the DAX 0.59%. February Brent was down 0.57% at $90.23, WTI 0.29% at $82.05 and diesel futures 1.42% at $3.36 a gallon; gold rose 0.20% and copper 0.65% to $5.62 per pound. The 10-year Treasury stayed below 5% and bitcoin rose 2.7% to $48,578."
+      "t": "Asia and Europe",
+      "x": "In Asia the Nikkei closed −1.10% at 59,354.99 and the KOSPI −1.27% at 5,260.88, while the Hang Seng rose 0.41% and Shanghai 0.96%. At 9:52 a.m. ET the Euro Stoxx 50 was up 0.73% at 6,219.12, the DAX 1.10% and the CAC 40 0.83%."
      },
      {
       "t": "What to expect today",
-      "x": "At 9:45 a.m. ET the Bank of Canada decides (rate at 2.50%; a hike to 2.75% is expected). At 10:30 a.m. ET the EIA releases official oil inventories. At 2:00 p.m. ET the Fed announces its decision, with a quarter-point hike to a 4.00% to 4.25% range expected, followed by Kevin Warsh’s press conference; the market will watch its 2027 rate projections. Today is Nvidia’s deadline to file its quarterly report, and Broadcom and Adobe report in the afternoon. Brazil’s Copom decides after the close. US November inflation comes out tomorrow."
+      "x": "At 10:30 a.m. ET the EIA releases official oil inventories. At 2:00 p.m. ET the Fed announces its decision, with a quarter-point hike to a 4.00% to 4.25% range expected, and at 2:30 p.m. Kevin Warsh speaks. Nvidia must file its 10-Q today and Broadcom reports after the close. Brazil’s Copom decides after the close. US November inflation comes out tomorrow."
      }
     ],
-    "scm": "US diesel inventories rose 5.06 million barrels according to the API and diesel futures fall 1.4%: keep pushing for lower fuel surcharges. If you imported under the tariffs the Supreme Court invalidated, check with your customs broker whether you are owed a refund, as FedEx requested."
+    "scm": "The Bank of Canada hiked to 2.75% and dropped the signal of more hikes; the Fed decides at 2:00 p.m. ET. Wait for the decision before closing dollar purchases or financed inventory. If you buy memory, Micron has cash for buybacks but that does not change the shortage: keep your 2027 contracts."
    },
    "pt": {
-    "titular": "Os futuros do Nasdaq caem 0,9% e os chips voltam a ser vendidos no dia do Fed; o Nikkei cai 1,1%",
+    "titular": "Os chips sobem 2,5% e Wall Street abre em alta no dia do Fed; a Micron sobe mais de 8% e o Banco do Canadá eleva para 2,75%",
     "esencial": [
-     "Às 4h57 (Cidade do México) os futuros do Nasdaq 100 caíam 0,91%, os do S&P 500 0,53% e os do Dow 0,41%; na Ásia o Nikkei fechou com −1,10% e o KOSPI com −1,27%.",
-     "Hoje às 13h (Cidade do México) o Fed decide e espera-se uma alta de um quarto de ponto; antes, às 8h45, o Banco do Canadá, com alta esperada para 2,75%.",
-     "Para supply chain: os estoques de petróleo, gasolina e diesel nos EUA subiram mais que o esperado segundo o API e o diesel em futuros cai 1,4%; mantenha a pressão para que as sobretaxas de combustível baixem."
+     "Às 9h07 (Cidade do México) o S&P 500 subia 0,30% para 7.278,81, o Nasdaq 0,43% e o Dow 0,25%; o índice de semicondutores subia 2,54%, com Nvidia +2,0% e Micron mais de 8%.",
+     "O Banco do Canadá subiu sua taxa em um quarto de ponto para 2,75% e tirou a frase de que poderia subi-la mais; o Fed decide às 13h (Cidade do México) com alta esperada de um quarto de ponto.",
+     "Para supply chain: os futuros indicavam quedas de quase 1% e o mercado abriu em alta; não tome decisões de compra de dólares ou de estoque antes das 13h (Cidade do México)."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Na terça o S&P 500 fechou com +0,48% em 7.257,08, o Nasdaq com +0,84% em 24.026,11 e o Dow com +0,63% em 50.738,80. Após o fechamento a Lululemon caiu 6% no pós-mercado depois que suas vendas caíram 9% e ela cortou a previsão anual, segundo o Yahoo Finance. O Instituto Americano do Petróleo (API) reportou altas de 2,23 milhões de barris em petróleo, 5,15 milhões em gasolina e 5,06 milhões em destilados, mais que o esperado. A FedEx pediu um reembolso de 3,3 bilhões de dólares em tarifas que a Suprema Corte invalidou, segundo a Simply Wall St. Trump criticou o Fed na véspera da decisão, segundo a Bloomberg citada pelo Yahoo Finance."
+      "t": "Como abriu",
+      "x": "Os futuros e a noite da Nasdaq indicavam quedas (Nasdaq 100 −0,91% às 4h57, Cidade do México), mas o mercado abriu em alta: às 9h07 o S&P 500 subia 0,30% para 7.278,81, o Nasdaq 0,43% para 24.129,03 e o Dow 0,25% para 50.865,24; o VIX caía 4,4% para 20,9. O índice de semicondutores subia 2,54%: Nvidia +2,0% antes de entregar hoje seu relatório trimestral 10-Q, que deve sair antes das 16h30 (Cidade do México), e Micron mais de 8% porque venceu a restrição de dois anos às suas recompras de ações ligada aos apoios da Lei CHIPS, segundo o Yahoo Finance. A Adobe caía 3,8% e a Lululemon 1,5%. O bitcoin subia 7% para 50.639 dólares. O Treasury de 10 anos caía para 4,98% e o Brent de fevereiro subia 0,54% para 91,24 dólares. O Banco do Canadá subiu sua taxa para 2,75%."
      },
      {
-      "t": "A noite nos EUA, Ásia, Europa e futuros",
-      "x": "Na sessão noturna voltou a rotação para fora da tecnologia: o ETF de semicondutores SOXX caía cerca de 2%, segundo o Yahoo Finance (com pouco volume, como toda a noite). Às 4h57 (Cidade do México) os futuros do Nasdaq 100 caíam 0,91%, os do S&P 500 0,53% e os do Dow 0,41%; o VIX subia para 22,8. Na Ásia o Nikkei fechou com −1,10% em 59.354,99, o KOSPI com −1,27%, o Hang Seng com +0,41% e Xangai com +0,96%. Às 4h52 o Euro Stoxx 50 subia 0,18% e o DAX 0,59%. O Brent de fevereiro caía 0,57% para 90,23 dólares, o WTI 0,29% para 82,05 e o diesel em futuros 1,42% para 3,36 dólares por galão; o ouro subia 0,20% e o cobre 0,65% para 5,62 dólares por libra. O Treasury de 10 anos seguia abaixo de 5% e o bitcoin subia 2,7% para 48.578 dólares."
+      "t": "Ásia e Europa",
+      "x": "Na Ásia o Nikkei fechou com −1,10% em 59.354,99 e o KOSPI com −1,27% em 5.260,88, enquanto o Hang Seng subiu 0,41% e Xangai 0,96%. Às 8h52 (Cidade do México) o Euro Stoxx 50 subia 0,73% para 6.219,12, o DAX 1,10% e o CAC 40 0,83%."
      },
      {
       "t": "O que se espera hoje",
-      "x": "Às 8h45 (Cidade do México) decide o Banco do Canadá (taxa em 2,50%; espera-se alta para 2,75%). Às 9h30 saem os estoques oficiais de petróleo da EIA. Às 13h o Fed anuncia sua decisão, com alta esperada de um quarto de ponto para uma faixa de 4,00% a 4,25%, e depois fala Kevin Warsh; o mercado vai observar suas projeções de juros para 2027. Hoje vence o prazo da Nvidia para entregar seu relatório trimestral e à tarde reportam Broadcom e Adobe. O Copom decide após o fechamento. Amanhã sai a inflação de novembro nos EUA."
+      "x": "Às 9h30 (Cidade do México) saem os estoques oficiais de petróleo da EIA. Às 13h o Fed anuncia sua decisão, com alta esperada de um quarto de ponto para uma faixa de 4,00% a 4,25%, e às 13h30 fala Kevin Warsh. A Nvidia deve entregar hoje seu 10-Q e a Broadcom reporta após o fechamento. O Copom decide após o fechamento. Amanhã sai a inflação de novembro nos EUA."
      }
     ],
-    "scm": "Os estoques de diesel nos EUA subiram 5,06 milhões de barris segundo o API e o diesel em futuros cai 1,4%: mantenha a pressão para que as sobretaxas de combustível baixem. Se você importou sob as tarifas que a Suprema Corte invalidou, verifique com seu despachante se tem direito a reembolso, como pediu a FedEx."
+    "scm": "O Banco do Canadá subiu para 2,75% e tirou o sinal de mais altas; o Fed decide às 13h (Cidade do México). Espere a decisão para fechar compras de dólares ou de estoque financiado. Se você compra memória, a Micron tem caixa para recompras, mas isso não muda a escassez: mantenha seus contratos de 2027."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: los futuros de Dow, S&P 500 y Nasdaq caen antes de la decisión de la Fed (9 dic 2026)",
+     "t": "Yahoo Finance: Nvidia apunta a cortar cinco días de baja mientras espera su reporte 10-Q; Micron sube más de 8% (9 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-5-day-losing-streak-as-investors-await-financial-10-q-report-130215904.html"
+    },
+    {
+     "t": "AFP: las bolsas se mantienen estables y el dólar titubea antes de la decisión de la Fed (9 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stocks-diverge-dollar-edges-fed-113057879.html"
+    },
+    {
+     "t": "BNN Bloomberg: el Banco de Canadá sube su tasa a 2.75% y dice que está bien posicionado para manejar los riesgos (9 dic 2026)",
+     "u": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks/"
+    },
+    {
+     "t": "Bloomberg: el Banco de Canadá sube a 2.75% y ve apropiada una postura neutral (9 dic 2026)",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-09/bank-of-canada-hikes-to-2-75-sees-neutral-stance-appropriate"
+    },
+    {
+     "t": "Yahoo Finance: el bitcoin vuelve hacia 50,000 dólares (9 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/article/bitcoin-races-back-toward-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-144229890.html"
+    },
+    {
+     "t": "Yahoo Finance: Lululemon cae por menores ventas y pronóstico; sale del negocio de calzado (9 dic 2026)",
      "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
     },
     {
-     "t": "InvestorsHub: los futuros bajan antes del plazo de Nvidia, el reporte de Broadcom y la Fed (9 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-decline-ahead-101754374.html"
-    },
-    {
-     "t": "InvestorsHub: el petróleo se mantiene estable porque los inventarios de EE. UU. compensan los riesgos en Medio Oriente (9 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-prices-hold-steady-rising-102026778.html"
-    },
-    {
-     "t": "Simply Wall St: FedEx pide un reembolso de aranceles de 3,300 millones de dólares tras el fallo de la Suprema Corte (9 dic 2026)",
-     "u": "https://finance.yahoo.com/economy/policy/articles/fedex-fdx-seeks-3-3-061800389.html"
-    },
-    {
-     "t": "Mr. Supply Chain México: brief nocturno del 8 dic 2026",
-     "u": "https://mrsupplychain.ai/noticias/brief/2026-12-08-nocturno-global/"
-    },
-    {
-     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (9 dic 2026, 04:52–05:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (9 dic 2026, 09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-09-premercado-latam",
+   "id": "2026-12-09-apertura-latam",
    "fecha": "2026-12-09",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "latam",
-   "hora": "05:07 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:10 CDMX",
    "es": {
-    "titular": "Día de bancos centrales en América: el Banco de Canadá subiría a 2.75% y el Copom mantendría la Selic en 13.75%",
+    "titular": "El Banco de Canadá sube a 2.75% y señala pausa; el Ibovespa sube 0.6% y el real se fortalece a 5.68 antes del Copom",
     "esencial": [
-     "El martes el Ibovespa cerró con −0.68% en 167,726.17 puntos y el S&P/TSX de Canadá con +0.36% en 35,425.11.",
-     "A las 5:07 CDMX el dólar estaba en 5.71 reales (−0.03%) y 3,492.53 pesos colombianos (−0.27%); el cobre subía 0.65% a 5.62 dólares por libra.",
-     "Para supply chain: hoy deciden el Banco de Canadá (8:45 CDMX), la Fed (13:00 CDMX) y el Copom (al cierre en Brasil); no cierres compras grandes en reales o dólares canadienses antes de las decisiones."
+     "El Banco de Canadá subió su tasa un cuarto de punto a 2.75%, su segunda alza seguida, y quitó la frase de que podría subirla más, según BNN Bloomberg.",
+     "A las 8:52 CDMX el Ibovespa subía 0.62% a 168,761.55 y a las 9:07 CDMX el S&P/TSX 0.74%; el dólar bajaba 0.61% a 5.68 reales y 0.22% a 3,484.93 pesos colombianos.",
+     "Para supply chain: el cobre sube 1.7% a 5.68 dólares por libra; si compras insumos de cobre, cotiza hoy con precio tope antes de que la Fed mueva al dólar."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "El martes el Ibovespa cerró con −0.68% en 167,726.17 puntos y el S&P/TSX con +0.36% en 35,425.11. El ETF de Chile bajó 0.72% y el de Perú subió 0.38%. En la noche las monedas se movieron poco: a las 5:07 CDMX el dólar estaba en 5.71 reales (−0.03%) y 3,492.53 pesos colombianos (−0.27%); el sol peruano cotizaba en 3.45 y el peso chileno en 1,028."
+      "t": "Cómo abrió",
+      "x": "A las 8:52 CDMX el Ibovespa subía 0.62% a 168,761.55 puntos y a las 9:07 CDMX el S&P/TSX de Canadá 0.74% a 35,687.64. El dólar bajaba 0.61% a 5.68 reales y 0.22% a 3,484.93 pesos colombianos, y subía 0.22% a 1.428 dólares canadienses tras la decisión del Banco de Canadá. El cobre subía 1.73% a 5.68 dólares por libra y la plata 1.9%."
      },
      {
       "t": "Contexto",
-      "x": "Los futuros de Wall Street bajan antes de la Fed, que subiría su tasa un cuarto de punto. El cobre subía 0.65% a 5.62 dólares por libra, a favor de Chile y Perú, y el Brent bajaba 0.57% a 90.23 dólares."
+      "x": "El Banco de Canadá subió su tasa a 2.75%, en el punto medio de su rango neutral, y quitó la frase de octubre de que podría necesitar más alzas, según BNN Bloomberg; dijo que la energía, las restricciones comerciales, el gasto en infraestructura de IA y un dólar canadiense débil subieron los precios al productor y de importación. En México la inflación subió a 3.88% y en EE. UU. la Fed decide a las 13:00 CDMX."
      },
      {
       "t": "Qué se espera hoy",
-      "x": "A las 8:45 CDMX decide el Banco de Canadá: su tasa está en 2.50% y se espera un alza a 2.75%. El Copom de Brasil decide al cierre y mantendría la Selic en 13.75%. A las 13:00 CDMX decide la Fed."
+      "x": "El Copom de Brasil decide al cierre y mantendría la Selic en 13.75%. A las 13:00 CDMX decide la Fed."
      }
     ],
-    "scm": "Con tres bancos centrales decidiendo hoy, espera a las decisiones para cerrar pagos grandes en reales o dólares canadienses. El cobre sigue firme: si compras insumos de cobre, cotiza con precio tope."
+    "scm": "Si importas de Canadá, el banco central advierte que los costos de importación y al productor están subiendo: pide a tus proveedores canadienses fijar precios del primer trimestre. Con el real más fuerte, si pagas en reales, este nivel ya no te favorece tanto como ayer."
    },
    "en": {
-    "titular": "Central bank day in the Americas: the Bank of Canada would hike to 2.75% and Copom would hold the Selic at 13.75%",
+    "titular": "The Bank of Canada hikes to 2.75% and signals a pause; the Ibovespa rises 0.6% and the real firms to 5.68 ahead of Copom",
     "esencial": [
-     "On Tuesday the Ibovespa closed −0.68% at 167,726.17 points and Canada's S&P/TSX +0.36% at 35,425.11.",
-     "At 6:07 a.m. ET the dollar stood at 5.71 reais (−0.03%) and 3,492.53 Colombian pesos (−0.27%); copper was up 0.65% at $5.62 per pound.",
-     "For supply chain: the Bank of Canada (9:45 a.m. ET), the Fed (2:00 p.m. ET) and Copom (after Brazil’s close) decide today; do not close large purchases in reais or Canadian dollars before the decisions."
+     "The Bank of Canada raised its rate a quarter point to 2.75%, its second straight hike, and dropped the line that it could raise it further, according to BNN Bloomberg.",
+     "At 9:52 a.m. ET the Ibovespa was up 0.62% at 168,761.55 and at 10:07 a.m. ET the S&P/TSX 0.74%; the dollar fell 0.61% to 5.68 reais and 0.22% to 3,484.93 Colombian pesos.",
+     "For supply chain: copper rises 1.7% to $5.68 per pound; if you buy copper inputs, quote today with a price cap before the Fed moves the dollar."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "On Tuesday the Ibovespa closed −0.68% at 167,726.17 points and the S&P/TSX +0.36% at 35,425.11. Chile's ETF fell 0.72% and Peru's rose 0.38%. Overnight currencies moved little: at 6:07 a.m. ET the dollar stood at 5.71 reais (−0.03%) and 3,492.53 Colombian pesos (−0.27%); the Peruvian sol traded at 3.45 and the Chilean peso at 1,028."
+      "t": "How it opened",
+      "x": "At 9:52 a.m. ET the Ibovespa was up 0.62% at 168,761.55 points and at 10:07 a.m. ET Canada's S&P/TSX 0.74% at 35,687.64. The dollar fell 0.61% to 5.68 reais and 0.22% to 3,484.93 Colombian pesos, and rose 0.22% to 1.428 Canadian dollars after the Bank of Canada decision. Copper rose 1.73% to $5.68 per pound and silver 1.9%."
      },
      {
       "t": "Context",
-      "x": "Wall Street futures fall ahead of the Fed, which is expected to raise its rate a quarter point. Copper was up 0.65% at $5.62 per pound, favoring Chile and Peru, and Brent was down 0.57% at $90.23."
+      "x": "The Bank of Canada raised its rate to 2.75%, at the midpoint of its neutral range, and dropped October’s line that more hikes could be needed, according to BNN Bloomberg; it said energy, trade restrictions, AI infrastructure spending and a weak Canadian dollar have raised producer and import prices. In Mexico inflation rose to 3.88% and in the US the Fed decides at 2:00 p.m. ET."
      },
      {
       "t": "What to expect today",
-      "x": "At 9:45 a.m. ET the Bank of Canada decides: its rate is at 2.50% and a hike to 2.75% is expected. Brazil’s Copom decides after the close and would hold the Selic at 13.75%. At 2:00 p.m. ET the Fed decides."
+      "x": "Brazil’s Copom decides after the close and would hold the Selic at 13.75%. At 2:00 p.m. ET the Fed decides."
      }
     ],
-    "scm": "With three central banks deciding today, wait for the decisions before closing large payments in reais or Canadian dollars. Copper remains firm: if you buy copper inputs, quote with a price cap."
+    "scm": "If you import from Canada, the central bank warns that import and producer costs are rising: ask your Canadian suppliers to lock first-quarter prices. With the real stronger, if you pay in reais, this level favors you less than yesterday."
    },
    "pt": {
-    "titular": "Dia de bancos centrais nas Américas: o Banco do Canadá subiria para 2,75% e o Copom manteria a Selic em 13,75%",
+    "titular": "O Banco do Canadá sobe para 2,75% e sinaliza pausa; o Ibovespa sobe 0,6% e o real se fortalece para 5,68 antes do Copom",
     "esencial": [
-     "Na terça o Ibovespa fechou com −0,68% em 167.726,17 pontos e o S&P/TSX do Canadá com +0,36% em 35.425,11.",
-     "Às 5h07 (Cidade do México) o dólar estava em R$ 5,71 (−0,03%) e 3.492,53 pesos colombianos (−0,27%); o cobre subia 0,65% para 5,62 dólares por libra.",
-     "Para supply chain: hoje decidem o Banco do Canadá (8h45, Cidade do México), o Fed (13h) e o Copom (após o fechamento no Brasil); não feche compras grandes em reais ou dólares canadenses antes das decisões."
+     "O Banco do Canadá subiu sua taxa em um quarto de ponto para 2,75%, sua segunda alta seguida, e tirou a frase de que poderia subi-la mais, segundo a BNN Bloomberg.",
+     "Às 8h52 (Cidade do México) o Ibovespa subia 0,62% para 168.761,55 e às 9h07 o S&P/TSX 0,74%; o dólar caía 0,61% para R$ 5,68 e 0,22% para 3.484,93 pesos colombianos.",
+     "Para supply chain: o cobre sobe 1,7% para 5,68 dólares por libra; se você compra insumos de cobre, cote hoje com preço-teto antes de o Fed mexer no dólar."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Na terça o Ibovespa fechou com −0,68% em 167.726,17 pontos e o S&P/TSX com +0,36% em 35.425,11. O ETF do Chile caiu 0,72% e o do Peru subiu 0,38%. À noite as moedas se moveram pouco: às 5h07 (Cidade do México) o dólar estava em R$ 5,71 (−0,03%) e 3.492,53 pesos colombianos (−0,27%); o sol peruano cotava 3,45 e o peso chileno 1.028."
+      "t": "Como abriu",
+      "x": "Às 8h52 (Cidade do México) o Ibovespa subia 0,62% para 168.761,55 pontos e às 9h07 o S&P/TSX do Canadá 0,74% para 35.687,64. O dólar caía 0,61% para R$ 5,68 e 0,22% para 3.484,93 pesos colombianos, e subia 0,22% para 1,428 dólar canadense após a decisão do Banco do Canadá. O cobre subia 1,73% para 5,68 dólares por libra e a prata 1,9%."
      },
      {
       "t": "Contexto",
-      "x": "Os futuros de Wall Street caem antes do Fed, que deve subir os juros em um quarto de ponto. O cobre subia 0,65% para 5,62 dólares por libra, a favor do Chile e do Peru, e o Brent caía 0,57% para 90,23 dólares."
+      "x": "O Banco do Canadá subiu sua taxa para 2,75%, no ponto médio de sua faixa neutra, e tirou a frase de outubro de que mais altas poderiam ser necessárias, segundo a BNN Bloomberg; disse que a energia, as restrições comerciais, o gasto em infraestrutura de IA e um dólar canadense fraco elevaram os preços ao produtor e de importação. No México a inflação subiu para 3,88% e nos EUA o Fed decide às 13h (Cidade do México)."
      },
      {
       "t": "O que se espera hoje",
-      "x": "Às 8h45 (Cidade do México) decide o Banco do Canadá: sua taxa está em 2,50% e espera-se alta para 2,75%. O Copom decide após o fechamento e manteria a Selic em 13,75%. Às 13h decide o Fed."
+      "x": "O Copom decide após o fechamento e manteria a Selic em 13,75%. Às 13h (Cidade do México) decide o Fed."
      }
     ],
-    "scm": "Com três bancos centrais decidindo hoje, espere as decisões para fechar pagamentos grandes em reais ou dólares canadenses. O cobre segue firme: se você compra insumos de cobre, cote com preço-teto."
+    "scm": "Se você importa do Canadá, o banco central alerta que os custos de importação e ao produtor estão subindo: peça aos fornecedores canadenses que fixem preços do primeiro trimestre. Com o real mais forte, se você paga em reais, este nível já não o favorece tanto quanto ontem."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (9 dic 2026, 04:52–05:07 CDMX)",
-     "u": "https://finance.yahoo.com/markets/"
+     "t": "BNN Bloomberg: el Banco de Canadá sube su tasa a 2.75% y dice que está bien posicionado para manejar los riesgos (9 dic 2026)",
+     "u": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks/"
     },
     {
-     "t": "My Finances Guru: el Banco de Canadá decide el 9 dic; se espera un alza a 2.75% (dic 2026)",
-     "u": "https://myfinancesguru.com/bank-of-canada-rate-decision-december-9-2026/"
+     "t": "Bloomberg: el Banco de Canadá sube a 2.75% y ve apropiada una postura neutral (9 dic 2026)",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-09/bank-of-canada-hikes-to-2-75-sees-neutral-stance-appropriate"
     },
     {
      "t": "TV Sim Brasil: el Copom mantendría la Selic en 13.75% el día del alza de tasas en EE. UU. (9 dic 2026)",
      "u": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/09/copom-deve-manter-selic-13-75-alta-juros-eua"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (9 dic 2026, 09:07 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
     },
     {
      "t": "Mr. Supply Chain México: mapa de calor de América",
@@ -201,96 +207,103 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-09-premercado-mexico",
+   "id": "2026-12-09-apertura-mexico",
    "fecha": "2026-12-09",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "mexico",
-   "hora": "05:07 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:10 CDMX",
    "es": {
-    "titular": "El peso amanece en 19.81 antes de la inflación de noviembre y la Fed; hoy rige el FIX de 19.8195",
+    "titular": "La inflación sube a 3.88% en noviembre por la luz y el jitomate, pero la subyacente baja a 3.65%; el peso se fortalece a 19.77",
     "esencial": [
-     "A las 5:07 CDMX el dólar estaba en 19.81 pesos (−0.20%), después de que el peso cerró el martes en 19.85 y el IPC en 70,871.57 (−0.14%).",
-     "A las 6:00 CDMX el INEGI publica la inflación de noviembre: el consenso de 38 analistas del sondeo Citi la ve en 3.89% anual, contra 3.75% en octubre.",
-     "Para supply chain: hoy rige para pagos el FIX de 19.8195 y el jueves el de 19.9158; paga hoy lo urgente y deja el resto de las compras de dólares para después de la Fed."
+     "La inflación anual subió a 3.88% en noviembre desde 3.75% en octubre, en línea con el 3.89% esperado, y la subyacente bajó a 3.65% desde 3.80%, según el INEGI.",
+     "A las 9:07 CDMX el peso estaba en 19.77 por dólar (−0.36% el dólar) y a las 8:47 CDMX el IPC estaba sin cambio en 70,869.39 puntos; hoy rige el FIX de 19.8195.",
+     "Para supply chain: la electricidad subió 20.74% en el mes por el fin del subsidio de verano y el jitomate 41.39%; revisa tus costos de energía en planta y de insumos frescos de diciembre."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "El martes el peso cerró en 19.85 por dólar y el S&P/BMV IPC en 70,871.57 puntos (−0.14%), con Walmex −1.8%. Banxico fijó el FIX en 19.9158, que rige el jueves, según Sinaloa en Línea. En la madrugada el peso se fortaleció: a las 5:07 CDMX el dólar estaba en 19.81 (−0.20%)."
+      "t": "Cómo abrió",
+      "x": "A las 9:07 CDMX el peso estaba en 19.77 por dólar (−0.36% el dólar), después de amanecer en 19.81. A las 8:47 CDMX el S&P/BMV IPC estaba sin cambio en 70,869.39 puntos: Cemex +1.8% y Grupo México +1.0%, mientras América Móvil bajaba 0.5% y Femsa 0.5%. Hoy rige para pagos el FIX de 19.8195; el de 19.9158, determinado el martes, rige mañana, según La Razón y Publimetro."
      },
      {
       "t": "Contexto",
-      "x": "El índice del dólar (DXY) estaba sin cambio en 104.75 a las 4:57 CDMX y los futuros de Wall Street bajaban (Nasdaq 100 −0.91%). El cobre subía 0.65% a 5.62 dólares por libra, a favor de Grupo México, y el WTI bajaba 0.29% a 82.05. La Fed decidiría un alza de un cuarto de punto, lo que reduce la diferencia de tasas con Banxico (6.25%)."
+      "x": "El INEGI informó que la inflación anual subió a 3.88% en noviembre desde 3.75% en octubre (0.78% mensual), en línea con el 3.89% que esperaban 38 analistas en el sondeo Citi. La subyacente bajó a 3.65% desde 3.80%, mientras la no subyacente subió a 4.65%: la electricidad subió 20.74% en el mes por el fin del subsidio de verano y el jitomate 41.39%, según Maya Comunicación. Afuera, el dólar titubea antes de la Fed y el Banco de Canadá subió a 2.75%."
      },
      {
       "t": "Qué se espera hoy",
-      "x": "A las 6:00 CDMX el INEGI publica la inflación de noviembre (consenso del sondeo Citi: 3.89% anual, contra 3.75% en octubre; subyacente alrededor de 3.7%, según Maya Comunicación) y la balanza comercial de octubre. A las 13:00 CDMX decide la Fed. Hoy rige para pagos el FIX de 19.8195. Banxico decide el jueves 17 de diciembre."
+      "x": "A las 13:00 CDMX decide la Fed; un alza de un cuarto de punto reduce la diferencia de tasas con Banxico (6.25%), que decide el jueves 17. Hoy rige para pagos el FIX de 19.8195 y mañana el de 19.9158."
      }
     ],
-    "scm": "Hoy rige el FIX de 19.8195 y el jueves el de 19.9158: si tienes pagos en dólares, liquida hoy lo urgente. Si la inflación de noviembre sale arriba de 3.9%, prepárate para que tus proveedores nacionales pidan ajustes de precio en enero."
+    "scm": "La subyacente bajó a 3.65%: usa esa cifra, no la general, para negociar ajustes con proveedores nacionales. Con el peso en 19.77, paga hoy al FIX de 19.8195 sólo lo urgente: el mercado ya está más barato que el FIX."
    },
    "en": {
-    "titular": "The peso opens at 19.81 ahead of November inflation and the Fed; today the 19.8195 FIX applies",
+    "titular": "Inflation rises to 3.88% in November on electricity and tomatoes, but core falls to 3.65%; the peso firms to 19.77",
     "esencial": [
-     "At 5:07 a.m. Mexico City time the dollar stood at 19.81 pesos (−0.20%), after the peso closed Tuesday at 19.85 and the IPC at 70,871.57 (−0.14%).",
-     "At 6:00 a.m. Mexico City time INEGI releases November inflation: the consensus of 38 analysts in the Citi survey sees it at 3.89% a year, versus 3.75% in October.",
-     "For supply chain: today the 19.8195 FIX applies to payments and on Thursday the 19.9158 one; pay what is urgent today and leave the rest of your dollar purchases until after the Fed."
+     "Annual inflation rose to 3.88% in November from 3.75% in October, in line with the 3.89% expected, and core fell to 3.65% from 3.80%, according to INEGI.",
+     "At 9:07 a.m. Mexico City time the peso stood at 19.77 per dollar (dollar −0.36%) and at 8:47 a.m. the IPC was flat at 70,869.39 points; today the 19.8195 FIX applies.",
+     "For supply chain: electricity rose 20.74% in the month as the summer subsidy ended and tomatoes 41.39%; review your plant energy and fresh input costs for December."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "On Tuesday the peso closed at 19.85 per dollar and the S&P/BMV IPC at 70,871.57 points (−0.14%), with Walmex −1.8%. Banxico set the FIX at 19.9158, which applies on Thursday, according to Sinaloa en Línea. Overnight the peso strengthened: at 5:07 a.m. Mexico City time the dollar stood at 19.81 (−0.20%)."
+      "t": "How it opened",
+      "x": "At 9:07 a.m. Mexico City time the peso stood at 19.77 per dollar (dollar −0.36%), after starting the day at 19.81. At 8:47 a.m. the S&P/BMV IPC was flat at 70,869.39 points: Cemex +1.8% and Grupo México +1.0%, while América Móvil fell 0.5% and Femsa 0.5%. Today the 19.8195 FIX applies to payments; the 19.9158 one, set on Tuesday, applies tomorrow, according to La Razón and Publimetro."
      },
      {
       "t": "Context",
-      "x": "The dollar index (DXY) was flat at 104.75 at 4:57 a.m. Mexico City time and Wall Street futures were falling (Nasdaq 100 −0.91%). Copper was up 0.65% at $5.62 per pound, favoring Grupo México, and WTI was down 0.29% at $82.05. The Fed is expected to hike a quarter point, which narrows the rate gap with Banxico (6.25%)."
+      "x": "INEGI reported that annual inflation rose to 3.88% in November from 3.75% in October (0.78% month over month), in line with the 3.89% expected by 38 analysts in the Citi survey. Core fell to 3.65% from 3.80%, while non-core rose to 4.65%: electricity rose 20.74% in the month as the summer subsidy ended and tomatoes 41.39%, according to Maya Comunicación. Abroad, the dollar wavers ahead of the Fed and the Bank of Canada hiked to 2.75%."
      },
      {
       "t": "What to expect today",
-      "x": "At 6:00 a.m. Mexico City time INEGI releases November inflation (Citi survey consensus: 3.89% a year, versus 3.75% in October; core around 3.7%, according to Maya Comunicación) and the October trade balance. At 1:00 p.m. Mexico City time the Fed decides. Today the 19.8195 FIX applies to payments. Banxico decides on Thursday, December 17."
+      "x": "At 1:00 p.m. Mexico City time the Fed decides; a quarter-point hike narrows the rate gap with Banxico (6.25%), which decides on Thursday the 17th. Today the 19.8195 FIX applies to payments and tomorrow the 19.9158 one."
      }
     ],
-    "scm": "Today the 19.8195 FIX applies and on Thursday the 19.9158 one: if you have dollar payments, settle what is urgent today. If November inflation comes in above 3.9%, be ready for domestic suppliers to ask for price adjustments in January."
+    "scm": "Core fell to 3.65%: use that figure, not the headline, to negotiate adjustments with domestic suppliers. With the peso at 19.77, pay only what is urgent today at the 19.8195 FIX: the market is already cheaper than the FIX."
    },
    "pt": {
-    "titular": "O peso amanhece em 19,81 antes da inflação de novembro e do Fed; hoje vale o FIX de 19,8195",
+    "titular": "A inflação sobe para 3,88% em novembro pela energia elétrica e pelo tomate, mas o núcleo cai para 3,65%; o peso se fortalece para 19,77",
     "esencial": [
-     "Às 5h07 (Cidade do México) o dólar estava em 19,81 pesos (−0,20%), depois que o peso fechou a terça em 19,85 e o IPC em 70.871,57 (−0,14%).",
-     "Às 6h o INEGI divulga a inflação de novembro: o consenso de 38 analistas da pesquisa do Citi a vê em 3,89% ao ano, contra 3,75% em outubro.",
-     "Para supply chain: hoje vale para pagamentos o FIX de 19,8195 e na quinta o de 19,9158; pague hoje o urgente e deixe o resto das compras de dólares para depois do Fed."
+     "A inflação anual subiu para 3,88% em novembro, de 3,75% em outubro, em linha com os 3,89% esperados, e o núcleo caiu para 3,65%, de 3,80%, segundo o INEGI.",
+     "Às 9h07 (Cidade do México) o peso estava em 19,77 por dólar (dólar −0,36%) e às 8h47 o IPC estava estável em 70.869,39 pontos; hoje vale o FIX de 19,8195.",
+     "Para supply chain: a energia elétrica subiu 20,74% no mês pelo fim do subsídio de verão e o tomate 41,39%; revise seus custos de energia na fábrica e de insumos frescos de dezembro."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Na terça o peso fechou em 19,85 por dólar e o S&P/BMV IPC em 70.871,57 pontos (−0,14%), com Walmex −1,8%. O Banxico fixou o FIX em 19,9158, que vale na quinta, segundo o Sinaloa en Línea. Na madrugada o peso se fortaleceu: às 5h07 (Cidade do México) o dólar estava em 19,81 (−0,20%)."
+      "t": "Como abriu",
+      "x": "Às 9h07 (Cidade do México) o peso estava em 19,77 por dólar (dólar −0,36%), depois de amanhecer em 19,81. Às 8h47 o S&P/BMV IPC estava estável em 70.869,39 pontos: Cemex +1,8% e Grupo México +1,0%, enquanto a América Móvil caía 0,5% e a Femsa 0,5%. Hoje vale para pagamentos o FIX de 19,8195; o de 19,9158, fixado na terça, vale amanhã, segundo La Razón e Publimetro."
      },
      {
       "t": "Contexto",
-      "x": "O índice do dólar (DXY) estava estável em 104,75 às 4h57 (Cidade do México) e os futuros de Wall Street caíam (Nasdaq 100 −0,91%). O cobre subia 0,65% para 5,62 dólares por libra, a favor do Grupo México, e o WTI caía 0,29% para 82,05. O Fed deve subir os juros em um quarto de ponto, o que reduz a diferença de juros com o Banxico (6,25%)."
+      "x": "O INEGI informou que a inflação anual subiu para 3,88% em novembro, de 3,75% em outubro (0,78% no mês), em linha com os 3,89% esperados por 38 analistas na pesquisa do Citi. O núcleo caiu para 3,65%, de 3,80%, enquanto o não núcleo subiu para 4,65%: a energia elétrica subiu 20,74% no mês pelo fim do subsídio de verão e o tomate 41,39%, segundo a Maya Comunicación. Lá fora, o dólar hesita antes do Fed e o Banco do Canadá subiu para 2,75%."
      },
      {
       "t": "O que se espera hoje",
-      "x": "Às 6h (Cidade do México) o INEGI divulga a inflação de novembro (consenso da pesquisa do Citi: 3,89% ao ano, contra 3,75% em outubro; núcleo em torno de 3,7%, segundo a Maya Comunicación) e a balança comercial de outubro. Às 13h o Fed decide. Hoje vale para pagamentos o FIX de 19,8195. O Banxico decide na quinta, 17 de dezembro."
+      "x": "Às 13h (Cidade do México) decide o Fed; uma alta de um quarto de ponto reduz a diferença de juros com o Banxico (6,25%), que decide na quinta 17. Hoje vale para pagamentos o FIX de 19,8195 e amanhã o de 19,9158."
      }
     ],
-    "scm": "Hoje vale o FIX de 19,8195 e na quinta o de 19,9158: se você tem pagamentos em dólares, liquide hoje o urgente. Se a inflação de novembro vier acima de 3,9%, prepare-se para que fornecedores nacionais peçam reajustes de preço em janeiro."
+    "scm": "O núcleo caiu para 3,65%: use esse número, não o índice geral, para negociar reajustes com fornecedores nacionais. Com o peso em 19,77, pague hoje ao FIX de 19,8195 só o urgente: o mercado já está mais barato que o FIX."
    },
    "fuentes": [
     {
-     "t": "Revista Fortuna: consenso de 38 analistas ve la inflación de noviembre en 3.89% contra 3.75% de octubre, sondeo Citi (7 dic 2026)",
-     "u": "https://revistafortuna.com.mx/2026/12/07/ve-consenso-de-38-analistas-inflacion-al-consumidor-de-noviembre-en-3-89-vs-3-75-de-octubre-sondeo-citi-mexico/"
+     "t": "Maya Comunicación: la inflación de noviembre sube a 3.88%; luz y jitomate, los culpables (9 dic 2026)",
+     "u": "https://mayacomunicacion.com.mx/inflacion-noviembre-2026-3-88-inegi/"
     },
     {
-     "t": "Maya Comunicación: agenda económica de la semana; inflación de noviembre, la Fed y Banxico (dic 2026)",
-     "u": "https://mayacomunicacion.com.mx/agenda-economica-semana-7-diciembre/"
+     "t": "La Razón: la inflación de noviembre de 2026 queda en 3.88%, según el INEGI (9 dic 2026)",
+     "u": "https://www.razon.com.mx/negocios/2026/12/09/inflacion-en-noviembre-del-2026-baja-a-388-inegi/"
     },
     {
-     "t": "Sinaloa en Línea: el FIX sube a 19.92 (8 dic 2026)",
-     "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-8-diciembre/"
+     "t": "La Razón: precio del dólar hoy 9 de diciembre de 2026; FIX de 19.9158 (9 dic 2026)",
+     "u": "https://www.razon.com.mx/negocios/2026/12/09/este-es-el-precio-del-dolar-hoy-miercoles-9-de-diciembre-de-2026/"
     },
     {
-     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (9 dic 2026, 04:52–05:07 CDMX)",
+     "t": "Publimetro: precio del dólar hoy 9 de diciembre; el FIX de Banxico del 8 dic fue de 19.9158 (9 dic 2026)",
+     "u": "https://www.publimetro.com.mx/noticias/2026/12/09/precio-del-dolar-hoy-miercoles-9-de-diciembre-peso-se-mantiene-cerca-de-las-20-unidades/"
+    },
+    {
+     "t": "Yahoo Finance: IPC México (^MXX), 9 dic 2026",
+     "u": "https://finance.yahoo.com/quote/%5EMXX/"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (9 dic 2026, 09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -298,8 +311,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "Wall Street corta tres días de pérdidas antes de la Fed; el diésel minorista toca su mínimo desde agosto y Banxico fija el FIX en 19.9158",
-   "resumen": "Al cierre, el S&P 500 subió 0.48%, el Nasdaq 0.84% y el Dow 0.63% con el regreso a la tecnología, aunque los chips bajaron 0.65% y Nvidia sumó su quinto día de baja. El Brent cerró en 90.75 dólares (+1.0%) por los riesgos en Medio Oriente, pero el diésel minorista en EE. UU. bajó a 5.286 dólares por galón, su nivel más bajo desde agosto. El peso cerró en 19.85, el IPC bajó 0.1% y Banxico fijó el FIX en 19.9158, que rige el jueves. Mañana deciden la Fed, el Banco de Canadá y el Copom.",
+   "titular": "Los chips rebotan 2.5% el día de la Fed; la inflación de México sube a 3.88% pero la subyacente baja a 3.65%",
+   "resumen": "Wall Street abrió arriba pese a que los futuros traían caídas: a las 9:07 CDMX el S&P 500 subía 0.3% y los chips 2.5%, con Micron más de 8% y Nvidia 2% antes de entregar hoy su reporte trimestral. El Banco de Canadá subió su tasa a 2.75% y señaló pausa. En México la inflación subió a 3.88% en noviembre por la luz (+20.74% en el mes) y el jitomate (+41.39%), pero la subyacente bajó a 3.65%; el peso se fortalece a 19.77. La Fed decide a las 13:00 CDMX.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -400,8 +413,8 @@
    ]
   },
   "en": {
-   "titular": "Wall Street snaps a three-day losing streak ahead of the Fed; retail diesel hits its lowest since August and Banxico sets the FIX at 19.9158",
-   "resumen": "At the close, the S&P 500 rose 0.48%, the Nasdaq 0.84% and the Dow 0.63% as investors returned to tech, although chips fell 0.65% and Nvidia posted its fifth day of losses. Brent settled at $90.75 (+1.0%) on Middle East risks, but US retail diesel fell to $5.286 a gallon, its lowest since August. The peso closed at 19.85, the IPC fell 0.1% and Banxico set the FIX at 19.9158, which applies on Thursday. Tomorrow the Fed, the Bank of Canada and Copom decide.",
+   "titular": "Chips rebound 2.5% on Fed day; Mexico inflation rises to 3.88% but core falls to 3.65%",
+   "resumen": "Wall Street opened higher even though futures pointed lower: at 10:07 a.m. ET the S&P 500 was up 0.3% and chips 2.5%, with Micron more than 8% and Nvidia 2% ahead of filing its quarterly report today. The Bank of Canada raised its rate to 2.75% and signaled a pause. In Mexico inflation rose to 3.88% in November on electricity (+20.74% in the month) and tomatoes (+41.39%), but core fell to 3.65%; the peso firms to 19.77. The Fed decides at 2:00 p.m. ET.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -502,8 +515,8 @@
    ]
   },
   "pt": {
-   "titular": "Wall Street interrompe três dias de perdas antes do Fed; o diesel no varejo atinge o menor nível desde agosto e o Banxico fixa o FIX em 19,9158",
-   "resumen": "No fechamento, o S&P 500 subiu 0,48%, o Nasdaq 0,84% e o Dow 0,63% com a volta à tecnologia, embora os chips tenham caído 0,65% e a Nvidia somado o quinto dia de queda. O Brent fechou em 90,75 dólares (+1,0%) pelos riscos no Oriente Médio, mas o diesel no varejo dos EUA caiu para 5,286 dólares por galão, o menor nível desde agosto. O peso fechou em 19,85, o IPC caiu 0,1% e o Banxico fixou o FIX em 19,9158, que vale na quinta. Amanhã decidem o Fed, o Banco do Canadá e o Copom.",
+   "titular": "Os chips sobem 2,5% no dia do Fed; a inflação do México sobe para 3,88%, mas o núcleo cai para 3,65%",
+   "resumen": "Wall Street abriu em alta embora os futuros indicassem queda: às 9h07 (Cidade do México) o S&P 500 subia 0,3% e os chips 2,5%, com a Micron mais de 8% e a Nvidia 2% antes de entregar hoje seu relatório trimestral. O Banco do Canadá subiu sua taxa para 2,75% e sinalizou pausa. No México a inflação subiu para 3,88% em novembro pela energia elétrica (+20,74% no mês) e pelo tomate (+41,39%), mas o núcleo caiu para 3,65%; o peso se fortalece para 19,77. O Fed decide às 13h (Cidade do México).",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -609,8 +622,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 70871.57,
-   "cambio": -0.14,
+   "valor": 70869.39,
+   "cambio": 0.0,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -618,8 +631,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7257.08,
-   "cambio": 0.48,
+   "valor": 7278.81,
+   "cambio": 0.3,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -627,8 +640,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 24026.11,
-   "cambio": 0.84,
+   "valor": 24129.03,
+   "cambio": 0.43,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -636,8 +649,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 50738.8,
-   "cambio": 0.63,
+   "valor": 50865.24,
+   "cambio": 0.25,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -645,8 +658,8 @@
    "nombre": "Euro Stoxx 50",
    "name_en": "Euro Stoxx 50",
    "grupo": "bolsa",
-   "valor": 6185.26,
-   "cambio": 0.18,
+   "valor": 6219.12,
+   "cambio": 0.73,
    "unidad": "puntos",
    "name_pt": "Euro Stoxx 50"
   },
@@ -672,8 +685,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.805,
-   "cambio": -0.2,
+   "valor": 19.774,
+   "cambio": -0.36,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -681,8 +694,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.087,
-   "cambio": 0.03,
+   "valor": 1.0886,
+   "cambio": 0.17,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -690,8 +703,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 161.25,
-   "cambio": 0.34,
+   "valor": 161.21,
+   "cambio": 0.31,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -699,8 +712,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 82.05,
-   "cambio": -0.29,
+   "valor": 83.19,
+   "cambio": 1.09,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -708,8 +721,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 90.23,
-   "cambio": -0.57,
+   "valor": 91.24,
+   "cambio": 0.54,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -726,8 +739,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3804.6,
-   "cambio": 0.2,
+   "valor": 3816.5,
+   "cambio": 0.51,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -735,8 +748,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.62,
-   "cambio": 0.65,
+   "valor": 5.68,
+   "cambio": 1.73,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -744,8 +757,8 @@
    "nombre": "Treasury 10 años",
    "name_en": "10-yr Treasury",
    "grupo": "bono",
-   "valor": 5.0,
-   "cambio": 0,
+   "valor": 4.98,
+   "cambio": -3,
    "unidad": "%",
    "name_pt": "Título do Tesouro 10 anos"
   },
@@ -771,8 +784,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 48577.65,
-   "cambio": 2.71,
+   "valor": 50639.38,
+   "cambio": 7.07,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
@@ -801,6 +814,12 @@
    "es": "Inflación de noviembre en EE. UU. (7:30 CDMX)",
    "en": "US November inflation (8:30 a.m. ET)",
    "pt": "Inflação de novembro nos EUA (7h30 de Cidade do México)"
+  },
+  {
+   "fecha": "2026-12-10",
+   "es": "Rige para pagos el FIX de 19.9158",
+   "en": "The 19.9158 FIX applies to payments",
+   "pt": "Vale para pagamentos o FIX de 19,9158"
   },
   {
    "fecha": "2026-12-11",

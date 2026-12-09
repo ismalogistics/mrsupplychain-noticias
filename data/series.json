@@ -183,6 +183,10 @@
   {
    "fecha": "2026-12-07",
    "v": 19.82
+  },
+  {
+   "fecha": "2026-12-08",
+   "v": 19.92
   }
  ],
  "banxico": [
@@ -244,7 +248,7 @@
   {
    "mes": "2026-11",
    "tasa": 6.25,
-   "inflacion": null
+   "inflacion": 3.88
   }
  ],
  "economias": [
@@ -252,7 +256,7 @@
    "es": "México",
    "en": "Mexico",
    "tasa": 6.25,
-   "inflacion": 3.75,
+   "inflacion": 3.88,
    "pib": 0.9,
    "desempleo": 3.0,
    "pt": "México"
