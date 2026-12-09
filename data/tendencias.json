@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-09T15:10:53Z",
+ "actualizado": "2026-12-09T17:39:34Z",
  "fecha": "2026-12-09",
  "titular": {
-  "es": "Miércoles: los chips rebotan, la inflación de México sube a 3.88% por la luz y el jitomate, y Canadá sube tasas",
-  "en": "Wednesday: chips rebound, Mexico inflation rises to 3.88% on electricity and tomatoes, and Canada hikes",
-  "pt": "Quarta: os chips sobem, a inflação do México vai a 3,88% pela energia e pelo tomate, e o Canadá sobe os juros"
+  "es": "Mediodía: Micron sube casi 10%, el diésel en EE. UU. se acumula y el peso se fortalece antes de la Fed",
+  "en": "Midday: Micron rises almost 10%, US diesel stocks build and the peso firms ahead of the Fed",
+  "pt": "Meio-dia: a Micron sobe quase 10%, o diesel se acumula nos EUA e o peso se fortalece antes do Fed"
  },
  "items": [
   {
@@ -17,19 +17,19 @@
    "en": "Semiconductors and memory",
    "pt": "Semicondutores e memória",
    "titular": {
-    "es": "Los chips rebotan 2.5%: Micron sube más de 8% al vencer su restricción de recompras y Nvidia 2% antes de su 10-Q",
-    "en": "Chips rebound 2.5%: Micron rises more than 8% as its buyback restriction expires and Nvidia 2% ahead of its 10-Q",
-    "pt": "Os chips sobem 2,5%: a Micron avança mais de 8% com o fim da restrição de recompras e a Nvidia 2% antes do 10-Q"
+    "es": "Micron sube 9.7% al vencer su restricción de recompras; los chips suben 1.5%",
+    "en": "Micron rises 9.7% as its buyback restriction expires; chips rise 1.5%",
+    "pt": "A Micron sobe 9,7% com o fim da restrição de recompras; os chips sobem 1,5%"
    },
    "x": {
-    "es": "A las 9:07 CDMX el índice de semiconductores subía 2.54%. Micron subía más de 8% porque venció la restricción de dos años a sus recompras de acciones ligada a los apoyos de la Ley CHIPS; Nvidia subía 2.0% y va en camino de entregar hoy su reporte trimestral 10-Q, según Yahoo Finance. Broadcom subía 1.4% antes de reportar después del cierre.",
-    "en": "At 10:07 a.m. ET the semiconductor index was up 2.54%. Micron rose more than 8% because the two-year restriction on its share buybacks tied to CHIPS Act funding expired; Nvidia rose 2.0% and is on track to file its 10-Q quarterly report today, according to Yahoo Finance. Broadcom rose 1.4% ahead of reporting after the close.",
-    "pt": "Às 9h07 (Cidade do México) o índice de semicondutores subia 2,54%. A Micron subia mais de 8% porque venceu a restrição de dois anos às suas recompras de ações ligada aos apoios da Lei CHIPS; a Nvidia subia 2,0% e deve entregar hoje seu relatório trimestral 10-Q, segundo o Yahoo Finance. A Broadcom subia 1,4% antes de reportar após o fechamento."
+    "es": "A las 11:37 CDMX el índice de semiconductores subía 1.47%: Micron +9.7% porque venció la restricción de dos años a sus recompras ligada a la Ley CHIPS y Nvidia +2.0% antes de entregar hoy su reporte 10-Q, según Yahoo Finance. Broadcom estaba sin cambio antes de reportar después del cierre.",
+    "en": "At 12:37 p.m. ET the semiconductor index was up 1.47%: Micron +9.7% because the two-year restriction on its buybacks tied to the CHIPS Act expired and Nvidia +2.0% ahead of filing its 10-Q today, according to Yahoo Finance. Broadcom was flat ahead of reporting after the close.",
+    "pt": "Às 11h37 (Cidade do México) o índice de semicondutores subia 1,47%: Micron +9,7% porque venceu a restrição de dois anos às recompras ligada à Lei CHIPS e Nvidia +2,0% antes de entregar hoje seu relatório 10-Q, segundo o Yahoo Finance. A Broadcom estava estável antes de reportar após o fechamento."
    },
    "scm": {
-    "es": "El rebote de la acción no cambia la escasez de memoria: mantén tus contratos de 2027 y presupuesta los aumentos.",
-    "en": "The share rebound does not change the memory shortage: keep your 2027 contracts and budget for the increases.",
-    "pt": "A alta das ações não muda a escassez de memória: mantenha seus contratos de 2027 e orce os aumentos."
+    "es": "El rebote de la acción no cambia la escasez de memoria: mantén tus contratos de 2027.",
+    "en": "The share rebound does not change the memory shortage: keep your 2027 contracts.",
+    "pt": "A alta das ações não muda a escassez de memória: mantenha seus contratos de 2027."
    },
    "fuentes": [
     {
@@ -37,14 +37,14 @@
      "u": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-5-day-losing-streak-as-investors-await-financial-10-q-report-130215904.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (9 dic 2026, 09:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (9 dic 2026, 11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
    "id": "energia",
-   "dir": "up",
+   "dir": "down",
    "calor": 3,
    "mx": true,
    "latam": false,
@@ -52,35 +52,31 @@
    "en": "Energy and electricity",
    "pt": "Energia e eletricidade",
    "titular": {
-    "es": "La electricidad en México sube 20.74% en noviembre por el fin del subsidio de verano; el Brent sube a 91.24",
-    "en": "Electricity in Mexico rises 20.74% in November as the summer subsidy ends; Brent rises to $91.24",
-    "pt": "A eletricidade no México sobe 20,74% em novembro com o fim do subsídio de verão; o Brent sobe para 91,24"
+    "es": "Los inventarios de diésel en EE. UU. suben 5.9 millones de barriles y el Brent baja a 89.98",
+    "en": "US distillate inventories rise 5.9 million barrels and Brent falls to $89.98",
+    "pt": "Os estoques de diesel nos EUA sobem 5,9 milhões de barris e o Brent cai para 89,98"
    },
    "x": {
-    "es": "La electricidad subió 20.74% en noviembre y empujó la inflación no subyacente a 4.65%, según Maya Comunicación con datos del INEGI. A las 8:57 CDMX el Brent de febrero subía 0.54% a 91.24 dólares y el WTI 1.09% a 83.19; el API reportó un alza de 5.06 millones de barriles en destilados en EE. UU.",
-    "en": "Electricity rose 20.74% in November and pushed non-core inflation to 4.65%, according to Maya Comunicación with INEGI data. At 9:57 a.m. ET February Brent was up 0.54% at $91.24 and WTI 1.09% at $83.19; the API reported a 5.06 million-barrel build in US distillates.",
-    "pt": "A eletricidade subiu 20,74% em novembro e levou a inflação não núcleo a 4,65%, segundo a Maya Comunicación com dados do INEGI. Às 8h57 (Cidade do México) o Brent de fevereiro subia 0,54% para 91,24 dólares e o WTI 1,09% para 83,19; o API reportou alta de 5,06 milhões de barris em destilados nos EUA."
+    "es": "La EIA reportó alzas de 2.4 millones de barriles en crudo, 4.4 millones en gasolina y 5.9 millones en diésel y combustóleo, casi 4 millones más de lo esperado, según Reuters. A las 11:27 CDMX el Brent de febrero bajaba 0.85% a 89.98 dólares y el diésel en futuros 1.0% a 3.37 por galón. En México la electricidad subió 20.74% en noviembre por el fin del subsidio de verano.",
+    "en": "The EIA reported builds of 2.4 million barrels in crude, 4.4 million in gasoline and 5.9 million in distillates, almost 4 million more than expected, according to Reuters. At 12:27 p.m. ET February Brent was down 0.85% at $89.98 and diesel futures 1.0% at $3.37 a gallon. In Mexico electricity rose 20.74% in November as the summer subsidy ended.",
+    "pt": "A EIA reportou altas de 2,4 milhões de barris em petróleo, 4,4 milhões em gasolina e 5,9 milhões em destilados, quase 4 milhões acima do esperado, segundo a Reuters. Às 11h27 (Cidade do México) o Brent de fevereiro caía 0,85% para 89,98 dólares e o diesel em futuros 1,0% para 3,37 por galão. No México a eletricidade subiu 20,74% em novembro com o fim do subsídio de verão."
    },
    "scm": {
-    "es": "Revisa tu recibo de luz de planta y almacén: el fin del subsidio de verano sube el costo de energía desde noviembre.",
-    "en": "Review your plant and warehouse power bill: the end of the summer subsidy raises energy costs from November.",
-    "pt": "Revise a conta de luz da fábrica e do armazém: o fim do subsídio de verão eleva o custo de energia desde novembro."
+    "es": "Con el diésel holgado, negocia recargos de combustible más bajos para enero; en México revisa tu costo de luz.",
+    "en": "With ample diesel, negotiate lower fuel surcharges for January; in Mexico review your power costs.",
+    "pt": "Com diesel folgado, negocie sobretaxas de combustível menores para janeiro; no México revise seu custo de luz."
    },
    "fuentes": [
+    {
+     "t": "Reuters: el petróleo baja por un alza de inventarios de crudo en EE. UU. mayor a la esperada (9 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-edges-lower-us-crude-013458232.html"
+    },
     {
      "t": "Maya Comunicación: la inflación de noviembre sube a 3.88%; luz y jitomate, los culpables (9 dic 2026)",
      "u": "https://mayacomunicacion.com.mx/inflacion-noviembre-2026-3-88-inegi/"
     },
     {
-     "t": "La Razón: la inflación de noviembre de 2026 queda en 3.88%, según el INEGI (9 dic 2026)",
-     "u": "https://www.razon.com.mx/negocios/2026/12/09/inflacion-en-noviembre-del-2026-baja-a-388-inegi/"
-    },
-    {
-     "t": "InvestorsHub: el petróleo se mantiene estable porque los inventarios de EE. UU. compensan los riesgos en Medio Oriente (9 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-prices-hold-steady-rising-102026778.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (9 dic 2026, 09:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (9 dic 2026, 11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -200,23 +196,23 @@
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "El cobre sube 1.7% a 5.68 y la plata 1.9%; Grupo México gana 1%",
-    "en": "Copper rises 1.7% to $5.68 and silver 1.9%; Grupo México gains 1%",
-    "pt": "O cobre sobe 1,7% para 5,68 e a prata 1,9%; o Grupo México ganha 1%"
+    "es": "El cobre sube 1.5% a 5.67 y la plata 1.4%",
+    "en": "Copper rises 1.5% to $5.67 and silver 1.4%",
+    "pt": "O cobre sobe 1,5% para 5,67 e a prata 1,4%"
    },
    "x": {
-    "es": "A las 8:57 CDMX el cobre subía 1.73% a 5.68 dólares por libra, la plata 1.91% a 46.22 y el oro 0.51% a 3,816.50. Grupo México subía 1.0% en la BMV.",
-    "en": "At 9:57 a.m. ET copper was up 1.73% at $5.68 per pound, silver 1.91% at $46.22 and gold 0.51% at $3,816.50. Grupo México rose 1.0% on the Mexican exchange.",
-    "pt": "Às 8h57 (Cidade do México) o cobre subia 1,73% para 5,68 dólares por libra, a prata 1,91% para 46,22 e o ouro 0,51% para 3.816,50. O Grupo México subia 1,0% na bolsa mexicana."
+    "es": "A las 11:27 CDMX el cobre subía 1.52% a 5.67 dólares por libra, la plata 1.44% a 46.01 y el oro 0.28%. Grupo México subía 0.8% en la BMV.",
+    "en": "At 12:27 p.m. ET copper was up 1.52% at $5.67 per pound, silver 1.44% at $46.01 and gold 0.28%. Grupo México rose 0.8% on the Mexican exchange.",
+    "pt": "Às 11h27 (Cidade do México) o cobre subia 1,52% para 5,67 dólares por libra, a prata 1,44% para 46,01 e o ouro 0,28%. O Grupo México subia 0,8% na bolsa mexicana."
    },
    "scm": {
-    "es": "El cobre está en su nivel más alto de la semana: si necesitas cubrir el primer trimestre, cotiza con precio tope.",
-    "en": "Copper is at its highest of the week: if you need to cover the first quarter, quote with a price cap.",
-    "pt": "O cobre está no maior nível da semana: se precisa cobrir o primeiro trimestre, cote com preço-teto."
+    "es": "Si necesitas cubrir cobre del primer trimestre, cotiza con precio tope.",
+    "en": "If you need to cover first-quarter copper, quote with a price cap.",
+    "pt": "Se precisa cobrir cobre do primeiro trimestre, cote com preço-teto."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (9 dic 2026, 09:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (9 dic 2026, 11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {

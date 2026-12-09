@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-09-mediodia-global",
+   "fecha": "2026-12-09",
+   "momento": "mediodia",
+   "mercado": "global",
+   "titular_es": "Wall Street pierde el alza de la apertura antes de la Fed; el diésel en EE. UU. acumula 5.9 millones de barriles más y el Brent baja de 90",
+   "titular_en": "Wall Street gives up its opening gain ahead of the Fed; US diesel stocks rise 5.9 million barrels and Brent falls below $90",
+   "titular_pt": "Wall Street perde a alta da abertura antes do Fed; os estoques de diesel nos EUA sobem 5,9 milhões de barris e o Brent cai abaixo de 90"
+  },
+  {
+   "id": "2026-12-09-mediodia-latam",
+   "fecha": "2026-12-09",
+   "momento": "mediodia",
+   "mercado": "latam",
+   "titular_es": "El Ibovespa sube 1.1% y el real se fortalece a 5.69 antes del Copom; el cobre sube 1.5%",
+   "titular_en": "The Ibovespa rises 1.1% and the real firms to 5.69 ahead of Copom; copper rises 1.5%",
+   "titular_pt": "O Ibovespa sobe 1,1% e o real se fortalece para 5,69 antes do Copom; o cobre sobe 1,5%"
+  },
+  {
+   "id": "2026-12-09-mediodia-mexico",
+   "fecha": "2026-12-09",
+   "momento": "mediodia",
+   "mercado": "mexico",
+   "titular_es": "El peso se fortalece a 19.76 antes de la Fed; el IPC sube 0.05% con Cemex y América Móvil",
+   "titular_en": "The peso firms to 19.76 ahead of the Fed; the IPC rises 0.05% with Cemex and América Móvil",
+   "titular_pt": "O peso se fortalece para 19,76 antes do Fed; o IPC sobe 0,05% com Cemex e América Móvil"
+  },
+  {
    "id": "2026-12-09-apertura-global",
    "fecha": "2026-12-09",
    "momento": "apertura",
@@ -782,33 +809,6 @@
    "titular_es": "El peso se fortalece a 19.58; hoy rige el FIX de 19.6598 y mañana el de 19.7268",
    "titular_en": "The peso strengthens to 19.58; today the 19.6598 FIX applies and tomorrow the 19.7268 one",
    "titular_pt": "O peso se fortalece para 19,58; hoje vale o FIX de 19,6598 e amanhã o de 19,7268"
-  },
-  {
-   "id": "2026-11-30-cierre-global",
-   "fecha": "2026-11-30",
-   "momento": "cierre",
-   "mercado": "global",
-   "titular_es": "Wall Street cierra noviembre con alzas (Nasdaq +1.45%) y Anthropic sube casi 16%; el petróleo cae 19% en el mes",
-   "titular_en": "Wall Street ends November with gains (Nasdaq +1.45%) and Anthropic jumps nearly 16%; oil falls 19% for the month",
-   "titular_pt": "Wall Street fecha novembro em alta (Nasdaq +1,45%) e a Anthropic sobe quase 16%; o petróleo cai 19% no mês"
-  },
-  {
-   "id": "2026-11-30-cierre-latam",
-   "fecha": "2026-11-30",
-   "momento": "cierre",
-   "mercado": "latam",
-   "titular_es": "El Ibovespa sube 1.0% y cierra noviembre arriba de 178,000; el peso colombiano cede 0.6%",
-   "titular_en": "The Ibovespa rises 1.0% and ends November above 178,000; the Colombian peso slips 0.6%",
-   "titular_pt": "O Ibovespa sobe 1,0% e fecha novembro acima de 178.000; o peso colombiano cede 0,6%"
-  },
-  {
-   "id": "2026-11-30-cierre-mexico",
-   "fecha": "2026-11-30",
-   "momento": "cierre",
-   "mercado": "mexico",
-   "titular_es": "El IPC cierra con +0.40% y el peso en 19.68; el FIX sube a 19.7268, su nivel más alto en 12 meses",
-   "titular_en": "The IPC closes +0.40% and the peso at 19.68; the FIX rises to 19.7268, its highest in 12 months",
-   "titular_pt": "O IPC fecha com +0,40% e o peso em 19,68; o FIX sobe para 19,7268, maior nível em 12 meses"
   }
  ]
 }
