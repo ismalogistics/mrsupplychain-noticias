@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-10-premercado-global",
+   "fecha": "2026-12-10",
+   "momento": "premercado",
+   "mercado": "global",
+   "titular_es": "Los futuros del Nasdaq caen 1% antes de la inflación de EE. UU.; Nscale frena un centro de datos de 45,000 millones de dólares por falta de financiamiento",
+   "titular_en": "Nasdaq futures fall 1% ahead of US inflation; Nscale halts a $45 billion data center for lack of financing",
+   "titular_pt": "Os futuros do Nasdaq caem 1% antes da inflação dos EUA; a Nscale paralisa um data center de 45 bilhões de dólares por falta de financiamento"
+  },
+  {
+   "id": "2026-12-10-premercado-latam",
+   "fecha": "2026-12-10",
+   "momento": "premercado",
+   "mercado": "latam",
+   "titular_es": "El Copom mantiene la Selic en 13.75% y advierte por el petróleo y las tasas de los países ricos; el real amanece en 5.68",
+   "titular_en": "Copom holds the Selic at 13.75% and warns about oil and rates in rich countries; the real opens at 5.68",
+   "titular_pt": "O Copom mantém a Selic em 13,75% e alerta para o petróleo e os juros dos países ricos; o real amanhece em 5,68"
+  },
+  {
+   "id": "2026-12-10-premercado-mexico",
+   "fecha": "2026-12-10",
+   "momento": "premercado",
+   "mercado": "mexico",
+   "titular_es": "El peso amanece en 19.77 antes de la inflación de EE. UU.; hoy rige el FIX de 19.9158",
+   "titular_en": "The peso opens at 19.77 ahead of US inflation; today the 19.9158 FIX applies",
+   "titular_pt": "O peso amanhece em 19,77 antes da inflação dos EUA; hoje vale o FIX de 19,9158"
+  },
+  {
    "id": "2026-12-09-nocturno-global",
    "fecha": "2026-12-09",
    "momento": "nocturno",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC cierra con −0.36% y el peso en 19.66; el FIX baja a 19.6533",
    "titular_en": "The IPC closes −0.36% and the peso at 19.66; the FIX falls to 19.6533",
    "titular_pt": "O IPC fecha com −0,36% e o peso em 19,66; o FIX cai para 19,6533"
-  },
-  {
-   "id": "2026-12-01-mediodia-global",
-   "fecha": "2026-12-01",
-   "momento": "mediodia",
-   "mercado": "global",
-   "titular_es": "El ISM se mantiene en 55.4 y las vacantes suben a 7.7 millones; el Treasury pasa de 5% y Wall Street amplía alzas con los chips (+3.9%)",
-   "titular_en": "The ISM holds at 55.4 and job openings rise to 7.7 million; the Treasury tops 5% and Wall Street extends gains on chips (+3.9%)",
-   "titular_pt": "O ISM se mantém em 55,4 e as vagas sobem para 7,7 milhões; o Treasury passa de 5% e Wall Street amplia ganhos com os chips (+3,9%)"
-  },
-  {
-   "id": "2026-12-01-mediodia-latam",
-   "fecha": "2026-12-01",
-   "momento": "mediodia",
-   "mercado": "latam",
-   "titular_es": "El Ibovespa cae 1.5% con el Treasury arriba de 5%; los pesos chileno y colombiano se fortalecen",
-   "titular_en": "The Ibovespa falls 1.5% with the Treasury above 5%; the Chilean and Colombian pesos strengthen",
-   "titular_pt": "O Ibovespa cai 1,5% com o Treasury acima de 5%; os pesos chileno e colombiano se fortalecem"
-  },
-  {
-   "id": "2026-12-01-mediodia-mexico",
-   "fecha": "2026-12-01",
-   "momento": "mediodia",
-   "mercado": "mexico",
-   "titular_es": "El IPC borra su alza y queda plano (−0.04%); el peso opera en 19.65 pese al Treasury arriba de 5%",
-   "titular_en": "The IPC erases its gain and is flat (−0.04%); the peso trades at 19.65 despite the Treasury above 5%",
-   "titular_pt": "O IPC apaga a alta e fica estável (−0,04%); o peso opera em 19,65 apesar do Treasury acima de 5%"
   }
  ]
 }
