@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-10-cierre-global",
+   "fecha": "2026-12-10",
+   "momento": "cierre",
+   "mercado": "global",
+   "titular_es": "El Dow cae 3.1% y el S&P 500 2.9% por la Fed y las dudas sobre el financiamiento de la IA; el VIX sube 27% y el peso pasa de 20",
+   "titular_en": "The Dow falls 3.1% and the S&P 500 2.9% on the Fed and doubts over AI financing; the VIX jumps 27% and the peso passes 20",
+   "titular_pt": "O Dow cai 3,1% e o S&P 500 2,9% pelo Fed e pelas dúvidas sobre o financiamento da IA; o VIX sobe 27% e o peso passa de 20"
+  },
+  {
+   "id": "2026-12-10-cierre-latam",
+   "fecha": "2026-12-10",
+   "momento": "cierre",
+   "mercado": "latam",
+   "titular_es": "El TSX cae 2.3% y el Ibovespa 1.4%; las monedas de América caen con el dólar fuerte y el cobre baja 2.5%",
+   "titular_en": "The TSX falls 2.3% and the Ibovespa 1.4%; currencies in the Americas fall with a strong dollar and copper drops 2.5%",
+   "titular_pt": "O TSX cai 2,3% e o Ibovespa 1,4%; as moedas das Américas caem com o dólar forte e o cobre recua 2,5%"
+  },
+  {
+   "id": "2026-12-10-cierre-mexico",
+   "fecha": "2026-12-10",
+   "momento": "cierre",
+   "mercado": "mexico",
+   "titular_es": "El peso pasa de 20 por dólar y el IPC cae 2.3%; Banxico fija el FIX en 19.8703",
+   "titular_en": "The peso passes 20 per dollar and the IPC falls 2.3%; Banxico sets the FIX at 19.8703",
+   "titular_pt": "O peso passa de 20 por dólar e o IPC cai 2,3%; o Banxico fixa o FIX em 19,8703"
+  },
+  {
    "id": "2026-12-10-mediodia-global",
    "fecha": "2026-12-10",
    "momento": "mediodia",
@@ -782,33 +809,6 @@
    "titular_es": "El peso se fortalece a 19.56, su mejor nivel de la semana; el IPC queda plano (+0.07%)",
    "titular_en": "The peso strengthens to 19.56, its best level of the week; the IPC is flat (+0.07%)",
    "titular_pt": "O peso se fortalece para 19,56, seu melhor nível da semana; o IPC fica estável (+0,07%)"
-  },
-  {
-   "id": "2026-12-02-apertura-global",
-   "fecha": "2026-12-02",
-   "momento": "apertura",
-   "mercado": "global",
-   "titular_es": "El Dow sube 0.8% y el Nasdaq baja 0.4% con Nvidia (−3.6%); ADP suma 76,000 empleos y el petróleo sigue arriba de 96",
-   "titular_en": "The Dow rises 0.8% and the Nasdaq falls 0.4% on Nvidia (−3.6%); ADP adds 76,000 jobs and oil stays above $96",
-   "titular_pt": "O Dow sobe 0,8% e o Nasdaq cai 0,4% com a Nvidia (−3,6%); ADP soma 76.000 empregos e o petróleo segue acima de 96"
-  },
-  {
-   "id": "2026-12-02-apertura-latam",
-   "fecha": "2026-12-02",
-   "momento": "apertura",
-   "mercado": "latam",
-   "titular_es": "El TSX sube 1% y el peso chileno se fortalece a 1,021.50; el Ibovespa baja 0.8%",
-   "titular_en": "The TSX rises 1% and the Chilean peso strengthens to 1,021.50; the Ibovespa falls 0.8%",
-   "titular_pt": "O TSX sobe 1% e o peso chileno se fortalece para 1.021,50; o Ibovespa cai 0,8%"
-  },
-  {
-   "id": "2026-12-02-apertura-mexico",
-   "fecha": "2026-12-02",
-   "momento": "apertura",
-   "mercado": "mexico",
-   "titular_es": "El peso se fortalece a 19.59 y el IPC sube 0.2%; hoy rige el FIX de 19.7268 y mañana baja a 19.6533",
-   "titular_en": "The peso strengthens to 19.59 and the IPC rises 0.2%; today the 19.7268 FIX applies and tomorrow it falls to 19.6533",
-   "titular_pt": "O peso se fortalece para 19,59 e o IPC sobe 0,2%; hoje vale o FIX de 19,7268 e amanhã cai para 19,6533"
   }
  ]
 }

@@ -1,83 +1,88 @@
 {
- "actualizado": "2026-12-10T17:39:36Z",
- "momento": "mediodia",
+ "actualizado": "2026-12-10T21:17:41Z",
+ "momento": "cierre",
  "briefs": {
   "global": {
-   "id": "2026-12-10-mediodia-global",
+   "id": "2026-12-10-cierre-global",
    "fecha": "2026-12-10",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "global",
-   "hora": "11:39 CDMX",
+   "hora": "15:17 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "Wall Street cae 2% por dudas sobre el financiamiento de los centros de datos de IA; Caterpillar pierde 6% por su pedido de generadores a Nscale",
+    "titular": "El Dow cae 3.1% y el S&P 500 2.9% por la Fed y las dudas sobre el financiamiento de la IA; el VIX sube 27% y el peso pasa de 20",
     "esencial": [
-     "A las 11:37 CDMX el S&P 500 bajaba 2.10% a 7,105.81, el Nasdaq 2.06% y el Dow 2.46%; Nvidia caía 4.5% y Caterpillar 6.3%, mientras el VIX subía 17% a 24.3.",
-     "Nvidia advirtió en su 10-Q que sus socios de centros de datos batallan para conseguir financiamiento, terreno y energía, y Nscale pausó su campus de West Virginia, donde Caterpillar tiene 2 GW de generadores por entregar hasta agosto de 2027, según Reuters y Stocktwits.",
-     "Para supply chain: si tienes pedidos ligados a centros de datos, revisa el riesgo de que tu cliente difiera entregas; Wells Fargo dice que los generadores de Caterpillar tienen tiempos de entrega hasta 2030."
+     "El S&P 500 cerró con −2.91% en 7,046.57, el Nasdaq con −3.03% en 23,334.34 y el Dow con −3.13% en 49,148.59, más de 1,500 puntos menos; el VIX subió 26.7% a 26.3, uno de sus mayores saltos del año.",
+     "Pesaron la inflación de EE. UU. que no cede (subyacente 2.9%), las apuestas de otra alza de la Fed en enero y la pausa de centros de datos por falta de financiamiento: Nvidia cayó 5.5% y Caterpillar 7.8%.",
+     "Para supply chain: con el dólar fuerte (+1.05% el índice global) y el peso arriba de 20, revisa tus compras de importación del primer trimestre y si conviene cubrir parte del tipo de cambio."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura el Dow caía 1.7% tras una inflación de EE. UU. de 3.7% que reforzó las apuestas de otra alza de la Fed en enero, mientras Broadcom subía 6% y Nvidia bajaba 2.6% tras su 10-Q."
+      "t": "Qué pasó",
+      "x": "El S&P 500 cerró con −2.91% en 7,046.57, el Nasdaq con −3.03% en 23,334.34 y el Dow con −3.13% en 49,148.59, más de 1,500 puntos abajo, según Yahoo Finance. El VIX subió 26.7% a 26.3, uno de sus mayores saltos del año. El índice de semiconductores cayó 4.69%: Nvidia −5.5%, mientras Broadcom cerró con +2.0%. Caterpillar cayó 7.8%, Microsoft 3.6% y Ciena 10.8% tras quedar abajo de lo esperado. El índice del dólar subió 1.05%, el oro bajó 2.3%, la plata 4.8% y el bitcoin 6%. El Brent de febrero cerró con +0.5% en 90.18 dólares, según Reuters, y el gas natural subió 10.5%. En Europa, el Euro Stoxx 50 cerró con −1.44%."
      },
      {
-      "t": "Cómo va",
-      "x": "La caída se amplió: a las 11:37 CDMX el S&P 500 bajaba 2.10% a 7,105.81, el Nasdaq 2.06% a 23,567.53 y el Dow 2.46% a 49,488.22, en su nivel más bajo en más de dos semanas, según Reuters. El índice de semiconductores bajaba 2.71%: Nvidia −4.5%, mientras Broadcom recortó su alza a 3.0% tras subir su pronóstico de ingresos por chips de IA para 2027 a 125,000 millones de dólares. Caterpillar caía 6.3%. El VIX subía 17% a 24.3. El Treasury a 10 años bajaba a 4.92% y el oro 1.4%."
+      "t": "Por qué",
+      "x": "La inflación de noviembre en EE. UU. salió en 3.7% con la subyacente en 2.9%, y el mercado subió a 80% la probabilidad de otra alza de la Fed en enero, según Reuters. A eso se sumaron las dudas sobre el financiamiento de la IA: Nvidia advirtió en su 10-Q que sus socios batallan para conseguir financiamiento, terreno y energía; Nscale pausó su campus de West Virginia, donde Caterpillar tiene 2 GW de generadores por entregar, y en Texas Rowan Digital pausó otro proyecto por retrasos en su conexión a la red eléctrica, según Yahoo Finance."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "El miedo al financiamiento de la IA: Nvidia dijo en su 10-Q que sus socios de centros de datos batallan para conseguir financiamiento, terreno y energía, y Nscale pausó su campus Monarch en West Virginia mientras busca financiamiento para el primer trimestre de 2027, según Reuters. Ahí Caterpillar tiene 2 GW de generadores de gas por entregar, una oportunidad de 1,500 a 2,500 millones de dólares, según Wells Fargo citado por Stocktwits. Los operadores ven 80% de probabilidad de un alza de la Fed en enero y las solicitudes de subsidio por desempleo subieron a 193,000."
+      "t": "Qué se espera",
+      "x": "Después del cierre reporta Costco. Mañana, viernes 11, a las 6:00 CDMX el INEGI publica la actividad industrial de octubre en México. El lunes 15 vencen las restricciones de venta de unos 303 millones de acciones de Anthropic. La sesión nocturna de Nasdaq empieza hoy a las 20:00 CDMX; el brief nocturno la cuenta."
      }
     ],
-    "scm": "Si tienes pedidos ligados a centros de datos (energía, enfriamiento, construcción), confirma el financiamiento de tu cliente y pide anticipos: Wells Fargo advierte que las entregas diferidas se reasignan y los tiempos de entrega de generadores llegan a 2030. Si necesitas generadores o equipo eléctrico, una pausa así puede liberar capacidad: pregunta a tus proveedores."
+    "scm": "El dólar se fortalece con fuerza y la Fed podría subir otra vez en enero: escalona tus compras de dólares y revisa si conviene cubrir parte del primer trimestre. Si surtes a centros de datos, pide anticipos: ya son dos proyectos en pausa esta semana por financiamiento o conexión eléctrica."
    },
    "en": {
-    "titular": "Wall Street falls 2% on doubts over AI data center financing; Caterpillar loses 6% over its generator order with Nscale",
+    "titular": "The Dow falls 3.1% and the S&P 500 2.9% on the Fed and doubts over AI financing; the VIX jumps 27% and the peso passes 20",
     "esencial": [
-     "At 12:37 p.m. ET the S&P 500 was down 2.10% at 7,105.81, the Nasdaq 2.06% and the Dow 2.46%; Nvidia fell 4.5% and Caterpillar 6.3%, while the VIX jumped 17% to 24.3.",
-     "Nvidia warned in its 10-Q that its data center partners struggle to secure financing, land and power, and Nscale paused its West Virginia campus, where Caterpillar has 2 GW of generators to deliver through August 2027, according to Reuters and Stocktwits.",
-     "For supply chain: if you have orders tied to data centers, review the risk that your customer defers deliveries; Wells Fargo says Caterpillar generator lead times extend to 2030."
+     "The S&P 500 closed −2.91% at 7,046.57, the Nasdaq −3.03% at 23,334.34 and the Dow −3.13% at 49,148.59, down more than 1,500 points; the VIX jumped 26.7% to 26.3, one of its biggest jumps of the year.",
+     "Sticky US inflation (core 2.9%), bets on another Fed hike in January and data center pauses for lack of financing weighed: Nvidia fell 5.5% and Caterpillar 7.8%.",
+     "For supply chain: with a strong dollar (+1.05% for the global index) and the peso above 20, review your first-quarter import purchases and whether to hedge part of the exchange rate."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open the Dow was down 1.7% after 3.7% US inflation reinforced bets on another Fed hike in January, while Broadcom rose 6% and Nvidia fell 2.6% after its 10-Q."
+      "t": "What happened",
+      "x": "The S&P 500 closed −2.91% at 7,046.57, the Nasdaq −3.03% at 23,334.34 and the Dow −3.13% at 49,148.59, down more than 1,500 points, according to Yahoo Finance. The VIX rose 26.7% to 26.3, one of its biggest jumps of the year. The semiconductor index fell 4.69%: Nvidia −5.5%, while Broadcom closed +2.0%. Caterpillar fell 7.8%, Microsoft 3.6% and Ciena 10.8% after missing expectations. The dollar index rose 1.05%, gold fell 2.3%, silver 4.8% and bitcoin 6%. February Brent settled +0.5% at $90.18, according to Reuters, and natural gas rose 10.5%. In Europe, the Euro Stoxx 50 closed −1.44%."
      },
      {
-      "t": "How it is going",
-      "x": "The selloff deepened: at 12:37 p.m. ET the S&P 500 was down 2.10% at 7,105.81, the Nasdaq 2.06% at 23,567.53 and the Dow 2.46% at 49,488.22, at its lowest in more than two weeks, according to Reuters. The semiconductor index fell 2.71%: Nvidia −4.5%, while Broadcom trimmed its gain to 3.0% after raising its 2027 AI chip revenue forecast to $125 billion. Caterpillar fell 6.3%. The VIX rose 17% to 24.3. The 10-year Treasury fell to 4.92% and gold 1.4%."
+      "t": "Why",
+      "x": "US November inflation came in at 3.7% with core at 2.9%, and the market raised the odds of another Fed hike in January to 80%, according to Reuters. Doubts over AI financing added to that: Nvidia warned in its 10-Q that its partners struggle to secure financing, land and power; Nscale paused its West Virginia campus, where Caterpillar has 2 GW of generators to deliver, and in Texas Rowan Digital paused another project over delays in its grid connection, according to Yahoo Finance."
      },
      {
-      "t": "What surprised",
-      "x": "Fear over AI financing: Nvidia said in its 10-Q that its data center partners struggle to secure financing, land and power, and Nscale paused its Monarch campus in West Virginia while it seeks financing for the first quarter of 2027, according to Reuters. Caterpillar has 2 GW of gas generator sets to deliver there, a $1.5 billion to $2.5 billion opportunity, according to Wells Fargo as cited by Stocktwits. Traders see an 80% chance of a Fed hike in January and jobless claims rose to 193,000."
+      "t": "What to expect",
+      "x": "Costco reports after the close. Tomorrow, Friday the 11th, at 6:00 a.m. Mexico City time INEGI releases October industrial activity in Mexico. On Monday the 15th, sale restrictions expire on about 303 million Anthropic shares. Nasdaq’s overnight session starts tonight at 9:00 p.m. ET; the overnight brief covers it."
      }
     ],
-    "scm": "If you have orders tied to data centers (power, cooling, construction), confirm your customer’s financing and ask for down payments: Wells Fargo warns that deferred deliveries get reassigned and generator lead times reach 2030. If you need generators or electrical equipment, a pause like this can free up capacity: ask your suppliers."
+    "scm": "The dollar is strengthening sharply and the Fed could hike again in January: stagger your dollar purchases and consider hedging part of the first quarter. If you supply data centers, ask for down payments: two projects have paused this week over financing or grid connection."
    },
    "pt": {
-    "titular": "Wall Street cai 2% por dúvidas sobre o financiamento dos data centers de IA; a Caterpillar perde 6% pelo pedido de geradores da Nscale",
+    "titular": "O Dow cai 3,1% e o S&P 500 2,9% pelo Fed e pelas dúvidas sobre o financiamento da IA; o VIX sobe 27% e o peso passa de 20",
     "esencial": [
-     "Às 11h37 (Cidade do México) o S&P 500 caía 2,10% para 7.105,81, o Nasdaq 2,06% e o Dow 2,46%; a Nvidia caía 4,5% e a Caterpillar 6,3%, enquanto o VIX subia 17% para 24,3.",
-     "A Nvidia alertou no 10-Q que seus parceiros de data centers têm dificuldade para obter financiamento, terreno e energia, e a Nscale pausou seu campus na Virgínia Ocidental, onde a Caterpillar tem 2 GW de geradores a entregar até agosto de 2027, segundo a Reuters e a Stocktwits.",
-     "Para supply chain: se você tem pedidos ligados a data centers, revise o risco de o cliente adiar entregas; o Wells Fargo diz que os prazos de geradores da Caterpillar chegam a 2030."
+     "O S&P 500 fechou com −2,91% em 7.046,57, o Nasdaq com −3,03% em 23.334,34 e o Dow com −3,13% em 49.148,59, mais de 1.500 pontos a menos; o VIX subiu 26,7% para 26,3, um dos maiores saltos do ano.",
+     "Pesaram a inflação dos EUA que não cede (núcleo 2,9%), as apostas de nova alta do Fed em janeiro e a pausa de data centers por falta de financiamento: a Nvidia caiu 5,5% e a Caterpillar 7,8%.",
+     "Para supply chain: com o dólar forte (+1,05% o índice global) e o peso acima de 20, revise suas compras de importação do primeiro trimestre e se convém proteger parte do câmbio."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura o Dow caía 1,7% após a inflação de 3,7% nos EUA reforçar as apostas de nova alta do Fed em janeiro, enquanto a Broadcom subia 6% e a Nvidia caía 2,6% após seu 10-Q."
+      "t": "O que aconteceu",
+      "x": "O S&P 500 fechou com −2,91% em 7.046,57, o Nasdaq com −3,03% em 23.334,34 e o Dow com −3,13% em 49.148,59, mais de 1.500 pontos abaixo, segundo o Yahoo Finance. O VIX subiu 26,7% para 26,3, um dos maiores saltos do ano. O índice de semicondutores caiu 4,69%: Nvidia −5,5%, enquanto a Broadcom fechou com +2,0%. A Caterpillar caiu 7,8%, a Microsoft 3,6% e a Ciena 10,8% após ficar abaixo do esperado. O índice do dólar subiu 1,05%, o ouro caiu 2,3%, a prata 4,8% e o bitcoin 6%. O Brent de fevereiro fechou com +0,5% em 90,18 dólares, segundo a Reuters, e o gás natural subiu 10,5%. Na Europa, o Euro Stoxx 50 fechou com −1,44%."
      },
      {
-      "t": "Como vai",
-      "x": "A queda se ampliou: às 11h37 (Cidade do México) o S&P 500 caía 2,10% para 7.105,81, o Nasdaq 2,06% para 23.567,53 e o Dow 2,46% para 49.488,22, no menor nível em mais de duas semanas, segundo a Reuters. O índice de semicondutores caía 2,71%: Nvidia −4,5%, enquanto a Broadcom reduziu a alta para 3,0% após elevar sua previsão de receita com chips de IA para 2027 para 125 bilhões de dólares. A Caterpillar caía 6,3%. O VIX subia 17% para 24,3. O Treasury de 10 anos caía para 4,92% e o ouro 1,4%."
+      "t": "Por quê",
+      "x": "A inflação de novembro nos EUA veio em 3,7% com o núcleo em 2,9%, e o mercado elevou para 80% a probabilidade de nova alta do Fed em janeiro, segundo a Reuters. Somaram-se as dúvidas sobre o financiamento da IA: a Nvidia alertou no 10-Q que seus parceiros têm dificuldade para obter financiamento, terreno e energia; a Nscale pausou seu campus na Virgínia Ocidental, onde a Caterpillar tem 2 GW de geradores a entregar, e no Texas a Rowan Digital pausou outro projeto por atrasos na conexão à rede elétrica, segundo o Yahoo Finance."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O medo do financiamento da IA: a Nvidia disse no 10-Q que seus parceiros de data centers têm dificuldade para obter financiamento, terreno e energia, e a Nscale pausou seu campus Monarch na Virgínia Ocidental enquanto busca financiamento para o primeiro trimestre de 2027, segundo a Reuters. Ali a Caterpillar tem 2 GW de geradores a gás a entregar, uma oportunidade de 1,5 a 2,5 bilhões de dólares, segundo o Wells Fargo citado pela Stocktwits. Os operadores veem 80% de chance de alta do Fed em janeiro e os pedidos de seguro-desemprego subiram para 193 mil."
+      "t": "O que se espera",
+      "x": "Após o fechamento reporta a Costco. Amanhã, sexta 11, às 6h (Cidade do México) o INEGI divulga a atividade industrial de outubro no México. Na segunda 15 vencem as restrições de venda de cerca de 303 milhões de ações da Anthropic. A sessão noturna da Nasdaq começa hoje às 20h (Cidade do México); o brief noturno a acompanha."
      }
     ],
-    "scm": "Se você tem pedidos ligados a data centers (energia, refrigeração, construção), confirme o financiamento do cliente e peça adiantamentos: o Wells Fargo alerta que entregas adiadas são realocadas e os prazos de geradores chegam a 2030. Se você precisa de geradores ou equipamento elétrico, uma pausa assim pode liberar capacidade: pergunte aos fornecedores."
+    "scm": "O dólar se fortalece com força e o Fed pode subir de novo em janeiro: escalone suas compras de dólares e avalie proteger parte do primeiro trimestre. Se você fornece a data centers, peça adiantamentos: já são dois projetos pausados nesta semana por financiamento ou conexão elétrica."
    },
    "fuentes": [
+    {
+     "t": "Yahoo Finance: el Dow cae más de 1,500 puntos; el S&P 500 y el Nasdaq se hunden por la Fed y las dudas sobre la IA (10 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+    },
     {
      "t": "Reuters: Wall Street cae porque los temores sobre el financiamiento de la IA golpean a la tecnología y crecen las apuestas de alzas (10 dic 2026)",
      "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
@@ -87,93 +92,110 @@
      "u": "https://finance.yahoo.com/markets/stocks/articles/cat-stock-focus-wells-fargo-171734272.html"
     },
     {
-     "t": "Investing.com: las neoclouds caen fuera de horario porque Nscale retrasa un proyecto de 45,000 millones de dólares para Anthropic (10 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html"
+     "t": "GuruFocus: Ciena cae 10.8% al quedar 19 centavos abajo de lo esperado en su cuarto trimestre (10 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/ciena-stocks-plunge-10-81-191216190.html"
     },
     {
-     "t": "Reuters: el petróleo sube porque los ataques a petroleros pesan más que el exceso de oferta (10 dic 2026)",
+     "t": "Reuters: el Brent cierra arriba porque los ataques a petroleros pesan más que el exceso de oferta (10 dic 2026)",
      "u": "https://finance.yahoo.com/energy/articles/oil-drifts-down-supply-outlook-023524086.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (10 dic 2026, 11:37 CDMX)",
+     "t": "Reuters: las importaciones en contenedor de EE. UU. en noviembre fueron las segundas más altas para ese mes, según Descartes (10 dic 2026)",
+     "u": "https://finance.yahoo.com/economy/articles/november-us-container-imports-were-100302271.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 10 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-10-mediodia-latam",
+   "id": "2026-12-10-cierre-latam",
    "fecha": "2026-12-10",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "latam",
-   "hora": "11:39 CDMX",
+   "hora": "15:17 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "Las monedas de América caen con el dólar fuerte: el peso chileno pierde 1.5% y el colombiano 1.2%; el TSX baja 1.7%",
+    "titular": "El TSX cae 2.3% y el Ibovespa 1.4%; las monedas de América caen con el dólar fuerte y el cobre baja 2.5%",
     "esencial": [
-     "A las 11:22 CDMX el Ibovespa bajaba 1.37% a 165,817.20 puntos y a las 11:37 CDMX el S&P/TSX de Canadá 1.74% a 35,058.14.",
-     "El dólar subía 1.50% a 1,037.67 pesos chilenos, 1.28% a 5.75 reales, 1.20% a 3,529.85 pesos colombianos y 0.73% a 1.44 dólares canadienses; el cobre bajaba 1.67% a 5.56 dólares por libra.",
-     "Para supply chain: con las monedas de la región débiles, pagar a proveedores de Chile, Colombia o Brasil en su moneda sale más barato hoy."
+     "El S&P/TSX de Canadá cerró con −2.34% en 34,845.65 y el Ibovespa con −1.40% en 165,764.89 puntos, según cifras preliminares.",
+     "El dólar subió 1.65% a 5.77 reales, 1.54% a 3,541 pesos colombianos, 1.45% a 1,037 pesos chilenos y 0.83% a 1.44 dólares canadienses; el cobre bajó 2.47% a 5.52 dólares por libra.",
+     "Para supply chain: con las monedas de la región débiles, pagar a proveedores de Brasil, Chile o Colombia en su moneda sale más barato; el cobre a la baja abre una ventana para cotizar."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura el Ibovespa bajaba 1.3% y el real se debilitaba a 5.75 tras la decisión del Copom de mantener la Selic en 13.75% y la inflación de EE. UU."
+      "t": "Qué pasó",
+      "x": "El S&P/TSX de Canadá cerró con −2.34% en 34,845.65 y el Ibovespa con −1.40% en 165,764.89 puntos, según cifras preliminares. El cobre bajó 2.47% a 5.52 dólares por libra, la plata 4.8% y el oro 2.3%."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:22 CDMX el Ibovespa bajaba 1.37% a 165,817.20 puntos y a las 11:37 CDMX el S&P/TSX 1.74% a 35,058.14. El dólar subía 1.50% a 1,037.67 pesos chilenos, 1.28% a 5.75 reales, 1.20% a 3,529.85 pesos colombianos y 0.73% a 1.44 dólares canadienses. El cobre bajaba 1.67% a 5.56 dólares por libra y la plata 3.1%."
+      "t": "Por qué",
+      "x": "La venta de la tecnología en Wall Street y las apuestas de otra alza de la Fed en enero fortalecieron al dólar y golpearon a los metales y a las bolsas de la región. En Brasil pesa también la Selic en 13.75%, que el Copom mantuvo el miércoles."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "La venta de la IA en Wall Street y las apuestas de otra alza de la Fed golpearon a los metales: el cobre y la plata ampliaron sus caídas, lo que pesa sobre el peso chileno y el TSX."
+      "t": "Monedas",
+      "x": "A las 15:15 CDMX el dólar subía 1.65% a 5.77 reales, 1.54% a 3,541.49 pesos colombianos (15:07 CDMX), 1.45% a 1,037.21 pesos chilenos (14:45 CDMX) y 0.83% a 1.44 dólares canadienses; el peso mexicano pasó de 20."
+     },
+     {
+      "t": "Qué se espera",
+      "x": "Mañana en México se publica la actividad industrial de octubre. Los mercados de la región seguirán atentos a la Fed y al dólar."
      }
     ],
-    "scm": "Con el cobre a la baja, pide cotizaciones de insumos de cobre para el primer trimestre. Si pagas a proveedores de la región en su moneda, este es un buen día para hacerlo."
+    "scm": "Si pagas a proveedores de la región en su moneda, hoy salió más barato. Con el cobre en 5.52, pide cotizaciones del primer trimestre."
    },
    "en": {
-    "titular": "Currencies in the Americas fall with a strong dollar: the Chilean peso loses 1.5% and the Colombian 1.2%; the TSX falls 1.7%",
+    "titular": "The TSX falls 2.3% and the Ibovespa 1.4%; currencies in the Americas fall with a strong dollar and copper drops 2.5%",
     "esencial": [
-     "At 12:22 p.m. ET the Ibovespa was down 1.37% at 165,817.20 points and at 12:37 p.m. ET Canada's S&P/TSX 1.74% at 35,058.14.",
-     "The dollar rose 1.50% to 1,037.67 Chilean pesos, 1.28% to 5.75 reais, 1.20% to 3,529.85 Colombian pesos and 0.73% to 1.44 Canadian dollars; copper fell 1.67% to $5.56 per pound.",
-     "For supply chain: with the region’s currencies weak, paying suppliers in Chile, Colombia or Brazil in their currency is cheaper today."
+     "Canada's S&P/TSX closed −2.34% at 34,845.65 and the Ibovespa −1.40% at 165,764.89 points, according to preliminary figures.",
+     "The dollar rose 1.65% to 5.77 reais, 1.54% to 3,541 Colombian pesos, 1.45% to 1,037 Chilean pesos and 0.83% to 1.44 Canadian dollars; copper fell 2.47% to $5.52 per pound.",
+     "For supply chain: with the region’s currencies weak, paying suppliers in Brazil, Chile or Colombia in their currency is cheaper; falling copper opens a window for quotes."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open the Ibovespa was down 1.3% and the real weakened to 5.75 after Copom held the Selic at 13.75% and US inflation."
+      "t": "What happened",
+      "x": "Canada's S&P/TSX closed −2.34% at 34,845.65 and the Ibovespa −1.40% at 165,764.89 points, according to preliminary figures. Copper fell 2.47% to $5.52 per pound, silver 4.8% and gold 2.3%."
      },
      {
-      "t": "How it is going",
-      "x": "At 12:22 p.m. ET the Ibovespa was down 1.37% at 165,817.20 points and at 12:37 p.m. ET the S&P/TSX 1.74% at 35,058.14. The dollar rose 1.50% to 1,037.67 Chilean pesos, 1.28% to 5.75 reais, 1.20% to 3,529.85 Colombian pesos and 0.73% to 1.44 Canadian dollars. Copper fell 1.67% to $5.56 per pound and silver 3.1%."
+      "t": "Why",
+      "x": "The tech selloff on Wall Street and bets on another Fed hike in January strengthened the dollar and hit metals and the region’s stock markets. In Brazil, the 13.75% Selic, which Copom held on Wednesday, also weighs."
      },
      {
-      "t": "What surprised",
-      "x": "The AI selloff on Wall Street and bets on another Fed hike hit metals: copper and silver extended their losses, weighing on the Chilean peso and the TSX."
+      "t": "Currencies",
+      "x": "At 4:15 p.m. ET the dollar was up 1.65% at 5.77 reais, 1.54% at 3,541.49 Colombian pesos (4:07 p.m. ET), 1.45% at 1,037.21 Chilean pesos (3:45 p.m. ET) and 0.83% at 1.44 Canadian dollars; the Mexican peso passed 20."
+     },
+     {
+      "t": "What to expect",
+      "x": "Tomorrow Mexico releases October industrial activity. The region’s markets will remain focused on the Fed and the dollar."
      }
     ],
-    "scm": "With copper falling, request first-quarter quotes for copper inputs. If you pay regional suppliers in their currency, today is a good day to do it."
+    "scm": "If you pay regional suppliers in their currency, it was cheaper today. With copper at $5.52, request first-quarter quotes."
    },
    "pt": {
-    "titular": "As moedas das Américas caem com o dólar forte: o peso chileno perde 1,5% e o colombiano 1,2%; o TSX cai 1,7%",
+    "titular": "O TSX cai 2,3% e o Ibovespa 1,4%; as moedas das Américas caem com o dólar forte e o cobre recua 2,5%",
     "esencial": [
-     "Às 11h22 (Cidade do México) o Ibovespa caía 1,37% para 165.817,20 pontos e às 11h37 o S&P/TSX do Canadá 1,74% para 35.058,14.",
-     "O dólar subia 1,50% para 1.037,67 pesos chilenos, 1,28% para R$ 5,75, 1,20% para 3.529,85 pesos colombianos e 0,73% para 1,44 dólar canadense; o cobre caía 1,67% para 5,56 dólares por libra.",
-     "Para supply chain: com as moedas da região fracas, pagar fornecedores do Chile, da Colômbia ou do Brasil na moeda deles sai mais barato hoje."
+     "O S&P/TSX do Canadá fechou com −2,34% em 34.845,65 e o Ibovespa com −1,40% em 165.764,89 pontos, segundo dados preliminares.",
+     "O dólar subiu 1,65% para R$ 5,77, 1,54% para 3.541 pesos colombianos, 1,45% para 1.037 pesos chilenos e 0,83% para 1,44 dólar canadense; o cobre caiu 2,47% para 5,52 dólares por libra.",
+     "Para supply chain: com as moedas da região fracas, pagar fornecedores do Brasil, Chile ou Colômbia na moeda deles sai mais barato; o cobre em queda abre uma janela para cotar."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura o Ibovespa caía 1,3% e o real se enfraquecia para 5,75 após o Copom manter a Selic em 13,75% e a inflação dos EUA."
+      "t": "O que aconteceu",
+      "x": "O S&P/TSX do Canadá fechou com −2,34% em 34.845,65 e o Ibovespa com −1,40% em 165.764,89 pontos, segundo dados preliminares. O cobre caiu 2,47% para 5,52 dólares por libra, a prata 4,8% e o ouro 2,3%."
      },
      {
-      "t": "Como vai",
-      "x": "Às 11h22 (Cidade do México) o Ibovespa caía 1,37% para 165.817,20 pontos e às 11h37 o S&P/TSX 1,74% para 35.058,14. O dólar subia 1,50% para 1.037,67 pesos chilenos, 1,28% para R$ 5,75, 1,20% para 3.529,85 pesos colombianos e 0,73% para 1,44 dólar canadense. O cobre caía 1,67% para 5,56 dólares por libra e a prata 3,1%."
+      "t": "Por quê",
+      "x": "A venda da tecnologia em Wall Street e as apostas de nova alta do Fed em janeiro fortaleceram o dólar e atingiram os metais e as bolsas da região. No Brasil pesa também a Selic em 13,75%, que o Copom manteve na quarta."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "A venda da IA em Wall Street e as apostas de nova alta do Fed atingiram os metais: o cobre e a prata ampliaram as quedas, pesando sobre o peso chileno e o TSX."
+      "t": "Moedas",
+      "x": "Às 15h15 (Cidade do México) o dólar subia 1,65% para R$ 5,77, 1,54% para 3.541,49 pesos colombianos (15h07), 1,45% para 1.037,21 pesos chilenos (14h45) e 0,83% para 1,44 dólar canadense; o peso mexicano passou de 20."
+     },
+     {
+      "t": "O que se espera",
+      "x": "Amanhã o México divulga a atividade industrial de outubro. Os mercados da região seguirão atentos ao Fed e ao dólar."
      }
     ],
-    "scm": "Com o cobre em queda, peça cotações de insumos de cobre para o primeiro trimestre. Se você paga fornecedores da região na moeda deles, hoje é um bom dia para isso."
+    "scm": "Se você paga fornecedores da região na moeda deles, hoje saiu mais barato. Com o cobre em 5,52, peça cotações do primeiro trimestre."
    },
    "fuentes": [
     {
@@ -181,7 +203,7 @@
      "u": "https://www.otempo.com.br/economia/2026/12/9/em-ultima-reuniao-do-ano-copom-mantem-taxa-selic-em-13-75"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (10 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 10 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
@@ -191,79 +213,80 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-10-mediodia-mexico",
+   "id": "2026-12-10-cierre-mexico",
    "fecha": "2026-12-10",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "mexico",
-   "hora": "11:39 CDMX",
+   "hora": "15:17 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El IPC cae 2.1% y el peso se debilita a 19.93; Cemex baja 4% y Femsa 3.5%",
+    "titular": "El peso pasa de 20 por dólar y el IPC cae 2.3%; Banxico fija el FIX en 19.8703",
     "esencial": [
-     "A las 11:17 CDMX el S&P/BMV IPC bajaba 2.07% a 69,589.95 puntos y a las 11:37 CDMX el peso estaba en 19.93 por dólar (+0.84% el dólar).",
-     "El dólar se fortalece en todo el mundo (+0.74% el índice global) con las apuestas de otra alza de la Fed en enero, que según CME ya llegan a 80%, citado por Reuters.",
-     "Para supply chain: con el peso en 19.93, el FIX de mañana (19.7590) sale 17 centavos más barato que el mercado; programa tus pagos en dólares para el viernes."
+     "A las 15:15 CDMX el peso estaba en 20.01 por dólar (+1.26% el dólar) y el S&P/BMV IPC cerró con −2.26% en 69,453.75 puntos, según cifras preliminares.",
+     "Banxico fijó hoy el FIX en 19.8703, 11.13 centavos arriba del miércoles, según El Universal y Sinaloa en Línea; rige el lunes 14, y mañana rige el de 19.7590.",
+     "Para supply chain: mañana rige un FIX 25 centavos abajo del mercado (19.7590); si tienes pagos en dólares, prográmalos para el viernes."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura el IPC bajaba 1.6% y el peso estaba en 19.80, después de la inflación de EE. UU.; hoy rige el FIX de 19.9158 y mañana el de 19.7590."
+      "t": "Qué pasó",
+      "x": "El peso cerró en 20.01 por dólar a las 15:15 CDMX (+1.26% el dólar). Banxico fijó el FIX en 19.8703, 11.13 centavos arriba del miércoles, según El Universal y Sinaloa en Línea. El S&P/BMV IPC cerró con −2.26% en 69,453.75 puntos, según cifras preliminares: Cemex −4.7%, Femsa −4.5%, América Móvil −2.7%, Walmex −1.4% y Grupo México −1.3%."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:37 CDMX el peso estaba en 19.93 por dólar (+0.84% el dólar). A las 11:17 CDMX el S&P/BMV IPC bajaba 2.07% a 69,589.95 puntos: Cemex −4.0%, Femsa −3.5%, América Móvil −2.8%, Grupo México −1.7% y Walmex −1.0%."
+      "t": "Por qué",
+      "x": "El dólar se fortaleció en todo el mundo (+1.05% el índice global) porque el mercado ve 80% de probabilidad de otra alza de la Fed en enero, y la venta de la tecnología en Wall Street arrastró a las bolsas emergentes. La diferencia entre la tasa de Banxico (6.25%) y la de la Fed se reduce."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "La caída se amplió con la venta de la tecnología en Wall Street y el dólar más fuerte: el índice global subía 0.74% y las monedas de la región caían. El IPC perdió más de 1,400 puntos desde el cierre del miércoles."
+      "t": "Qué se espera",
+      "x": "Mañana a las 6:00 CDMX el INEGI publica la actividad industrial de octubre. Mañana rige para pagos el FIX de 19.7590 y el lunes el de 19.8703. Banxico decide su tasa el jueves 17 de diciembre."
      }
     ],
-    "scm": "El peso en 19.93 está arriba del FIX de mañana (19.7590): deja tus pagos en dólares para el viernes. Si tienes compras grandes de dólares para fin de año, escalónalas: el dólar se mueve con fuerza esta semana."
+    "scm": "Con el peso arriba de 20, el FIX de mañana (19.7590) es la mejor referencia de la semana para pagar en dólares. Revisa tus listas de precios de productos importados: un peso en 20 encarece el costo de reposición."
    },
    "en": {
-    "titular": "The IPC falls 2.1% and the peso weakens to 19.93; Cemex falls 4% and Femsa 3.5%",
+    "titular": "The peso passes 20 per dollar and the IPC falls 2.3%; Banxico sets the FIX at 19.8703",
     "esencial": [
-     "At 11:17 a.m. Mexico City time the S&P/BMV IPC was down 2.07% at 69,589.95 points and at 11:37 a.m. the peso stood at 19.93 per dollar (dollar +0.84%).",
-     "The dollar is strengthening worldwide (+0.74% for the global index) on bets of another Fed hike in January, which CME puts at 80%, according to Reuters.",
-     "For supply chain: with the peso at 19.93, tomorrow’s FIX (19.7590) is 17 cents cheaper than the market; schedule your dollar payments for Friday."
+     "At 3:15 p.m. Mexico City time the peso stood at 20.01 per dollar (dollar +1.26%) and the S&P/BMV IPC closed −2.26% at 69,453.75 points, according to preliminary figures.",
+     "Banxico set today’s FIX at 19.8703, 11.13 cents above Wednesday’s, according to El Universal and Sinaloa en Línea; it applies on Monday the 14th, and tomorrow the 19.7590 one applies.",
+     "For supply chain: tomorrow a FIX 25 cents below the market applies (19.7590); if you have dollar payments, schedule them for Friday."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open the IPC was down 1.6% and the peso stood at 19.80 after US inflation; today the 19.9158 FIX applies and tomorrow the 19.7590 one."
+      "t": "What happened",
+      "x": "The peso closed at 20.01 per dollar at 3:15 p.m. Mexico City time (dollar +1.26%). Banxico set the FIX at 19.8703, 11.13 cents above Wednesday’s, according to El Universal and Sinaloa en Línea. The S&P/BMV IPC closed −2.26% at 69,453.75 points, according to preliminary figures: Cemex −4.7%, Femsa −4.5%, América Móvil −2.7%, Walmex −1.4% and Grupo México −1.3%."
      },
      {
-      "t": "How it is going",
-      "x": "At 11:37 a.m. Mexico City time the peso stood at 19.93 per dollar (dollar +0.84%). At 11:17 a.m. the S&P/BMV IPC was down 2.07% at 69,589.95 points: Cemex −4.0%, Femsa −3.5%, América Móvil −2.8%, Grupo México −1.7% and Walmex −1.0%."
+      "t": "Why",
+      "x": "The dollar strengthened worldwide (+1.05% for the global index) because the market sees an 80% chance of another Fed hike in January, and the tech selloff on Wall Street dragged emerging markets. The gap between Banxico’s rate (6.25%) and the Fed’s narrows."
      },
      {
-      "t": "What surprised",
-      "x": "The drop deepened with the tech selloff on Wall Street and a stronger dollar: the global index rose 0.74% and the region’s currencies fell. The IPC lost more than 1,400 points from Wednesday’s close."
+      "t": "What to expect",
+      "x": "Tomorrow at 6:00 a.m. Mexico City time INEGI releases October industrial activity. Tomorrow the 19.7590 FIX applies to payments and on Monday the 19.8703 one. Banxico decides its rate on Thursday, December 17."
      }
     ],
-    "scm": "The peso at 19.93 is above tomorrow’s FIX (19.7590): leave your dollar payments for Friday. If you have large year-end dollar purchases, stagger them: the dollar is moving sharply this week."
+    "scm": "With the peso above 20, tomorrow’s FIX (19.7590) is the week’s best reference for paying in dollars. Review your price lists for imported products: a peso at 20 raises replacement cost."
    },
    "pt": {
-    "titular": "O IPC cai 2,1% e o peso se enfraquece para 19,93; a Cemex cai 4% e a Femsa 3,5%",
+    "titular": "O peso passa de 20 por dólar e o IPC cai 2,3%; o Banxico fixa o FIX em 19,8703",
     "esencial": [
-     "Às 11h17 (Cidade do México) o S&P/BMV IPC caía 2,07% para 69.589,95 pontos e às 11h37 o peso estava em 19,93 por dólar (dólar +0,84%).",
-     "O dólar se fortalece no mundo todo (+0,74% o índice global) com as apostas de nova alta do Fed em janeiro, que a CME já coloca em 80%, segundo a Reuters.",
-     "Para supply chain: com o peso em 19,93, o FIX de amanhã (19,7590) sai 17 centavos mais barato que o mercado; programe seus pagamentos em dólares para sexta."
+     "Às 15h15 (Cidade do México) o peso estava em 20,01 por dólar (dólar +1,26%) e o S&P/BMV IPC fechou com −2,26% em 69.453,75 pontos, segundo dados preliminares.",
+     "O Banxico fixou hoje o FIX em 19,8703, 11,13 centavos acima de quarta, segundo El Universal e Sinaloa en Línea; vale na segunda 14, e amanhã vale o de 19,7590.",
+     "Para supply chain: amanhã vale um FIX 25 centavos abaixo do mercado (19,7590); se você tem pagamentos em dólares, programe-os para sexta."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura o IPC caía 1,6% e o peso estava em 19,80 após a inflação dos EUA; hoje vale o FIX de 19,9158 e amanhã o de 19,7590."
+      "t": "O que aconteceu",
+      "x": "O peso fechou em 20,01 por dólar às 15h15 (Cidade do México) (dólar +1,26%). O Banxico fixou o FIX em 19,8703, 11,13 centavos acima de quarta, segundo El Universal e Sinaloa en Línea. O S&P/BMV IPC fechou com −2,26% em 69.453,75 pontos, segundo dados preliminares: Cemex −4,7%, Femsa −4,5%, América Móvil −2,7%, Walmex −1,4% e Grupo México −1,3%."
      },
      {
-      "t": "Como vai",
-      "x": "Às 11h37 (Cidade do México) o peso estava em 19,93 por dólar (dólar +0,84%). Às 11h17 o S&P/BMV IPC caía 2,07% para 69.589,95 pontos: Cemex −4,0%, Femsa −3,5%, América Móvil −2,8%, Grupo México −1,7% e Walmex −1,0%."
+      "t": "Por quê",
+      "x": "O dólar se fortaleceu no mundo todo (+1,05% o índice global) porque o mercado vê 80% de chance de nova alta do Fed em janeiro, e a venda da tecnologia em Wall Street arrastou as bolsas emergentes. A diferença entre a taxa do Banxico (6,25%) e a do Fed diminui."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "A queda se ampliou com a venda da tecnologia em Wall Street e o dólar mais forte: o índice global subia 0,74% e as moedas da região caíam. O IPC perdeu mais de 1.400 pontos desde o fechamento de quarta."
+      "t": "O que se espera",
+      "x": "Amanhã às 6h (Cidade do México) o INEGI divulga a atividade industrial de outubro. Amanhã vale para pagamentos o FIX de 19,7590 e na segunda o de 19,8703. O Banxico decide sua taxa na quinta, 17 de dezembro."
      }
     ],
-    "scm": "O peso em 19,93 está acima do FIX de amanhã (19,7590): deixe seus pagamentos em dólares para sexta. Se você tem compras grandes de dólares para o fim do ano, escalone-as: o dólar se move com força nesta semana."
+    "scm": "Com o peso acima de 20, o FIX de amanhã (19,7590) é a melhor referência da semana para pagar em dólares. Revise suas listas de preços de produtos importados: um peso em 20 encarece o custo de reposição."
    },
    "fuentes": [
     {
@@ -271,15 +294,15 @@
      "u": "https://finance.yahoo.com/quote/%5EMXX/"
     },
     {
-     "t": "La Razón: precio del dólar hoy 10 de diciembre; FIX del miércoles de 19.7590 (10 dic 2026)",
-     "u": "https://www.razon.com.mx/negocios/2026/12/10/este-es-el-precio-del-dolar-hoy-jueves-10-de-diciembre-de-2026/"
+     "t": "El Universal: Banxico fija el dólar en 19.87 pesos este jueves 10 de diciembre, 11.13 centavos más que ayer (10 dic 2026)",
+     "u": "https://www.eluniversal.com.mx/consultas/blog/finanzas-personales/dolar-hoy-2026-12-10/"
     },
     {
-     "t": "Reuters: Wall Street cae porque los temores sobre el financiamiento de la IA golpean a la tecnología y crecen las apuestas de alzas (10 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+     "t": "Sinaloa en Línea: precio del dólar hoy 10 de diciembre; el FIX sube a 19.87 (10 dic 2026)",
+     "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-10-diciembre/"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (10 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 10 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -287,8 +310,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "Wall Street cae 2% por el financiamiento de los centros de datos de IA; el IPC baja 2.1% y el peso se debilita a 19.93",
-   "resumen": "A media sesión el S&P 500 bajaba 2.1% y el Dow 2.5%: Nvidia advirtió que sus socios de centros de datos batallan para conseguir financiamiento, terreno y energía, Nscale pausó su campus de West Virginia y Caterpillar, que tiene ahí 2 GW de generadores por entregar, caía 6.3%. Los operadores ven 80% de probabilidad de otra alza de la Fed en enero. En México el IPC bajaba 2.1% y el peso se debilitaba a 19.93; mañana rige el FIX de 19.7590.",
+   "titular": "Wall Street cae 3% por la Fed y el financiamiento de la IA; el peso pasa de 20 y Banxico fija el FIX en 19.8703",
+   "resumen": "El Dow cayó 3.1% (más de 1,500 puntos), el S&P 500 2.9% y el Nasdaq 3.0%, y el VIX saltó 27%: la inflación de EE. UU. no cede, el mercado ve 80% de probabilidad de otra alza de la Fed en enero y dos proyectos de centros de datos se pausaron por financiamiento o conexión eléctrica. Nvidia cayó 5.5% y Caterpillar 7.8%. En México el peso cerró en 20.01, el IPC cayó 2.3% y Banxico fijó el FIX en 19.8703 (rige el lunes); mañana rige el de 19.7590.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -389,8 +412,8 @@
    ]
   },
   "en": {
-   "titular": "Wall Street falls 2% on AI data center financing; the IPC falls 2.1% and the peso weakens to 19.93",
-   "resumen": "By midday the S&P 500 was down 2.1% and the Dow 2.5%: Nvidia warned that its data center partners struggle to secure financing, land and power, Nscale paused its West Virginia campus and Caterpillar, which has 2 GW of generators to deliver there, fell 6.3%. Traders see an 80% chance of another Fed hike in January. In Mexico the IPC fell 2.1% and the peso weakened to 19.93; tomorrow the 19.7590 FIX applies.",
+   "titular": "Wall Street falls 3% on the Fed and AI financing; the peso passes 20 and Banxico sets the FIX at 19.8703",
+   "resumen": "The Dow fell 3.1% (more than 1,500 points), the S&P 500 2.9% and the Nasdaq 3.0%, and the VIX jumped 27%: US inflation is not easing, the market sees an 80% chance of another Fed hike in January and two data center projects paused over financing or grid connection. Nvidia fell 5.5% and Caterpillar 7.8%. In Mexico the peso closed at 20.01, the IPC fell 2.3% and Banxico set the FIX at 19.8703 (applies Monday); tomorrow the 19.7590 one applies.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -491,8 +514,8 @@
    ]
   },
   "pt": {
-   "titular": "Wall Street cai 2% pelo financiamento dos data centers de IA; o IPC cai 2,1% e o peso se enfraquece para 19,93",
-   "resumen": "No meio da sessão o S&P 500 caía 2,1% e o Dow 2,5%: a Nvidia alertou que seus parceiros de data centers têm dificuldade para obter financiamento, terreno e energia, a Nscale pausou seu campus na Virgínia Ocidental e a Caterpillar, que tem ali 2 GW de geradores a entregar, caía 6,3%. Os operadores veem 80% de chance de nova alta do Fed em janeiro. No México o IPC caía 2,1% e o peso se enfraquecia para 19,93; amanhã vale o FIX de 19,7590.",
+   "titular": "Wall Street cai 3% pelo Fed e pelo financiamento da IA; o peso passa de 20 e o Banxico fixa o FIX em 19,8703",
+   "resumen": "O Dow caiu 3,1% (mais de 1.500 pontos), o S&P 500 2,9% e o Nasdaq 3,0%, e o VIX saltou 27%: a inflação dos EUA não cede, o mercado vê 80% de chance de nova alta do Fed em janeiro e dois projetos de data centers foram pausados por financiamento ou conexão elétrica. A Nvidia caiu 5,5% e a Caterpillar 7,8%. No México o peso fechou em 20,01, o IPC caiu 2,3% e o Banxico fixou o FIX em 19,8703 (vale na segunda); amanhã vale o de 19,7590.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -598,8 +621,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 69589.95,
-   "cambio": -2.07,
+   "valor": 69453.75,
+   "cambio": -2.26,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -607,8 +630,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7105.81,
-   "cambio": -2.1,
+   "valor": 7046.57,
+   "cambio": -2.91,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -616,8 +639,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 23567.53,
-   "cambio": -2.06,
+   "valor": 23334.34,
+   "cambio": -3.03,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -625,8 +648,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 49488.22,
-   "cambio": -2.46,
+   "valor": 49148.59,
+   "cambio": -3.13,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -661,8 +684,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.928,
-   "cambio": 0.84,
+   "valor": 20.011,
+   "cambio": 1.26,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -670,8 +693,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0797,
-   "cambio": -0.91,
+   "valor": 1.0761,
+   "cambio": -1.24,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -679,8 +702,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 161.59,
-   "cambio": 0.36,
+   "valor": 161.71,
+   "cambio": 0.43,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -688,8 +711,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 82.35,
-   "cambio": 0.41,
+   "valor": 81.36,
+   "cambio": -0.79,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -697,8 +720,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 90.25,
-   "cambio": 0.61,
+   "valor": 90.18,
+   "cambio": 0.5,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -715,8 +738,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3747.7,
-   "cambio": -1.42,
+   "valor": 3716.1,
+   "cambio": -2.25,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -724,8 +747,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.56,
-   "cambio": -1.67,
+   "valor": 5.52,
+   "cambio": -2.47,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -733,8 +756,8 @@
    "nombre": "Treasury 10 años",
    "name_en": "10-yr Treasury",
    "grupo": "bono",
-   "valor": 4.92,
-   "cambio": -2,
+   "valor": 4.93,
+   "cambio": -1,
    "unidad": "%",
    "name_pt": "Título do Tesouro 10 anos"
   },
@@ -760,25 +783,13 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 47503.28,
-   "cambio": -5.8,
+   "valor": 47424.6,
+   "cambio": -5.95,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
  ],
  "agenda": [
-  {
-   "fecha": "2026-12-10",
-   "es": "Inflación de noviembre en EE. UU. (7:30 CDMX)",
-   "en": "US November inflation (8:30 a.m. ET)",
-   "pt": "Inflação de novembro nos EUA (7h30 de Cidade do México)"
-  },
-  {
-   "fecha": "2026-12-10",
-   "es": "Rige para pagos el FIX de 19.9158",
-   "en": "The 19.9158 FIX applies to payments",
-   "pt": "Vale para pagamentos o FIX de 19,9158"
-  },
   {
    "fecha": "2026-12-11",
    "es": "INEGI: actividad industrial de octubre",
