@@ -1,309 +1,289 @@
 {
- "actualizado": "2026-12-09T21:18:09Z",
- "momento": "cierre",
+ "actualizado": "2026-12-09T20:55:00-06:00",
+ "momento": "nocturno",
  "briefs": {
   "global": {
-   "id": "2026-12-09-cierre-global",
+   "id": "2026-12-09-nocturno-global",
    "fecha": "2026-12-09",
-   "momento": "cierre",
+   "momento": "nocturno",
    "mercado": "global",
-   "hora": "15:17 CDMX",
+   "hora": "20:50 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "La Fed sube su tasa a 4.00%–4.25% y anticipa dos alzas más en 2027; Wall Street cierra plano y los chips suben 3.3%",
+    "titular": "Los futuros del Nasdaq borran el impulso de Broadcom y caen 1.3% en la noche tras el alza de la Fed",
     "esencial": [
-     "La Fed subió su tasa un cuarto de punto a un rango de 4.00% a 4.25%, por unanimidad, y su mediana proyecta 4.6% a fines de 2027, es decir, dos alzas más, según StockAnalysis.",
-     "El S&P 500 cerró con +0.01% en 7,258.07, el Nasdaq con +0.16% y el Dow con −0.01%, después de caer hasta 0.9% tras la decisión; el índice de semiconductores subió 3.29% y Micron 11.1%.",
-     "Para supply chain: con más alzas en 2027, el costo de financiar inventario seguirá subiendo; revisa tus niveles de inventario de seguridad y los plazos de pago antes de cerrar el presupuesto."
+     "Broadcom subió a 325.02 dólares en la sesión extendida (+2.7%) tras superar estimados, y Nvidia presentó por fin su reporte trimestral.",
+     "Aun así, los futuros del Nasdaq 100 pasaron de 27,009 a las 17:05 CDMX a 26,527 a las 20:37 CDMX (−1.3% frente al cierre del contrato).",
+     "Para supply chain: con la Fed subiendo tasas y viendo dos alzas más en 2027, el costo del inventario financiado sube; revisa niveles de cobertura antes de 2027."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "El S&P 500 cerró con +0.01% en 7,258.07, el Nasdaq con +0.16% en 24,063.38 y el Dow con −0.01% en 50,735.17; tras la decisión de la Fed los tres índices llegaron a caer cerca de 0.9%, según Yahoo Finance. El índice de semiconductores subió 3.29%: Micron +11.1%, Nvidia +2.3% y Broadcom +1.4% antes de reportar; Adobe cayó 5.7%. El VIX bajó 5.5% a 20.6 y el bitcoin subió 6.3% a 50,268 dólares. El Brent de febrero bajó 0.90% a 89.93 dólares, el oro subió 1.7% y la plata 4.0%. En Europa, el Euro Stoxx 50 cerró con +0.59%."
+      "t": "Del cierre a la noche",
+      "x": "Al cierre de las 16:00 ET el S&P 500 quedó prácticamente sin cambio (+0.01%) en 7,258.07, después de que la Fed subiera su tasa a 4.00%–4.25%. En la sesión extendida Broadcom subió a 325.02 dólares desde 316.37: reportó ingresos de 35,440 millones de dólares (+97% anual) y prevé cerca de 38,700 millones para el siguiente trimestre. Adobe cayó a 200.49 desde 208.10. Nvidia presentó su reporte trimestral (10-Q) a las 15:41 CDMX y subió a 134.39 dólares en la sesión extendida (cierre: 132.82)."
      },
      {
-      "t": "Por qué",
-      "x": "La Fed subió su tasa a 4.00%–4.25% por 12 votos a 0, la segunda alza en tres reuniones, y dijo que la inflación sigue elevada; su mediana proyecta la tasa en 4.6% a fines de 2027 y la inflación PCE en 3.7% este año y 2.4% en 2027, según StockAnalysis. El presidente de la Fed, Kevin Warsh, dijo que el comité \"cumplirá con la estabilidad de precios\". El petróleo bajó porque la EIA reportó alzas de inventarios de crudo (2.4 millones de barriles) y diésel (5.9 millones) mayores a lo esperado, según Reuters."
+      "t": "Primera hora de la noche",
+      "x": "Los futuros del Nasdaq 100 llegaron a 27,009 a las 17:05 CDMX, tras el reporte de Broadcom, pero bajaron con fuerza entre las 19:00 y las 20:00 CDMX; a las 20:37 CDMX estaban en 26,536.75 (−1.29% frente al cierre del contrato) y los del S&P 500 en 7,212.75 (−0.71%). No encontramos una noticia nueva que explique la caída; con poca liquidez nocturna, conviene esperar al premercado. El WTI bajaba 0.43% a 81.66 dólares, el cobre 1.25% a 5.59 por libra, el oro 0.18% y el bitcoin 3.10% a 48,863 dólares (20:47 CDMX)."
      },
      {
-      "t": "Qué se espera",
-      "x": "Después del cierre reporta Broadcom y hoy vence el plazo de Nvidia para entregar su reporte trimestral 10-Q. Mañana, jueves 10, a las 7:30 CDMX sale la inflación de noviembre en EE. UU. La sesión nocturna de Nasdaq empieza hoy a las 20:00 CDMX; el brief nocturno la cuenta."
+      "t": "Asia abre",
+      "x": "A las 20:30 CDMX el Nikkei 225 subía 0.47% a 59,636.77 puntos y el KOSPI de Corea 1.72% a 5,351.19 (20:27 CDMX), con los fabricantes de chips apoyados por Broadcom."
+     },
+     {
+      "t": "Qué vigilar antes del premercado",
+      "x": "Mañana jueves 10 a las 7:30 CDMX sale la inflación de noviembre en EE. UU., el primer dato fuerte después de que la Fed proyectara dos alzas más en 2027. Vigila si los futuros recuperan antes de las 2:55 CDMX, cuando termina la sesión nocturna de Nasdaq; el premercado del portal sale a las 5:07."
      }
     ],
-    "scm": "La Fed ve dos alzas más en 2027: el costo de financiar inventario y cuentas por cobrar seguirá subiendo, así que revisa tus inventarios de seguridad y negocia plazos de pago antes de cerrar el presupuesto. El diésel holgado en EE. UU. te da margen para pedir recargos de combustible más bajos en enero."
+    "scm": "Para esta semana: 1) con tasas más altas por más tiempo, revisa el costo financiero de tu inventario y ajusta coberturas para 2027; 2) la guía de Broadcom confirma demanda fuerte de chips para IA: confirma asignaciones y tiempos de entrega de componentes de red y servidores."
    },
    "en": {
-    "titular": "The Fed raises its rate to 4.00%–4.25% and sees two more hikes in 2027; Wall Street closes flat and chips rise 3.3%",
+    "titular": "Nasdaq futures erase Broadcom's boost and fall 1.3% overnight after the Fed hike",
     "esencial": [
-     "The Fed raised its rate a quarter point to a 4.00% to 4.25% range, unanimously, and its median projects 4.6% at the end of 2027, meaning two more hikes, according to StockAnalysis.",
-     "The S&P 500 closed +0.01% at 7,258.07, the Nasdaq +0.16% and the Dow −0.01%, after falling as much as 0.9% after the decision; the semiconductor index rose 3.29% and Micron 11.1%.",
-     "For supply chain: with more hikes in 2027, the cost of financing inventory will keep rising; review your safety stock levels and payment terms before closing the budget."
+     "Broadcom rose to $325.02 in the extended session (+2.7%) after beating estimates, and Nvidia finally filed its quarterly report.",
+     "Even so, Nasdaq 100 futures went from 27,009 at 5:05 p.m. Mexico City time to 26,527 at 8:37 p.m. (−1.3% from the contract's close).",
+     "For supply chain: with the Fed hiking and seeing two more hikes in 2027, the cost of financed inventory rises; review coverage levels heading into 2027."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "The S&P 500 closed +0.01% at 7,258.07, the Nasdaq +0.16% at 24,063.38 and the Dow −0.01% at 50,735.17; after the Fed decision the three indexes fell as much as about 0.9%, according to Yahoo Finance. The semiconductor index rose 3.29%: Micron +11.1%, Nvidia +2.3% and Broadcom +1.4% ahead of its report; Adobe fell 5.7%. The VIX fell 5.5% to 20.6 and bitcoin rose 6.3% to $50,268. February Brent fell 0.90% to $89.93, gold rose 1.7% and silver 4.0%. In Europe, the Euro Stoxx 50 closed +0.59%."
+      "t": "From the close into the night",
+      "x": "At the 4:00 p.m. ET close the S&P 500 was virtually flat (+0.01%) at 7,258.07, after the Fed raised its rate to 4.00%–4.25%. In the extended session Broadcom rose to $325.02 from $316.37: it reported revenue of $35.44 billion (+97% year on year) and expects about $38.7 billion next quarter. Adobe fell to $200.49 from $208.10. Nvidia filed its quarterly report (10-Q) at 4:41 p.m. ET and rose to $134.39 in the extended session (close: $132.82)."
      },
      {
-      "t": "Why",
-      "x": "The Fed raised its rate to 4.00%–4.25% by a 12-0 vote, its second hike in three meetings, and said inflation remains elevated; its median projects the rate at 4.6% at the end of 2027 and PCE inflation at 3.7% this year and 2.4% in 2027, according to StockAnalysis. Fed Chair Kevin Warsh said the committee \"will deliver price stability\". Oil fell because the EIA reported larger-than-expected builds in crude (2.4 million barrels) and distillates (5.9 million), according to Reuters."
+      "t": "First hour of the night",
+      "x": "Nasdaq 100 futures reached 27,009 at 5:05 p.m. Mexico City time after Broadcom's report, but fell sharply between 7:00 and 8:00 p.m.; at 8:37 p.m. they were at 26,536.75 (−1.29% from the contract's close) and S&P 500 futures at 7,212.75 (−0.71%). We found no new headline explaining the drop; with thin overnight liquidity, it's worth waiting for pre-market. WTI fell 0.43% to $81.66, copper 1.25% to $5.59 a pound, gold 0.18% and bitcoin 3.10% to $48,863 (8:47 p.m.)."
      },
      {
-      "t": "What to expect",
-      "x": "Broadcom reports after the close and today is Nvidia’s deadline to file its 10-Q quarterly report. Tomorrow, Thursday the 10th, at 8:30 a.m. ET US November inflation is released. Nasdaq’s overnight session starts tonight at 9:00 p.m. ET; the overnight brief covers it."
+      "t": "Asia opens",
+      "x": "At 8:30 p.m. Mexico City time the Nikkei 225 was up 0.47% at 59,636.77 and Korea's KOSPI 1.72% at 5,351.19 (8:27 p.m.), with chipmakers supported by Broadcom."
+     },
+     {
+      "t": "What to watch before pre-market",
+      "x": "On Thursday the 10th at 8:30 a.m. ET US November inflation comes out, the first big data point after the Fed projected two more hikes in 2027. Watch whether futures recover before 3:55 a.m. ET, when Nasdaq's overnight session ends; the portal's pre-market brief comes out at 5:07 a.m. Mexico City time."
      }
     ],
-    "scm": "The Fed sees two more hikes in 2027: the cost of financing inventory and receivables will keep rising, so review your safety stock and negotiate payment terms before closing the budget. Ample US diesel gives you room to ask for lower fuel surcharges in January."
+    "scm": "For this week: 1) with rates higher for longer, review the financing cost of your inventory and adjust coverage for 2027; 2) Broadcom's guidance confirms strong AI chip demand: confirm allocations and lead times for networking and server components."
    },
    "pt": {
-    "titular": "O Fed sobe os juros para 4,00%–4,25% e prevê mais duas altas em 2027; Wall Street fecha estável e os chips sobem 3,3%",
+    "titular": "Os futuros do Nasdaq apagam o impulso da Broadcom e caem 1,3% à noite após a alta do Fed",
     "esencial": [
-     "O Fed subiu sua taxa em um quarto de ponto para a faixa de 4,00% a 4,25%, por unanimidade, e sua mediana projeta 4,6% no fim de 2027, ou seja, mais duas altas, segundo a StockAnalysis.",
-     "O S&P 500 fechou com +0,01% em 7.258,07, o Nasdaq com +0,16% e o Dow com −0,01%, depois de cair até 0,9% após a decisão; o índice de semicondutores subiu 3,29% e a Micron 11,1%.",
-     "Para supply chain: com mais altas em 2027, o custo de financiar estoque seguirá subindo; revise seus estoques de segurança e prazos de pagamento antes de fechar o orçamento."
+     "A Broadcom subiu a US$ 325,02 na sessão estendida (+2,7%) após superar estimativas, e a Nvidia enfim entregou seu relatório trimestral.",
+     "Mesmo assim, os futuros do Nasdaq 100 passaram de 27.009 às 17h05 da Cidade do México a 26.527 às 20h37 (−1,3% frente ao fechamento do contrato).",
+     "Para supply chain: com o Fed subindo juros e vendo mais duas altas em 2027, o custo do estoque financiado sobe; revise níveis de cobertura antes de 2027."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "O S&P 500 fechou com +0,01% em 7.258,07, o Nasdaq com +0,16% em 24.063,38 e o Dow com −0,01% em 50.735,17; após a decisão do Fed os três índices chegaram a cair cerca de 0,9%, segundo o Yahoo Finance. O índice de semicondutores subiu 3,29%: Micron +11,1%, Nvidia +2,3% e Broadcom +1,4% antes de reportar; a Adobe caiu 5,7%. O VIX caiu 5,5% para 20,6 e o bitcoin subiu 6,3% para 50.268 dólares. O Brent de fevereiro caiu 0,90% para 89,93 dólares, o ouro subiu 1,7% e a prata 4,0%. Na Europa, o Euro Stoxx 50 fechou com +0,59%."
+      "t": "Do fechamento à noite",
+      "x": "No fechamento das 16h00 ET o S&P 500 ficou praticamente estável (+0,01%) em 7.258,07, depois que o Fed subiu sua taxa a 4,00%–4,25%. Na sessão estendida a Broadcom subiu a US$ 325,02 desde US$ 316,37: reportou receita de US$ 35,44 bilhões (+97% em um ano) e prevê cerca de US$ 38,7 bilhões no próximo trimestre. A Adobe caiu a US$ 200,49 desde US$ 208,10. A Nvidia entregou seu relatório trimestral (10-Q) às 16h41 ET e subiu a US$ 134,39 na sessão estendida (fechamento: US$ 132,82)."
      },
      {
-      "t": "Por quê",
-      "x": "O Fed subiu sua taxa para 4,00%–4,25% por 12 votos a 0, a segunda alta em três reuniões, e disse que a inflação segue elevada; sua mediana projeta a taxa em 4,6% no fim de 2027 e a inflação PCE em 3,7% neste ano e 2,4% em 2027, segundo a StockAnalysis. O presidente do Fed, Kevin Warsh, disse que o comitê \"vai entregar a estabilidade de preços\". O petróleo caiu porque a EIA reportou altas de estoques de petróleo (2,4 milhões de barris) e destilados (5,9 milhões) maiores que o esperado, segundo a Reuters."
+      "t": "Primeira hora da noite",
+      "x": "Os futuros do Nasdaq 100 chegaram a 27.009 às 17h05 da Cidade do México, após o relatório da Broadcom, mas caíram com força entre 19h00 e 20h00; às 20h37 estavam em 26.536,75 (−1,29% frente ao fechamento do contrato) e os do S&P 500 em 7.212,75 (−0,71%). Não encontramos notícia nova que explique a queda; com pouca liquidez noturna, convém esperar o pré-mercado. O WTI caía 0,43% a US$ 81,66, o cobre 1,25% a US$ 5,59 por libra, o ouro 0,18% e o bitcoin 3,10% a US$ 48.863 (20h47)."
      },
      {
-      "t": "O que se espera",
-      "x": "Após o fechamento reporta a Broadcom e hoje vence o prazo da Nvidia para entregar seu relatório trimestral 10-Q. Amanhã, quinta 10, às 7h30 (Cidade do México) sai a inflação de novembro nos EUA. A sessão noturna da Nasdaq começa hoje às 20h (Cidade do México); o brief noturno a acompanha."
+      "t": "A Ásia abre",
+      "x": "Às 20h30 da Cidade do México o Nikkei 225 subia 0,47% a 59.636,77 pontos e o KOSPI da Coreia 1,72% a 5.351,19 (20h27), com fabricantes de chips apoiados pela Broadcom."
+     },
+     {
+      "t": "O que vigiar antes do pré-mercado",
+      "x": "Na quinta, dia 10, às 7h30 da Cidade do México sai a inflação de novembro nos EUA, o primeiro dado forte depois que o Fed projetou mais duas altas em 2027. Vigie se os futuros se recuperam antes das 2h55, quando termina a sessão noturna da Nasdaq; o pré-mercado do portal sai às 5h07."
      }
     ],
-    "scm": "O Fed vê mais duas altas em 2027: o custo de financiar estoque e contas a receber seguirá subindo, então revise seus estoques de segurança e negocie prazos de pagamento antes de fechar o orçamento. O diesel folgado nos EUA dá margem para pedir sobretaxas de combustível menores em janeiro."
+    "scm": "Para esta semana: 1) com juros altos por mais tempo, revise o custo financeiro do seu estoque e ajuste coberturas para 2027; 2) a guia da Broadcom confirma demanda forte por chips de IA: confirme alocações e prazos de entrega de componentes de rede e servidores."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: Dow baja poco, S&P 500 y Nasdaq suben apenas; la Fed anticipa más alzas en 2027 (9 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
-    },
-    {
-     "t": "StockAnalysis: la Fed sube 0.25 puntos a 4.00%–4.25% y proyecta dos alzas más en 2027 (9 dic 2026)",
-     "u": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
-    },
-    {
-     "t": "Reuters: el petróleo baja por un alza de inventarios de crudo en EE. UU. mayor a la esperada (9 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-edges-lower-us-crude-013458232.html"
-    },
-    {
-     "t": "Yahoo Finance: Nvidia apunta a cortar cinco días de baja mientras espera su reporte 10-Q; Micron sube más de 8% (9 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-5-day-losing-streak-as-investors-await-financial-10-q-report-130215904.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 9 dic 2026)",
+     "t": "Yahoo Finance: futuros, divisas, materias primas, Asia y sesión extendida (9 dic 2026, 17:05–20:47 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
+    },
+    {
+     "t": "Benzinga: Broadcom supera estimados del 4T (9 dic 2026)",
+     "u": "https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars"
+    },
+    {
+     "t": "Stocktwits: Broadcom pronostica 38,700 mdd de ingresos en el 1T (9 dic 2026)",
+     "u": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-gains-after-hours-broadcom-tops-q4-estimates-as-ai-silicon-surge-fuels-record-quarter/cN5ZknRR9D7"
+    },
+    {
+     "t": "ETF.net: Nvidia presentó su 10-Q a las 16:41 ET (9 dic 2026)",
+     "u": "https://etf.net/news/stock-futures-slip-before-fed-decision-2026-12-09"
+    },
+    {
+     "t": "ByteWire: los futuros bajan tras el alza de la Fed y su proyección para 2027 (9 dic 2026)",
+     "u": "https://bytewire.news/u-s-futures-slip-after-fed-hike-projects-two-more-in-2027-nvidia-files-10-q-broadcom-beats/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-09-cierre-latam",
+   "id": "2026-12-09-nocturno-latam",
    "fecha": "2026-12-09",
-   "momento": "cierre",
+   "momento": "nocturno",
    "mercado": "latam",
-   "hora": "15:17 CDMX",
+   "hora": "20:50 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "El TSX sube 0.7% con los metales y el real se fortalece a 5.68; el Copom decide la Selic al cierre",
+    "titular": "El real se fortalece a 5.68 tras el Copom; el cobre baja 1.25% en la noche",
     "esencial": [
-     "El S&P/TSX de Canadá cerró con +0.72% en 35,679.24 y el Ibovespa con +0.16% en 167,988.94 puntos, según cifras preliminares.",
-     "A las 15:15 CDMX el dólar bajaba 0.55% a 5.68 reales; el cobre subió 1.85% a 5.68 dólares por libra y la plata 4.0%.",
-     "Para supply chain: el Copom decide al cierre en Brasil y se espera que mantenga la Selic en 13.75%; con la Fed anticipando más alzas, no amarres pagos grandes en reales antes de conocer la decisión."
+     "A las 19:54 CDMX el dólar bajaba 0.58% a 5.68 reales; el peso chileno cerró en 1,022.35 y el colombiano estaba en 3,487.88.",
+     "El cobre cae 1.25% a 5.59 dólares por libra en la noche, tras subir 1.85% en el día.",
+     "Para supply chain: aprovecha la fortaleza del real y del peso chileno para pagar a proveedores en esas monedas."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "El S&P/TSX de Canadá cerró con +0.72% en 35,679.24, impulsado por los metales, y el Ibovespa con +0.16% en 167,988.94 puntos, según cifras preliminares, después de subir hasta 1.1% a mediodía. El cobre subió 1.85% a 5.68 dólares por libra, la plata 4.0% y el oro 1.7%."
+      "t": "Monedas en la noche",
+      "x": "A las 19:54 CDMX el dólar bajaba 0.58% a 5.68 reales. El peso chileno cerró en 1,022.35 por dólar (16:00 CDMX) y el colombiano estaba en 3,487.88 a las 20:35 CDMX. El peso mexicano estaba en 19.82 a las 20:47 CDMX."
      },
      {
-      "t": "Por qué",
-      "x": "Los metales subieron con el dólar más débil (el índice global bajó 0.12%) y con la Fed. El Banco de Canadá subió su tasa a 2.75% en la mañana y señaló una pausa, según BNN Bloomberg. El Ibovespa recortó su alza tras la decisión de la Fed, que anticipa dos alzas más en 2027."
+      "t": "Contexto",
+      "x": "El miércoles el TSX de Canadá subió 0.72% con los metales y el Banco de Canadá subió su tasa a 2.75%. El Copom de Brasil anunció su decisión al cierre; el mercado esperaba que mantuviera la Selic en 13.75%, y el premercado confirmará el resultado y su comunicado. En la noche el cobre baja 1.25% a 5.59 dólares por libra (20:37 CDMX) y el Brent 0.28% a 89.45."
      },
      {
-      "t": "Monedas",
-      "x": "A las 15:15 CDMX el dólar bajaba 0.55% a 5.68 reales y subía 0.11% a 3,496 pesos colombianos (15:02 CDMX); subía 0.28% a 1.43 dólares canadienses y el peso mexicano cerró en 19.76."
-     },
-     {
-      "t": "Qué se espera",
-      "x": "El Copom de Brasil anuncia su decisión al cierre y se espera que mantenga la Selic en 13.75%. Mañana sale la inflación de noviembre en EE. UU."
+      "t": "Qué se espera mañana",
+      "x": "Mañana jueves 10 a las 7:30 CDMX sale la inflación de noviembre en EE. UU., que mueve a las monedas de la región después de la Fed."
      }
     ],
-    "scm": "Con la Fed anticipando más alzas, espera a la decisión del Copom para cerrar pagos grandes en reales. El cobre y la plata subieron con fuerza: si compras insumos con estos metales, cotiza con precio tope."
+    "scm": "Para mañana: 1) aprovecha el real y el peso chileno firmes para liquidar pagos a proveedores en esas monedas; 2) si compras cobre, el retroceso nocturno puede abrir una mejor cotización."
    },
    "en": {
-    "titular": "The TSX rises 0.7% with metals and the real firms to 5.68; Copom decides the Selic after the close",
+    "titular": "The real strengthens to 5.68 after Copom; copper falls 1.25% overnight",
     "esencial": [
-     "Canada's S&P/TSX closed +0.72% at 35,679.24 and the Ibovespa +0.16% at 167,988.94 points, according to preliminary figures.",
-     "At 4:15 p.m. ET the dollar was down 0.55% at 5.68 reais; copper rose 1.85% to $5.68 per pound and silver 4.0%.",
-     "For supply chain: Copom decides after Brazil’s close and is expected to hold the Selic at 13.75%; with the Fed signaling more hikes, do not lock large payments in reais before the decision."
+     "At 7:54 p.m. Mexico City time the dollar fell 0.58% to 5.68 reais; the Chilean peso closed at 1,022.35 and the Colombian stood at 3,487.88.",
+     "Copper is down 1.25% at $5.59 a pound overnight, after rising 1.85% during the day.",
+     "For supply chain: use the strength of the real and Chilean peso to pay suppliers in those currencies."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "Canada's S&P/TSX closed +0.72% at 35,679.24, driven by metals, and the Ibovespa +0.16% at 167,988.94 points, according to preliminary figures, after rising as much as 1.1% at midday. Copper rose 1.85% to $5.68 per pound, silver 4.0% and gold 1.7%."
+      "t": "Currencies overnight",
+      "x": "At 7:54 p.m. Mexico City time the dollar fell 0.58% to 5.68 reais. The Chilean peso closed at 1,022.35 per dollar (4:00 p.m.) and the Colombian stood at 3,487.88 at 8:35 p.m. The Mexican peso was at 19.82 at 8:47 p.m."
      },
      {
-      "t": "Why",
-      "x": "Metals rose with a weaker dollar (the global index fell 0.12%) and with the Fed. The Bank of Canada raised its rate to 2.75% in the morning and signaled a pause, according to BNN Bloomberg. The Ibovespa trimmed its gain after the Fed decision, which signals two more hikes in 2027."
+      "t": "Context",
+      "x": "On Wednesday Canada's TSX rose 0.72% with metals and the Bank of Canada raised its rate to 2.75%. Brazil's Copom announced its decision after the close; markets expected it to keep the Selic at 13.75%, and the pre-market brief will confirm the result and its statement. Overnight copper is down 1.25% at $5.59 a pound (8:37 p.m.) and Brent 0.28% at $89.45."
      },
      {
-      "t": "Currencies",
-      "x": "At 4:15 p.m. ET the dollar was down 0.55% at 5.68 reais and up 0.11% at 3,496 Colombian pesos (4:02 p.m. ET); it rose 0.28% to 1.43 Canadian dollars and the Mexican peso closed at 19.76."
-     },
-     {
-      "t": "What to expect",
-      "x": "Brazil’s Copom announces its decision after the close and is expected to hold the Selic at 13.75%. US November inflation comes out tomorrow."
+      "t": "What to expect tomorrow",
+      "x": "On Thursday the 10th at 8:30 a.m. ET US November inflation comes out, which moves the region's currencies after the Fed."
      }
     ],
-    "scm": "With the Fed signaling more hikes, wait for the Copom decision before closing large payments in reais. Copper and silver rose sharply: if you buy inputs with these metals, quote with a price cap."
+    "scm": "For tomorrow: 1) use the firm real and Chilean peso to settle supplier payments in those currencies; 2) if you buy copper, the overnight pullback may open a better quote."
    },
    "pt": {
-    "titular": "O TSX sobe 0,7% com os metais e o real se fortalece para 5,68; o Copom decide a Selic após o fechamento",
+    "titular": "O real se fortalece a 5,68 após o Copom; o cobre cai 1,25% à noite",
     "esencial": [
-     "O S&P/TSX do Canadá fechou com +0,72% em 35.679,24 e o Ibovespa com +0,16% em 167.988,94 pontos, segundo dados preliminares.",
-     "Às 15h15 (Cidade do México) o dólar caía 0,55% para R$ 5,68; o cobre subiu 1,85% para 5,68 dólares por libra e a prata 4,0%.",
-     "Para supply chain: o Copom decide após o fechamento e deve manter a Selic em 13,75%; com o Fed sinalizando mais altas, não feche pagamentos grandes em reais antes da decisão."
+     "Às 19h54 da Cidade do México o dólar caía 0,58% a 5,68 reais; o peso chileno fechou em 1.022,35 e o colombiano estava em 3.487,88.",
+     "O cobre cai 1,25% a US$ 5,59 por libra à noite, após subir 1,85% no dia.",
+     "Para supply chain: aproveite a força do real e do peso chileno para pagar fornecedores nessas moedas."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "O S&P/TSX do Canadá fechou com +0,72% em 35.679,24, puxado pelos metais, e o Ibovespa com +0,16% em 167.988,94 pontos, segundo dados preliminares, depois de subir até 1,1% ao meio-dia. O cobre subiu 1,85% para 5,68 dólares por libra, a prata 4,0% e o ouro 1,7%."
+      "t": "Moedas durante a noite",
+      "x": "Às 19h54 da Cidade do México o dólar caía 0,58% a 5,68 reais. O peso chileno fechou em 1.022,35 por dólar (16h00) e o colombiano estava em 3.487,88 às 20h35. O peso mexicano estava em 19,82 às 20h47."
      },
      {
-      "t": "Por quê",
-      "x": "Os metais subiram com o dólar mais fraco (o índice global caiu 0,12%) e com o Fed. O Banco do Canadá subiu sua taxa para 2,75% pela manhã e sinalizou pausa, segundo a BNN Bloomberg. O Ibovespa reduziu a alta após a decisão do Fed, que sinaliza mais duas altas em 2027."
+      "t": "Contexto",
+      "x": "Na quarta o TSX do Canadá subiu 0,72% com os metais e o Banco do Canadá subiu sua taxa a 2,75%. O Copom anunciou sua decisão após o fechamento; o mercado esperava manutenção da Selic em 13,75%, e o pré-mercado confirmará o resultado e o comunicado. À noite o cobre cai 1,25% a US$ 5,59 por libra (20h37) e o Brent 0,28% a US$ 89,45."
      },
      {
-      "t": "Moedas",
-      "x": "Às 15h15 (Cidade do México) o dólar caía 0,55% para R$ 5,68 e subia 0,11% para 3.496 pesos colombianos (15h02); subia 0,28% para 1,43 dólar canadense e o peso mexicano fechou em 19,76."
-     },
-     {
-      "t": "O que se espera",
-      "x": "O Copom anuncia sua decisão após o fechamento e deve manter a Selic em 13,75%. Amanhã sai a inflação de novembro nos EUA."
+      "t": "O que se espera amanhã",
+      "x": "Na quinta, dia 10, às 7h30 da Cidade do México sai a inflação de novembro nos EUA, que move as moedas da região depois do Fed."
      }
     ],
-    "scm": "Com o Fed sinalizando mais altas, espere a decisão do Copom para fechar pagamentos grandes em reais. O cobre e a prata subiram com força: se você compra insumos com esses metais, cote com preço-teto."
+    "scm": "Para amanhã: 1) aproveite o real e o peso chileno firmes para liquidar pagamentos a fornecedores nessas moedas; 2) se compra cobre, o recuo noturno pode abrir uma cotação melhor."
    },
    "fuentes": [
     {
-     "t": "BNN Bloomberg: el Banco de Canadá sube su tasa a 2.75% y dice que está bien posicionado para manejar los riesgos (9 dic 2026)",
-     "u": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks/"
-    },
-    {
-     "t": "TV Sim Brasil: el Copom mantendría la Selic en 13.75% el día del alza de tasas en EE. UU. (9 dic 2026)",
-     "u": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/09/copom-deve-manter-selic-13-75-alta-juros-eua"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 9 dic 2026)",
+     "t": "Yahoo Finance: futuros, divisas, materias primas, Asia y sesión extendida (9 dic 2026, 17:05–20:47 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
-     "t": "Mr. Supply Chain México: mapa de calor de América",
-     "u": "https://mrsupplychain.ai/noticias/"
+     "t": "Rankia: el Copom anuncia el 9 de diciembre; se esperaba mantener la Selic en 13.75%",
+     "u": "https://rankia.com.br/copom-9-dezembro-2026-selic-13-75-cenarios-renda-fixa/"
     }
    ]
   },
   "mexico": {
-   "id": "2026-12-09-cierre-mexico",
+   "id": "2026-12-09-nocturno-mexico",
    "fecha": "2026-12-09",
-   "momento": "cierre",
+   "momento": "nocturno",
    "mercado": "mexico",
-   "hora": "15:17 CDMX",
+   "hora": "20:50 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "El peso cierra en 19.76 pese al alza de la Fed; Banxico fija el FIX en 19.7590 y el IPC sube 0.3%",
+    "titular": "El peso se debilita a 19.82 en la noche mientras caen los futuros de Wall Street",
     "esencial": [
-     "A las 15:15 CDMX el peso estaba en 19.76 por dólar (−0.45% el dólar) y el S&P/BMV IPC cerró con +0.30% en 71,085.30 puntos, según cifras preliminares.",
-     "Banxico fijó hoy el FIX en 19.7590, casi 16 centavos abajo del martes, según Sinaloa en Línea; rige para pagos el viernes 11, y mañana rige el de 19.9158.",
-     "Para supply chain: el FIX de mañana (19.9158) quedó muy arriba del mercado; si puedes, mueve tus pagos en dólares al viernes, cuando rige el de 19.7590."
+     "A las 20:47 CDMX el dólar subía 0.29% a 19.82 pesos, tras cerrar en 19.76.",
+     "La Fed subió su tasa a 4.00%–4.25%, lo que reduce la diferencia con Banxico a unos 2 puntos.",
+     "Para supply chain: mañana rige el FIX de 19.9158; si pagas en dólares, espera a la inflación de EE. UU. de las 7:30 CDMX."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "El peso cerró en 19.76 por dólar a las 15:15 CDMX (−0.45% el dólar), sin moverse con la decisión de la Fed. Banxico fijó el FIX en 19.7590, 15.68 centavos abajo del martes, según Sinaloa en Línea. El S&P/BMV IPC cerró con +0.30% en 71,085.30 puntos, según cifras preliminares: América Móvil +2.2%, Grupo México +1.8% y Cemex +1.3%, mientras Walmex subió 0.3%."
+      "t": "Peso en la noche",
+      "x": "A las 20:47 CDMX el dólar subía 0.29% a 19.82 pesos, con el índice dólar (DXY) sin cambio en 104.67. En la tarde el peso había cerrado en 19.76, sin moverse con la decisión de la Fed."
      },
      {
-      "t": "Por qué",
-      "x": "La inflación de noviembre salió como se esperaba (3.88%) y la subyacente bajó a 3.65%, según el INEGI. La Fed subió su tasa a 4.00%–4.25%, lo que reduce la diferencia con Banxico (6.25%) a unos 2 puntos, pero el índice global del dólar bajó 0.12% y el peso no se debilitó."
+      "t": "Qué pega mañana al peso y al IPC",
+      "x": "Los futuros del Nasdaq 100 bajan 1.29% y los del S&P 500 0.71% (20:37 CDMX), lo que apunta a una apertura débil. El cobre baja 1.25% y pesa sobre Grupo México, que subió 1.8% el miércoles; el WTI baja a 81.66 dólares. El IPC cerró en 71,085.30 (+0.30%)."
      },
      {
-      "t": "Qué se espera",
-      "x": "Mañana a las 7:30 CDMX sale la inflación de noviembre en EE. UU. y mañana rige para pagos el FIX de 19.9158; el viernes rige el de 19.7590 y el INEGI publica la actividad industrial de octubre. Banxico decide el jueves 17 de diciembre."
+      "t": "Agenda local",
+      "x": "Mañana jueves 10 rige para pagos el FIX de 19.9158 y a las 7:30 CDMX sale la inflación de noviembre en EE. UU. El viernes 11 el INEGI publica la actividad industrial de octubre. Banxico decide el jueves 17 de diciembre."
      }
     ],
-    "scm": "El FIX de mañana (19.9158) quedó 16 centavos arriba del de hoy (19.7590): si tus contratos lo permiten, programa tus pagos en dólares para el viernes."
+    "scm": "Para mañana: 1) usa el FIX de 19.9158 para pagos programados; 2) deja compras grandes en dólares para después del dato de inflación de EE. UU.; 3) con la diferencia de tasas más estrecha, considera cubrir una parte de tus importaciones de enero."
    },
    "en": {
-    "titular": "The peso closes at 19.76 despite the Fed hike; Banxico sets the FIX at 19.7590 and the IPC rises 0.3%",
+    "titular": "The peso weakens to 19.82 overnight as Wall Street futures fall",
     "esencial": [
-     "At 3:15 p.m. Mexico City time the peso stood at 19.76 per dollar (dollar −0.45%) and the S&P/BMV IPC closed +0.30% at 71,085.30 points, according to preliminary figures.",
-     "Banxico set today’s FIX at 19.7590, almost 16 cents below Tuesday’s, according to Sinaloa en Línea; it applies to payments on Friday the 11th, and tomorrow the 19.9158 one applies.",
-     "For supply chain: tomorrow’s FIX (19.9158) is well above the market; if you can, move your dollar payments to Friday, when the 19.7590 one applies."
+     "At 8:47 p.m. Mexico City time the dollar rose 0.29% to 19.82 pesos, after closing at 19.76.",
+     "The Fed raised its rate to 4.00%–4.25%, narrowing the gap with Banxico to about 2 points.",
+     "For supply chain: tomorrow the 19.9158 FIX applies; if you pay in dollars, wait for US inflation at 8:30 a.m. ET."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "The peso closed at 19.76 per dollar at 3:15 p.m. Mexico City time (dollar −0.45%), unmoved by the Fed decision. Banxico set the FIX at 19.7590, 15.68 cents below Tuesday’s, according to Sinaloa en Línea. The S&P/BMV IPC closed +0.30% at 71,085.30 points, according to preliminary figures: América Móvil +2.2%, Grupo México +1.8% and Cemex +1.3%, while Walmex rose 0.3%."
+      "t": "Peso overnight",
+      "x": "At 8:47 p.m. Mexico City time the dollar rose 0.29% to 19.82 pesos, with the dollar index (DXY) flat at 104.67. In the afternoon the peso had closed at 19.76, unmoved by the Fed decision."
      },
      {
-      "t": "Why",
-      "x": "November inflation came in as expected (3.88%) and core fell to 3.65%, according to INEGI. The Fed raised its rate to 4.00%–4.25%, which narrows the gap with Banxico (6.25%) to about 2 points, but the dollar’s global index fell 0.12% and the peso did not weaken."
+      "t": "What hits the peso and the IPC tomorrow",
+      "x": "Nasdaq 100 futures are down 1.29% and S&P 500 futures 0.71% (8:37 p.m.), pointing to a weak open. Copper is down 1.25%, weighing on Grupo México, which rose 1.8% on Wednesday; WTI is down to $81.66. The IPC closed at 71,085.30 (+0.30%)."
      },
      {
-      "t": "What to expect",
-      "x": "Tomorrow at 7:30 a.m. Mexico City time US November inflation is released and the 19.9158 FIX applies to payments; on Friday the 19.7590 one applies and INEGI releases October industrial activity. Banxico decides on Thursday, December 17."
+      "t": "Local calendar",
+      "x": "On Thursday the 10th the 19.9158 FIX applies to payments and US November inflation comes out at 8:30 a.m. ET. On Friday the 11th INEGI publishes October industrial activity. Banxico decides on Thursday, December 17."
      }
     ],
-    "scm": "Tomorrow’s FIX (19.9158) is 16 cents above today’s (19.7590): if your contracts allow it, schedule your dollar payments for Friday."
+    "scm": "For tomorrow: 1) use the 19.9158 FIX for scheduled payments; 2) leave large dollar purchases until after the US inflation figure; 3) with the narrower rate gap, consider hedging part of your January imports."
    },
    "pt": {
-    "titular": "O peso fecha em 19,76 apesar da alta do Fed; o Banxico fixa o FIX em 19,7590 e o IPC sobe 0,3%",
+    "titular": "O peso se enfraquece a 19,82 à noite enquanto caem os futuros de Wall Street",
     "esencial": [
-     "Às 15h15 (Cidade do México) o peso estava em 19,76 por dólar (dólar −0,45%) e o S&P/BMV IPC fechou com +0,30% em 71.085,30 pontos, segundo dados preliminares.",
-     "O Banxico fixou hoje o FIX em 19,7590, quase 16 centavos abaixo de terça, segundo o Sinaloa en Línea; vale para pagamentos na sexta 11, e amanhã vale o de 19,9158.",
-     "Para supply chain: o FIX de amanhã (19,9158) ficou bem acima do mercado; se puder, leve seus pagamentos em dólares para sexta, quando vale o de 19,7590."
+     "Às 20h47 da Cidade do México o dólar subia 0,29% a 19,82 pesos, após fechar em 19,76.",
+     "O Fed subiu sua taxa a 4,00%–4,25%, o que reduz a diferença com o Banxico a cerca de 2 pontos.",
+     "Para supply chain: amanhã vale o FIX de 19,9158; se paga em dólares, espere a inflação dos EUA das 7h30."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "O peso fechou em 19,76 por dólar às 15h15 (Cidade do México) (dólar −0,45%), sem reagir à decisão do Fed. O Banxico fixou o FIX em 19,7590, 15,68 centavos abaixo de terça, segundo o Sinaloa en Línea. O S&P/BMV IPC fechou com +0,30% em 71.085,30 pontos, segundo dados preliminares: América Móvil +2,2%, Grupo México +1,8% e Cemex +1,3%, enquanto o Walmex subiu 0,3%."
+      "t": "Peso durante a noite",
+      "x": "Às 20h47 da Cidade do México o dólar subia 0,29% a 19,82 pesos, com o índice dólar (DXY) estável em 104,67. À tarde o peso havia fechado em 19,76, sem se mexer com a decisão do Fed."
      },
      {
-      "t": "Por quê",
-      "x": "A inflação de novembro veio como esperado (3,88%) e o núcleo caiu para 3,65%, segundo o INEGI. O Fed subiu sua taxa para 4,00%–4,25%, o que reduz a diferença com o Banxico (6,25%) para cerca de 2 pontos, mas o índice global do dólar caiu 0,12% e o peso não se enfraqueceu."
+      "t": "O que afeta o peso e o IPC amanhã",
+      "x": "Os futuros do Nasdaq 100 caem 1,29% e os do S&P 500 0,71% (20h37), o que aponta para uma abertura fraca. O cobre cai 1,25% e pesa sobre o Grupo México, que subiu 1,8% na quarta; o WTI cai a US$ 81,66. O IPC fechou em 71.085,30 (+0,30%)."
      },
      {
-      "t": "O que se espera",
-      "x": "Amanhã às 7h30 (Cidade do México) sai a inflação de novembro nos EUA e vale para pagamentos o FIX de 19,9158; na sexta vale o de 19,7590 e o INEGI divulga a atividade industrial de outubro. O Banxico decide na quinta, 17 de dezembro."
+      "t": "Agenda local",
+      "x": "Na quinta, dia 10, vale para pagamentos o FIX de 19,9158 e às 7h30 da Cidade do México sai a inflação de novembro nos EUA. Na sexta, dia 11, o INEGI publica a atividade industrial de outubro. O Banxico decide na quinta, 17 de dezembro."
      }
     ],
-    "scm": "O FIX de amanhã (19,9158) ficou 16 centavos acima do de hoje (19,7590): se seus contratos permitirem, programe seus pagamentos em dólares para sexta."
+    "scm": "Para amanhã: 1) use o FIX de 19,9158 para pagamentos programados; 2) deixe compras grandes em dólares para depois do dado de inflação dos EUA; 3) com a diferença de juros menor, considere fazer hedge de parte das importações de janeiro."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: IPC México (^MXX), 9 dic 2026",
-     "u": "https://finance.yahoo.com/quote/%5EMXX/"
-    },
-    {
-     "t": "Sinaloa en Línea: precio del dólar hoy 9 de diciembre; el FIX baja a 19.76 (9 dic 2026)",
-     "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-9-diciembre/"
-    },
-    {
-     "t": "Maya Comunicación: la inflación de noviembre sube a 3.88%; luz y jitomate, los culpables (9 dic 2026)",
-     "u": "https://mayacomunicacion.com.mx/inflacion-noviembre-2026-3-88-inegi/"
-    },
-    {
-     "t": "La Razón: precio del dólar hoy 9 de diciembre de 2026; FIX de 19.9158 (9 dic 2026)",
-     "u": "https://www.razon.com.mx/negocios/2026/12/09/este-es-el-precio-del-dolar-hoy-miercoles-9-de-diciembre-de-2026/"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 9 dic 2026)",
+     "t": "Yahoo Finance: futuros, divisas, materias primas, Asia y sesión extendida (9 dic 2026, 17:05–20:47 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
+    },
+    {
+     "t": "ByteWire: los futuros bajan tras el alza de la Fed (9 dic 2026)",
+     "u": "https://bytewire.news/u-s-futures-slip-after-fed-hike-projects-two-more-in-2027-nvidia-files-10-q-broadcom-beats/"
     }
    ]
   }
@@ -666,8 +646,8 @@
    "nombre": "Nikkei 225",
    "name_en": "Nikkei 225",
    "grupo": "bolsa",
-   "valor": 59354.99,
-   "cambio": -1.1,
+   "valor": 59636.77,
+   "cambio": 0.47,
    "unidad": "puntos",
    "name_pt": "Nikkei 225"
   },
@@ -675,8 +655,8 @@
    "nombre": "KOSPI",
    "name_en": "KOSPI",
    "grupo": "bolsa",
-   "valor": 5260.88,
-   "cambio": -1.27,
+   "valor": 5351.19,
+   "cambio": 1.72,
    "unidad": "puntos",
    "name_pt": "KOSPI"
   },
@@ -684,8 +664,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.756,
-   "cambio": -0.45,
+   "valor": 19.821,
+   "cambio": 0.29,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -711,8 +691,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 82.17,
-   "cambio": -0.15,
+   "valor": 81.66,
+   "cambio": -0.43,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -720,8 +700,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 89.93,
-   "cambio": -0.9,
+   "valor": 89.45,
+   "cambio": -0.28,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -738,8 +718,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3861.1,
-   "cambio": 1.69,
+   "valor": 3794.9,
+   "cambio": -0.18,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -747,8 +727,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.68,
-   "cambio": 1.85,
+   "valor": 5.5865,
+   "cambio": -1.25,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -783,8 +763,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 50267.6,
-   "cambio": 6.29,
+   "valor": 48863.04,
+   "cambio": -3.1,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
