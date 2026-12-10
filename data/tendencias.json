@@ -1,157 +1,145 @@
 {
- "actualizado": "2026-12-09T21:18:09Z",
- "fecha": "2026-12-09",
+ "actualizado": "2026-12-10T15:10:11Z",
+ "fecha": "2026-12-10",
  "titular": {
-  "es": "Cierre: la Fed sube y anticipa más alzas en 2027, los chips suben 3.3% y el FIX baja a 19.7590",
-  "en": "Close: the Fed hikes and sees more hikes in 2027, chips rise 3.3% and the FIX falls to 19.7590",
-  "pt": "Fechamento: o Fed sobe e prevê mais altas em 2027, os chips sobem 3,3% e o FIX cai para 19,7590"
+  "es": "Jueves: la inflación de EE. UU. no da alivio, el Dow cae 1.7% y las importaciones en contenedor siguen fuertes",
+  "en": "Thursday: US inflation offers no relief, the Dow falls 1.7% and container imports stay strong",
+  "pt": "Quinta: a inflação dos EUA não traz alívio, o Dow cai 1,7% e as importações em contêiner seguem fortes"
  },
  "items": [
   {
-   "id": "semis",
+   "id": "maritimo",
    "dir": "up",
    "calor": 3,
-   "mx": false,
+   "mx": true,
    "latam": false,
-   "es": "Semiconductores y memoria",
-   "en": "Semiconductors and memory",
-   "pt": "Semicondutores e memória",
+   "es": "Marítimo y puertos",
+   "en": "Shipping and ports",
+   "pt": "Marítimo e portos",
    "titular": {
-    "es": "Los chips suben 3.3%: Micron gana 11.1%; Broadcom reporta y vence el plazo del 10-Q de Nvidia",
-    "en": "Chips rise 3.3%: Micron gains 11.1%; Broadcom reports and Nvidia’s 10-Q deadline expires",
-    "pt": "Os chips sobem 3,3%: a Micron ganha 11,1%; a Broadcom reporta e vence o prazo do 10-Q da Nvidia"
+    "es": "Las importaciones en contenedor de EE. UU. suben 10.3% en noviembre; las de China, 12.9%",
+    "en": "US container imports rise 10.3% in November; China’s 12.9%",
+    "pt": "As importações em contêiner dos EUA sobem 10,3% em novembro; as da China, 12,9%"
    },
    "x": {
-    "es": "El índice de semiconductores cerró con +3.29%: Micron +11.1% porque venció la restricción de dos años a sus recompras ligada a la Ley CHIPS, Nvidia +2.3% y Broadcom +1.4% antes de reportar después del cierre. Hoy vence el plazo de Nvidia para entregar su reporte 10-Q, según Yahoo Finance.",
-    "en": "The semiconductor index closed +3.29%: Micron +11.1% because the two-year restriction on its buybacks tied to the CHIPS Act expired, Nvidia +2.3% and Broadcom +1.4% ahead of reporting after the close. Today is Nvidia’s deadline to file its 10-Q, according to Yahoo Finance.",
-    "pt": "O índice de semicondutores fechou com +3,29%: Micron +11,1% porque venceu a restrição de dois anos às recompras ligada à Lei CHIPS, Nvidia +2,3% e Broadcom +1,4% antes de reportar após o fechamento. Hoje vence o prazo da Nvidia para entregar seu 10-Q, segundo o Yahoo Finance."
+    "es": "Los puertos de EE. UU. manejaron 2,407,104 TEU en noviembre, 10.3% más que hace un año y el segundo noviembre más alto registrado, según Descartes citado por Reuters. Las importaciones desde China subieron 12.9% a 804,843 TEU, ayudadas por la tregua arancelaria extendida hasta enero; de enero a noviembre suman 26.6 millones de TEU (+2.9%).",
+    "en": "US ports handled 2,407,104 TEU in November, 10.3% more than a year earlier and the second-highest November on record, according to Descartes as cited by Reuters. Imports from China rose 12.9% to 804,843 TEU, helped by the tariff truce extended until January; January through November totals 26.6 million TEU (+2.9%).",
+    "pt": "Os portos dos EUA movimentaram 2.407.104 TEU em novembro, 10,3% a mais que um ano antes e o segundo novembro mais alto já registrado, segundo a Descartes citada pela Reuters. As importações da China subiram 12,9% para 804.843 TEU, ajudadas pela trégua tarifária estendida até janeiro; de janeiro a novembro somam 26,6 milhões de TEU (+2,9%)."
    },
    "scm": {
-    "es": "El rebote de las acciones no cambia la escasez de memoria: mantén tus contratos de 2027.",
-    "en": "The share rebound does not change the memory shortage: keep your 2027 contracts.",
-    "pt": "A alta das ações não muda a escassez de memória: mantenha seus contratos de 2027."
+    "es": "Asegura espacio y tarifa de enero antes del Año Nuevo chino y del fin de la tregua arancelaria con China.",
+    "en": "Secure January space and rates before Chinese New Year and the end of the US-China tariff truce.",
+    "pt": "Garanta espaço e frete de janeiro antes do Ano-Novo chinês e do fim da trégua tarifária com a China."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: Dow baja poco, S&P 500 y Nasdaq suben apenas; la Fed anticipa más alzas en 2027 (9 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+     "t": "Reuters: las importaciones en contenedor de EE. UU. en noviembre fueron las segundas más altas para ese mes, según Descartes (10 dic 2026)",
+     "u": "https://finance.yahoo.com/economy/articles/november-us-container-imports-were-100302271.html"
+    }
+   ]
+  },
+  {
+   "id": "semis",
+   "dir": "mixed",
+   "calor": 3,
+   "mx": false,
+   "latam": false,
+   "es": "Semiconductores",
+   "en": "Semiconductors",
+   "pt": "Semicondutores",
+   "titular": {
+    "es": "Broadcom sube 6% por sus resultados; Nvidia baja 2.6% tras advertir posibles multas por exportaciones",
+    "en": "Broadcom rises 6% on results; Nvidia falls 2.6% after warning of possible export fines",
+    "pt": "A Broadcom sobe 6% com os resultados; a Nvidia cai 2,6% após alertar para possíveis multas de exportação"
+   },
+   "x": {
+    "es": "Broadcom reportó ingresos de 35,440 millones de dólares (+97% anual) y subía 6.0% a las 9:07 CDMX. Nvidia bajaba 2.6% tras su reporte 10-Q, en el que advirtió posibles multas \"materiales\" por control de exportaciones y retrasos de financiamiento de algunos clientes de nube para IA, según InvestorsHub. TSMC reportó ingresos de noviembre 63.5% más altos que hace un año.",
+    "en": "Broadcom reported revenue of $35.44 billion (+97% year over year) and was up 6.0% at 10:07 a.m. ET. Nvidia fell 2.6% after its 10-Q, in which it warned of possible \"material\" export-control fines and financing delays at some AI cloud customers, according to InvestorsHub. TSMC reported November revenue 63.5% higher than a year earlier.",
+    "pt": "A Broadcom reportou receita de 35,44 bilhões de dólares (+97% ao ano) e subia 6,0% às 9h07 (Cidade do México). A Nvidia caía 2,6% após seu 10-Q, no qual alertou para possíveis multas \"materiais\" por controle de exportações e atrasos de financiamento de alguns clientes de nuvem para IA, segundo a InvestorsHub. A TSMC reportou receita de novembro 63,5% maior que um ano antes."
+   },
+   "scm": {
+    "es": "Si compras servidores con chips de Nvidia, ten lista la documentación de uso final y de destino.",
+    "en": "If you buy servers with Nvidia chips, have your end-use and destination documentation ready.",
+    "pt": "Se você compra servidores com chips da Nvidia, tenha pronta a documentação de uso final e destino."
+   },
+   "fuentes": [
+    {
+     "t": "InvestorsHub: Nvidia entrega su 10-Q retrasado y advierte posibles multas por control de exportaciones y retrasos de financiamiento de sus clientes (10 dic 2026)",
+     "u": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-trade-near-flat-104708440.html"
     },
     {
-     "t": "Yahoo Finance: Nvidia apunta a cortar cinco días de baja mientras espera su reporte 10-Q; Micron sube más de 8% (9 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-5-day-losing-streak-as-investors-await-financial-10-q-report-130215904.html"
+     "t": "InvestorsHub: los ingresos de TSMC suben 63.5% anual en noviembre (10 dic 2026)",
+     "u": "https://finance.yahoo.com/technology/ai/articles/tsmc-reports-63-5-increase-105613465.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 9 dic 2026)",
+     "t": "Yahoo Finance: el Dow cae y el Nasdaq sube con la inflación de noviembre; la audiencia de Jensen Huang en foco (10 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+    }
+   ]
+  },
+  {
+   "id": "construccion",
+   "dir": "down",
+   "calor": 3,
+   "mx": false,
+   "latam": false,
+   "es": "Centros de datos y construcción",
+   "en": "Data centers and construction",
+   "pt": "Data centers e construção",
+   "titular": {
+    "es": "Nscale pausa un centro de datos de 45,000 millones de dólares por falta de financiamiento; Caterpillar cae 6.6%",
+    "en": "Nscale pauses a $45 billion data center for lack of financing; Caterpillar falls 6.6%",
+    "pt": "A Nscale pausa um data center de 45 bilhões de dólares por falta de financiamento; a Caterpillar cai 6,6%"
+   },
+   "x": {
+    "es": "Nscale pausó la construcción de un centro de datos de 45,000 millones de dólares para Anthropic en West Virginia porque no ha asegurado el financiamiento, según Investing.com; CoreWeave bajaba 2.5% a las 9:07 CDMX. Caterpillar, proveedora de generadores y maquinaria para esos proyectos, caía 6.6%.",
+    "en": "Nscale paused construction of a $45 billion data center for Anthropic in West Virginia because it has not secured financing, according to Investing.com; CoreWeave was down 2.5% at 10:07 a.m. ET. Caterpillar, a supplier of generators and machinery for those projects, fell 6.6%.",
+    "pt": "A Nscale pausou a construção de um data center de 45 bilhões de dólares para a Anthropic na Virgínia Ocidental porque não garantiu o financiamento, segundo a Investing.com; a CoreWeave caía 2,5% às 9h07 (Cidade do México). A Caterpillar, fornecedora de geradores e máquinas para esses projetos, caía 6,6%."
+   },
+   "scm": {
+    "es": "Si surtes a centros de datos, pide anticipos y confirma el financiamiento antes de producir.",
+    "en": "If you supply data centers, ask for down payments and confirm financing before producing.",
+    "pt": "Se você fornece a data centers, peça adiantamentos e confirme o financiamento antes de produzir."
+   },
+   "fuentes": [
+    {
+     "t": "Investing.com: las neoclouds caen fuera de horario porque Nscale retrasa un proyecto de 45,000 millones de dólares para Anthropic (10 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (10 dic 2026, 09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
    "id": "energia",
-   "dir": "down",
-   "calor": 3,
-   "mx": true,
-   "latam": false,
-   "es": "Energía y electricidad",
-   "en": "Energy and electricity",
-   "pt": "Energia e eletricidade",
-   "titular": {
-    "es": "Los inventarios de diésel en EE. UU. suben 5.9 millones de barriles y el Brent baja a 89.98",
-    "en": "US distillate inventories rise 5.9 million barrels and Brent falls to $89.98",
-    "pt": "Os estoques de diesel nos EUA sobem 5,9 milhões de barris e o Brent cai para 89,98"
-   },
-   "x": {
-    "es": "La EIA reportó alzas de 2.4 millones de barriles en crudo, 4.4 millones en gasolina y 5.9 millones en diésel y combustóleo, casi 4 millones más de lo esperado, según Reuters. El Brent de febrero bajó 0.90% a 89.93 dólares y el diésel en futuros 0.74% a 3.38 por galón. En México la electricidad subió 20.74% en noviembre por el fin del subsidio de verano.",
-    "en": "The EIA reported builds of 2.4 million barrels in crude, 4.4 million in gasoline and 5.9 million in distillates, almost 4 million more than expected, according to Reuters. February Brent fell 0.90% to $89.93 and diesel futures 0.74% to $3.38 a gallon. In Mexico electricity rose 20.74% in November as the summer subsidy ended.",
-    "pt": "A EIA reportou altas de 2,4 milhões de barris em petróleo, 4,4 milhões em gasolina e 5,9 milhões em destilados, quase 4 milhões acima do esperado, segundo a Reuters. O Brent de fevereiro caiu 0,90% para 89,93 dólares e o diesel em futuros 0,74% para 3,38 por galão. No México a eletricidade subiu 20,74% em novembro com o fim do subsídio de verão."
-   },
-   "scm": {
-    "es": "Con el diésel holgado, negocia recargos de combustible más bajos para enero; en México revisa tu costo de luz.",
-    "en": "With ample diesel, negotiate lower fuel surcharges for January; in Mexico review your power costs.",
-    "pt": "Com diesel folgado, negocie sobretaxas de combustível menores para janeiro; no México revise seu custo de luz."
-   },
-   "fuentes": [
-    {
-     "t": "Reuters: el petróleo baja por un alza de inventarios de crudo en EE. UU. mayor a la esperada (9 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-edges-lower-us-crude-013458232.html"
-    },
-    {
-     "t": "Maya Comunicación: la inflación de noviembre sube a 3.88%; luz y jitomate, los culpables (9 dic 2026)",
-     "u": "https://mayacomunicacion.com.mx/inflacion-noviembre-2026-3-88-inegi/"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (9 dic 2026, 11:37 CDMX)",
-     "u": "https://finance.yahoo.com/markets/"
-    }
-   ]
-  },
-  {
-   "id": "agro",
    "dir": "up",
    "calor": 2,
-   "mx": true,
+   "mx": false,
    "latam": false,
-   "es": "Agroalimentos",
-   "en": "Agrifood",
-   "pt": "Agroalimentos",
+   "es": "Energía y combustibles",
+   "en": "Energy and fuels",
+   "pt": "Energia e combustíveis",
    "titular": {
-    "es": "El jitomate sube 41.39% en noviembre y presiona la inflación",
-    "en": "Tomatoes rise 41.39% in November and push up inflation",
-    "pt": "O tomate sobe 41,39% em novembro e pressiona a inflação"
+    "es": "El gas natural sube 7.4% y el diésel en futuros 1.7%; el Brent vuelve arriba de 90",
+    "en": "Natural gas rises 7.4% and diesel futures 1.7%; Brent returns above $90",
+    "pt": "O gás natural sobe 7,4% e o diesel em futuros 1,7%; o Brent volta acima de 90"
    },
    "x": {
-    "es": "El jitomate subió 41.39% en el mes y, junto con la electricidad, llevó la inflación anual a 3.88% en noviembre, según Maya Comunicación con datos del INEGI. La subyacente, que excluye alimentos frescos y energía, bajó a 3.65%.",
-    "en": "Tomatoes rose 41.39% in the month and, together with electricity, took annual inflation to 3.88% in November, according to Maya Comunicación with INEGI data. Core, which excludes fresh food and energy, fell to 3.65%.",
-    "pt": "O tomate subiu 41,39% no mês e, junto com a eletricidade, levou a inflação anual a 3,88% em novembro, segundo a Maya Comunicación com dados do INEGI. O núcleo, que exclui alimentos frescos e energia, caiu para 3,65%."
+    "es": "A las 8:57 CDMX el gas natural en EE. UU. subía 7.35% a 3.92 dólares, el diésel en futuros 1.67% a 3.42 dólares por galón y el Brent de febrero 1.07% a 90.66 dólares.",
+    "en": "At 9:57 a.m. ET US natural gas was up 7.35% at $3.92, diesel futures 1.67% at $3.42 a gallon and February Brent 1.07% at $90.66.",
+    "pt": "Às 8h57 (Cidade do México) o gás natural nos EUA subia 7,35% para 3,92 dólares, o diesel em futuros 1,67% para 3,42 dólares por galão e o Brent de fevereiro 1,07% para 90,66 dólares."
    },
    "scm": {
-    "es": "Si compras hortalizas frescas, cierra volúmenes de diciembre con precio máximo o busca origen alterno.",
-    "en": "If you buy fresh vegetables, close December volumes with a price cap or look for an alternate origin.",
-    "pt": "Se você compra hortaliças frescas, feche os volumes de dezembro com preço máximo ou busque origem alternativa."
+    "es": "Si usas gas natural en planta, revisa tu contrato de suministro del primer trimestre: el precio sube con el invierno.",
+    "en": "If you use natural gas in your plant, review your first-quarter supply contract: prices rise with winter.",
+    "pt": "Se você usa gás natural na fábrica, revise seu contrato de fornecimento do primeiro trimestre: o preço sobe com o inverno."
    },
    "fuentes": [
     {
-     "t": "Maya Comunicación: la inflación de noviembre sube a 3.88%; luz y jitomate, los culpables (9 dic 2026)",
-     "u": "https://mayacomunicacion.com.mx/inflacion-noviembre-2026-3-88-inegi/"
-    },
-    {
-     "t": "La Razón: la inflación de noviembre de 2026 queda en 3.88%, según el INEGI (9 dic 2026)",
-     "u": "https://www.razon.com.mx/negocios/2026/12/09/inflacion-en-noviembre-del-2026-baja-a-388-inegi/"
-    }
-   ]
-  },
-  {
-   "id": "comercio",
-   "dir": "mixed",
-   "calor": 2,
-   "mx": true,
-   "latam": true,
-   "es": "Comercio exterior y aduanas",
-   "en": "Foreign trade and customs",
-   "pt": "Comércio exterior e alfândega",
-   "titular": {
-    "es": "FedEx pide 3,300 millones de dólares de reembolso por aranceles invalidados; Canadá ve costos de importación al alza",
-    "en": "FedEx seeks a $3.3 billion refund of invalidated tariffs; Canada sees rising import costs",
-    "pt": "A FedEx pede 3,3 bilhões de dólares de reembolso de tarifas invalidadas; o Canadá vê custos de importação em alta"
-   },
-   "x": {
-    "es": "FedEx pidió un reembolso de 3,300 millones de dólares por aranceles que la Suprema Corte invalidó en febrero, el mayor reclamo de este tipo reportado en EE. UU., según Simply Wall St. El Banco de Canadá dijo que las restricciones comerciales y un dólar canadiense débil subieron los precios de importación, según BNN Bloomberg.",
-    "en": "FedEx sought a $3.3 billion refund of tariffs the Supreme Court invalidated in February, the largest such claim reported in the US, according to Simply Wall St. The Bank of Canada said trade restrictions and a weak Canadian dollar have raised import prices, according to BNN Bloomberg.",
-    "pt": "A FedEx pediu um reembolso de 3,3 bilhões de dólares por tarifas que a Suprema Corte invalidou em fevereiro, o maior pedido do tipo nos EUA, segundo a Simply Wall St. O Banco do Canadá disse que as restrições comerciais e um dólar canadense fraco elevaram os preços de importação, segundo a BNN Bloomberg."
-   },
-   "scm": {
-    "es": "Si importaste a EE. UU. bajo esos aranceles, pide a tu agente aduanal el monto que podrías recuperar.",
-    "en": "If you imported into the US under those tariffs, ask your customs broker how much you could recover.",
-    "pt": "Se você importou para os EUA sob essas tarifas, peça ao seu despachante o valor que poderia recuperar."
-   },
-   "fuentes": [
-    {
-     "t": "Simply Wall St: FedEx pide un reembolso de aranceles de 3,300 millones de dólares tras el fallo de la Suprema Corte (9 dic 2026)",
-     "u": "https://finance.yahoo.com/economy/policy/articles/fedex-fdx-seeks-3-3-061800389.html"
-    },
-    {
-     "t": "BNN Bloomberg: el Banco de Canadá sube su tasa a 2.75% y dice que está bien posicionado para manejar los riesgos (9 dic 2026)",
-     "u": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks/"
+     "t": "Yahoo Finance: índices, divisas y materias primas (10 dic 2026, 09:07 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
@@ -159,68 +147,68 @@
    "id": "retail",
    "dir": "down",
    "calor": 1,
-   "mx": false,
+   "mx": true,
    "latam": false,
    "es": "Retail y consumo",
    "en": "Retail and consumer",
    "pt": "Varejo e consumo",
    "titular": {
-    "es": "Lululemon cae tras bajar 9% sus ventas; sale del negocio de calzado",
-    "en": "Lululemon falls after sales drop 9%; it exits footwear",
-    "pt": "A Lululemon cai após vendas recuarem 9%; ela sai do negócio de calçados"
+    "es": "Walmart y Walmex bajan; Costco reporta después del cierre",
+    "en": "Walmart and Walmex fall; Costco reports after the close",
+    "pt": "Walmart e Walmex caem; a Costco reporta após o fechamento"
    },
    "x": {
-    "es": "Lululemon reportó una caída de 9% en ventas a 2,300 millones de dólares, recortó su pronóstico anual y confirmó que sale del negocio de calzado, con un costo de 30 a 35 millones de dólares, según Yahoo Finance. A las 9:07 CDMX bajaba 1.5%, después de caer 6% fuera de horario.",
-    "en": "Lululemon reported a 9% drop in sales to $2.3 billion, cut its full-year outlook and confirmed it is exiting footwear, at a cost of $30 million to $35 million, according to Yahoo Finance. At 10:07 a.m. ET it was down 1.5%, after falling 6% in extended trading.",
-    "pt": "A Lululemon reportou queda de 9% nas vendas, para 2,3 bilhões de dólares, cortou sua previsão anual e confirmou que sai do negócio de calçados, com custo de 30 a 35 milhões de dólares, segundo o Yahoo Finance. Às 9h07 (Cidade do México) caía 1,5%, depois de cair 6% no pós-mercado."
+    "es": "A las 9:07 CDMX Walmart bajaba 1.8% y Costco 0.7% antes de reportar después del cierre; en la BMV, Walmex bajaba 1.2% y Femsa 2.1%.",
+    "en": "At 10:07 a.m. ET Walmart was down 1.8% and Costco 0.7% ahead of reporting after the close; on the Mexican exchange, Walmex fell 1.2% and Femsa 2.1%.",
+    "pt": "Às 9h07 (Cidade do México) o Walmart caía 1,8% e a Costco 0,7% antes de reportar após o fechamento; na bolsa mexicana, o Walmex caía 1,2% e a Femsa 2,1%."
    },
    "scm": {
-    "es": "Si fabricas o distribuyes calzado para Lululemon, confirma ya los pedidos y el inventario pendiente.",
-    "en": "If you make or distribute footwear for Lululemon, confirm pending orders and inventory now.",
-    "pt": "Se você fabrica ou distribui calçados para a Lululemon, confirme já os pedidos e o estoque pendente."
+    "es": "Si surtes a Costco, revisa su reporte de esta noche para ajustar tu pronóstico de enero.",
+    "en": "If you supply Costco, review tonight’s report to adjust your January forecast.",
+    "pt": "Se você fornece à Costco, veja o relatório desta noite para ajustar sua previsão de janeiro."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: Lululemon cae por menores ventas y pronóstico; sale del negocio de calzado (9 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+     "t": "Yahoo Finance: índices, divisas y materias primas (10 dic 2026, 09:07 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (9 dic 2026, 09:07 CDMX)",
-     "u": "https://finance.yahoo.com/markets/"
+     "t": "Yahoo Finance: IPC México (^MXX), 10 dic 2026",
+     "u": "https://finance.yahoo.com/quote/%5EMXX/"
     }
    ]
   },
   {
    "id": "mineria",
-   "dir": "up",
-   "calor": 3,
+   "dir": "down",
+   "calor": 2,
    "mx": true,
    "latam": true,
    "es": "Minería y metales",
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "La plata sube 4.0%, el cobre 1.85% y el oro 1.7% tras la Fed",
-    "en": "Silver rises 4.0%, copper 1.85% and gold 1.7% after the Fed",
-    "pt": "A prata sobe 4,0%, o cobre 1,85% e o ouro 1,7% após o Fed"
+    "es": "El cobre baja 1% a 5.60 y la plata 1.3% con el dólar más fuerte",
+    "en": "Copper falls 1% to $5.60 and silver 1.3% with a stronger dollar",
+    "pt": "O cobre cai 1% para 5,60 e a prata 1,3% com o dólar mais forte"
    },
    "x": {
-    "es": "A las 15:05 CDMX la plata subía 4.0% a 47.17 dólares, el cobre 1.85% a 5.68 dólares por libra y el oro 1.69% a 3,861.10, con el índice global del dólar 0.12% abajo. Grupo México cerró con +1.8% en la BMV.",
-    "en": "At 4:05 p.m. ET silver was up 4.0% at $47.17, copper 1.85% at $5.68 per pound and gold 1.69% at $3,861.10, with the dollar’s global index down 0.12%. Grupo México closed +1.8% on the Mexican exchange.",
-    "pt": "Às 15h05 (Cidade do México) a prata subia 4,0% para 47,17 dólares, o cobre 1,85% para 5,68 dólares por libra e o ouro 1,69% para 3.861,10, com o índice global do dólar 0,12% abaixo. O Grupo México fechou com +1,8% na bolsa mexicana."
+    "es": "A las 8:57 CDMX el cobre bajaba 0.95% a 5.60 dólares por libra, la plata 1.31% a 45.29 y el oro 0.18%, con el índice del dólar 0.68% arriba. Grupo México bajaba 1.3% en la BMV.",
+    "en": "At 9:57 a.m. ET copper was down 0.95% at $5.60 per pound, silver 1.31% at $45.29 and gold 0.18%, with the dollar index up 0.68%. Grupo México fell 1.3% on the Mexican exchange.",
+    "pt": "Às 8h57 (Cidade do México) o cobre caía 0,95% para 5,60 dólares por libra, a prata 1,31% para 45,29 e o ouro 0,18%, com o índice do dólar 0,68% acima. O Grupo México caía 1,3% na bolsa mexicana."
    },
    "scm": {
-    "es": "Si compras insumos con cobre o plata (cableado, electrónica), cotiza con precio tope: subieron con fuerza hoy.",
-    "en": "If you buy inputs with copper or silver (wiring, electronics), quote with a price cap: they rose sharply today.",
-    "pt": "Se você compra insumos com cobre ou prata (fiação, eletrônica), cote com preço-teto: subiram com força hoje."
+    "es": "Con el cobre a la baja, pide cotizaciones para el primer trimestre.",
+    "en": "With copper falling, request first-quarter quotes.",
+    "pt": "Com o cobre em queda, peça cotações para o primeiro trimestre."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 9 dic 2026)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (10 dic 2026, 09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
-     "t": "Yahoo Finance: IPC México (^MXX), 9 dic 2026",
+     "t": "Yahoo Finance: IPC México (^MXX), 10 dic 2026",
      "u": "https://finance.yahoo.com/quote/%5EMXX/"
     }
    ]

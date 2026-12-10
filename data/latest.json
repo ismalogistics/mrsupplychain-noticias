@@ -1,189 +1,187 @@
 {
- "actualizado": "2026-12-10T11:10:00Z",
- "momento": "premercado",
+ "actualizado": "2026-12-10T15:10:11Z",
+ "momento": "apertura",
  "briefs": {
   "global": {
-   "id": "2026-12-10-premercado-global",
+   "id": "2026-12-10-apertura-global",
    "fecha": "2026-12-10",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "global",
-   "hora": "05:07 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:10 CDMX",
    "es": {
-    "titular": "Los futuros del Nasdaq caen 1% antes de la inflación de EE. UU.; Nscale frena un centro de datos de 45,000 millones de dólares por falta de financiamiento",
+    "titular": "El Dow cae 1.7% con la inflación de EE. UU. en 3.7% y las apuestas de otra alza de la Fed; Broadcom sube 6% y Nvidia baja 2.6%",
     "esencial": [
-     "A las 4:57 CDMX los futuros del Nasdaq 100 bajaban 0.97%, los del S&P 500 0.63% y los del Dow 0.75%, pese a que Broadcom reportó ingresos 97% más altos.",
-     "Nscale pausó la construcción de un centro de datos de 45,000 millones de dólares para Anthropic en West Virginia porque no ha asegurado el financiamiento, según Investing.com.",
-     "Para supply chain: si surtes equipo, energía o construcción a centros de datos, confirma el financiamiento y los anticipos de tus clientes antes de comprometer inventario."
+     "A las 9:07 CDMX el Dow bajaba 1.73% a 49,859.56, el S&P 500 0.94% y el Nasdaq 0.50%; Caterpillar caía 6.6% y Broadcom subía 6.0%.",
+     "La inflación de noviembre en EE. UU. fue de −0.1% mensual y 3.7% anual, y la subyacente de 0.2% mensual y 2.9% anual, como se esperaba, según Yahoo Finance; el mercado subió sus apuestas de otra alza de la Fed en enero.",
+     "Para supply chain: las importaciones en contenedor de EE. UU. crecieron 10.3% anual en noviembre, según Descartes; si importas a EE. UU., confirma ya tu espacio en buques para enero, antes del Año Nuevo chino."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "Después del cierre Broadcom reportó ingresos de 35,440 millones de dólares (+97% anual) y prevé cerca de 38,700 millones para el siguiente trimestre; subía alrededor de 2% antes de la apertura, según Stocktwits. Nvidia entregó su reporte trimestral 10-Q: advirtió que podría enfrentar multas \"materiales\" por posibles violaciones al control de exportaciones, reportó debilidades materiales en su control interno y dijo que algunos proveedores de nube para IA tienen retrasos de financiamiento, según InvestorsHub. Nscale pausó la construcción de un centro de datos de 45,000 millones de dólares para Anthropic por falta de financiamiento, y las neoclouds bajaron fuera de horario, según Investing.com. TSMC reportó ingresos de noviembre 63.5% más altos que hace un año."
+      "t": "Cómo abrió",
+      "x": "Los futuros y la noche de Nasdaq traían caídas (Nasdaq 100 −0.97% a las 4:57 CDMX). A las 7:30 CDMX salió la inflación de noviembre: −0.1% mensual y 3.7% anual, con la subyacente en 0.2% mensual y 2.9% anual, en línea con lo esperado, según Yahoo Finance. Wall Street abrió abajo y a las 9:07 CDMX el Dow bajaba 1.73% a 49,859.56, el S&P 500 0.94% a 7,189.65 y el Nasdaq 0.50% a 23,943.97, según Reuters y Yahoo Finance. Caterpillar caía 6.6%, Honeywell 2.7% y Nvidia 2.6% tras su reporte 10-Q, mientras Broadcom subía 6.0% por sus resultados. El Treasury a 10 años subía a 4.99%, el índice del dólar 0.68% y el Brent de febrero 1.07% a 90.66 dólares; el gas natural subía 7.4% y el bitcoin bajaba 6.0%."
      },
      {
-      "t": "La noche en EE. UU., Asia, Europa y futuros",
-      "x": "Los futuros del Nasdaq 100 subieron tras Broadcom y luego bajaron con fuerza en la noche (con poco volumen, como toda la sesión nocturna), según el brief nocturno. A las 4:57 CDMX bajaban 0.97%, los del S&P 500 0.63% y los del Dow 0.75%; el VIX subía 3.7% a 21.5. En Asia el Nikkei cerró con +0.77% en 59,814.04 y el KOSPI con +1.71% en 5,351.09, apoyados por los chips, mientras el Hang Seng bajó 0.57%. A las 4:52 CDMX el Euro Stoxx 50 bajaba 0.58% y el DAX 0.58%. El Brent de febrero subía 0.20% a 89.88 dólares y el diésel en futuros bajaba 0.40% a 3.36 por galón; el cobre bajaba 0.34% y el bitcoin 5.1% a 47,836 dólares."
+      "t": "Asia y Europa",
+      "x": "En Asia el Nikkei cerró con +0.77% en 59,814.04 y el KOSPI con +1.71% en 5,351.09, apoyados por los chips tras Broadcom; el Hang Seng bajó 0.57%. TSMC reportó ingresos de noviembre 63.5% más altos que hace un año. A las 8:52 CDMX el Euro Stoxx 50 bajaba 0.29% y el DAX 0.36%."
      },
      {
       "t": "Qué se espera hoy",
-      "x": "A las 7:30 CDMX sale la inflación de noviembre en EE. UU.: la encuesta del Wall Street Journal espera −0.1% mensual y 3.7% anual en la general, y 0.2% mensual y 2.9% anual en la subyacente, según StockTitan. A la misma hora salen las solicitudes semanales de subsidio por desempleo. El director de Nvidia, Jensen Huang, comparece a puerta cerrada ante el Comité de Inteligencia de la Cámara de Representantes."
+      "x": "El director de Nvidia, Jensen Huang, comparece a puerta cerrada ante el Comité de Inteligencia de la Cámara de Representantes. Después del cierre reportan Costco y Ciena. El lunes 15 vencen las restricciones de venta de unos 303 millones de acciones de Anthropic, según Yahoo Finance."
      }
     ],
-    "scm": "La Fed anticipa más alzas y ya hay proyectos de centros de datos que se frenan por financiamiento: si surtes a ese sector, pide anticipos y confirma calendarios antes de producir. Si compras servidores con chips de Nvidia, ten lista la documentación de uso final: el riesgo de multas por control de exportaciones sigue abierto."
+    "scm": "Las importaciones en contenedor de EE. UU. siguen altas (2.4 millones de TEU en noviembre, +10.3% anual, y +12.9% desde China): asegura espacio y precio de flete para enero antes del Año Nuevo chino. Con el dólar más fuerte y más alzas de la Fed en la mesa, revisa el costo de tu inventario financiado."
    },
    "en": {
-    "titular": "Nasdaq futures fall 1% ahead of US inflation; Nscale halts a $45 billion data center for lack of financing",
+    "titular": "The Dow falls 1.7% with US inflation at 3.7% and bets on another Fed hike; Broadcom rises 6% and Nvidia falls 2.6%",
     "esencial": [
-     "At 5:57 a.m. ET Nasdaq 100 futures were down 0.97%, S&P 500 futures 0.63% and Dow futures 0.75%, even though Broadcom reported 97% higher revenue.",
-     "Nscale paused construction of a $45 billion data center for Anthropic in West Virginia because it has not secured financing, according to Investing.com.",
-     "For supply chain: if you supply equipment, power or construction to data centers, confirm your customers’ financing and down payments before committing inventory."
+     "At 10:07 a.m. ET the Dow was down 1.73% at 49,859.56, the S&P 500 0.94% and the Nasdaq 0.50%; Caterpillar fell 6.6% and Broadcom rose 6.0%.",
+     "US November inflation was −0.1% month over month and 3.7% year over year, with core at 0.2% and 2.9%, as expected, according to Yahoo Finance; the market raised bets on another Fed hike in January.",
+     "For supply chain: US container imports grew 10.3% year over year in November, according to Descartes; if you import into the US, confirm your January vessel space now, ahead of Chinese New Year."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "After the close Broadcom reported revenue of $35.44 billion (+97% year over year) and expects about $38.7 billion next quarter; it was up about 2% before the open, according to Stocktwits. Nvidia filed its 10-Q quarterly report: it warned it could face \"material\" fines over possible export-control violations, reported material weaknesses in internal controls and said some AI cloud providers face financing delays, according to InvestorsHub. Nscale paused construction of a $45 billion data center for Anthropic for lack of financing, and neoclouds fell after hours, according to Investing.com. TSMC reported November revenue 63.5% higher than a year earlier."
+      "t": "How it opened",
+      "x": "Futures and the Nasdaq overnight session pointed lower (Nasdaq 100 −0.97% at 5:57 a.m. ET). At 8:30 a.m. ET November inflation came out: −0.1% month over month and 3.7% year over year, with core at 0.2% and 2.9%, in line with expectations, according to Yahoo Finance. Wall Street opened lower and at 10:07 a.m. ET the Dow was down 1.73% at 49,859.56, the S&P 500 0.94% at 7,189.65 and the Nasdaq 0.50% at 23,943.97, according to Reuters and Yahoo Finance. Caterpillar fell 6.6%, Honeywell 2.7% and Nvidia 2.6% after its 10-Q, while Broadcom rose 6.0% on its results. The 10-year Treasury rose to 4.99%, the dollar index 0.68% and February Brent 1.07% to $90.66; natural gas rose 7.4% and bitcoin fell 6.0%."
      },
      {
-      "t": "The US overnight, Asia, Europe and futures",
-      "x": "Nasdaq 100 futures rose after Broadcom and then fell sharply overnight (on thin volume, like the whole overnight session), according to the overnight brief. At 5:57 a.m. ET they were down 0.97%, S&P 500 futures 0.63% and Dow futures 0.75%; the VIX rose 3.7% to 21.5. In Asia the Nikkei closed +0.77% at 59,814.04 and the KOSPI +1.71% at 5,351.09, supported by chips, while the Hang Seng fell 0.57%. At 5:52 a.m. ET the Euro Stoxx 50 was down 0.58% and the DAX 0.58%. February Brent was up 0.20% at $89.88 and diesel futures down 0.40% at $3.36 a gallon; copper fell 0.34% and bitcoin 5.1% to $47,836."
+      "t": "Asia and Europe",
+      "x": "In Asia the Nikkei closed +0.77% at 59,814.04 and the KOSPI +1.71% at 5,351.09, supported by chips after Broadcom; the Hang Seng fell 0.57%. TSMC reported November revenue 63.5% higher than a year earlier. At 9:52 a.m. ET the Euro Stoxx 50 was down 0.29% and the DAX 0.36%."
      },
      {
       "t": "What to expect today",
-      "x": "At 8:30 a.m. ET US November inflation is released: the Wall Street Journal survey expects −0.1% month over month and 3.7% year over year for the headline, and 0.2% and 2.9% for core, according to StockTitan. Weekly jobless claims come out at the same time. Nvidia CEO Jensen Huang testifies behind closed doors before the House Intelligence Committee."
+      "x": "Nvidia CEO Jensen Huang testifies behind closed doors before the House Intelligence Committee. Costco and Ciena report after the close. On Monday the 15th, sale restrictions expire on about 303 million Anthropic shares, according to Yahoo Finance."
      }
     ],
-    "scm": "The Fed signals more hikes and data center projects are already stalling over financing: if you supply that sector, ask for down payments and confirm schedules before producing. If you buy servers with Nvidia chips, have your end-use documentation ready: the risk of export-control fines remains open."
+    "scm": "US container imports remain high (2.4 million TEU in November, +10.3% year over year, and +12.9% from China): secure January space and freight rates before Chinese New Year. With a stronger dollar and more Fed hikes on the table, review the cost of your financed inventory."
    },
    "pt": {
-    "titular": "Os futuros do Nasdaq caem 1% antes da inflação dos EUA; a Nscale paralisa um data center de 45 bilhões de dólares por falta de financiamento",
+    "titular": "O Dow cai 1,7% com a inflação dos EUA em 3,7% e apostas em nova alta do Fed; a Broadcom sobe 6% e a Nvidia cai 2,6%",
     "esencial": [
-     "Às 4h57 (Cidade do México) os futuros do Nasdaq 100 caíam 0,97%, os do S&P 500 0,63% e os do Dow 0,75%, apesar de a Broadcom ter reportado receita 97% maior.",
-     "A Nscale pausou a construção de um data center de 45 bilhões de dólares para a Anthropic na Virgínia Ocidental porque não garantiu o financiamento, segundo a Investing.com.",
-     "Para supply chain: se você fornece equipamentos, energia ou construção a data centers, confirme o financiamento e os adiantamentos dos clientes antes de comprometer estoque."
+     "Às 9h07 (Cidade do México) o Dow caía 1,73% para 49.859,56, o S&P 500 0,94% e o Nasdaq 0,50%; a Caterpillar caía 6,6% e a Broadcom subia 6,0%.",
+     "A inflação de novembro nos EUA foi de −0,1% no mês e 3,7% em 12 meses, e o núcleo de 0,2% e 2,9%, como esperado, segundo o Yahoo Finance; o mercado elevou as apostas em nova alta do Fed em janeiro.",
+     "Para supply chain: as importações em contêiner dos EUA cresceram 10,3% ao ano em novembro, segundo a Descartes; se você importa para os EUA, confirme já seu espaço em navios para janeiro, antes do Ano-Novo chinês."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Após o fechamento a Broadcom reportou receita de 35,44 bilhões de dólares (+97% ao ano) e prevê cerca de 38,7 bilhões no próximo trimestre; subia cerca de 2% antes da abertura, segundo a Stocktwits. A Nvidia entregou seu relatório trimestral 10-Q: alertou que pode enfrentar multas \"materiais\" por possíveis violações do controle de exportações, reportou fraquezas materiais no controle interno e disse que alguns provedores de nuvem para IA têm atrasos de financiamento, segundo a InvestorsHub. A Nscale pausou a construção de um data center de 45 bilhões de dólares para a Anthropic por falta de financiamento, e as neoclouds caíram no pós-mercado, segundo a Investing.com. A TSMC reportou receita de novembro 63,5% maior que um ano antes."
+      "t": "Como abriu",
+      "x": "Os futuros e a noite da Nasdaq indicavam quedas (Nasdaq 100 −0,97% às 4h57, Cidade do México). Às 7h30 saiu a inflação de novembro: −0,1% no mês e 3,7% em 12 meses, com o núcleo em 0,2% e 2,9%, em linha com o esperado, segundo o Yahoo Finance. Wall Street abriu em queda e às 9h07 o Dow caía 1,73% para 49.859,56, o S&P 500 0,94% para 7.189,65 e o Nasdaq 0,50% para 23.943,97, segundo a Reuters e o Yahoo Finance. A Caterpillar caía 6,6%, a Honeywell 2,7% e a Nvidia 2,6% após seu 10-Q, enquanto a Broadcom subia 6,0% com seus resultados. O Treasury de 10 anos subia para 4,99%, o índice do dólar 0,68% e o Brent de fevereiro 1,07% para 90,66 dólares; o gás natural subia 7,4% e o bitcoin caía 6,0%."
      },
      {
-      "t": "A noite nos EUA, Ásia, Europa e futuros",
-      "x": "Os futuros do Nasdaq 100 subiram após a Broadcom e depois caíram com força à noite (com pouco volume, como toda a sessão noturna), segundo o brief noturno. Às 4h57 (Cidade do México) caíam 0,97%, os do S&P 500 0,63% e os do Dow 0,75%; o VIX subia 3,7% para 21,5. Na Ásia o Nikkei fechou com +0,77% em 59.814,04 e o KOSPI com +1,71% em 5.351,09, apoiados pelos chips, enquanto o Hang Seng caiu 0,57%. Às 4h52 o Euro Stoxx 50 caía 0,58% e o DAX 0,58%. O Brent de fevereiro subia 0,20% para 89,88 dólares e o diesel em futuros caía 0,40% para 3,36 por galão; o cobre caía 0,34% e o bitcoin 5,1% para 47.836 dólares."
+      "t": "Ásia e Europa",
+      "x": "Na Ásia o Nikkei fechou com +0,77% em 59.814,04 e o KOSPI com +1,71% em 5.351,09, apoiados pelos chips após a Broadcom; o Hang Seng caiu 0,57%. A TSMC reportou receita de novembro 63,5% maior que um ano antes. Às 8h52 (Cidade do México) o Euro Stoxx 50 caía 0,29% e o DAX 0,36%."
      },
      {
       "t": "O que se espera hoje",
-      "x": "Às 7h30 (Cidade do México) sai a inflação de novembro nos EUA: a pesquisa do Wall Street Journal espera −0,1% no mês e 3,7% em 12 meses no índice geral, e 0,2% e 2,9% no núcleo, segundo a StockTitan. No mesmo horário saem os pedidos semanais de seguro-desemprego. O CEO da Nvidia, Jensen Huang, depõe a portas fechadas no Comitê de Inteligência da Câmara."
+      "x": "O CEO da Nvidia, Jensen Huang, depõe a portas fechadas no Comitê de Inteligência da Câmara. Após o fechamento reportam Costco e Ciena. Na segunda 15 vencem as restrições de venda de cerca de 303 milhões de ações da Anthropic, segundo o Yahoo Finance."
      }
     ],
-    "scm": "O Fed sinaliza mais altas e projetos de data center já param por financiamento: se você fornece para esse setor, peça adiantamentos e confirme cronogramas antes de produzir. Se compra servidores com chips da Nvidia, tenha pronta a documentação de uso final: o risco de multas por controle de exportações segue aberto."
+    "scm": "As importações em contêiner dos EUA seguem altas (2,4 milhões de TEU em novembro, +10,3% ao ano, e +12,9% da China): garanta espaço e frete de janeiro antes do Ano-Novo chinês. Com o dólar mais forte e mais altas do Fed na mesa, revise o custo do seu estoque financiado."
    },
    "fuentes": [
     {
-     "t": "Stocktwits: los futuros caen tras la decisión de la Fed; Apple, Adobe y Broadcom en foco (10 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-fall-fed-decision-104527939.html"
+     "t": "Yahoo Finance: el Dow cae y el Nasdaq sube con la inflación de noviembre; la audiencia de Jensen Huang en foco (10 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
     },
     {
-     "t": "Investing.com: las neoclouds caen fuera de horario porque Nscale retrasa un proyecto de 45,000 millones de dólares para Anthropic (10 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html"
+     "t": "Reuters: Wall Street abre a la baja porque la inflación alimenta las apuestas de más alzas de tasas (10 dic 2026)",
+     "u": "https://finance.yahoo.com/economy/policy/articles/wall-st-opens-lower-inflation-143640248.html"
+    },
+    {
+     "t": "Reuters: las importaciones en contenedor de EE. UU. en noviembre fueron las segundas más altas para ese mes, según Descartes (10 dic 2026)",
+     "u": "https://finance.yahoo.com/economy/articles/november-us-container-imports-were-100302271.html"
     },
     {
      "t": "InvestorsHub: Nvidia entrega su 10-Q retrasado y advierte posibles multas por control de exportaciones y retrasos de financiamiento de sus clientes (10 dic 2026)",
      "u": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-trade-near-flat-104708440.html"
     },
     {
+     "t": "Investing.com: las neoclouds caen fuera de horario porque Nscale retrasa un proyecto de 45,000 millones de dólares para Anthropic (10 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html"
+    },
+    {
      "t": "InvestorsHub: los ingresos de TSMC suben 63.5% anual en noviembre (10 dic 2026)",
      "u": "https://finance.yahoo.com/technology/ai/articles/tsmc-reports-63-5-increase-105613465.html"
     },
     {
-     "t": "StockTitan: el CPI de noviembre se espera con la subyacente anual en 2.9% (dic 2026)",
-     "u": "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base"
-    },
-    {
-     "t": "Mr. Supply Chain México: brief nocturno del 9 dic 2026",
-     "u": "https://mrsupplychain.ai/noticias/brief/2026-12-09-nocturno-global/"
-    },
-    {
-     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (10 dic 2026, 04:52–05:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (10 dic 2026, 09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-10-premercado-latam",
+   "id": "2026-12-10-apertura-latam",
    "fecha": "2026-12-10",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "latam",
-   "hora": "05:07 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:10 CDMX",
    "es": {
-    "titular": "El Copom mantiene la Selic en 13.75% y advierte por el petróleo y las tasas de los países ricos; el real amanece en 5.68",
+    "titular": "El Ibovespa cae 1.3% y el real se debilita a 5.75 tras el Copom y la inflación de EE. UU.; el TSX baja 1%",
     "esencial": [
-     "El Copom de Brasil mantuvo por unanimidad la Selic en 13.75% por segunda reunión seguida y citó la guerra en Medio Oriente y la política monetaria más restrictiva en las economías avanzadas, según O Tempo.",
-     "El miércoles el Ibovespa cerró con +0.23% en 168,112.33 puntos y el S&P/TSX de Canadá con +0.72% en 35,679.24.",
-     "Para supply chain: con la Selic alta y la Fed subiendo, el crédito en Brasil seguirá caro; si tienes proveedores brasileños pequeños, vigila su capacidad de financiar producción."
+     "A las 8:52 CDMX el Ibovespa bajaba 1.31% a 165,904.95 puntos y a las 9:07 CDMX el S&P/TSX de Canadá 1.03% a 35,312.58.",
+     "El dólar subía 1.21% a 5.75 reales, 0.93% a 3,520 pesos colombianos y 0.55% a 1.44 dólares canadienses; el cobre bajaba 0.95% a 5.60 dólares por libra.",
+     "Para supply chain: el Copom mantuvo la Selic en 13.75% y el real se debilita; si pagas a proveedores de Brasil en reales, este nivel te favorece."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "El Copom mantuvo la Selic en 13.75% por unanimidad y dijo que la economía brasileña se desacelera, sobre todo en sectores cíclicos; el IPCA-15 acumula 4.64% en 12 meses, arriba de la meta de 3%, según O Tempo. El miércoles el Ibovespa cerró con +0.23% en 168,112.33 puntos y el S&P/TSX con +0.72% en 35,679.24."
+      "t": "Cómo abrió",
+      "x": "A las 8:52 CDMX el Ibovespa bajaba 1.31% a 165,904.95 puntos y a las 9:07 CDMX el S&P/TSX 1.03% a 35,312.58. El dólar subía 1.21% a 5.75 reales, 0.93% a 3,520.24 pesos colombianos y 0.55% a 1.44 dólares canadienses. El cobre bajaba 0.95% a 5.60 dólares por libra y la plata 1.3%, mientras el Brent subía 1.07%."
      },
      {
       "t": "Contexto",
-      "x": "A las 5:07 CDMX el dólar estaba en 5.68 reales (+0.12%) y 3,487.88 pesos colombianos (−0.19%). El cobre bajaba 0.34% a 5.64 dólares por libra y el Brent subía 0.20% a 89.88. Los futuros de Wall Street bajaban antes de la inflación de EE. UU."
+      "x": "El Copom de Brasil mantuvo la Selic en 13.75% por unanimidad y citó el petróleo y la política monetaria más restrictiva en los países ricos, según O Tempo. La inflación de EE. UU. salió como se esperaba, pero el dólar se fortaleció con las apuestas de otra alza de la Fed en enero."
      },
      {
       "t": "Qué se espera hoy",
-      "x": "A las 7:30 CDMX sale la inflación de noviembre en EE. UU., que puede mover a las monedas de la región. En Brasil, el mercado leerá el comunicado del Copom en busca de señales sobre recortes en 2027."
+      "x": "El mercado seguirá leyendo el comunicado del Copom y las señales de la Fed. Mañana en México se publica la actividad industrial de octubre."
      }
     ],
-    "scm": "El crédito en Brasil seguirá caro: si tus proveedores brasileños dependen de financiamiento, revisa si necesitan anticipos para cumplir pedidos del primer trimestre."
+    "scm": "Con el real en 5.75, pagar a proveedores brasileños en reales sale más barato que ayer. El cobre baja: si tienes compras de cobre del primer trimestre, puede ser buen momento para cotizar."
    },
    "en": {
-    "titular": "Copom holds the Selic at 13.75% and warns about oil and rates in rich countries; the real opens at 5.68",
+    "titular": "The Ibovespa falls 1.3% and the real weakens to 5.75 after Copom and US inflation; the TSX falls 1%",
     "esencial": [
-     "Brazil’s Copom unanimously held the Selic at 13.75% for a second straight meeting and cited the Middle East war and tighter monetary policy in advanced economies, according to O Tempo.",
-     "On Wednesday the Ibovespa closed +0.23% at 168,112.33 points and Canada's S&P/TSX +0.72% at 35,679.24.",
-     "For supply chain: with a high Selic and the Fed hiking, credit in Brazil will stay expensive; if you have small Brazilian suppliers, watch their ability to finance production."
+     "At 9:52 a.m. ET the Ibovespa was down 1.31% at 165,904.95 points and at 10:07 a.m. ET Canada's S&P/TSX 1.03% at 35,312.58.",
+     "The dollar rose 1.21% to 5.75 reais, 0.93% to 3,520 Colombian pesos and 0.55% to 1.44 Canadian dollars; copper fell 0.95% to $5.60 per pound.",
+     "For supply chain: Copom held the Selic at 13.75% and the real is weakening; if you pay Brazilian suppliers in reais, this level favors you."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "Copom unanimously held the Selic at 13.75% and said Brazil’s economy is slowing, especially in cyclical sectors; the IPCA-15 is up 4.64% over 12 months, above the 3% target, according to O Tempo. On Wednesday the Ibovespa closed +0.23% at 168,112.33 points and the S&P/TSX +0.72% at 35,679.24."
+      "t": "How it opened",
+      "x": "At 9:52 a.m. ET the Ibovespa was down 1.31% at 165,904.95 points and at 10:07 a.m. ET the S&P/TSX 1.03% at 35,312.58. The dollar rose 1.21% to 5.75 reais, 0.93% to 3,520.24 Colombian pesos and 0.55% to 1.44 Canadian dollars. Copper fell 0.95% to $5.60 per pound and silver 1.3%, while Brent rose 1.07%."
      },
      {
       "t": "Context",
-      "x": "At 6:07 a.m. ET the dollar stood at 5.68 reais (+0.12%) and 3,487.88 Colombian pesos (−0.19%). Copper was down 0.34% at $5.64 per pound and Brent up 0.20% at $89.88. Wall Street futures were falling ahead of US inflation."
+      "x": "Brazil’s Copom unanimously held the Selic at 13.75% and cited oil and tighter monetary policy in rich countries, according to O Tempo. US inflation came in as expected, but the dollar strengthened on bets of another Fed hike in January."
      },
      {
       "t": "What to expect today",
-      "x": "At 8:30 a.m. ET US November inflation is released, which could move the region’s currencies. In Brazil, the market will read the Copom statement for signals about cuts in 2027."
+      "x": "The market will keep reading the Copom statement and the Fed’s signals. Tomorrow Mexico releases October industrial activity."
      }
     ],
-    "scm": "Credit in Brazil will stay expensive: if your Brazilian suppliers depend on financing, check whether they need down payments to fill first-quarter orders."
+    "scm": "With the real at 5.75, paying Brazilian suppliers in reais is cheaper than yesterday. Copper is falling: if you have first-quarter copper purchases, it may be a good time to request quotes."
    },
    "pt": {
-    "titular": "O Copom mantém a Selic em 13,75% e alerta para o petróleo e os juros dos países ricos; o real amanhece em 5,68",
+    "titular": "O Ibovespa cai 1,3% e o real se enfraquece para 5,75 após o Copom e a inflação dos EUA; o TSX cai 1%",
     "esencial": [
-     "O Copom manteve por unanimidade a Selic em 13,75% pela segunda reunião seguida e citou a guerra no Oriente Médio e a política monetária mais restritiva nas economias avançadas, segundo O Tempo.",
-     "Na quarta o Ibovespa fechou com +0,23% em 168.112,33 pontos e o S&P/TSX do Canadá com +0,72% em 35.679,24.",
-     "Para supply chain: com a Selic alta e o Fed subindo, o crédito no Brasil seguirá caro; se você tem fornecedores brasileiros pequenos, acompanhe sua capacidade de financiar a produção."
+     "Às 8h52 (Cidade do México) o Ibovespa caía 1,31% para 165.904,95 pontos e às 9h07 o S&P/TSX do Canadá 1,03% para 35.312,58.",
+     "O dólar subia 1,21% para R$ 5,75, 0,93% para 3.520 pesos colombianos e 0,55% para 1,44 dólar canadense; o cobre caía 0,95% para 5,60 dólares por libra.",
+     "Para supply chain: o Copom manteve a Selic em 13,75% e o real se enfraquece; se você paga fornecedores do Brasil em reais, este nível o favorece."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "O Copom manteve a Selic em 13,75% por unanimidade e disse que a economia brasileira desacelera, sobretudo nos setores cíclicos; o IPCA-15 acumula 4,64% em 12 meses, acima da meta de 3%, segundo O Tempo. Na quarta o Ibovespa fechou com +0,23% em 168.112,33 pontos e o S&P/TSX com +0,72% em 35.679,24."
+      "t": "Como abriu",
+      "x": "Às 8h52 (Cidade do México) o Ibovespa caía 1,31% para 165.904,95 pontos e às 9h07 o S&P/TSX 1,03% para 35.312,58. O dólar subia 1,21% para R$ 5,75, 0,93% para 3.520,24 pesos colombianos e 0,55% para 1,44 dólar canadense. O cobre caía 0,95% para 5,60 dólares por libra e a prata 1,3%, enquanto o Brent subia 1,07%."
      },
      {
       "t": "Contexto",
-      "x": "Às 5h07 (Cidade do México) o dólar estava em R$ 5,68 (+0,12%) e 3.487,88 pesos colombianos (−0,19%). O cobre caía 0,34% para 5,64 dólares por libra e o Brent subia 0,20% para 89,88. Os futuros de Wall Street caíam antes da inflação dos EUA."
+      "x": "O Copom manteve a Selic em 13,75% por unanimidade e citou o petróleo e a política monetária mais restritiva nos países ricos, segundo O Tempo. A inflação dos EUA veio como esperado, mas o dólar se fortaleceu com as apostas de nova alta do Fed em janeiro."
      },
      {
       "t": "O que se espera hoje",
-      "x": "Às 7h30 (Cidade do México) sai a inflação de novembro nos EUA, que pode mexer com as moedas da região. No Brasil, o mercado vai ler o comunicado do Copom em busca de sinais sobre cortes em 2027."
+      "x": "O mercado seguirá lendo o comunicado do Copom e os sinais do Fed. Amanhã o México divulga a atividade industrial de outubro."
      }
     ],
-    "scm": "O crédito no Brasil seguirá caro: se seus fornecedores brasileiros dependem de financiamento, verifique se precisam de adiantamentos para atender pedidos do primeiro trimestre."
+    "scm": "Com o real em 5,75, pagar fornecedores brasileiros em reais sai mais barato que ontem. O cobre cai: se você tem compras de cobre do primeiro trimestre, pode ser um bom momento para cotar."
    },
    "fuentes": [
     {
@@ -191,7 +189,7 @@
      "u": "https://www.otempo.com.br/economia/2026/12/9/em-ultima-reuniao-do-ano-copom-mantem-taxa-selic-em-13-75"
     },
     {
-     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (10 dic 2026, 04:52–05:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (10 dic 2026, 09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
@@ -201,92 +199,95 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-10-premercado-mexico",
+   "id": "2026-12-10-apertura-mexico",
    "fecha": "2026-12-10",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "mexico",
-   "hora": "05:07 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:10 CDMX",
    "es": {
-    "titular": "El peso amanece en 19.77 antes de la inflación de EE. UU.; hoy rige el FIX de 19.9158",
+    "titular": "El IPC cae 1.6% y el peso se debilita a 19.80 tras la inflación de EE. UU.; hoy rige el FIX de 19.9158",
     "esencial": [
-     "A las 5:07 CDMX el dólar estaba en 19.77 pesos (+0.05%), después de que el peso cerró el miércoles en 19.76 y el IPC en 71,062.25 (+0.27%).",
-     "Hoy rige para pagos el FIX de 19.9158 y el viernes el de 19.7590, que Banxico determinó el miércoles, según Sinaloa en Línea.",
-     "Para supply chain: el FIX de hoy está 14 centavos arriba del mercado; si tu contrato lo permite, paga en dólares el viernes o compra en el mercado."
+     "A las 8:47 CDMX el S&P/BMV IPC bajaba 1.58% a 69,942.22 puntos y a las 9:07 CDMX el peso estaba en 19.80 por dólar (+0.18% el dólar).",
+     "Hoy rige para pagos el FIX de 19.9158 y mañana el de 19.7590, que Banxico determinó el miércoles, según La Razón y El Comercio.",
+     "Para supply chain: el FIX de mañana (19.7590) es 16 centavos más bajo que el de hoy; si puedes, programa tus pagos en dólares para el viernes."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "El miércoles el S&P/BMV IPC cerró con +0.27% en 71,062.25 puntos y el peso en 19.76 por dólar, sin reaccionar al alza de la Fed. Banxico fijó el FIX en 19.7590, según Sinaloa en Línea. En la madrugada el peso se movió poco: a las 5:07 CDMX el dólar estaba en 19.77 (+0.05%)."
+      "t": "Cómo abrió",
+      "x": "El peso abrió presionado en 19.81 en el mercado interbancario, según La Razón, y a las 9:07 CDMX estaba en 19.80 por dólar (+0.18% el dólar). A las 8:47 CDMX el S&P/BMV IPC bajaba 1.58% a 69,942.22 puntos: América Móvil −2.3%, Cemex −2.1%, Femsa −2.1%, Grupo México −1.3% y Walmex −1.2%. Hoy rige para pagos el FIX de 19.9158 y mañana el de 19.7590."
      },
      {
       "t": "Contexto",
-      "x": "La Fed subió su tasa a 4.00%–4.25% y proyecta dos alzas más en 2027; el índice del dólar (DXY) subía 0.11% a 104.77 a las 4:57 CDMX. Los futuros de Wall Street bajaban (Nasdaq 100 −0.97%). La diferencia entre la tasa de Banxico (6.25%) y la de la Fed se reduce a unos 2 puntos."
+      "x": "La inflación de EE. UU. salió como se esperaba (3.7% anual), pero el mercado subió sus apuestas de que la Fed vuelva a subir su tasa en enero; el índice del dólar subía 0.68% y el Treasury a 10 años a 4.99%. Ayer la Fed subió a 4.00%–4.25% y proyectó dos alzas más en 2027. La diferencia con la tasa de Banxico (6.25%) se reduce."
      },
      {
       "t": "Qué se espera hoy",
-      "x": "A las 7:30 CDMX sale la inflación de noviembre en EE. UU., que puede mover al peso. Hoy rige para pagos el FIX de 19.9158. Mañana el INEGI publica la actividad industrial de octubre y Banxico decide el jueves 17 de diciembre."
+      "x": "Banxico determina hoy el FIX que regirá el lunes. Mañana a las 6:00 CDMX el INEGI publica la actividad industrial de octubre. Banxico decide su tasa el jueves 17 de diciembre."
      }
     ],
-    "scm": "El FIX de hoy (19.9158) quedó arriba del mercado (19.77): si puedes, mueve pagos en dólares al viernes (FIX de 19.7590). Espera la inflación de EE. UU. de las 7:30 antes de cerrar compras grandes de dólares."
+    "scm": "Mañana rige un FIX 16 centavos más bajo (19.7590): si tus contratos lo permiten, programa tus pagos en dólares para el viernes. Con el dólar fortaleciéndose, no dejes las compras de dólares de fin de año para la última semana."
    },
    "en": {
-    "titular": "The peso opens at 19.77 ahead of US inflation; today the 19.9158 FIX applies",
+    "titular": "The IPC falls 1.6% and the peso weakens to 19.80 after US inflation; today the 19.9158 FIX applies",
     "esencial": [
-     "At 5:07 a.m. Mexico City time the dollar stood at 19.77 pesos (+0.05%), after the peso closed Wednesday at 19.76 and the IPC at 71,062.25 (+0.27%).",
-     "Today the 19.9158 FIX applies to payments and on Friday the 19.7590 one, which Banxico set on Wednesday, according to Sinaloa en Línea.",
-     "For supply chain: today’s FIX is 14 cents above the market; if your contract allows it, pay in dollars on Friday or buy in the market."
+     "At 8:47 a.m. Mexico City time the S&P/BMV IPC was down 1.58% at 69,942.22 points and at 9:07 a.m. the peso stood at 19.80 per dollar (dollar +0.18%).",
+     "Today the 19.9158 FIX applies to payments and tomorrow the 19.7590 one, which Banxico set on Wednesday, according to La Razón and El Comercio.",
+     "For supply chain: tomorrow’s FIX (19.7590) is 16 cents lower than today’s; if you can, schedule your dollar payments for Friday."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "On Wednesday the S&P/BMV IPC closed +0.27% at 71,062.25 points and the peso at 19.76 per dollar, unmoved by the Fed hike. Banxico set the FIX at 19.7590, according to Sinaloa en Línea. Overnight the peso moved little: at 5:07 a.m. Mexico City time the dollar stood at 19.77 (+0.05%)."
+      "t": "How it opened",
+      "x": "The peso opened under pressure at 19.81 in the interbank market, according to La Razón, and at 9:07 a.m. Mexico City time stood at 19.80 per dollar (dollar +0.18%). At 8:47 a.m. the S&P/BMV IPC was down 1.58% at 69,942.22 points: América Móvil −2.3%, Cemex −2.1%, Femsa −2.1%, Grupo México −1.3% and Walmex −1.2%. Today the 19.9158 FIX applies to payments and tomorrow the 19.7590 one."
      },
      {
       "t": "Context",
-      "x": "The Fed raised its rate to 4.00%–4.25% and projects two more hikes in 2027; the dollar index (DXY) was up 0.11% at 104.77 at 4:57 a.m. Mexico City time. Wall Street futures were falling (Nasdaq 100 −0.97%). The gap between Banxico’s rate (6.25%) and the Fed’s narrows to about 2 points."
+      "x": "US inflation came in as expected (3.7% a year), but the market raised bets that the Fed will hike again in January; the dollar index rose 0.68% and the 10-year Treasury to 4.99%. Yesterday the Fed raised to 4.00%–4.25% and projected two more hikes in 2027. The gap with Banxico’s rate (6.25%) narrows."
      },
      {
       "t": "What to expect today",
-      "x": "At 7:30 a.m. Mexico City time US November inflation is released, which could move the peso. Today the 19.9158 FIX applies to payments. Tomorrow INEGI releases October industrial activity and Banxico decides on Thursday, December 17."
+      "x": "Banxico sets today the FIX that will apply on Monday. Tomorrow at 6:00 a.m. Mexico City time INEGI releases October industrial activity. Banxico decides its rate on Thursday, December 17."
      }
     ],
-    "scm": "Today’s FIX (19.9158) is above the market (19.77): if you can, move dollar payments to Friday (19.7590 FIX). Wait for the 7:30 a.m. US inflation data before closing large dollar purchases."
+    "scm": "Tomorrow a FIX 16 cents lower applies (19.7590): if your contracts allow it, schedule your dollar payments for Friday. With the dollar strengthening, do not leave year-end dollar purchases for the last week."
    },
    "pt": {
-    "titular": "O peso amanhece em 19,77 antes da inflação dos EUA; hoje vale o FIX de 19,9158",
+    "titular": "O IPC cai 1,6% e o peso se enfraquece para 19,80 após a inflação dos EUA; hoje vale o FIX de 19,9158",
     "esencial": [
-     "Às 5h07 (Cidade do México) o dólar estava em 19,77 pesos (+0,05%), depois que o peso fechou a quarta em 19,76 e o IPC em 71.062,25 (+0,27%).",
-     "Hoje vale para pagamentos o FIX de 19,9158 e na sexta o de 19,7590, que o Banxico fixou na quarta, segundo o Sinaloa en Línea.",
-     "Para supply chain: o FIX de hoje está 14 centavos acima do mercado; se o contrato permitir, pague em dólares na sexta ou compre no mercado."
+     "Às 8h47 (Cidade do México) o S&P/BMV IPC caía 1,58% para 69.942,22 pontos e às 9h07 o peso estava em 19,80 por dólar (dólar +0,18%).",
+     "Hoje vale para pagamentos o FIX de 19,9158 e amanhã o de 19,7590, que o Banxico fixou na quarta, segundo La Razón e El Comercio.",
+     "Para supply chain: o FIX de amanhã (19,7590) é 16 centavos menor que o de hoje; se puder, programe seus pagamentos em dólares para sexta."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Na quarta o S&P/BMV IPC fechou com +0,27% em 71.062,25 pontos e o peso em 19,76 por dólar, sem reagir à alta do Fed. O Banxico fixou o FIX em 19,7590, segundo o Sinaloa en Línea. Na madrugada o peso se moveu pouco: às 5h07 (Cidade do México) o dólar estava em 19,77 (+0,05%)."
+      "t": "Como abriu",
+      "x": "O peso abriu pressionado em 19,81 no mercado interbancário, segundo La Razón, e às 9h07 (Cidade do México) estava em 19,80 por dólar (dólar +0,18%). Às 8h47 o S&P/BMV IPC caía 1,58% para 69.942,22 pontos: América Móvil −2,3%, Cemex −2,1%, Femsa −2,1%, Grupo México −1,3% e Walmex −1,2%. Hoje vale para pagamentos o FIX de 19,9158 e amanhã o de 19,7590."
      },
      {
       "t": "Contexto",
-      "x": "O Fed subiu sua taxa para 4,00%–4,25% e projeta mais duas altas em 2027; o índice do dólar (DXY) subia 0,11% para 104,77 às 4h57 (Cidade do México). Os futuros de Wall Street caíam (Nasdaq 100 −0,97%). A diferença entre a taxa do Banxico (6,25%) e a do Fed cai para cerca de 2 pontos."
+      "x": "A inflação dos EUA veio como esperado (3,7% ao ano), mas o mercado elevou as apostas de que o Fed volte a subir os juros em janeiro; o índice do dólar subia 0,68% e o Treasury de 10 anos para 4,99%. Ontem o Fed subiu para 4,00%–4,25% e projetou mais duas altas em 2027. A diferença com a taxa do Banxico (6,25%) diminui."
      },
      {
       "t": "O que se espera hoje",
-      "x": "Às 7h30 (Cidade do México) sai a inflação de novembro nos EUA, que pode mexer com o peso. Hoje vale para pagamentos o FIX de 19,9158. Amanhã o INEGI divulga a atividade industrial de outubro e o Banxico decide na quinta, 17 de dezembro."
+      "x": "O Banxico fixa hoje o FIX que valerá na segunda. Amanhã às 6h (Cidade do México) o INEGI divulga a atividade industrial de outubro. O Banxico decide sua taxa na quinta, 17 de dezembro."
      }
     ],
-    "scm": "O FIX de hoje (19,9158) ficou acima do mercado (19,77): se puder, leve pagamentos em dólares para sexta (FIX de 19,7590). Espere a inflação dos EUA das 7h30 antes de fechar compras grandes de dólares."
+    "scm": "Amanhã vale um FIX 16 centavos menor (19,7590): se seus contratos permitirem, programe seus pagamentos em dólares para sexta. Com o dólar se fortalecendo, não deixe as compras de dólares de fim de ano para a última semana."
    },
    "fuentes": [
     {
-     "t": "Sinaloa en Línea: precio del dólar hoy 9 de diciembre; el FIX baja a 19.76 (9 dic 2026)",
-     "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-9-diciembre/"
+     "t": "La Razón: precio del dólar hoy 10 de diciembre; FIX del miércoles de 19.7590 (10 dic 2026)",
+     "u": "https://www.razon.com.mx/negocios/2026/12/10/este-es-el-precio-del-dolar-hoy-jueves-10-de-diciembre-de-2026/"
     },
     {
-     "t": "Yahoo Finance: IPC México (^MXX), cierre del 9 dic 2026",
+     "t": "El Comercio: precio del dólar en México hoy 10 de diciembre; último FIX de 19.7590 (10 dic 2026)",
+     "u": "https://elcomercio.pe/mag/respuestas/precio-del-dolar-en-mexico-hoy-jueves-10-de-diciembre-de-2026-tipo-de-cambio-usd-a-mxn-cuanto-vale-y-cotizacion-de-banxico-fix-nnda-nnrt-noticia/"
+    },
+    {
+     "t": "Yahoo Finance: IPC México (^MXX), 10 dic 2026",
      "u": "https://finance.yahoo.com/quote/%5EMXX/"
     },
     {
-     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (10 dic 2026, 04:52–05:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (10 dic 2026, 09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -294,8 +295,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "La Fed sube a 4.00%–4.25% y anticipa dos alzas más en 2027; los chips suben 3.3% y Banxico fija el FIX en 19.7590",
-   "resumen": "La Fed subió su tasa un cuarto de punto por unanimidad y su mediana proyecta 4.6% a fines de 2027. Wall Street cayó hasta 0.9% tras la decisión y cerró plano, con los chips arriba 3.3% y Micron 11.1%. El Brent cerró en 89.93 por inventarios altos en EE. UU. En México el peso cerró en 19.76, el IPC subió 0.3% y Banxico fijó el FIX en 19.7590 (rige el viernes); mañana rige el de 19.9158. Mañana sale la inflación de EE. UU.",
+   "titular": "El Dow cae 1.7% tras la inflación de EE. UU. y las apuestas de otra alza de la Fed; el IPC baja 1.6% y el peso se debilita a 19.80",
+   "resumen": "La inflación de noviembre en EE. UU. salió como se esperaba (3.7% anual, subyacente 2.9%), pero el mercado subió sus apuestas de otra alza de la Fed en enero: a las 9:07 CDMX el Dow bajaba 1.7%, con Caterpillar −6.6%, mientras Broadcom subía 6%. Las importaciones en contenedor de EE. UU. crecieron 10.3% anual en noviembre. En México el IPC bajaba 1.6% y el peso se debilitaba a 19.80; hoy rige el FIX de 19.9158 y mañana el de 19.7590.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -396,8 +397,8 @@
    ]
   },
   "en": {
-   "titular": "The Fed hikes to 4.00%–4.25% and sees two more hikes in 2027; chips rise 3.3% and Banxico sets the FIX at 19.7590",
-   "resumen": "The Fed raised its rate a quarter point unanimously and its median projects 4.6% at the end of 2027. Wall Street fell as much as 0.9% after the decision and closed flat, with chips up 3.3% and Micron 11.1%. Brent settled at $89.93 on high US inventories. In Mexico the peso closed at 19.76, the IPC rose 0.3% and Banxico set the FIX at 19.7590 (applies Friday); tomorrow the 19.9158 one applies. US inflation comes out tomorrow.",
+   "titular": "The Dow falls 1.7% after US inflation and bets on another Fed hike; the IPC falls 1.6% and the peso weakens to 19.80",
+   "resumen": "US November inflation came in as expected (3.7% a year, core 2.9%), but the market raised bets on another Fed hike in January: at 10:07 a.m. ET the Dow was down 1.7%, with Caterpillar −6.6%, while Broadcom rose 6%. US container imports grew 10.3% year over year in November. In Mexico the IPC fell 1.6% and the peso weakened to 19.80; today the 19.9158 FIX applies and tomorrow the 19.7590 one.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -498,8 +499,8 @@
    ]
   },
   "pt": {
-   "titular": "O Fed sobe para 4,00%–4,25% e prevê mais duas altas em 2027; os chips sobem 3,3% e o Banxico fixa o FIX em 19,7590",
-   "resumen": "O Fed subiu sua taxa em um quarto de ponto por unanimidade e sua mediana projeta 4,6% no fim de 2027. Wall Street caiu até 0,9% após a decisão e fechou estável, com os chips em alta de 3,3% e a Micron de 11,1%. O Brent fechou em 89,93 por estoques altos nos EUA. No México o peso fechou em 19,76, o IPC subiu 0,3% e o Banxico fixou o FIX em 19,7590 (vale na sexta); amanhã vale o de 19,9158. Amanhã sai a inflação dos EUA.",
+   "titular": "O Dow cai 1,7% após a inflação dos EUA e as apostas em nova alta do Fed; o IPC cai 1,6% e o peso se enfraquece para 19,80",
+   "resumen": "A inflação de novembro nos EUA veio como esperado (3,7% ao ano, núcleo 2,9%), mas o mercado elevou as apostas em nova alta do Fed em janeiro: às 9h07 (Cidade do México) o Dow caía 1,7%, com a Caterpillar −6,6%, enquanto a Broadcom subia 6%. As importações em contêiner dos EUA cresceram 10,3% ao ano em novembro. No México o IPC caía 1,6% e o peso se enfraquecia para 19,80; hoje vale o FIX de 19,9158 e amanhã o de 19,7590.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -605,8 +606,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 71062.25,
-   "cambio": 0.27,
+   "valor": 69942.22,
+   "cambio": -1.58,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -614,8 +615,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7258.07,
-   "cambio": 0.01,
+   "valor": 7189.65,
+   "cambio": -0.94,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -623,8 +624,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 24063.38,
-   "cambio": 0.16,
+   "valor": 23943.97,
+   "cambio": -0.5,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -632,8 +633,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 50735.17,
-   "cambio": -0.01,
+   "valor": 49859.56,
+   "cambio": -1.73,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -641,8 +642,8 @@
    "nombre": "Euro Stoxx 50",
    "name_en": "Euro Stoxx 50",
    "grupo": "bolsa",
-   "valor": 6174.07,
-   "cambio": -0.58,
+   "valor": 6192.06,
+   "cambio": -0.29,
    "unidad": "puntos",
    "name_pt": "Euro Stoxx 50"
   },
@@ -668,8 +669,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.772,
-   "cambio": 0.05,
+   "valor": 19.798,
+   "cambio": 0.18,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -677,8 +678,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0874,
-   "cambio": -0.2,
+   "valor": 1.0797,
+   "cambio": -0.91,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -686,8 +687,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 161.17,
-   "cambio": 0.1,
+   "valor": 161.59,
+   "cambio": 0.36,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -695,8 +696,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 82.13,
-   "cambio": 0.15,
+   "valor": 82.85,
+   "cambio": 1.02,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -704,8 +705,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 89.88,
-   "cambio": 0.2,
+   "valor": 90.66,
+   "cambio": 1.07,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -722,8 +723,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3800.4,
-   "cambio": -0.04,
+   "valor": 3795.1,
+   "cambio": -0.18,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -731,8 +732,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.64,
-   "cambio": -0.34,
+   "valor": 5.6,
+   "cambio": -0.95,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -740,8 +741,8 @@
    "nombre": "Treasury 10 años",
    "name_en": "10-yr Treasury",
    "grupo": "bono",
-   "valor": 4.94,
-   "cambio": -7,
+   "valor": 4.99,
+   "cambio": 5,
    "unidad": "%",
    "name_pt": "Título do Tesouro 10 anos"
   },
@@ -767,8 +768,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 47835.54,
-   "cambio": -5.14,
+   "valor": 47408.31,
+   "cambio": -5.98,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
@@ -791,6 +792,12 @@
    "es": "INEGI: actividad industrial de octubre",
    "en": "INEGI: October industrial activity",
    "pt": "INEGI: atividade industrial de outubro"
+  },
+  {
+   "fecha": "2026-12-11",
+   "es": "Rige para pagos el FIX de 19.7590; INEGI publica la actividad industrial de octubre",
+   "en": "The 19.7590 FIX applies to payments; INEGI releases October industrial activity",
+   "pt": "Vale para pagamentos o FIX de 19,7590; o INEGI divulga a atividade industrial de outubro"
   }
  ]
 }

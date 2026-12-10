@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-10-apertura-global",
+   "fecha": "2026-12-10",
+   "momento": "apertura",
+   "mercado": "global",
+   "titular_es": "El Dow cae 1.7% con la inflación de EE. UU. en 3.7% y las apuestas de otra alza de la Fed; Broadcom sube 6% y Nvidia baja 2.6%",
+   "titular_en": "The Dow falls 1.7% with US inflation at 3.7% and bets on another Fed hike; Broadcom rises 6% and Nvidia falls 2.6%",
+   "titular_pt": "O Dow cai 1,7% com a inflação dos EUA em 3,7% e apostas em nova alta do Fed; a Broadcom sobe 6% e a Nvidia cai 2,6%"
+  },
+  {
+   "id": "2026-12-10-apertura-latam",
+   "fecha": "2026-12-10",
+   "momento": "apertura",
+   "mercado": "latam",
+   "titular_es": "El Ibovespa cae 1.3% y el real se debilita a 5.75 tras el Copom y la inflación de EE. UU.; el TSX baja 1%",
+   "titular_en": "The Ibovespa falls 1.3% and the real weakens to 5.75 after Copom and US inflation; the TSX falls 1%",
+   "titular_pt": "O Ibovespa cai 1,3% e o real se enfraquece para 5,75 após o Copom e a inflação dos EUA; o TSX cai 1%"
+  },
+  {
+   "id": "2026-12-10-apertura-mexico",
+   "fecha": "2026-12-10",
+   "momento": "apertura",
+   "mercado": "mexico",
+   "titular_es": "El IPC cae 1.6% y el peso se debilita a 19.80 tras la inflación de EE. UU.; hoy rige el FIX de 19.9158",
+   "titular_en": "The IPC falls 1.6% and the peso weakens to 19.80 after US inflation; today the 19.9158 FIX applies",
+   "titular_pt": "O IPC cai 1,6% e o peso se enfraquece para 19,80 após a inflação dos EUA; hoje vale o FIX de 19,9158"
+  },
+  {
    "id": "2026-12-10-premercado-global",
    "fecha": "2026-12-10",
    "momento": "premercado",
@@ -782,33 +809,6 @@
    "titular_es": "El peso abre en 19.66; hoy rige el FIX más alto de la semana (19.7268) y mañana baja a 19.6533",
    "titular_en": "The peso opens at 19.66; today the week’s highest FIX (19.7268) applies and tomorrow it falls to 19.6533",
    "titular_pt": "O peso abre em 19,66; hoje vale o FIX mais alto da semana (19,7268) e amanhã cai para 19,6533"
-  },
-  {
-   "id": "2026-12-01-cierre-global",
-   "fecha": "2026-12-01",
-   "momento": "cierre",
-   "mercado": "global",
-   "titular_es": "Wall Street sube por tercer día con los chips (+4.7%) pese al petróleo (+4.7%) y al Treasury en 5.05%; Marvell reporta ventas récord",
-   "titular_en": "Wall Street rises for a third day on chips (+4.7%) despite oil (+4.7%) and a 5.05% Treasury; Marvell reports record sales",
-   "titular_pt": "Wall Street sobe pelo terceiro dia com os chips (+4,7%) apesar do petróleo (+4,7%) e do Treasury em 5,05%; Marvell reporta vendas recorde"
-  },
-  {
-   "id": "2026-12-01-cierre-latam",
-   "fecha": "2026-12-01",
-   "momento": "cierre",
-   "mercado": "latam",
-   "titular_es": "El Ibovespa cae 2.1% y el real se debilita a 5.59; el peso colombiano gana 1.4%",
-   "titular_en": "The Ibovespa falls 2.1% and the real weakens to 5.59; the Colombian peso gains 1.4%",
-   "titular_pt": "O Ibovespa cai 2,1% e o real se enfraquece para 5,59; o peso colombiano ganha 1,4%"
-  },
-  {
-   "id": "2026-12-01-cierre-mexico",
-   "fecha": "2026-12-01",
-   "momento": "cierre",
-   "mercado": "mexico",
-   "titular_es": "El IPC cierra con −0.36% y el peso en 19.66; el FIX baja a 19.6533",
-   "titular_en": "The IPC closes −0.36% and the peso at 19.66; the FIX falls to 19.6533",
-   "titular_pt": "O IPC fecha com −0,36% e o peso em 19,66; o FIX cai para 19,6533"
   }
  ]
 }
