@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-10-mediodia-global",
+   "fecha": "2026-12-10",
+   "momento": "mediodia",
+   "mercado": "global",
+   "titular_es": "Wall Street cae 2% por dudas sobre el financiamiento de los centros de datos de IA; Caterpillar pierde 6% por su pedido de generadores a Nscale",
+   "titular_en": "Wall Street falls 2% on doubts over AI data center financing; Caterpillar loses 6% over its generator order with Nscale",
+   "titular_pt": "Wall Street cai 2% por dúvidas sobre o financiamento dos data centers de IA; a Caterpillar perde 6% pelo pedido de geradores da Nscale"
+  },
+  {
+   "id": "2026-12-10-mediodia-latam",
+   "fecha": "2026-12-10",
+   "momento": "mediodia",
+   "mercado": "latam",
+   "titular_es": "Las monedas de América caen con el dólar fuerte: el peso chileno pierde 1.5% y el colombiano 1.2%; el TSX baja 1.7%",
+   "titular_en": "Currencies in the Americas fall with a strong dollar: the Chilean peso loses 1.5% and the Colombian 1.2%; the TSX falls 1.7%",
+   "titular_pt": "As moedas das Américas caem com o dólar forte: o peso chileno perde 1,5% e o colombiano 1,2%; o TSX cai 1,7%"
+  },
+  {
+   "id": "2026-12-10-mediodia-mexico",
+   "fecha": "2026-12-10",
+   "momento": "mediodia",
+   "mercado": "mexico",
+   "titular_es": "El IPC cae 2.1% y el peso se debilita a 19.93, su peor nivel de la semana; Cemex baja 4% y Femsa 3.5%",
+   "titular_en": "The IPC falls 2.1% and the peso weakens to 19.93, its weakest of the week; Cemex falls 4% and Femsa 3.5%",
+   "titular_pt": "O IPC cai 2,1% e o peso se enfraquece para 19,93, seu pior nível da semana; a Cemex cai 4% e a Femsa 3,5%"
+  },
+  {
    "id": "2026-12-10-apertura-global",
    "fecha": "2026-12-10",
    "momento": "apertura",
@@ -782,33 +809,6 @@
    "titular_es": "El peso se fortalece a 19.59 y el IPC sube 0.2%; hoy rige el FIX de 19.7268 y mañana baja a 19.6533",
    "titular_en": "The peso strengthens to 19.59 and the IPC rises 0.2%; today the 19.7268 FIX applies and tomorrow it falls to 19.6533",
    "titular_pt": "O peso se fortalece para 19,59 e o IPC sobe 0,2%; hoje vale o FIX de 19,7268 e amanhã cai para 19,6533"
-  },
-  {
-   "id": "2026-12-02-premercado-global",
-   "fecha": "2026-12-02",
-   "momento": "premercado",
-   "mercado": "global",
-   "titular_es": "Futuros del Nasdaq bajan 1% con Marvell (−7.7%) y la memoria; dos petroleros más se incendian en Ormuz y el Brent sube a 96",
-   "titular_en": "Nasdaq futures fall 1% on Marvell (−7.7%) and memory; two more tankers catch fire in Hormuz and Brent rises to $96",
-   "titular_pt": "Futuros do Nasdaq caem 1% com Marvell (−7,7%) e a memória; mais dois petroleiros pegam fogo em Ormuz e o Brent sobe para 96"
-  },
-  {
-   "id": "2026-12-02-premercado-latam",
-   "fecha": "2026-12-02",
-   "momento": "premercado",
-   "mercado": "latam",
-   "titular_es": "El cobre sube 1.2% y el petróleo 1.6%; el real y el peso chileno se fortalecen tras la caída del Ibovespa",
-   "titular_en": "Copper rises 1.2% and oil 1.6%; the real and Chilean peso strengthen after the Ibovespa’s drop",
-   "titular_pt": "O cobre sobe 1,2% e o petróleo 1,6%; o real e o peso chileno se fortalecem após a queda do Ibovespa"
-  },
-  {
-   "id": "2026-12-02-premercado-mexico",
-   "fecha": "2026-12-02",
-   "momento": "premercado",
-   "mercado": "mexico",
-   "titular_es": "El peso abre en 19.66; hoy rige el FIX más alto de la semana (19.7268) y mañana baja a 19.6533",
-   "titular_en": "The peso opens at 19.66; today the week’s highest FIX (19.7268) applies and tomorrow it falls to 19.6533",
-   "titular_pt": "O peso abre em 19,66; hoje vale o FIX mais alto da semana (19,7268) e amanhã cai para 19,6533"
   }
  ]
 }

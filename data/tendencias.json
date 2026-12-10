@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-10T15:10:11Z",
+ "actualizado": "2026-12-10T17:39:36Z",
  "fecha": "2026-12-10",
  "titular": {
-  "es": "Jueves: la inflación de EE. UU. no da alivio, el Dow cae 1.7% y las importaciones en contenedor siguen fuertes",
-  "en": "Thursday: US inflation offers no relief, the Dow falls 1.7% and container imports stay strong",
-  "pt": "Quinta: a inflação dos EUA não traz alívio, o Dow cai 1,7% e as importações em contêiner seguem fortes"
+  "es": "Mediodía: la IA pierde financiamiento, Wall Street cae 2% y el peso se debilita a 19.93",
+  "en": "Midday: AI loses financing, Wall Street falls 2% and the peso weakens to 19.93",
+  "pt": "Meio-dia: a IA perde financiamento, Wall Street cai 2% e o peso se enfraquece para 19,93"
  },
  "items": [
   {
@@ -40,7 +40,7 @@
   },
   {
    "id": "semis",
-   "dir": "mixed",
+   "dir": "down",
    "calor": 3,
    "mx": false,
    "latam": false,
@@ -48,32 +48,28 @@
    "en": "Semiconductors",
    "pt": "Semicondutores",
    "titular": {
-    "es": "Broadcom sube 6% por sus resultados; Nvidia baja 2.6% tras advertir posibles multas por exportaciones",
-    "en": "Broadcom rises 6% on results; Nvidia falls 2.6% after warning of possible export fines",
-    "pt": "A Broadcom sobe 6% com os resultados; a Nvidia cai 2,6% após alertar para possíveis multas de exportação"
+    "es": "Los chips bajan 2.7%: Nvidia cae 4.5% y advierte que sus clientes batallan con financiamiento, terreno y energía",
+    "en": "Chips fall 2.7%: Nvidia drops 4.5% and warns its customers struggle with financing, land and power",
+    "pt": "Os chips caem 2,7%: a Nvidia cai 4,5% e alerta que seus clientes têm dificuldade com financiamento, terreno e energia"
    },
    "x": {
-    "es": "Broadcom reportó ingresos de 35,440 millones de dólares (+97% anual) y subía 6.0% a las 9:07 CDMX. Nvidia bajaba 2.6% tras su reporte 10-Q, en el que advirtió posibles multas \"materiales\" por control de exportaciones y retrasos de financiamiento de algunos clientes de nube para IA, según InvestorsHub. TSMC reportó ingresos de noviembre 63.5% más altos que hace un año.",
-    "en": "Broadcom reported revenue of $35.44 billion (+97% year over year) and was up 6.0% at 10:07 a.m. ET. Nvidia fell 2.6% after its 10-Q, in which it warned of possible \"material\" export-control fines and financing delays at some AI cloud customers, according to InvestorsHub. TSMC reported November revenue 63.5% higher than a year earlier.",
-    "pt": "A Broadcom reportou receita de 35,44 bilhões de dólares (+97% ao ano) e subia 6,0% às 9h07 (Cidade do México). A Nvidia caía 2,6% após seu 10-Q, no qual alertou para possíveis multas \"materiais\" por controle de exportações e atrasos de financiamento de alguns clientes de nuvem para IA, segundo a InvestorsHub. A TSMC reportou receita de novembro 63,5% maior que um ano antes."
+    "es": "A las 11:37 CDMX el índice de semiconductores bajaba 2.71% y Nvidia 4.5%: en su 10-Q dijo que sus socios de centros de datos batallan para conseguir financiamiento, terreno y energía, su primera advertencia de este tipo, según Reuters. Broadcom subía 3.0% tras elevar su pronóstico de ingresos por chips de IA para 2027 a 125,000 millones de dólares.",
+    "en": "At 12:37 p.m. ET the semiconductor index was down 2.71% and Nvidia 4.5%: in its 10-Q it said its data center partners struggle to secure financing, land and power, its first such warning, according to Reuters. Broadcom rose 3.0% after raising its 2027 AI chip revenue forecast to $125 billion.",
+    "pt": "Às 11h37 (Cidade do México) o índice de semicondutores caía 2,71% e a Nvidia 4,5%: no 10-Q disse que seus parceiros de data centers têm dificuldade para obter financiamento, terreno e energia, seu primeiro alerta do tipo, segundo a Reuters. A Broadcom subia 3,0% após elevar sua previsão de receita com chips de IA para 2027 para 125 bilhões de dólares."
    },
    "scm": {
-    "es": "Si compras servidores con chips de Nvidia, ten lista la documentación de uso final y de destino.",
-    "en": "If you buy servers with Nvidia chips, have your end-use and destination documentation ready.",
-    "pt": "Se você compra servidores com chips da Nvidia, tenha pronta a documentação de uso final e destino."
+    "es": "Si dependes de la cadena de servidores de IA, revisa qué clientes tienen proyectos sin financiamiento cerrado.",
+    "en": "If you depend on the AI server chain, check which customers have projects without closed financing.",
+    "pt": "Se você depende da cadeia de servidores de IA, verifique quais clientes têm projetos sem financiamento fechado."
    },
    "fuentes": [
     {
-     "t": "InvestorsHub: Nvidia entrega su 10-Q retrasado y advierte posibles multas por control de exportaciones y retrasos de financiamiento de sus clientes (10 dic 2026)",
-     "u": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-trade-near-flat-104708440.html"
+     "t": "Reuters: Wall Street cae porque los temores sobre el financiamiento de la IA golpean a la tecnología y crecen las apuestas de alzas (10 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
     },
     {
-     "t": "InvestorsHub: los ingresos de TSMC suben 63.5% anual en noviembre (10 dic 2026)",
-     "u": "https://finance.yahoo.com/technology/ai/articles/tsmc-reports-63-5-increase-105613465.html"
-    },
-    {
-     "t": "Yahoo Finance: el Dow cae y el Nasdaq sube con la inflación de noviembre; la audiencia de Jensen Huang en foco (10 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+     "t": "Yahoo Finance: índices, divisas y materias primas (10 dic 2026, 11:37 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
@@ -87,28 +83,32 @@
    "en": "Data centers and construction",
    "pt": "Data centers e construção",
    "titular": {
-    "es": "Nscale pausa un centro de datos de 45,000 millones de dólares por falta de financiamiento; Caterpillar cae 6.6%",
-    "en": "Nscale pauses a $45 billion data center for lack of financing; Caterpillar falls 6.6%",
-    "pt": "A Nscale pausa um data center de 45 bilhões de dólares por falta de financiamento; a Caterpillar cai 6,6%"
+    "es": "Caterpillar cae 6.3%: tiene 2 GW de generadores por entregar al campus que Nscale pausó",
+    "en": "Caterpillar falls 6.3%: it has 2 GW of generators to deliver to the campus Nscale paused",
+    "pt": "A Caterpillar cai 6,3%: tem 2 GW de geradores a entregar ao campus que a Nscale pausou"
    },
    "x": {
-    "es": "Nscale pausó la construcción de un centro de datos de 45,000 millones de dólares para Anthropic en West Virginia porque no ha asegurado el financiamiento, según Investing.com; CoreWeave bajaba 2.5% a las 9:07 CDMX. Caterpillar, proveedora de generadores y maquinaria para esos proyectos, caía 6.6%.",
-    "en": "Nscale paused construction of a $45 billion data center for Anthropic in West Virginia because it has not secured financing, according to Investing.com; CoreWeave was down 2.5% at 10:07 a.m. ET. Caterpillar, a supplier of generators and machinery for those projects, fell 6.6%.",
-    "pt": "A Nscale pausou a construção de um data center de 45 bilhões de dólares para a Anthropic na Virgínia Ocidental porque não garantiu o financiamento, segundo a Investing.com; a CoreWeave caía 2,5% às 9h07 (Cidade do México). A Caterpillar, fornecedora de geradores e máquinas para esses projetos, caía 6,6%."
+    "es": "Nscale pausó su campus Monarch en West Virginia mientras busca financiamiento para el primer trimestre de 2027. Ahí Caterpillar tiene 2 GW de generadores de gas por entregar hasta agosto de 2027, una oportunidad de 1,500 a 2,500 millones de dólares; Wells Fargo advierte que las entregas diferidas se reasignarían a otros clientes, con tiempos de entrega hasta 2030, según Stocktwits. A las 11:37 CDMX Caterpillar bajaba 6.3%.",
+    "en": "Nscale paused its Monarch campus in West Virginia while it seeks financing for the first quarter of 2027. Caterpillar has 2 GW of gas generator sets to deliver there through August 2027, a $1.5 billion to $2.5 billion opportunity; Wells Fargo warns deferred deliveries would be reassigned to other customers, with lead times extending to 2030, according to Stocktwits. At 12:37 p.m. ET Caterpillar was down 6.3%.",
+    "pt": "A Nscale pausou seu campus Monarch na Virgínia Ocidental enquanto busca financiamento para o primeiro trimestre de 2027. Ali a Caterpillar tem 2 GW de geradores a gás a entregar até agosto de 2027, uma oportunidade de 1,5 a 2,5 bilhões de dólares; o Wells Fargo alerta que entregas adiadas seriam realocadas a outros clientes, com prazos até 2030, segundo a Stocktwits. Às 11h37 (Cidade do México) a Caterpillar caía 6,3%."
    },
    "scm": {
-    "es": "Si surtes a centros de datos, pide anticipos y confirma el financiamiento antes de producir.",
-    "en": "If you supply data centers, ask for down payments and confirm financing before producing.",
-    "pt": "Se você fornece a data centers, peça adiantamentos e confirme o financiamento antes de produzir."
+    "es": "Si necesitas generadores o equipo eléctrico, pregunta a tus proveedores si esta pausa libera capacidad antes de 2030.",
+    "en": "If you need generators or electrical equipment, ask your suppliers whether this pause frees up capacity before 2030.",
+    "pt": "Se você precisa de geradores ou equipamento elétrico, pergunte aos fornecedores se esta pausa libera capacidade antes de 2030."
    },
    "fuentes": [
+    {
+     "t": "Stocktwits: Wells Fargo advierte riesgos de financiamiento en el proyecto Monarch y Barclays evalúa el efecto en la cartera de pedidos de Caterpillar (10 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/cat-stock-focus-wells-fargo-171734272.html"
+    },
     {
      "t": "Investing.com: las neoclouds caen fuera de horario porque Nscale retrasa un proyecto de 45,000 millones de dólares para Anthropic (10 dic 2026)",
      "u": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (10 dic 2026, 09:07 CDMX)",
-     "u": "https://finance.yahoo.com/markets/"
+     "t": "Reuters: Wall Street cae porque los temores sobre el financiamiento de la IA golpean a la tecnología y crecen las apuestas de alzas (10 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
     }
    ]
   },
@@ -188,14 +188,14 @@
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "El cobre baja 1% a 5.60 y la plata 1.3% con el dólar más fuerte",
-    "en": "Copper falls 1% to $5.60 and silver 1.3% with a stronger dollar",
-    "pt": "O cobre cai 1% para 5,60 e a prata 1,3% com o dólar mais forte"
+    "es": "El cobre baja 1.7% y la plata 3.1% con el dólar fuerte",
+    "en": "Copper falls 1.7% and silver 3.1% with a strong dollar",
+    "pt": "O cobre cai 1,7% e a prata 3,1% com o dólar forte"
    },
    "x": {
-    "es": "A las 8:57 CDMX el cobre bajaba 0.95% a 5.60 dólares por libra, la plata 1.31% a 45.29 y el oro 0.18%, con el índice del dólar 0.68% arriba. Grupo México bajaba 1.3% en la BMV.",
-    "en": "At 9:57 a.m. ET copper was down 0.95% at $5.60 per pound, silver 1.31% at $45.29 and gold 0.18%, with the dollar index up 0.68%. Grupo México fell 1.3% on the Mexican exchange.",
-    "pt": "Às 8h57 (Cidade do México) o cobre caía 0,95% para 5,60 dólares por libra, a prata 1,31% para 45,29 e o ouro 0,18%, com o índice do dólar 0,68% acima. O Grupo México caía 1,3% na bolsa mexicana."
+    "es": "A las 11:27 CDMX el cobre bajaba 1.67% a 5.56 dólares por libra, la plata 3.13% a 44.46 y el oro 1.42%, con el índice del dólar 0.74% arriba. Grupo México bajaba 1.7% en la BMV.",
+    "en": "At 12:27 p.m. ET copper was down 1.67% at $5.56 per pound, silver 3.13% at $44.46 and gold 1.42%, with the dollar index up 0.74%. Grupo México fell 1.7% on the Mexican exchange.",
+    "pt": "Às 11h27 (Cidade do México) o cobre caía 1,67% para 5,56 dólares por libra, a prata 3,13% para 44,46 e o ouro 1,42%, com o índice do dólar 0,74% acima. O Grupo México caía 1,7% na bolsa mexicana."
    },
    "scm": {
     "es": "Con el cobre a la baja, pide cotizaciones para el primer trimestre.",
@@ -204,7 +204,7 @@
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (10 dic 2026, 09:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (10 dic 2026, 11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
