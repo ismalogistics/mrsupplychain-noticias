@@ -283,7 +283,6 @@ def pagina_brief(b, prev_b, next_b):
         <a href="https://www.linkedin.com/sharing/share-offsite/?url={quote(utm(url, 'linkedin'), safe='')}" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://x.com/intent/post?text={quote(es['titular'], safe='')}&url={quote(utm(url, 'x'), safe='')}&hashtags=MrSupplyChainMexico" target="_blank" rel="noopener">X</a>
         <a href="https://wa.me/?text={quote(es['titular'] + ' ' + utm(url, 'whatsapp'), safe='')}" target="_blank" rel="noopener">WhatsApp</a>
-        <a href="https://t.me/share/url?url={quote(utm(url, 'telegram'), safe='')}&text={quote(es['titular'], safe='')}" target="_blank" rel="noopener">Telegram</a>
       </div>
       <div data-lang="es"><div class="nx-body">{bloques_html(es)}{sc_es}</div></div>
       <div data-lang="en"><div class="nx-body">{bloques_html(en)}{sc_en}</div></div>

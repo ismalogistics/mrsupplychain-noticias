@@ -183,8 +183,7 @@
     var e = encodeURIComponent, row = el('div', 'nx-share');
     [['LinkedIn', 'https://www.linkedin.com/sharing/share-offsite/?url=' + e(u('linkedin'))],
      ['X', 'https://x.com/intent/post?text=' + e(L.titular) + '&url=' + e(u('x')) + '&hashtags=MrSupplyChainMexico'],
-     ['WhatsApp', 'https://wa.me/?text=' + e(L.titular + ' ' + u('whatsapp'))],
-     ['Telegram', 'https://t.me/share/url?url=' + e(u('telegram')) + '&text=' + e(L.titular)]].forEach(function (x) {
+     ['WhatsApp', 'https://wa.me/?text=' + e(L.titular + ' ' + u('whatsapp'))]].forEach(function (x) {
       var a = el('a', null, x[0]); a.href = x[1]; a.target = '_blank'; a.rel = 'noopener'; row.appendChild(a);
     });
     var c = el('button', null, tx('Copiar enlace', 'Copy link', 'Copiar link')); c.type = 'button';
