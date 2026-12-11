@@ -292,7 +292,8 @@ a { color: inherit; }
 .nx-name { text-decoration: none; }
 .nx-article { max-width: 780px; padding-top: 28px; padding-bottom: 48px; }
 .nx-article .nx-hl { margin-top: 6px; }
-.nx-share { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 22px; }
+.nx-share { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 14px 0 22px; }
+.nx-share-label { font-size: 12.5px; font-weight: 700; letter-spacing: .02em; opacity: .7; margin-right: 2px; }
 .nx-share a, .nx-share button { font: inherit; font-size: 12.5px; font-weight: 700; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); text-decoration: none; cursor: pointer; }
 .nx-share a:hover, .nx-share button:hover { border-color: var(--accent); color: var(--accent); }
 .nx-cta { margin: 28px 0 0; padding: 14px 16px; background: #eef3fb; border-radius: 6px; font-weight: 600; }

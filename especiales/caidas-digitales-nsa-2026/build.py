@@ -422,7 +422,7 @@ def pagina():
   <meta name="theme-color" content="#163e86">
   <link rel="apple-touch-icon" href="/noticias/app/apple-touch-icon.png">
   <meta name="apple-mobile-web-app-title" content="MSC México">
-  <link rel="stylesheet" href="../../news.css?v=23">
+  <link rel="stylesheet" href="../../news.css?v=25">
   <style>{CSS}</style>
   <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
   <script src="../../static.js?v=4" defer></script>
@@ -441,9 +441,11 @@ def pagina():
         <p class="nx-dek">{sp(DEK)}</p>
         <div class="nx-byline"><b><span data-lang="es">Mesa de mercados {E(MARCA)}</span><span data-lang="en">{E(MARCA)} markets desk</span><span data-lang="pt">Mesa de mercados {E(MARCA)}</span></b> · <time datetime="{ACTUALIZADO}">{sp(fecha_lbl)}</time></div>
         <div class="nx-share" aria-label="Compartir / Share / Compartilhar">
+          <span class="nx-share-label"><span data-lang="es">Compartir este especial:</span><span data-lang="en">Share this special report:</span><span data-lang="pt">Compartilhar este especial:</span></span>
           <a href="https://www.linkedin.com/sharing/share-offsite/?url={quote(share % 'linkedin', safe='')}" target="_blank" rel="noopener">LinkedIn</a>
           <a href="https://x.com/intent/post?text={quote(t_es, safe='')}&url={quote(share % 'x', safe='')}&hashtags=MrSupplyChainMexico" target="_blank" rel="noopener">X</a>
           <a href="https://wa.me/?text={quote(t_es + ' ' + share % 'whatsapp', safe='')}" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://t.me/share/url?url={quote(share % 'telegram', safe='')}&text={quote(t_es, safe='')}" target="_blank" rel="noopener">Telegram</a>
         </div>
         {bloque_estado()}
         {bloque_vivo()}

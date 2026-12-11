@@ -262,7 +262,7 @@ def pagina_brief(b, prev_b, next_b):
   <meta name="theme-color" content="#163e86">
   <link rel="apple-touch-icon" href="/noticias/app/apple-touch-icon.png">
   <meta name="apple-mobile-web-app-title" content="MSC México">
-  <link rel="stylesheet" href="../../news.css?v=23">
+  <link rel="stylesheet" href="../../news.css?v=25">
   <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
   <script src="../../art.js?v=2" defer></script>
   <script src="../../static.js?v=4" defer></script>
@@ -280,9 +280,11 @@ def pagina_brief(b, prev_b, next_b):
       <div class="nx-byline"><b><span data-lang="es">Mesa de mercados {E(MARCA)}</span><span data-lang="en">{E(MARCA)} markets desk</span><span data-lang="pt">Mesa de mercados {E(MARCA)}</span></b> · <time datetime="{pub.isoformat()}"><span data-lang="es">{fecha_es(b['fecha'])}</span><span data-lang="en">{fecha_en(b['fecha'])}</span><span data-lang="pt">{fecha_pt(b['fecha'])}</span> · {E(b.get('hora', ''))}</time></div>
       <div data-lang="es">{esencial_html(es, 'Lo esencial en 30 segundos')}</div><div data-lang="en">{esencial_html(en, 'The essentials in 30 seconds')}</div><div data-lang="pt">{esencial_html(pt, 'O essencial em 30 segundos')}</div>
       <div class="nx-share" aria-label="Compartir / Share / Compartilhar">
+        <span class="nx-share-label"><span data-lang="es">Compartir esta nota:</span><span data-lang="en">Share this story:</span><span data-lang="pt">Compartilhar esta nota:</span></span>
         <a href="https://www.linkedin.com/sharing/share-offsite/?url={quote(utm(url, 'linkedin'), safe='')}" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://x.com/intent/post?text={quote(es['titular'], safe='')}&url={quote(utm(url, 'x'), safe='')}&hashtags=MrSupplyChainMexico" target="_blank" rel="noopener">X</a>
         <a href="https://wa.me/?text={quote(es['titular'] + ' ' + utm(url, 'whatsapp'), safe='')}" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://t.me/share/url?url={quote(utm(url, 'telegram'), safe='')}&text={quote(es['titular'], safe='')}" target="_blank" rel="noopener">Telegram</a>
       </div>
       <div data-lang="es"><div class="nx-body">{bloques_html(es)}{sc_es}</div></div>
       <div data-lang="en"><div class="nx-body">{bloques_html(en)}{sc_en}</div></div>
@@ -341,7 +343,7 @@ def pagina_archivo(lista):
   <meta name="theme-color" content="#163e86">
   <link rel="apple-touch-icon" href="/noticias/app/apple-touch-icon.png">
   <meta name="apple-mobile-web-app-title" content="MSC México">
-  <link rel="stylesheet" href="../news.css?v=23">
+  <link rel="stylesheet" href="../news.css?v=25">
   <script src="../static.js?v=4" defer></script>
   <script src="../ui.js?v=3" defer></script>
 </head>
