@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-11-premercado-global",
+   "fecha": "2026-12-11",
+   "momento": "premercado",
+   "mercado": "global",
+   "titular_es": "El petróleo cae casi 6% a su nivel más bajo desde agosto por señales de distensión con Irán; el KOSPI se hunde 5.4% y los futuros se estabilizan",
+   "titular_en": "Oil falls nearly 6% to its lowest since August on signs of de-escalation with Iran; the KOSPI plunges 5.4% and futures stabilize",
+   "titular_pt": "O petróleo cai quase 6% ao menor nível desde agosto com sinais de distensão com o Irã; o KOSPI despenca 5,4% e os futuros se estabilizam"
+  },
+  {
+   "id": "2026-12-11-premercado-latam",
+   "fecha": "2026-12-11",
+   "momento": "premercado",
+   "mercado": "latam",
+   "titular_es": "Las monedas de América se recuperan un poco en la madrugada; el petróleo pesa sobre Brasil, Colombia y Canadá",
+   "titular_en": "Currencies in the Americas recover slightly overnight; oil weighs on Brazil, Colombia and Canada",
+   "titular_pt": "As moedas das Américas se recuperam um pouco na madrugada; o petróleo pesa sobre Brasil, Colômbia e Canadá"
+  },
+  {
+   "id": "2026-12-11-premercado-mexico",
+   "fecha": "2026-12-11",
+   "momento": "premercado",
+   "mercado": "mexico",
+   "titular_es": "El peso se recupera a 19.90 en la madrugada; hoy rige el FIX de 19.7590 y el INEGI publica la actividad industrial",
+   "titular_en": "The peso recovers to 19.90 overnight; today the 19.7590 FIX applies and INEGI releases industrial activity",
+   "titular_pt": "O peso se recupera para 19,90 na madrugada; hoje vale o FIX de 19,7590 e o INEGI divulga a atividade industrial"
+  },
+  {
    "id": "2026-12-10-nocturno-global",
    "fecha": "2026-12-10",
    "momento": "nocturno",
@@ -41,18 +68,18 @@
    "fecha": "2026-12-10",
    "momento": "cierre",
    "mercado": "latam",
-   "titular_es": "El TSX cae 2.3% y el Ibovespa 1.4%; las monedas de América caen con el dólar fuerte y el cobre baja 2.5%",
-   "titular_en": "The TSX falls 2.3% and the Ibovespa 1.4%; currencies in the Americas fall with a strong dollar and copper drops 2.5%",
-   "titular_pt": "O TSX cai 2,3% e o Ibovespa 1,4%; as moedas das Américas caem com o dólar forte e o cobre recua 2,5%"
+   "titular_es": "El TSX cae 2.3% y el Ibovespa 1.5%; las monedas de América caen con el dólar fuerte y el cobre baja 2.5%",
+   "titular_en": "The TSX falls 2.3% and the Ibovespa 1.5%; currencies in the Americas fall with a strong dollar and copper drops 2.5%",
+   "titular_pt": "O TSX cai 2,3% e o Ibovespa 1,5%; as moedas das Américas caem com o dólar forte e o cobre recua 2,5%"
   },
   {
    "id": "2026-12-10-cierre-mexico",
    "fecha": "2026-12-10",
    "momento": "cierre",
    "mercado": "mexico",
-   "titular_es": "El peso pasa de 20 por dólar y el IPC cae 2.3%; Banxico fija el FIX en 19.8703",
-   "titular_en": "The peso passes 20 per dollar and the IPC falls 2.3%; Banxico sets the FIX at 19.8703",
-   "titular_pt": "O peso passa de 20 por dólar e o IPC cai 2,3%; o Banxico fixa o FIX em 19,8703"
+   "titular_es": "El peso pasa de 20 por dólar y el IPC cae 2.2%; Banxico fija el FIX en 19.8703",
+   "titular_en": "The peso passes 20 per dollar and the IPC falls 2.2%; Banxico sets the FIX at 19.8703",
+   "titular_pt": "O peso passa de 20 por dólar e o IPC cai 2,2%; o Banxico fixa o FIX em 19,8703"
   },
   {
    "id": "2026-12-10-mediodia-global",
@@ -782,33 +809,6 @@
    "titular_es": "El peso abre en 19.58; hoy rige el FIX de 19.6533 y mañana el de 19.6127",
    "titular_en": "The peso opens at 19.58; today the 19.6533 FIX applies and tomorrow the 19.6127 one",
    "titular_pt": "O peso abre em 19,58; hoje vale o FIX de 19,6533 e amanhã o de 19,6127"
-  },
-  {
-   "id": "2026-12-02-cierre-global",
-   "fecha": "2026-12-02",
-   "momento": "cierre",
-   "mercado": "global",
-   "titular_es": "Los chips pierden 320,000 millones de dólares con Nvidia (−3%) y el Nasdaq rompe su racha; el Dow sube 0.6% y el petróleo vuelve a subir",
-   "titular_en": "Chips lose $320 billion with Nvidia (−3%) and the Nasdaq snaps its streak; the Dow rises 0.6% and oil climbs again",
-   "titular_pt": "Os chips perdem 320 bilhões de dólares com a Nvidia (−3%) e o Nasdaq interrompe a sequência; o Dow sobe 0,6% e o petróleo volta a subir"
-  },
-  {
-   "id": "2026-12-02-cierre-latam",
-   "fecha": "2026-12-02",
-   "momento": "cierre",
-   "mercado": "latam",
-   "titular_es": "El TSX sube 1.2% con los metales y el peso chileno se fortalece; el Ibovespa cae 1.2%",
-   "titular_en": "The TSX rises 1.2% on metals and the Chilean peso strengthens; the Ibovespa falls 1.2%",
-   "titular_pt": "O TSX sobe 1,2% com os metais e o peso chileno se fortalece; o Ibovespa cai 1,2%"
-  },
-  {
-   "id": "2026-12-02-cierre-mexico",
-   "fecha": "2026-12-02",
-   "momento": "cierre",
-   "mercado": "mexico",
-   "titular_es": "El IPC sube 0.55% y el peso cierra en 19.53, su mejor nivel de la semana; el FIX baja a 19.6127",
-   "titular_en": "The IPC rises 0.55% and the peso closes at 19.53, its best level of the week; the FIX falls to 19.6127",
-   "titular_pt": "O IPC sobe 0,55% e o peso fecha em 19,53, seu melhor nível da semana; o FIX cai para 19,6127"
   }
  ]
 }
