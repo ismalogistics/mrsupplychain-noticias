@@ -191,8 +191,9 @@
     var c = el('button', null, tx('Copiar enlace', 'Copy link', 'Copiar link')); c.type = 'button';
     c.addEventListener('click', function () { try { navigator.clipboard.writeText(u('copy')); c.textContent = tx('Copiado', 'Copied', 'Copiado'); } catch (err) {} });
     row.appendChild(c);
-    var p = el('a', null, tx('Página de la nota →', 'Story page →', 'Página da matéria →')); p.href = 'brief/' + b.id + '/'; row.appendChild(p);
-    return row;
+    var p = el('a', null, tx('Página de la nota →', 'Story page →', 'Página da matéria →')); p.href = 'brief/' + b.id + '/'; p.className = 'nx-pagelink';
+    var wrap = el('div', 'nx-sharewrap'); wrap.appendChild(row); wrap.appendChild(p);
+    return wrap;
   }
   function renderBrief() {
     var box = document.getElementById('nx-brief'); if (!box || !state.latest) return;
