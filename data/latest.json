@@ -1,179 +1,221 @@
 {
- "actualizado": "2026-12-11T17:39:33Z",
- "momento": "mediodia",
+ "actualizado": "2026-12-11T21:19:20Z",
+ "momento": "cierre",
  "briefs": {
   "global": {
-   "id": "2026-12-11-mediodia-global",
+   "id": "2026-12-11-cierre-global",
    "fecha": "2026-12-11",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "global",
-   "hora": "11:39 CDMX",
+   "hora": "15:17 CDMX",
+   "fin_de_semana": true,
    "es": {
-    "titular": "Wall Street rebota con la caída del petróleo: los chips suben 4% y Broadcom 7%; Exxon y Chevron caen más de 5%",
+    "titular": "Wall Street cierra su peor semana desde noviembre pese al rebote de los chips; el petróleo cae 6% a su nivel más bajo desde agosto",
     "esencial": [
-     "A las 11:37 CDMX el S&P 500 subía 0.71% a 7,096.95, el Nasdaq 1.18% y el Dow 0.30%; el índice de semiconductores subía 4.02% con Broadcom +7.4%, mientras Exxon y Chevron bajaban 5.2%.",
-     "El WTI seguía 5.9% abajo en 77.09 dólares y el Brent de febrero 5.6% en 85.10, y el diésel en futuros bajaba 3.5%, tras el voto en EE. UU. para frenar la guerra con Irán, según Reuters.",
-     "Para supply chain: el petróleo barato alivia costos de transporte y empaque plástico; usa esta semana para fijar recargos de combustible de enero más bajos, con cláusula de revisión."
+     "El viernes el S&P 500 cerró con +0.28% en 7,066.17, el Nasdaq con +1.09% y el Dow con −0.31%; en la semana el S&P 500 perdió 3.2%, el Nasdaq 2.5% y el Dow 3.5%, su peor semana desde el 20 de noviembre, según Yahoo Finance.",
+     "El WTI cayó 5.9% a 77.05 dólares y el Brent de febrero 6.1% a 84.67, su nivel más bajo desde agosto, tras el voto en EE. UU. para frenar la guerra con Irán y la salida de Netanyahu; el diésel en futuros bajó 4.1%.",
+     "Para supply chain: el fin de semana es buen momento para preparar la negociación de recargos de combustible de enero y revisar tus pagos en dólares de la semana que entra, que trae decisiones del BCE, el Banco de Inglaterra, el Banco de Japón y Banxico."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura Wall Street estaba plano tras caer cerca de 3% el jueves, mientras el petróleo caía 7% por las señales de distensión con Irán."
+      "t": "Qué pasó",
+      "x": "El viernes el S&P 500 cerró con +0.28% en 7,066.17, el Nasdaq con +1.09% en 23,587.96 y el Dow con −0.31% en 48,993.88. El índice de semiconductores subió 4.24%: Broadcom +8.7%, Micron +6.6% y Nvidia +1.6%; Meta subió 5.9%. La energía fue el peor sector: Exxon −5.3% y Chevron −5.5%, y las aerolíneas se dispararon, con United +10.8%, según Yahoo Finance. CoreWeave cayó 7.2%. El VIX bajó 9.6% a 23.7. En la semana el S&P 500 perdió 3.2%, el Nasdaq 2.5% y el Dow 3.5%, su peor semana desde el 20 de noviembre. En Europa, el Euro Stoxx 50 cerró con −0.74%."
      },
      {
-      "t": "Cómo va",
-      "x": "El mercado tomó fuerza: a las 11:37 CDMX el S&P 500 subía 0.71% a 7,096.95, el Nasdaq 1.18% a 23,608.85 y el Dow 0.30% a 49,295.12; el VIX bajaba 10.3% a 23.5. El índice de semiconductores subía 4.02%: Broadcom +7.4%, Micron más de 6% y AMD +3.7%, mientras Nvidia subía apenas 0.8%. Meta subía 5%. La energía era el peor sector: Exxon −5.2% y Chevron −5.2%. Las neoclouds seguían abajo: CoreWeave, IREN y Nebius caían entre 5.9% y 9.3%, según Reuters. El Treasury a 10 años bajaba a 4.88%."
+      "t": "Por qué",
+      "x": "El petróleo se desplomó después de que la Cámara de Representantes aprobara una resolución para frenar la guerra con Irán y de que Benjamin Netanyahu dejara el cargo de primer ministro de Israel, según Reuters; eso alivió los costos de combustible y le dio aire a la tecnología. La semana la marcaron la Fed, que subió su tasa a 4.00%–4.25% y anticipa dos alzas más en 2027, una inflación de 3.7% en EE. UU. y las dudas sobre el financiamiento de los centros de datos de IA tras la pausa de Nscale."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "El petróleo barato le dio aire a la tecnología: \"El petróleo bajó mucho y eso es positivo para la economía\", dijo Art Hogan, de B. Riley Wealth, citado por Reuters. Aun así, los tres índices van camino de cerrar la semana con pérdidas y el mercado sigue esperando más alzas de la Fed en 2027."
+      "t": "Qué se espera",
+      "x": "La sesión nocturna de Nasdaq vuelve el domingo a las 21:00 ET (20:00 CDMX), con el brief nocturno de arranque de semana. El lunes 15 vencen las restricciones de venta de unos 303 millones de acciones de Anthropic y Japón publica su encuesta Tankan."
+     },
+     {
+      "t": "La próxima semana",
+      "x": "Martes 15: precios al productor y manufactura de Nueva York en EE. UU. Miércoles 16: ventas minoristas y PMI preliminares en EE. UU., Europa y Japón; inflación del Reino Unido. Jueves 17: decisiones del BCE y del Banco de Inglaterra, ambas con alza esperada según FXStreet; Banxico decide su tasa (hoy en 6.25%); en EE. UU., solicitudes de subsidio por desempleo, precios de importación e inicios de construcción de vivienda. Viernes 18: el Banco de Japón decide, también con alza esperada, y sale la confianza del consumidor de la Universidad de Michigan."
      }
     ],
-    "scm": "El diésel en futuros baja 3.5% y el Brent sigue cerca de 85: usa la semana para fijar recargos de combustible más bajos en enero, con cláusula de revisión. Si compras empaque plástico o resinas, pide revisar precios del primer trimestre."
+    "scm": "Para el fin de semana: prepara la negociación de recargos de combustible de enero con el diésel en futuros 4.1% abajo, pero con cláusula de revisión porque Ormuz no está normalizado. Revisa tus pagos en dólares de la semana: el lunes rige el FIX de 19.8703 y el martes el de 19.9222. Si surtes a centros de datos, confirma el financiamiento de tus clientes antes de producir en enero."
    },
    "en": {
-    "titular": "Wall Street rebounds on falling oil: chips rise 4% and Broadcom 7%; Exxon and Chevron fall more than 5%",
+    "titular": "Wall Street ends its worst week since November despite a chip rebound; oil falls 6% to its lowest since August",
     "esencial": [
-     "At 12:37 p.m. ET the S&P 500 was up 0.71% at 7,096.95, the Nasdaq 1.18% and the Dow 0.30%; the semiconductor index rose 4.02% with Broadcom +7.4%, while Exxon and Chevron fell 5.2%.",
-     "WTI was still down 5.9% at $77.09 and February Brent 5.6% at $85.10, and diesel futures fell 3.5%, after the US vote to curb the Iran war, according to Reuters.",
-     "For supply chain: cheap oil eases transport and plastic packaging costs; use this week to lock lower January fuel surcharges, with a review clause."
+     "On Friday the S&P 500 closed +0.28% at 7,066.17, the Nasdaq +1.09% and the Dow −0.31%; for the week the S&P 500 lost 3.2%, the Nasdaq 2.5% and the Dow 3.5%, its worst week since November 20, according to Yahoo Finance.",
+     "WTI fell 5.9% to $77.05 and February Brent 6.1% to $84.67, its lowest since August, after the US vote to curb the Iran war and Netanyahu’s exit; diesel futures fell 4.1%.",
+     "For supply chain: the weekend is a good time to prepare January fuel surcharge negotiations and review next week’s dollar payments, with decisions from the ECB, the Bank of England, the Bank of Japan and Banxico."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open Wall Street was flat after falling about 3% on Thursday, while oil fell 7% on signs of de-escalation with Iran."
+      "t": "What happened",
+      "x": "On Friday the S&P 500 closed +0.28% at 7,066.17, the Nasdaq +1.09% at 23,587.96 and the Dow −0.31% at 48,993.88. The semiconductor index rose 4.24%: Broadcom +8.7%, Micron +6.6% and Nvidia +1.6%; Meta rose 5.9%. Energy was the worst sector: Exxon −5.3% and Chevron −5.5%, and airlines soared, with United +10.8%, according to Yahoo Finance. CoreWeave fell 7.2%. The VIX fell 9.6% to 23.7. For the week the S&P 500 lost 3.2%, the Nasdaq 2.5% and the Dow 3.5%, its worst week since November 20. In Europe, the Euro Stoxx 50 closed −0.74%."
      },
      {
-      "t": "How it is going",
-      "x": "The market gained strength: at 12:37 p.m. ET the S&P 500 was up 0.71% at 7,096.95, the Nasdaq 1.18% at 23,608.85 and the Dow 0.30% at 49,295.12; the VIX fell 10.3% to 23.5. The semiconductor index rose 4.02%: Broadcom +7.4%, Micron more than 6% and AMD +3.7%, while Nvidia rose just 0.8%. Meta rose 5%. Energy was the worst sector: Exxon −5.2% and Chevron −5.2%. Neoclouds stayed lower: CoreWeave, IREN and Nebius fell between 5.9% and 9.3%, according to Reuters. The 10-year Treasury fell to 4.88%."
+      "t": "Why",
+      "x": "Oil plunged after the US House approved a resolution to curb the Iran war and Benjamin Netanyahu left office as Israel’s prime minister, according to Reuters; that eased fuel costs and gave tech a lift. The week was shaped by the Fed, which raised its rate to 4.00%–4.25% and signals two more hikes in 2027, 3.7% US inflation and doubts about AI data center financing after Nscale’s pause."
      },
      {
-      "t": "What surprised",
-      "x": "Cheap oil gave tech a lift: \"Oil prices are down significantly and that’s going to be a positive for the economy,\" said Art Hogan of B. Riley Wealth, according to Reuters. Even so, the three indexes are on track for weekly losses and the market still expects more Fed hikes in 2027."
+      "t": "What to expect",
+      "x": "Nasdaq’s overnight session returns on Sunday at 9:00 p.m. ET (8:00 p.m. Mexico City time), with the week-opening overnight brief. On Monday the 15th, sale restrictions expire on about 303 million Anthropic shares and Japan releases its Tankan survey."
+     },
+     {
+      "t": "Next week",
+      "x": "Tuesday 15: US producer prices and New York manufacturing. Wednesday 16: US retail sales and flash PMIs in the US, Europe and Japan; UK inflation. Thursday 17: ECB and Bank of England decisions, both with hikes expected according to FXStreet; Banxico decides its rate (now 6.25%); in the US, jobless claims, import prices and housing starts. Friday 18: the Bank of Japan decides, also with a hike expected, and the University of Michigan consumer sentiment comes out."
      }
     ],
-    "scm": "Diesel futures fall 3.5% and Brent stays near $85: use the week to lock lower January fuel surcharges, with a review clause. If you buy plastic packaging or resins, ask to review first-quarter prices."
+    "scm": "For the weekend: prepare January fuel surcharge negotiations with diesel futures down 4.1%, but with a review clause because Hormuz has not normalized. Review next week’s dollar payments: on Monday the 19.8703 FIX applies and on Tuesday the 19.9222 one. If you supply data centers, confirm your customers’ financing before producing in January."
    },
    "pt": {
-    "titular": "Wall Street se recupera com a queda do petróleo: os chips sobem 4% e a Broadcom 7%; Exxon e Chevron caem mais de 5%",
+    "titular": "Wall Street fecha sua pior semana desde novembro apesar da alta dos chips; o petróleo cai 6% ao menor nível desde agosto",
     "esencial": [
-     "Às 11h37 (Cidade do México) o S&P 500 subia 0,71% para 7.096,95, o Nasdaq 1,18% e o Dow 0,30%; o índice de semicondutores subia 4,02% com a Broadcom +7,4%, enquanto Exxon e Chevron caíam 5,2%.",
-     "O WTI seguia 5,9% abaixo em 77,09 dólares e o Brent de fevereiro 5,6% em 85,10, e o diesel em futuros caía 3,5%, após a votação nos EUA para frear a guerra com o Irã, segundo a Reuters.",
-     "Para supply chain: o petróleo barato alivia custos de transporte e embalagem plástica; use esta semana para fixar sobretaxas de combustível de janeiro menores, com cláusula de revisão."
+     "Na sexta o S&P 500 fechou com +0,28% em 7.066,17, o Nasdaq com +1,09% e o Dow com −0,31%; na semana o S&P 500 perdeu 3,2%, o Nasdaq 2,5% e o Dow 3,5%, sua pior semana desde 20 de novembro, segundo o Yahoo Finance.",
+     "O WTI caiu 5,9% para 77,05 dólares e o Brent de fevereiro 6,1% para 84,67, o menor nível desde agosto, após a votação nos EUA para frear a guerra com o Irã e a saída de Netanyahu; o diesel em futuros caiu 4,1%.",
+     "Para supply chain: o fim de semana é um bom momento para preparar a negociação de sobretaxas de combustível de janeiro e revisar os pagamentos em dólares da próxima semana, que traz decisões do BCE, do Banco da Inglaterra, do Banco do Japão e do Banxico."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura Wall Street estava estável após cair cerca de 3% na quinta, enquanto o petróleo caía 7% com sinais de distensão com o Irã."
+      "t": "O que aconteceu",
+      "x": "Na sexta o S&P 500 fechou com +0,28% em 7.066,17, o Nasdaq com +1,09% em 23.587,96 e o Dow com −0,31% em 48.993,88. O índice de semicondutores subiu 4,24%: Broadcom +8,7%, Micron +6,6% e Nvidia +1,6%; a Meta subiu 5,9%. A energia foi o pior setor: Exxon −5,3% e Chevron −5,5%, e as aéreas dispararam, com a United +10,8%, segundo o Yahoo Finance. A CoreWeave caiu 7,2%. O VIX caiu 9,6% para 23,7. Na semana o S&P 500 perdeu 3,2%, o Nasdaq 2,5% e o Dow 3,5%, a pior semana desde 20 de novembro. Na Europa, o Euro Stoxx 50 fechou com −0,74%."
      },
      {
-      "t": "Como vai",
-      "x": "O mercado ganhou força: às 11h37 (Cidade do México) o S&P 500 subia 0,71% para 7.096,95, o Nasdaq 1,18% para 23.608,85 e o Dow 0,30% para 49.295,12; o VIX caía 10,3% para 23,5. O índice de semicondutores subia 4,02%: Broadcom +7,4%, Micron mais de 6% e AMD +3,7%, enquanto a Nvidia subia só 0,8%. A Meta subia 5%. A energia era o pior setor: Exxon −5,2% e Chevron −5,2%. As neoclouds seguiam em queda: CoreWeave, IREN e Nebius caíam entre 5,9% e 9,3%, segundo a Reuters. O Treasury de 10 anos caía para 4,88%."
+      "t": "Por quê",
+      "x": "O petróleo despencou depois que a Câmara dos EUA aprovou uma resolução para frear a guerra com o Irã e Benjamin Netanyahu deixou o cargo de primeiro-ministro de Israel, segundo a Reuters; isso aliviou os custos de combustível e deu fôlego à tecnologia. A semana foi marcada pelo Fed, que subiu os juros para 4,00%–4,25% e sinaliza mais duas altas em 2027, pela inflação de 3,7% nos EUA e pelas dúvidas sobre o financiamento dos data centers de IA após a pausa da Nscale."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O petróleo barato deu fôlego à tecnologia: \"O petróleo caiu muito e isso é positivo para a economia\", disse Art Hogan, da B. Riley Wealth, segundo a Reuters. Mesmo assim, os três índices caminham para fechar a semana em queda e o mercado segue esperando mais altas do Fed em 2027."
+      "t": "O que se espera",
+      "x": "A sessão noturna da Nasdaq volta no domingo às 21h ET (20h, Cidade do México), com o brief noturno de início de semana. Na segunda 15 vencem as restrições de venda de cerca de 303 milhões de ações da Anthropic e o Japão divulga a pesquisa Tankan."
+     },
+     {
+      "t": "A próxima semana",
+      "x": "Terça 15: preços ao produtor e manufatura de Nova York nos EUA. Quarta 16: vendas no varejo e PMIs preliminares nos EUA, na Europa e no Japão; inflação do Reino Unido. Quinta 17: decisões do BCE e do Banco da Inglaterra, ambas com alta esperada segundo a FXStreet; o Banxico decide sua taxa (hoje em 6,25%); nos EUA, pedidos de seguro-desemprego, preços de importação e início de construções residenciais. Sexta 18: o Banco do Japão decide, também com alta esperada, e sai a confiança do consumidor da Universidade de Michigan."
      }
     ],
-    "scm": "O diesel em futuros cai 3,5% e o Brent segue perto de 85: use a semana para fixar sobretaxas de combustível menores em janeiro, com cláusula de revisão. Se você compra embalagem plástica ou resinas, peça revisão de preços do primeiro trimestre."
+    "scm": "Para o fim de semana: prepare a negociação de sobretaxas de combustível de janeiro com o diesel em futuros 4,1% abaixo, mas com cláusula de revisão porque Ormuz não se normalizou. Revise os pagamentos em dólares da semana: na segunda vale o FIX de 19,8703 e na terça o de 19,9222. Se você fornece a data centers, confirme o financiamento dos clientes antes de produzir em janeiro."
    },
    "fuentes": [
     {
-     "t": "Reuters: Wall Street rebota porque la caída del petróleo impulsa la recuperación de la IA (11 dic 2026)",
+     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq cierran su peor semana desde el 20 de noviembre (11 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+    },
+    {
+     "t": "Reuters: el Nasdaq y el S&P 500 cierran arriba con una pausa en la venta de tecnología y la caída del petróleo (11 dic 2026)",
      "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+    },
+    {
+     "t": "Yahoo Finance: las aerolíneas se disparan porque el petróleo cae a su nivel más bajo desde agosto (11 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/article/airline-stocks-surge-as-oil-prices-fall-to-lowest-point-since-august-183231062.html"
     },
     {
      "t": "Reuters: el petróleo cae tras el voto de la Cámara de Representantes para frenar la guerra con Irán y la salida de Netanyahu (11 dic 2026)",
      "u": "https://finance.yahoo.com/energy/articles/oil-falls-us-house-vote-021031005.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (11 dic 2026, 11:37 CDMX)",
+     "t": "FXStreet: la próxima semana, otra prueba para el BCE, el Banco de Inglaterra y el Banco de Japón (11 dic 2026)",
+     "u": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-another-test-for-the-ecb-boe-and-boj-202612111643"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 11 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-11-mediodia-latam",
+   "id": "2026-12-11-cierre-latam",
    "fecha": "2026-12-11",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "latam",
-   "hora": "11:39 CDMX",
+   "hora": "15:17 CDMX",
+   "fin_de_semana": true,
    "es": {
-    "titular": "El peso chileno gana 1.6% y el colombiano 1.3% con el dólar débil; el Ibovespa y el TSX casi sin cambio",
+    "titular": "Las monedas de América ganan con el dólar débil: el peso colombiano y el chileno suben 1.6%; el Ibovespa y el TSX bajan",
     "esencial": [
-     "A las 11:22 CDMX el Ibovespa bajaba 0.22% a 165,200.20 puntos y a las 11:37 CDMX el S&P/TSX de Canadá 0.11% a 34,806.03.",
-     "El dólar bajaba 1.61% a 1,022.47 pesos chilenos, 1.34% a 3,492.90 pesos colombianos y 0.75% a 5.73 reales; el cobre bajaba 1.80% a 5.45 dólares por libra.",
-     "Para supply chain: las monedas de la región se recuperan; si pagas en pesos chilenos o colombianos, hoy sale más caro que ayer."
+     "El viernes el Ibovespa cerró con −0.34% en 164,996.30 puntos, según cifras preliminares, y el S&P/TSX de Canadá con −0.38% en 34,711.97, presionado por la energía.",
+     "El dólar bajó 1.61% a 3,483.48 pesos colombianos, 1.60% a 1,022.58 pesos chilenos y 0.45% a 5.75 reales; el cobre bajó 1.35% a 5.48 dólares por libra.",
+     "Para supply chain: para el fin de semana, revisa tus pagos en monedas de la región: hoy salieron más caros que el jueves, y el petróleo barato pesa sobre las petroleras de Canadá, Brasil y Colombia."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura el Ibovespa subía 0.5% y el TSX bajaba 0.7% por la caída del petróleo."
+      "t": "Qué pasó",
+      "x": "El Ibovespa cerró con −0.34% en 164,996.30 puntos, según cifras preliminares, y el S&P/TSX con −0.38% en 34,711.97, presionado por la caída de la energía. El cobre bajó 1.35% a 5.48 dólares por libra y la plata 1.3%."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:22 CDMX el Ibovespa bajaba 0.22% a 165,200.20 puntos y a las 11:37 CDMX el S&P/TSX 0.11% a 34,806.03. El dólar bajaba 1.61% a 1,022.47 pesos chilenos, 1.34% a 3,492.90 pesos colombianos, 0.75% a 5.73 reales y 0.19% a 1.44 dólares canadienses. El cobre bajaba 1.80% a 5.45 dólares por libra."
+      "t": "Monedas",
+      "x": "A las 15:15 CDMX el dólar bajaba 0.45% a 5.75 reales y 0.17% a 1.44 dólares canadienses; bajaba 1.61% a 3,483.48 pesos colombianos (15:10 CDMX) y 1.60% a 1,022.58 pesos chilenos (15:02 CDMX). El peso mexicano cerró en 19.83."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "Las monedas de la región se recuperaron con fuerza pese a la caída del petróleo, que suele pesar sobre Colombia y Brasil. El TSX recortó su caída con el rebote de Wall Street."
+      "t": "Por qué",
+      "x": "El dólar se debilitó con la caída del petróleo y la pausa en la venta de la tecnología, lo que ayudó a las monedas de la región. Pero el petróleo en su nivel más bajo desde agosto pesó sobre las petroleras, que tienen peso en el TSX y el Ibovespa, según Reuters."
+     },
+     {
+      "t": "La próxima semana",
+      "x": "El jueves 17 deciden Banxico, el BCE y el Banco de Inglaterra, y el viernes el Banco de Japón. En EE. UU. salen las ventas minoristas el miércoles 16. La región seguirá atenta al petróleo y a la Fed, que anticipa más alzas en 2027."
      }
     ],
-    "scm": "Si tienes pagos en monedas de la región, hoy salieron más caros que ayer: revisa si conviene esperar al lunes. El cobre sigue bajando: cotiza el primer trimestre."
+    "scm": "Para el fin de semana: si tienes pagos en reales, pesos colombianos o chilenos, compara el nivel de hoy con el del jueves antes de cerrarlos. Con el cobre en 5.48, prepara tus cotizaciones del primer trimestre."
    },
    "en": {
-    "titular": "The Chilean peso gains 1.6% and the Colombian 1.3% with a weak dollar; the Ibovespa and TSX are nearly flat",
+    "titular": "Currencies in the Americas gain with a weak dollar: the Colombian and Chilean pesos rise 1.6%; the Ibovespa and TSX fall",
     "esencial": [
-     "At 12:22 p.m. ET the Ibovespa was down 0.22% at 165,200.20 points and at 12:37 p.m. ET Canada's S&P/TSX 0.11% at 34,806.03.",
-     "The dollar fell 1.61% to 1,022.47 Chilean pesos, 1.34% to 3,492.90 Colombian pesos and 0.75% to 5.73 reais; copper fell 1.80% to $5.45 per pound.",
-     "For supply chain: the region’s currencies are recovering; if you pay in Chilean or Colombian pesos, it is more expensive today than yesterday."
+     "On Friday the Ibovespa closed −0.34% at 164,996.30 points, according to preliminary figures, and Canada's S&P/TSX −0.38% at 34,711.97, pressured by energy.",
+     "The dollar fell 1.61% to 3,483.48 Colombian pesos, 1.60% to 1,022.58 Chilean pesos and 0.45% to 5.75 reais; copper fell 1.35% to $5.48 per pound.",
+     "For supply chain: for the weekend, review your payments in regional currencies: they got more expensive today than Thursday, and cheap oil weighs on oil companies in Canada, Brazil and Colombia."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open the Ibovespa was up 0.5% and the TSX down 0.7% on falling oil."
+      "t": "What happened",
+      "x": "The Ibovespa closed −0.34% at 164,996.30 points, according to preliminary figures, and the S&P/TSX −0.38% at 34,711.97, pressured by falling energy. Copper fell 1.35% to $5.48 per pound and silver 1.3%."
      },
      {
-      "t": "How it is going",
-      "x": "At 12:22 p.m. ET the Ibovespa was down 0.22% at 165,200.20 points and at 12:37 p.m. ET the S&P/TSX 0.11% at 34,806.03. The dollar fell 1.61% to 1,022.47 Chilean pesos, 1.34% to 3,492.90 Colombian pesos, 0.75% to 5.73 reais and 0.19% to 1.44 Canadian dollars. Copper fell 1.80% to $5.45 per pound."
+      "t": "Currencies",
+      "x": "At 4:15 p.m. ET the dollar was down 0.45% at 5.75 reais and 0.17% at 1.44 Canadian dollars; it fell 1.61% to 3,483.48 Colombian pesos (4:10 p.m. ET) and 1.60% to 1,022.58 Chilean pesos (4:02 p.m. ET). The Mexican peso closed at 19.83."
      },
      {
-      "t": "What surprised",
-      "x": "The region’s currencies recovered strongly despite falling oil, which usually weighs on Colombia and Brazil. The TSX trimmed its loss with Wall Street’s rebound."
+      "t": "Why",
+      "x": "The dollar weakened with falling oil and a pause in the tech selloff, which helped the region’s currencies. But oil at its lowest since August weighed on oil companies, which carry weight in the TSX and the Ibovespa, according to Reuters."
+     },
+     {
+      "t": "Next week",
+      "x": "On Thursday the 17th Banxico, the ECB and the Bank of England decide, and on Friday the Bank of Japan. US retail sales come out on Wednesday the 16th. The region will keep watching oil and the Fed, which signals more hikes in 2027."
      }
     ],
-    "scm": "If you have payments in regional currencies, they got more expensive today than yesterday: consider waiting until Monday. Copper keeps falling: request first-quarter quotes."
+    "scm": "For the weekend: if you have payments in reais, Colombian or Chilean pesos, compare today’s level with Thursday’s before closing them. With copper at $5.48, prepare your first-quarter quotes."
    },
    "pt": {
-    "titular": "O peso chileno ganha 1,6% e o colombiano 1,3% com o dólar fraco; Ibovespa e TSX quase estáveis",
+    "titular": "As moedas das Américas ganham com o dólar fraco: os pesos colombiano e chileno sobem 1,6%; Ibovespa e TSX caem",
     "esencial": [
-     "Às 11h22 (Cidade do México) o Ibovespa caía 0,22% para 165.200,20 pontos e às 11h37 o S&P/TSX do Canadá 0,11% para 34.806,03.",
-     "O dólar caía 1,61% para 1.022,47 pesos chilenos, 1,34% para 3.492,90 pesos colombianos e 0,75% para R$ 5,73; o cobre caía 1,80% para 5,45 dólares por libra.",
-     "Para supply chain: as moedas da região se recuperam; se você paga em pesos chilenos ou colombianos, hoje sai mais caro que ontem."
+     "Na sexta o Ibovespa fechou com −0,34% em 164.996,30 pontos, segundo dados preliminares, e o S&P/TSX do Canadá com −0,38% em 34.711,97, pressionado pela energia.",
+     "O dólar caiu 1,61% para 3.483,48 pesos colombianos, 1,60% para 1.022,58 pesos chilenos e 0,45% para R$ 5,75; o cobre caiu 1,35% para 5,48 dólares por libra.",
+     "Para supply chain: para o fim de semana, revise seus pagamentos em moedas da região: hoje saíram mais caros que na quinta, e o petróleo barato pesa sobre as petroleiras do Canadá, do Brasil e da Colômbia."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura o Ibovespa subia 0,5% e o TSX caía 0,7% com a queda do petróleo."
+      "t": "O que aconteceu",
+      "x": "O Ibovespa fechou com −0,34% em 164.996,30 pontos, segundo dados preliminares, e o S&P/TSX com −0,38% em 34.711,97, pressionado pela queda da energia. O cobre caiu 1,35% para 5,48 dólares por libra e a prata 1,3%."
      },
      {
-      "t": "Como vai",
-      "x": "Às 11h22 (Cidade do México) o Ibovespa caía 0,22% para 165.200,20 pontos e às 11h37 o S&P/TSX 0,11% para 34.806,03. O dólar caía 1,61% para 1.022,47 pesos chilenos, 1,34% para 3.492,90 pesos colombianos, 0,75% para R$ 5,73 e 0,19% para 1,44 dólar canadense. O cobre caía 1,80% para 5,45 dólares por libra."
+      "t": "Moedas",
+      "x": "Às 15h15 (Cidade do México) o dólar caía 0,45% para R$ 5,75 e 0,17% para 1,44 dólar canadense; caía 1,61% para 3.483,48 pesos colombianos (15h10) e 1,60% para 1.022,58 pesos chilenos (15h02). O peso mexicano fechou em 19,83."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "As moedas da região se recuperaram com força apesar da queda do petróleo, que costuma pesar sobre Colômbia e Brasil. O TSX reduziu a queda com a recuperação de Wall Street."
+      "t": "Por quê",
+      "x": "O dólar se enfraqueceu com a queda do petróleo e a pausa na venda da tecnologia, o que ajudou as moedas da região. Mas o petróleo no menor nível desde agosto pesou sobre as petroleiras, que têm peso no TSX e no Ibovespa, segundo a Reuters."
+     },
+     {
+      "t": "A próxima semana",
+      "x": "Na quinta 17 decidem o Banxico, o BCE e o Banco da Inglaterra, e na sexta o Banco do Japão. Nos EUA saem as vendas no varejo na quarta 16. A região seguirá atenta ao petróleo e ao Fed, que sinaliza mais altas em 2027."
      }
     ],
-    "scm": "Se você tem pagamentos em moedas da região, hoje saíram mais caros que ontem: avalie esperar até segunda. O cobre segue caindo: cote o primeiro trimestre."
+    "scm": "Para o fim de semana: se você tem pagamentos em reais, pesos colombianos ou chilenos, compare o nível de hoje com o de quinta antes de fechá-los. Com o cobre em 5,48, prepare suas cotações do primeiro trimestre."
    },
    "fuentes": [
     {
-     "t": "Reuters: el petróleo cae tras el voto de la Cámara de Representantes para frenar la guerra con Irán y la salida de Netanyahu (11 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-falls-us-house-vote-021031005.html"
+     "t": "Reuters: el Nasdaq y el S&P 500 cierran arriba con una pausa en la venta de tecnología y la caída del petróleo (11 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (11 dic 2026, 11:37 CDMX)",
+     "t": "FXStreet: la próxima semana, otra prueba para el BCE, el Banco de Inglaterra y el Banco de Japón (11 dic 2026)",
+     "u": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-another-test-for-the-ecb-boe-and-boj-202612111643"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 11 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
@@ -183,79 +225,92 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-11-mediodia-mexico",
+   "id": "2026-12-11-cierre-mexico",
    "fecha": "2026-12-11",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "mexico",
-   "hora": "11:39 CDMX",
+   "hora": "15:17 CDMX",
+   "fin_de_semana": true,
    "es": {
-    "titular": "El peso se fortalece a 19.84 con la caída del petróleo y el dólar; el IPC baja 0.2%",
+    "titular": "El peso cierra la semana en 19.83 y el IPC pierde 3.4% en la semana; Banxico fija el FIX en 19.9222",
     "esencial": [
-     "A las 11:37 CDMX el peso estaba en 19.84 por dólar (−0.72% el dólar) y a las 11:17 CDMX el S&P/BMV IPC bajaba 0.18% a 69,379.54 puntos.",
-     "Hoy rige para pagos el FIX de 19.7590 y el lunes el de 19.8703; la actividad industrial creció 2.5% anual en octubre con la construcción arriba 11.2%.",
-     "Para supply chain: con el peso en 19.84, el FIX de hoy (19.7590) sigue más barato que el mercado; completa hoy tus pagos en dólares de la semana."
+     "El viernes el S&P/BMV IPC cerró con −0.59% en 69,093.17 puntos, según cifras preliminares, y perdió 3.4% en la semana; a las 15:15 CDMX el peso estaba en 19.83 por dólar (−0.75% el dólar), casi igual que una semana antes (19.79).",
+     "Banxico fijó hoy el FIX en 19.9222, que rige el martes 15, según Sinaloa en Línea y El Universal; el lunes rige el de 19.8703.",
+     "Para supply chain: el jueves 17 decide Banxico; si tienes pagos grandes en dólares, escalónalos entre el lunes y el miércoles y no concentres compras antes de la decisión."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura el peso estaba en 19.96 y el IPC subía 0.1%, tras una actividad industrial de octubre de 2.5% anual impulsada por la construcción."
+      "t": "Qué pasó",
+      "x": "El S&P/BMV IPC cerró con −0.59% en 69,093.17 puntos, según cifras preliminares: Grupo México −1.5%, Walmex −1.2% y América Móvil −0.8%. En la semana el IPC perdió 3.4% desde 71,555.67. El peso cerró en 19.83 por dólar a las 15:15 CDMX (−0.75% el dólar), después de pasar de 20 el jueves. Banxico fijó el FIX en 19.9222, 5.19 centavos arriba del jueves, según Sinaloa en Línea."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:37 CDMX el peso estaba en 19.84 por dólar (−0.72% el dólar). A las 11:17 CDMX el S&P/BMV IPC bajaba 0.18% a 69,379.54 puntos: Grupo México −1.4% con los metales, Walmex −0.5% y América Móvil −0.4%, mientras Femsa subía 0.3% y Cemex 0.2%."
+      "t": "Por qué",
+      "x": "El peso se recuperó con la caída del petróleo y el dólar más débil (−0.16% el índice global). El IPC no siguió el rebote de Wall Street y cerró una semana marcada por el alza de la Fed y la venta de la tecnología. En datos, la inflación de noviembre subió a 3.88% con subyacente de 3.65%, y la actividad industrial creció 2.5% anual en octubre con la construcción arriba 11.2%, según el INEGI."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "El peso se fortaleció más de lo esperado con la caída del petróleo y el rebote de Wall Street, y las monedas de la región también ganaron. El IPC no siguió el rebote de Nueva York."
+      "t": "Qué se espera",
+      "x": "El lunes rige para pagos el FIX de 19.8703 y el martes el de 19.9222."
+     },
+     {
+      "t": "La próxima semana",
+      "x": "El jueves 17 Banxico anuncia su decisión de tasa, hoy en 6.25%, después de que la Fed subió la suya a 4.00%–4.25%. Ese mismo día deciden el BCE y el Banco de Inglaterra, y el viernes el Banco de Japón. En EE. UU. salen las ventas minoristas el miércoles 16."
      }
     ],
-    "scm": "El FIX de hoy (19.7590) está 8 centavos abajo del mercado: completa hoy los pagos en dólares de la semana. El lunes rige un FIX más alto (19.8703)."
+    "scm": "Para el fin de semana: con Banxico decidiendo el jueves, escalona tus compras de dólares entre lunes y miércoles. La construcción creció 11.2% en octubre: si surtes a obra civil, asegura capacidad para enero. Con el petróleo barato, revisa tus tarifas de transporte nacional para enero."
    },
    "en": {
-    "titular": "The peso firms to 19.84 with falling oil and the dollar; the IPC falls 0.2%",
+    "titular": "The peso ends the week at 19.83 and the IPC loses 3.4% on the week; Banxico sets the FIX at 19.9222",
     "esencial": [
-     "At 11:37 a.m. Mexico City time the peso stood at 19.84 per dollar (dollar −0.72%) and at 11:17 a.m. the S&P/BMV IPC was down 0.18% at 69,379.54 points.",
-     "Today the 19.7590 FIX applies to payments and on Monday the 19.8703 one; industrial activity grew 2.5% year over year in October with construction up 11.2%.",
-     "For supply chain: with the peso at 19.84, today’s FIX (19.7590) is still cheaper than the market; complete this week’s dollar payments today."
+     "On Friday the S&P/BMV IPC closed −0.59% at 69,093.17 points, according to preliminary figures, and lost 3.4% on the week; at 3:15 p.m. Mexico City time the peso stood at 19.83 per dollar (dollar −0.75%), nearly the same as a week earlier (19.79).",
+     "Banxico set today’s FIX at 19.9222, which applies on Tuesday the 15th, according to Sinaloa en Línea and El Universal; on Monday the 19.8703 one applies.",
+     "For supply chain: Banxico decides on Thursday the 17th; if you have large dollar payments, stagger them between Monday and Wednesday and do not concentrate purchases before the decision."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open the peso stood at 19.96 and the IPC was up 0.1%, after October industrial activity grew 2.5% year over year on construction."
+      "t": "What happened",
+      "x": "The S&P/BMV IPC closed −0.59% at 69,093.17 points, according to preliminary figures: Grupo México −1.5%, Walmex −1.2% and América Móvil −0.8%. On the week the IPC lost 3.4% from 71,555.67. The peso closed at 19.83 per dollar at 3:15 p.m. Mexico City time (dollar −0.75%), after passing 20 on Thursday. Banxico set the FIX at 19.9222, 5.19 cents above Thursday’s, according to Sinaloa en Línea."
      },
      {
-      "t": "How it is going",
-      "x": "At 11:37 a.m. Mexico City time the peso stood at 19.84 per dollar (dollar −0.72%). At 11:17 a.m. the S&P/BMV IPC was down 0.18% at 69,379.54 points: Grupo México −1.4% with metals, Walmex −0.5% and América Móvil −0.4%, while Femsa rose 0.3% and Cemex 0.2%."
+      "t": "Why",
+      "x": "The peso recovered with falling oil and a weaker dollar (−0.16% for the global index). The IPC did not follow Wall Street’s rebound and closed a week marked by the Fed hike and the tech selloff. In data, November inflation rose to 3.88% with core at 3.65%, and industrial activity grew 2.5% year over year in October with construction up 11.2%, according to INEGI."
      },
      {
-      "t": "What surprised",
-      "x": "The peso firmed more than expected with falling oil and Wall Street’s rebound, and the region’s currencies also gained. The IPC did not follow New York’s rebound."
+      "t": "What to expect",
+      "x": "On Monday the 19.8703 FIX applies to payments and on Tuesday the 19.9222 one."
+     },
+     {
+      "t": "Next week",
+      "x": "On Thursday the 17th Banxico announces its rate decision, now 6.25%, after the Fed raised its rate to 4.00%–4.25%. The ECB and the Bank of England decide the same day, and the Bank of Japan on Friday. US retail sales come out on Wednesday the 16th."
      }
     ],
-    "scm": "Today’s FIX (19.7590) is 8 cents below the market: complete this week’s dollar payments today. On Monday a higher FIX applies (19.8703)."
+    "scm": "For the weekend: with Banxico deciding on Thursday, stagger your dollar purchases between Monday and Wednesday. Construction grew 11.2% in October: if you supply civil works, secure capacity for January. With cheap oil, review your domestic transport rates for January."
    },
    "pt": {
-    "titular": "O peso se fortalece para 19,84 com a queda do petróleo e do dólar; o IPC cai 0,2%",
+    "titular": "O peso fecha a semana em 19,83 e o IPC perde 3,4% na semana; o Banxico fixa o FIX em 19,9222",
     "esencial": [
-     "Às 11h37 (Cidade do México) o peso estava em 19,84 por dólar (dólar −0,72%) e às 11h17 o S&P/BMV IPC caía 0,18% para 69.379,54 pontos.",
-     "Hoje vale para pagamentos o FIX de 19,7590 e na segunda o de 19,8703; a atividade industrial cresceu 2,5% ao ano em outubro com a construção em alta de 11,2%.",
-     "Para supply chain: com o peso em 19,84, o FIX de hoje (19,7590) segue mais barato que o mercado; conclua hoje seus pagamentos em dólares da semana."
+     "Na sexta o S&P/BMV IPC fechou com −0,59% em 69.093,17 pontos, segundo dados preliminares, e perdeu 3,4% na semana; às 15h15 (Cidade do México) o peso estava em 19,83 por dólar (dólar −0,75%), quase igual a uma semana antes (19,79).",
+     "O Banxico fixou hoje o FIX em 19,9222, que vale na terça 15, segundo o Sinaloa en Línea e El Universal; na segunda vale o de 19,8703.",
+     "Para supply chain: na quinta 17 decide o Banxico; se você tem pagamentos grandes em dólares, escalone-os entre segunda e quarta e não concentre compras antes da decisão."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura o peso estava em 19,96 e o IPC subia 0,1%, após a atividade industrial de outubro crescer 2,5% ao ano puxada pela construção."
+      "t": "O que aconteceu",
+      "x": "O S&P/BMV IPC fechou com −0,59% em 69.093,17 pontos, segundo dados preliminares: Grupo México −1,5%, Walmex −1,2% e América Móvil −0,8%. Na semana o IPC perdeu 3,4% desde 71.555,67. O peso fechou em 19,83 por dólar às 15h15 (Cidade do México) (dólar −0,75%), depois de passar de 20 na quinta. O Banxico fixou o FIX em 19,9222, 5,19 centavos acima de quinta, segundo o Sinaloa en Línea."
      },
      {
-      "t": "Como vai",
-      "x": "Às 11h37 (Cidade do México) o peso estava em 19,84 por dólar (dólar −0,72%). Às 11h17 o S&P/BMV IPC caía 0,18% para 69.379,54 pontos: Grupo México −1,4% com os metais, Walmex −0,5% e América Móvil −0,4%, enquanto a Femsa subia 0,3% e a Cemex 0,2%."
+      "t": "Por quê",
+      "x": "O peso se recuperou com a queda do petróleo e o dólar mais fraco (−0,16% o índice global). O IPC não acompanhou a recuperação de Wall Street e fechou uma semana marcada pela alta do Fed e pela venda da tecnologia. Nos dados, a inflação de novembro subiu para 3,88% com núcleo de 3,65%, e a atividade industrial cresceu 2,5% ao ano em outubro com a construção em alta de 11,2%, segundo o INEGI."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O peso se fortaleceu mais que o esperado com a queda do petróleo e a recuperação de Wall Street, e as moedas da região também ganharam. O IPC não acompanhou a recuperação de Nova York."
+      "t": "O que se espera",
+      "x": "Na segunda vale para pagamentos o FIX de 19,8703 e na terça o de 19,9222."
+     },
+     {
+      "t": "A próxima semana",
+      "x": "Na quinta 17 o Banxico anuncia sua decisão de juros, hoje em 6,25%, depois que o Fed subiu os seus para 4,00%–4,25%. No mesmo dia decidem o BCE e o Banco da Inglaterra, e na sexta o Banco do Japão. Nos EUA saem as vendas no varejo na quarta 16."
      }
     ],
-    "scm": "O FIX de hoje (19,7590) está 8 centavos abaixo do mercado: conclua hoje os pagamentos em dólares da semana. Na segunda vale um FIX mais alto (19,8703)."
+    "scm": "Para o fim de semana: com o Banxico decidindo na quinta, escalone suas compras de dólares entre segunda e quarta. A construção cresceu 11,2% em outubro: se você fornece a obras civis, garanta capacidade para janeiro. Com o petróleo barato, revise suas tarifas de transporte nacional para janeiro."
    },
    "fuentes": [
     {
@@ -263,15 +318,19 @@
      "u": "https://finance.yahoo.com/quote/%5EMXX/"
     },
     {
+     "t": "Sinaloa en Línea: precio del dólar hoy 11 de diciembre; el FIX sube a 19.92 (11 dic 2026)",
+     "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-11-diciembre/"
+    },
+    {
+     "t": "El Universal: dólar hoy viernes 11 de diciembre, FIX en 19.92 pesos (11 dic 2026)",
+     "u": "https://www.eluniversal.com.mx/consultas/blog/finanzas-personales/dolar-hoy-2026-12-11/"
+    },
+    {
      "t": "Alto Nivel (EFE): la construcción impulsa un crecimiento de 2.5% de la actividad industrial de México en octubre (11 dic 2026)",
      "u": "https://www.altonivel.com.mx/construccion-crecimiento-actividad-industrial-mexico-octubre/"
     },
     {
-     "t": "El Universal: Banxico fija el dólar en 19.87 pesos este jueves 10 de diciembre, 11.13 centavos más que ayer (10 dic 2026)",
-     "u": "https://www.eluniversal.com.mx/consultas/blog/finanzas-personales/dolar-hoy-2026-12-10/"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (11 dic 2026, 11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 11 dic 2026)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -279,8 +338,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "Wall Street rebota con el petróleo barato: los chips suben 4%; el peso se fortalece a 19.84",
-   "resumen": "A media sesión el S&P 500 subía 0.7% y el Nasdaq 1.2%, con los chips arriba 4% y Broadcom 7.4%, mientras Exxon y Chevron caían más de 5% porque el petróleo seguía casi 6% abajo. El diésel en futuros bajaba 3.5%. En México el peso se fortalecía a 19.84 y el IPC bajaba 0.2%; hoy rige el FIX de 19.7590.",
+   "titular": "Wall Street cierra su peor semana desde noviembre pese al rebote de los chips; el petróleo cae 6% y el peso termina en 19.83",
+   "resumen": "El viernes el S&P 500 subió 0.28%, el Nasdaq 1.09% y el Dow bajó 0.31%; en la semana el S&P 500 perdió 3.2%, su peor semana desde el 20 de noviembre. Los chips subieron 4.2% y las aerolíneas se dispararon con el petróleo: el WTI cayó 5.9% a 77.05 dólares y el Brent 6.1% a 84.67. En México el IPC cayó 0.6% (preliminar) y 3.4% en la semana; el peso cerró en 19.83 y Banxico fijó el FIX en 19.9222 (rige el martes); el lunes rige el de 19.8703.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -381,8 +440,8 @@
    ]
   },
   "en": {
-   "titular": "Wall Street rebounds on cheap oil: chips rise 4%; the peso firms to 19.84",
-   "resumen": "By midday the S&P 500 was up 0.7% and the Nasdaq 1.2%, with chips up 4% and Broadcom 7.4%, while Exxon and Chevron fell more than 5% as oil stayed almost 6% lower. Diesel futures fell 3.5%. In Mexico the peso firmed to 19.84 and the IPC fell 0.2%; today the 19.7590 FIX applies.",
+   "titular": "Wall Street ends its worst week since November despite a chip rebound; oil falls 6% and the peso ends at 19.83",
+   "resumen": "On Friday the S&P 500 rose 0.28%, the Nasdaq 1.09% and the Dow fell 0.31%; for the week the S&P 500 lost 3.2%, its worst week since November 20. Chips rose 4.2% and airlines soared with oil: WTI fell 5.9% to $77.05 and Brent 6.1% to $84.67. In Mexico the IPC fell 0.6% (preliminary) and 3.4% on the week; the peso closed at 19.83 and Banxico set the FIX at 19.9222 (applies Tuesday); on Monday the 19.8703 one applies.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -483,8 +542,8 @@
    ]
   },
   "pt": {
-   "titular": "Wall Street se recupera com o petróleo barato: os chips sobem 4%; o peso se fortalece para 19,84",
-   "resumen": "No meio da sessão o S&P 500 subia 0,7% e o Nasdaq 1,2%, com os chips em alta de 4% e a Broadcom de 7,4%, enquanto Exxon e Chevron caíam mais de 5% porque o petróleo seguia quase 6% abaixo. O diesel em futuros caía 3,5%. No México o peso se fortalecia para 19,84 e o IPC caía 0,2%; hoje vale o FIX de 19,7590.",
+   "titular": "Wall Street fecha sua pior semana desde novembro apesar da alta dos chips; o petróleo cai 6% e o peso termina em 19,83",
+   "resumen": "Na sexta o S&P 500 subiu 0,28%, o Nasdaq 1,09% e o Dow caiu 0,31%; na semana o S&P 500 perdeu 3,2%, sua pior semana desde 20 de novembro. Os chips subiram 4,2% e as aéreas dispararam com o petróleo: o WTI caiu 5,9% para 77,05 dólares e o Brent 6,1% para 84,67. No México o IPC caiu 0,6% (preliminar) e 3,4% na semana; o peso fechou em 19,83 e o Banxico fixou o FIX em 19,9222 (vale na terça); na segunda vale o de 19,8703.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -590,8 +649,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 69379.54,
-   "cambio": -0.18,
+   "valor": 69093.17,
+   "cambio": -0.59,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -599,8 +658,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7096.95,
-   "cambio": 0.71,
+   "valor": 7066.17,
+   "cambio": 0.28,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -608,8 +667,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 23608.85,
-   "cambio": 1.18,
+   "valor": 23587.96,
+   "cambio": 1.09,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -617,8 +676,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 49295.12,
-   "cambio": 0.3,
+   "valor": 48993.88,
+   "cambio": -0.31,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -653,8 +712,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.837,
-   "cambio": -0.72,
+   "valor": 19.831,
+   "cambio": -0.75,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -662,8 +721,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0776,
-   "cambio": 0.07,
+   "valor": 1.0787,
+   "cambio": 0.17,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -671,7 +730,7 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 161.36,
+   "valor": 161.37,
    "cambio": -0.1,
    "unidad": "",
    "name_pt": "USD/JPY"
@@ -680,8 +739,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 77.09,
-   "cambio": -5.88,
+   "valor": 77.05,
+   "cambio": -5.93,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -689,8 +748,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 85.1,
-   "cambio": -5.63,
+   "valor": 84.67,
+   "cambio": -6.11,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -707,8 +766,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3735.9,
-   "cambio": -0.26,
+   "valor": 3743.9,
+   "cambio": -0.05,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -716,8 +775,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.45,
-   "cambio": -1.8,
+   "valor": 5.48,
+   "cambio": -1.35,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -752,25 +811,13 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 46805.92,
-   "cambio": -0.15,
+   "valor": 46725.58,
+   "cambio": -0.32,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
  ],
  "agenda": [
-  {
-   "fecha": "2026-12-11",
-   "es": "INEGI: actividad industrial de octubre",
-   "en": "INEGI: October industrial activity",
-   "pt": "INEGI: atividade industrial de outubro"
-  },
-  {
-   "fecha": "2026-12-11",
-   "es": "Rige para pagos el FIX de 19.7590; INEGI publica la actividad industrial de octubre",
-   "en": "The 19.7590 FIX applies to payments; INEGI releases October industrial activity",
-   "pt": "Vale para pagamentos o FIX de 19,7590; o INEGI divulga a atividade industrial de outubro"
-  },
   {
    "fecha": "2026-12-14",
    "es": "Rige para pagos el FIX de 19.8703",

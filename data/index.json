@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-11-cierre-global",
+   "fecha": "2026-12-11",
+   "momento": "cierre",
+   "mercado": "global",
+   "titular_es": "Wall Street cierra su peor semana desde noviembre pese al rebote de los chips; el petróleo cae 6% a su nivel más bajo desde agosto",
+   "titular_en": "Wall Street ends its worst week since November despite a chip rebound; oil falls 6% to its lowest since August",
+   "titular_pt": "Wall Street fecha sua pior semana desde novembro apesar da alta dos chips; o petróleo cai 6% ao menor nível desde agosto"
+  },
+  {
+   "id": "2026-12-11-cierre-latam",
+   "fecha": "2026-12-11",
+   "momento": "cierre",
+   "mercado": "latam",
+   "titular_es": "Las monedas de América ganan con el dólar débil: el peso colombiano y el chileno suben 1.6%; el Ibovespa y el TSX bajan",
+   "titular_en": "Currencies in the Americas gain with a weak dollar: the Colombian and Chilean pesos rise 1.6%; the Ibovespa and TSX fall",
+   "titular_pt": "As moedas das Américas ganham com o dólar fraco: os pesos colombiano e chileno sobem 1,6%; Ibovespa e TSX caem"
+  },
+  {
+   "id": "2026-12-11-cierre-mexico",
+   "fecha": "2026-12-11",
+   "momento": "cierre",
+   "mercado": "mexico",
+   "titular_es": "El peso cierra la semana en 19.83 y el IPC pierde 3.4% en la semana; Banxico fija el FIX en 19.9222",
+   "titular_en": "The peso ends the week at 19.83 and the IPC loses 3.4% on the week; Banxico sets the FIX at 19.9222",
+   "titular_pt": "O peso fecha a semana em 19,83 e o IPC perde 3,4% na semana; o Banxico fixa o FIX em 19,9222"
+  },
+  {
    "id": "2026-12-11-mediodia-global",
    "fecha": "2026-12-11",
    "momento": "mediodia",
@@ -782,33 +809,6 @@
    "titular_es": "El peso cierra en 19.69 y el FIX sube a 19.6772; el IPC baja 0.5% con Walmex",
    "titular_en": "The peso closes at 19.69 and the FIX rises to 19.6772; the IPC falls 0.5% with Walmex",
    "titular_pt": "O peso fecha em 19,69 e o FIX sobe para 19,6772; o IPC cai 0,5% com o Walmex"
-  },
-  {
-   "id": "2026-12-03-mediodia-global",
-   "fecha": "2026-12-03",
-   "momento": "mediodia",
-   "mercado": "global",
-   "titular_es": "Los chips suben 4.2% con la memoria (Micron +7%, Dell +8%) mientras Huang admite contrabando en el Senado; el peso se debilita a 19.72",
-   "titular_en": "Chips rise 4.2% on memory (Micron +7%, Dell +8%) as Huang admits smuggling at the Senate; the peso weakens to 19.72",
-   "titular_pt": "Os chips sobem 4,2% com a memória (Micron +7%, Dell +8%) enquanto Huang admite contrabando no Senado; o peso se enfraquece para 19,72"
-  },
-  {
-   "id": "2026-12-03-mediodia-latam",
-   "fecha": "2026-12-03",
-   "momento": "mediodia",
-   "mercado": "latam",
-   "titular_es": "El Ibovespa cae 1.5% y el real y el peso colombiano pierden más de 1%; la plata sube 3.9%",
-   "titular_en": "The Ibovespa falls 1.5% and the real and Colombian peso lose more than 1%; silver rises 3.9%",
-   "titular_pt": "O Ibovespa cai 1,5% e o real e o peso colombiano perdem mais de 1%; a prata sobe 3,9%"
-  },
-  {
-   "id": "2026-12-03-mediodia-mexico",
-   "fecha": "2026-12-03",
-   "momento": "mediodia",
-   "mercado": "mexico",
-   "titular_es": "El peso se debilita 1% a 19.72 y el IPC baja 0.6%; hoy rige el FIX de 19.6533 y mañana el de 19.6127",
-   "titular_en": "The peso weakens 1% to 19.72 and the IPC falls 0.6%; today the 19.6533 FIX applies and tomorrow the 19.6127 one",
-   "titular_pt": "O peso se enfraquece 1% para 19,72 e o IPC cai 0,6%; hoje vale o FIX de 19,6533 e amanhã o de 19,6127"
   }
  ]
 }
