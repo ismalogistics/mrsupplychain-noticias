@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-11-apertura-global",
+   "fecha": "2026-12-11",
+   "momento": "apertura",
+   "mercado": "global",
+   "titular_es": "El petróleo se desploma 7% a su nivel más bajo en cuatro meses y Wall Street se estabiliza; el diésel en futuros cae 3.8%",
+   "titular_en": "Oil plunges 7% to its lowest in four months and Wall Street stabilizes; diesel futures fall 3.8%",
+   "titular_pt": "O petróleo despenca 7% ao menor nível em quatro meses e Wall Street se estabiliza; o diesel em futuros cai 3,8%"
+  },
+  {
+   "id": "2026-12-11-apertura-latam",
+   "fecha": "2026-12-11",
+   "momento": "apertura",
+   "mercado": "latam",
+   "titular_es": "El Ibovespa sube 0.5% y las monedas de la región se recuperan; el TSX baja 0.7% por la caída del petróleo",
+   "titular_en": "The Ibovespa rises 0.5% and the region’s currencies recover; the TSX falls 0.7% on falling oil",
+   "titular_pt": "O Ibovespa sobe 0,5% e as moedas da região se recuperam; o TSX cai 0,7% com a queda do petróleo"
+  },
+  {
+   "id": "2026-12-11-apertura-mexico",
+   "fecha": "2026-12-11",
+   "momento": "apertura",
+   "mercado": "mexico",
+   "titular_es": "La actividad industrial crece 2.5% anual en octubre con la construcción (+11.2%); el peso opera en 19.96 y hoy rige el FIX de 19.7590",
+   "titular_en": "Industrial activity grows 2.5% year over year in October on construction (+11.2%); the peso trades at 19.96 and today the 19.7590 FIX applies",
+   "titular_pt": "A atividade industrial cresce 2,5% ao ano em outubro com a construção (+11,2%); o peso opera em 19,96 e hoje vale o FIX de 19,7590"
+  },
+  {
    "id": "2026-12-11-premercado-global",
    "fecha": "2026-12-11",
    "momento": "premercado",
@@ -782,33 +809,6 @@
    "titular_es": "El peso se debilita a 19.64 con la aversión al riesgo; el IPC queda plano y hoy rige el FIX de 19.6533",
    "titular_en": "The peso weakens to 19.64 on risk aversion; the IPC is flat and today the 19.6533 FIX applies",
    "titular_pt": "O peso se enfraquece para 19,64 com a aversão ao risco; o IPC fica estável e hoje vale o FIX de 19,6533"
-  },
-  {
-   "id": "2026-12-03-premercado-global",
-   "fecha": "2026-12-03",
-   "momento": "premercado",
-   "mercado": "global",
-   "titular_es": "Futuros a la baja antes de Huang en el Senado; el petróleo cae 1.4% por más inventarios en EE. UU. y Asia sube con la IA",
-   "titular_en": "Futures fall ahead of Huang at the Senate; oil drops 1.4% on higher US inventories and Asia rises on AI",
-   "titular_pt": "Futuros em queda antes de Huang no Senado; o petróleo cai 1,4% com mais estoques nos EUA e a Ásia sobe com a IA"
-  },
-  {
-   "id": "2026-12-03-premercado-latam",
-   "fecha": "2026-12-03",
-   "momento": "premercado",
-   "mercado": "latam",
-   "titular_es": "El real y el peso colombiano abren estables tras la caída del Ibovespa; el petróleo baja 1.4%",
-   "titular_en": "The real and Colombian peso open steady after the Ibovespa’s drop; oil falls 1.4%",
-   "titular_pt": "O real e o peso colombiano abrem estáveis após a queda do Ibovespa; o petróleo cai 1,4%"
-  },
-  {
-   "id": "2026-12-03-premercado-mexico",
-   "fecha": "2026-12-03",
-   "momento": "premercado",
-   "mercado": "mexico",
-   "titular_es": "El peso abre en 19.58; hoy rige el FIX de 19.6533 y mañana el de 19.6127",
-   "titular_en": "The peso opens at 19.58; today the 19.6533 FIX applies and tomorrow the 19.6127 one",
-   "titular_pt": "O peso abre em 19,58; hoje vale o FIX de 19,6533 e amanhã o de 19,6127"
   }
  ]
 }

@@ -1,184 +1,180 @@
 {
- "actualizado": "2026-12-10T21:17:41Z",
- "fecha": "2026-12-10",
+ "actualizado": "2026-12-11T15:09:57Z",
+ "fecha": "2026-12-11",
  "titular": {
-  "es": "Cierre: Wall Street cae 3%, el VIX salta 27% y el peso pasa de 20",
-  "en": "Close: Wall Street falls 3%, the VIX jumps 27% and the peso passes 20",
-  "pt": "Fechamento: Wall Street cai 3%, o VIX salta 27% e o peso passa de 20"
+  "es": "Viernes: el petróleo se desploma 7%, el diésel baja y la construcción jala a la industria mexicana",
+  "en": "Friday: oil plunges 7%, diesel falls and construction lifts Mexican industry",
+  "pt": "Sexta: o petróleo despenca 7%, o diesel cai e a construção puxa a indústria mexicana"
  },
  "items": [
   {
-   "id": "maritimo",
-   "dir": "up",
-   "calor": 3,
-   "mx": true,
-   "latam": false,
-   "es": "Marítimo y puertos",
-   "en": "Shipping and ports",
-   "pt": "Marítimo e portos",
-   "titular": {
-    "es": "Las importaciones en contenedor de EE. UU. suben 10.3% en noviembre; las de China, 12.9%",
-    "en": "US container imports rise 10.3% in November; China’s 12.9%",
-    "pt": "As importações em contêiner dos EUA sobem 10,3% em novembro; as da China, 12,9%"
-   },
-   "x": {
-    "es": "Los puertos de EE. UU. manejaron 2,407,104 TEU en noviembre, 10.3% más que hace un año y el segundo noviembre más alto registrado, según Descartes citado por Reuters. Las importaciones desde China subieron 12.9% a 804,843 TEU, ayudadas por la tregua arancelaria extendida hasta enero; de enero a noviembre suman 26.6 millones de TEU (+2.9%).",
-    "en": "US ports handled 2,407,104 TEU in November, 10.3% more than a year earlier and the second-highest November on record, according to Descartes as cited by Reuters. Imports from China rose 12.9% to 804,843 TEU, helped by the tariff truce extended until January; January through November totals 26.6 million TEU (+2.9%).",
-    "pt": "Os portos dos EUA movimentaram 2.407.104 TEU em novembro, 10,3% a mais que um ano antes e o segundo novembro mais alto já registrado, segundo a Descartes citada pela Reuters. As importações da China subiram 12,9% para 804.843 TEU, ajudadas pela trégua tarifária estendida até janeiro; de janeiro a novembro somam 26,6 milhões de TEU (+2,9%)."
-   },
-   "scm": {
-    "es": "Asegura espacio y tarifa de enero antes del Año Nuevo chino y del fin de la tregua arancelaria con China.",
-    "en": "Secure January space and rates before Chinese New Year and the end of the US-China tariff truce.",
-    "pt": "Garanta espaço e frete de janeiro antes do Ano-Novo chinês e do fim da trégua tarifária com a China."
-   },
-   "fuentes": [
-    {
-     "t": "Reuters: las importaciones en contenedor de EE. UU. en noviembre fueron las segundas más altas para ese mes, según Descartes (10 dic 2026)",
-     "u": "https://finance.yahoo.com/economy/articles/november-us-container-imports-were-100302271.html"
-    }
-   ]
-  },
-  {
-   "id": "semis",
+   "id": "energia",
    "dir": "down",
    "calor": 3,
-   "mx": false,
-   "latam": false,
-   "es": "Semiconductores",
-   "en": "Semiconductors",
-   "pt": "Semicondutores",
+   "mx": true,
+   "latam": true,
+   "es": "Energía y combustibles",
+   "en": "Energy and fuels",
+   "pt": "Energia e combustíveis",
    "titular": {
-    "es": "Los chips caen 4.7%: Nvidia pierde 5.5% y Ciena 10.8%; Broadcom resiste con +2%",
-    "en": "Chips fall 4.7%: Nvidia loses 5.5% and Ciena 10.8%; Broadcom holds up +2%",
-    "pt": "Os chips caem 4,7%: a Nvidia perde 5,5% e a Ciena 10,8%; a Broadcom resiste com +2%"
+    "es": "El petróleo se desploma 7% y el diésel en futuros 3.8% por señales de distensión con Irán",
+    "en": "Oil plunges 7% and diesel futures 3.8% on signs of de-escalation with Iran",
+    "pt": "O petróleo despenca 7% e o diesel em futuros 3,8% com sinais de distensão com o Irã"
    },
    "x": {
-    "es": "El índice de semiconductores cerró con −4.69%: Nvidia −5.5%, después de advertir en su 10-Q que sus socios batallan para conseguir financiamiento, terreno y energía. Ciena cayó 10.8% al quedar 19 centavos abajo de lo esperado en su cuarto trimestre, según GuruFocus. Broadcom cerró con +2.0% tras elevar su pronóstico de ingresos por chips de IA para 2027 a 125,000 millones de dólares.",
-    "en": "The semiconductor index closed −4.69%: Nvidia −5.5%, after warning in its 10-Q that its partners struggle to secure financing, land and power. Ciena fell 10.8% after missing fourth-quarter expectations by 19 cents, according to GuruFocus. Broadcom closed +2.0% after raising its 2027 AI chip revenue forecast to $125 billion.",
-    "pt": "O índice de semicondutores fechou com −4,69%: Nvidia −5,5%, após alertar no 10-Q que seus parceiros têm dificuldade para obter financiamento, terreno e energia. A Ciena caiu 10,8% ao ficar 19 centavos abaixo do esperado no quarto trimestre, segundo a GuruFocus. A Broadcom fechou com +2,0% após elevar sua previsão de receita com chips de IA para 2027 para 125 bilhões de dólares."
+    "es": "A las 8:57 CDMX el WTI caía 7.11% a 76.09 dólares, el Brent de febrero 6.80% a 84.05 y el diésel en futuros 3.79% a 3.21 dólares por galón. La Cámara de Representantes aprobó una resolución para frenar la guerra con Irán y Netanyahu dejó el cargo de primer ministro de Israel; el Comando Central de EE. UU. reporta volúmenes récord de petróleo saliendo del Golfo Pérsico, según Reuters. Exxon caía 5.2%.",
+    "en": "At 9:57 a.m. ET WTI was down 7.11% at $76.09, February Brent 6.80% at $84.05 and diesel futures 3.79% at $3.21 a gallon. The US House approved a resolution to curb the Iran war and Netanyahu left office as Israel’s prime minister; US Central Command reports record volumes of oil leaving the Persian Gulf, according to Reuters. Exxon fell 5.2%.",
+    "pt": "Às 8h57 (Cidade do México) o WTI caía 7,11% para 76,09 dólares, o Brent de fevereiro 6,80% para 84,05 e o diesel em futuros 3,79% para 3,21 dólares por galão. A Câmara dos EUA aprovou uma resolução para frear a guerra com o Irã e Netanyahu deixou o cargo de primeiro-ministro de Israel; o Comando Central dos EUA reporta volumes recordes de petróleo saindo do Golfo Pérsico, segundo a Reuters. A Exxon caía 5,2%."
    },
    "scm": {
-    "es": "Si dependes de la cadena de servidores de IA, revisa qué clientes tienen proyectos sin financiamiento cerrado.",
-    "en": "If you depend on the AI server chain, check which customers have projects without closed financing.",
-    "pt": "Se você depende da cadeia de servidores de IA, verifique quais clientes têm projetos sem financiamento fechado."
+    "es": "Pide recargos de combustible más bajos para enero, con cláusula de revisión si Ormuz vuelve a tensarse.",
+    "en": "Ask for lower fuel surcharges for January, with a review clause if Hormuz tightens again.",
+    "pt": "Peça sobretaxas de combustível menores para janeiro, com cláusula de revisão se Ormuz voltar a se tensionar."
    },
    "fuentes": [
     {
-     "t": "Reuters: Wall Street cae porque los temores sobre el financiamiento de la IA golpean a la tecnología y crecen las apuestas de alzas (10 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+     "t": "Reuters: el petróleo cae tras el voto de la Cámara de Representantes para frenar la guerra con Irán y la salida de Netanyahu (11 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-falls-us-house-vote-021031005.html"
     },
     {
-     "t": "GuruFocus: Ciena cae 10.8% al quedar 19 centavos abajo de lo esperado en su cuarto trimestre (10 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/ciena-stocks-plunge-10-81-191216190.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 10 dic 2026)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (11 dic 2026, 09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
    "id": "construccion",
-   "dir": "down",
+   "dir": "up",
    "calor": 3,
-   "mx": false,
+   "mx": true,
    "latam": false,
-   "es": "Centros de datos y construcción",
-   "en": "Data centers and construction",
-   "pt": "Data centers e construção",
+   "es": "Construcción",
+   "en": "Construction",
+   "pt": "Construção",
    "titular": {
-    "es": "Caterpillar cae 7.8%; Nscale y Rowan Digital pausan centros de datos por financiamiento y conexión eléctrica",
-    "en": "Caterpillar falls 7.8%; Nscale and Rowan Digital pause data centers over financing and grid connection",
-    "pt": "A Caterpillar cai 7,8%; Nscale e Rowan Digital pausam data centers por financiamento e conexão elétrica"
+    "es": "La construcción en México crece 11.2% anual en octubre; la obra civil, 17.6%",
+    "en": "Construction in Mexico grows 11.2% year over year in October; civil works, 17.6%",
+    "pt": "A construção no México cresce 11,2% ao ano em outubro; as obras civis, 17,6%"
    },
    "x": {
-    "es": "Caterpillar cerró con −7.8%: tiene 2 GW de generadores por entregar al campus Monarch de Nscale en West Virginia, que se pausó mientras busca financiamiento para el primer trimestre de 2027, según Stocktwits. En Texas, Rowan Digital pausó otro proyecto por retrasos en su conexión a la red eléctrica, según Yahoo Finance. CoreWeave y Nebius también cayeron.",
-    "en": "Caterpillar closed −7.8%: it has 2 GW of generators to deliver to Nscale’s Monarch campus in West Virginia, which paused while it seeks financing for the first quarter of 2027, according to Stocktwits. In Texas, Rowan Digital paused another project over delays in its grid connection, according to Yahoo Finance. CoreWeave and Nebius also fell.",
-    "pt": "A Caterpillar fechou com −7,8%: tem 2 GW de geradores a entregar ao campus Monarch da Nscale na Virgínia Ocidental, que foi pausado enquanto busca financiamento para o primeiro trimestre de 2027, segundo a Stocktwits. No Texas, a Rowan Digital pausou outro projeto por atrasos na conexão à rede elétrica, segundo o Yahoo Finance. CoreWeave e Nebius também caíram."
+    "es": "La construcción creció 11.2% anual en octubre y 4.6% frente a septiembre: la obra civil subió 17.6% y la edificación 12.1%, según el INEGI citado por EFE. De enero a octubre acumula 4.7%. Cemex subía 0.5% en la BMV.",
+    "en": "Construction grew 11.2% year over year in October and 4.6% from September: civil works rose 17.6% and building 12.1%, according to INEGI as cited by EFE. January through October it is up 4.7%. Cemex rose 0.5% on the Mexican exchange.",
+    "pt": "A construção cresceu 11,2% ao ano em outubro e 4,6% frente a setembro: as obras civis subiram 17,6% e as edificações 12,1%, segundo o INEGI citado pela EFE. De janeiro a outubro acumula 4,7%. A Cemex subia 0,5% na bolsa mexicana."
    },
    "scm": {
-    "es": "Si surtes a centros de datos, pide anticipos y confirma financiamiento y conexión eléctrica antes de producir.",
-    "en": "If you supply data centers, ask for down payments and confirm financing and grid connection before producing.",
-    "pt": "Se você fornece a data centers, peça adiantamentos e confirme financiamento e conexão elétrica antes de produzir."
+    "es": "Si surtes cemento, acero, maquinaria o transporte a obra civil, asegura capacidad para el primer trimestre.",
+    "en": "If you supply cement, steel, machinery or transport to civil works, secure first-quarter capacity.",
+    "pt": "Se você fornece cimento, aço, máquinas ou transporte para obras civis, garanta capacidade para o primeiro trimestre."
    },
    "fuentes": [
     {
-     "t": "Stocktwits: Wells Fargo advierte riesgos de financiamiento en el proyecto Monarch y Barclays evalúa el efecto en la cartera de pedidos de Caterpillar (10 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/cat-stock-focus-wells-fargo-171734272.html"
+     "t": "Alto Nivel (EFE): la construcción impulsa un crecimiento de 2.5% de la actividad industrial de México en octubre (11 dic 2026)",
+     "u": "https://www.altonivel.com.mx/construccion-crecimiento-actividad-industrial-mexico-octubre/"
     },
     {
-     "t": "Yahoo Finance: el Dow cae más de 1,500 puntos; el S&P 500 y el Nasdaq se hunden por la Fed y las dudas sobre la IA (10 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+     "t": "Infobae (EFE): la producción industrial de México crece 2.5% anual en octubre (11 dic 2026)",
+     "u": "https://www.infobae.com/america/agencias/2026/12/11/la-produccion-industrial-de-mexico-crece-un-25-interanual-en-octubre/"
     }
    ]
   },
   {
-   "id": "energia",
+   "id": "manufactura",
+   "dir": "mixed",
+   "calor": 2,
+   "mx": true,
+   "latam": false,
+   "es": "Manufactura",
+   "en": "Manufacturing",
+   "pt": "Manufatura",
+   "titular": {
+    "es": "Las manufacturas en México crecen apenas 0.5%: la electrónica sube 5.6% y el equipo de transporte cae 2.4%",
+    "en": "Mexican manufacturing grows just 0.5%: electronics up 5.6% and transport equipment down 2.4%",
+    "pt": "A manufatura no México cresce só 0,5%: a eletrônica sobe 5,6% e o equipamento de transporte cai 2,4%"
+   },
+   "x": {
+    "es": "Las manufacturas crecieron 0.5% anual en octubre: los equipos de cómputo, comunicación y electrónicos subieron 5.6% y el equipo de transporte bajó 2.4%, según el INEGI citado por EFE. De enero a octubre acumulan apenas 0.1%.",
+    "en": "Manufacturing grew 0.5% year over year in October: computer, communication and electronic equipment rose 5.6% and transport equipment fell 2.4%, according to INEGI as cited by EFE. January through October it is up just 0.1%.",
+    "pt": "A manufatura cresceu 0,5% ao ano em outubro: os equipamentos de informática, comunicação e eletrônicos subiram 5,6% e o equipamento de transporte caiu 2,4%, segundo o INEGI citado pela EFE. De janeiro a outubro acumula só 0,1%."
+   },
+   "scm": {
+    "es": "Si surtes a la industria automotriz, ajusta tu pronóstico: el equipo de transporte sigue a la baja.",
+    "en": "If you supply the auto industry, adjust your forecast: transport equipment keeps falling.",
+    "pt": "Se você fornece à indústria automotiva, ajuste sua previsão: o equipamento de transporte segue em queda."
+   },
+   "fuentes": [
+    {
+     "t": "Alto Nivel (EFE): la construcción impulsa un crecimiento de 2.5% de la actividad industrial de México en octubre (11 dic 2026)",
+     "u": "https://www.altonivel.com.mx/construccion-crecimiento-actividad-industrial-mexico-octubre/"
+    },
+    {
+     "t": "Infobae (EFE): la producción industrial de México crece 2.5% anual en octubre (11 dic 2026)",
+     "u": "https://www.infobae.com/america/agencias/2026/12/11/la-produccion-industrial-de-mexico-crece-un-25-interanual-en-octubre/"
+    }
+   ]
+  },
+  {
+   "id": "semis",
    "dir": "up",
    "calor": 2,
    "mx": false,
    "latam": false,
-   "es": "Energía y combustibles",
-   "en": "Energy and fuels",
-   "pt": "Energia e combustíveis",
+   "es": "Semiconductores",
+   "en": "Semiconductors",
+   "pt": "Semicondutores",
    "titular": {
-    "es": "El gas natural sube 10.5%; el Brent cierra en 90.18 por ataques a petroleros",
-    "en": "Natural gas rises 10.5%; Brent settles at $90.18 on tanker attacks",
-    "pt": "O gás natural sobe 10,5%; o Brent fecha em 90,18 por ataques a petroleiros"
+    "es": "Los chips rebotan 1.4% con Broadcom (+3.7%); Nvidia sigue abajo",
+    "en": "Chips rebound 1.4% with Broadcom (+3.7%); Nvidia stays lower",
+    "pt": "Os chips sobem 1,4% com a Broadcom (+3,7%); a Nvidia segue em queda"
    },
    "x": {
-    "es": "El gas natural en EE. UU. subió 10.47% a 4.03 dólares. El Brent de febrero cerró con +0.5% en 90.18 dólares porque algunos barcos evitan el puerto de Fujairah por los ataques, según Reuters, mientras el diésel en futuros bajó 1.1% a 3.32 dólares por galón.",
-    "en": "US natural gas rose 10.47% to $4.03. February Brent settled +0.5% at $90.18 because some ships are avoiding the port of Fujairah after the attacks, according to Reuters, while diesel futures fell 1.1% to $3.32 a gallon.",
-    "pt": "O gás natural nos EUA subiu 10,47% para 4,03 dólares. O Brent de fevereiro fechou com +0,5% em 90,18 dólares porque alguns navios evitam o porto de Fujairah pelos ataques, segundo a Reuters, enquanto o diesel em futuros caiu 1,1% para 3,32 dólares por galão."
+    "es": "A las 9:07 CDMX el índice de semiconductores subía 1.43% y Broadcom 3.7%, mientras Nvidia bajaba 0.6%; la acción de Nvidia ya cayó cerca de la mitad desde su máximo de octubre, y la empresa dijo que conservará la propiedad de los sistemas de cómputo que opere con socios regionales, según Yahoo Finance.",
+    "en": "At 10:07 a.m. ET the semiconductor index was up 1.43% and Broadcom 3.7%, while Nvidia fell 0.6%; Nvidia’s stock has nearly halved from its October high, and the company said it will retain ownership of computer systems it operates with regional partners, according to Yahoo Finance.",
+    "pt": "Às 9h07 (Cidade do México) o índice de semicondutores subia 1,43% e a Broadcom 3,7%, enquanto a Nvidia caía 0,6%; a ação da Nvidia já caiu quase pela metade desde a máxima de outubro, e a empresa disse que manterá a propriedade dos sistemas de computação que opera com parceiros regionais, segundo o Yahoo Finance."
    },
    "scm": {
-    "es": "Si usas gas natural en planta, revisa tu contrato del primer trimestre: el precio subió más de 10% en un día.",
-    "en": "If you use natural gas in your plant, review your first-quarter contract: the price rose more than 10% in one day.",
-    "pt": "Se você usa gás natural na fábrica, revise seu contrato do primeiro trimestre: o preço subiu mais de 10% em um dia."
+    "es": "Si compras servidores con GPU a través de socios regionales de Nvidia, pregunta cómo cambia el modelo de propiedad y servicio.",
+    "en": "If you buy GPU servers through Nvidia regional partners, ask how the ownership and service model changes.",
+    "pt": "Se você compra servidores com GPU por meio de parceiros regionais da Nvidia, pergunte como muda o modelo de propriedade e serviço."
    },
    "fuentes": [
     {
-     "t": "Reuters: el Brent cierra arriba porque los ataques a petroleros pesan más que el exceso de oferta (10 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-drifts-down-supply-outlook-023524086.html"
+     "t": "Yahoo Finance: Wall Street oscila porque la caída del petróleo compensa las dudas sobre la IA; ocho de los 10 mayores bancos de EE. UU., en mercado bajista (11 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 10 dic 2026)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (11 dic 2026, 09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
    "id": "retail",
-   "dir": "down",
+   "dir": "up",
    "calor": 1,
-   "mx": true,
+   "mx": false,
    "latam": false,
    "es": "Retail y consumo",
    "en": "Retail and consumer",
    "pt": "Varejo e consumo",
    "titular": {
-    "es": "Walmart y Walmex bajan; Costco reporta después del cierre",
-    "en": "Walmart and Walmex fall; Costco reports after the close",
-    "pt": "Walmart e Walmex caem; a Costco reporta após o fechamento"
+    "es": "Costco supera lo esperado con gasolina y compras de emergencia; recibió reembolsos de aranceles",
+    "en": "Costco beats expectations on gasoline and emergency purchases; it received tariff refunds",
+    "pt": "A Costco supera o esperado com gasolina e compras de emergência; recebeu reembolsos de tarifas"
    },
    "x": {
-    "es": "A las 9:07 CDMX Walmart bajaba 1.8% y Costco 0.7% antes de reportar después del cierre; en la BMV, Walmex bajaba 1.2% y Femsa 2.1%.",
-    "en": "At 10:07 a.m. ET Walmart was down 1.8% and Costco 0.7% ahead of reporting after the close; on the Mexican exchange, Walmex fell 1.2% and Femsa 2.1%.",
-    "pt": "Às 9h07 (Cidade do México) o Walmart caía 1,8% e a Costco 0,7% antes de reportar após o fechamento; na bolsa mexicana, o Walmex caía 1,2% e a Femsa 2,1%."
+    "es": "Costco reportó ventas comparables 7.7% más altas sin gasolina (11% con gasolina) e ingresos de 75,800 millones de dólares; sus socios compraron generadores y víveres de emergencia, y recibió reembolsos de aranceles por 0.26 dólares por acción que usó para bajar precios, según Yahoo Finance.",
+    "en": "Costco reported comparable sales 7.7% higher excluding gasoline (11% with gasoline) and revenue of $75.8 billion; members bought generators and emergency supplies, and it received tariff refunds worth $0.26 per share that it used to lower prices, according to Yahoo Finance.",
+    "pt": "A Costco reportou vendas comparáveis 7,7% maiores sem gasolina (11% com gasolina) e receita de 75,8 bilhões de dólares; os sócios compraram geradores e mantimentos de emergência, e recebeu reembolsos de tarifas de 0,26 dólar por ação que usou para baixar preços, segundo o Yahoo Finance."
    },
    "scm": {
-    "es": "Si surtes a Costco, revisa su reporte de esta noche para ajustar tu pronóstico de enero.",
-    "en": "If you supply Costco, review tonight’s report to adjust your January forecast.",
-    "pt": "Se você fornece à Costco, veja o relatório desta noite para ajustar sua previsão de janeiro."
+    "es": "Si importaste a EE. UU. bajo los aranceles invalidados, revisa tu reclamo de reembolso: Costco ya los está recibiendo.",
+    "en": "If you imported into the US under the invalidated tariffs, review your refund claim: Costco is already receiving them.",
+    "pt": "Se você importou para os EUA sob as tarifas invalidadas, revise seu pedido de reembolso: a Costco já os está recebendo."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (10 dic 2026, 09:07 CDMX)",
-     "u": "https://finance.yahoo.com/markets/"
-    },
-    {
-     "t": "Yahoo Finance: IPC México (^MXX), 10 dic 2026",
-     "u": "https://finance.yahoo.com/quote/%5EMXX/"
+     "t": "Yahoo Finance: Costco supera lo esperado con más venta de gasolina y compras de emergencia (11 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/article/costco-earnings-beat-expectations-boosted-by-gas-sales-and-customers-stocking-up-on-emergency-provisions-234109918.html"
     }
    ]
   },
@@ -192,28 +188,28 @@
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "La plata cae 4.8%, el cobre 2.5% y el oro 2.3% con el dólar fuerte",
-    "en": "Silver falls 4.8%, copper 2.5% and gold 2.3% with a strong dollar",
-    "pt": "A prata cai 4,8%, o cobre 2,5% e o ouro 2,3% com o dólar forte"
+    "es": "El cobre baja 1.9% y la plata 2.8%; la minería mexicana cae 1.3% en octubre",
+    "en": "Copper falls 1.9% and silver 2.8%; Mexican mining falls 1.3% in October",
+    "pt": "O cobre cai 1,9% e a prata 2,8%; a mineração mexicana cai 1,3% em outubro"
    },
    "x": {
-    "es": "A las 15:05 CDMX la plata bajaba 4.81% a 43.69 dólares, el cobre 2.47% a 5.52 dólares por libra y el oro 2.25% a 3,716.10, con el índice del dólar 1.05% arriba. Grupo México cerró con −1.3% en la BMV, según cifras preliminares.",
-    "en": "At 4:05 p.m. ET silver was down 4.81% at $43.69, copper 2.47% at $5.52 per pound and gold 2.25% at $3,716.10, with the dollar index up 1.05%. Grupo México closed −1.3% on the Mexican exchange, according to preliminary figures.",
-    "pt": "Às 15h05 (Cidade do México) a prata caía 4,81% para 43,69 dólares, o cobre 2,47% para 5,52 dólares por libra e o ouro 2,25% para 3.716,10, com o índice do dólar 1,05% acima. O Grupo México fechou com −1,3% na bolsa mexicana, segundo dados preliminares."
+    "es": "A las 8:57 CDMX el cobre bajaba 1.87% a 5.45 dólares por libra, la plata 2.76% y el oro 0.77%; Grupo México bajaba 1.5% en la BMV. La minería en México cayó 1.3% anual en octubre, según el INEGI citado por EFE.",
+    "en": "At 9:57 a.m. ET copper was down 1.87% at $5.45 per pound, silver 2.76% and gold 0.77%; Grupo México fell 1.5% on the Mexican exchange. Mining in Mexico fell 1.3% year over year in October, according to INEGI as cited by EFE.",
+    "pt": "Às 8h57 (Cidade do México) o cobre caía 1,87% para 5,45 dólares por libra, a prata 2,76% e o ouro 0,77%; o Grupo México caía 1,5% na bolsa mexicana. A mineração no México caiu 1,3% ao ano em outubro, segundo o INEGI citado pela EFE."
    },
    "scm": {
-    "es": "Con el cobre en 5.52, pide cotizaciones del primer trimestre.",
-    "en": "With copper at $5.52, request first-quarter quotes.",
-    "pt": "Com o cobre em 5,52, peça cotações do primeiro trimestre."
+    "es": "Con el cobre en 5.45, su nivel más bajo de la semana, cotiza el primer trimestre.",
+    "en": "With copper at $5.45, its lowest of the week, request first-quarter quotes.",
+    "pt": "Com o cobre em 5,45, o menor nível da semana, cote o primeiro trimestre."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 10 dic 2026)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (11 dic 2026, 09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
-     "t": "Yahoo Finance: IPC México (^MXX), 10 dic 2026",
-     "u": "https://finance.yahoo.com/quote/%5EMXX/"
+     "t": "Alto Nivel (EFE): la construcción impulsa un crecimiento de 2.5% de la actividad industrial de México en octubre (11 dic 2026)",
+     "u": "https://www.altonivel.com.mx/construccion-crecimiento-actividad-industrial-mexico-octubre/"
     }
    ]
   }
