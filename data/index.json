@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-10-nocturno-global",
+   "fecha": "2026-12-10",
+   "momento": "nocturno",
+   "mercado": "global",
+   "titular_es": "La venta no para en la noche: futuros del Nasdaq caen 1% más y el KOSPI se hunde 4.3%",
+   "titular_en": "The selloff doesn't stop overnight: Nasdaq futures fall another 1% and the KOSPI sinks 4.3%",
+   "titular_pt": "A venda não para à noite: futuros do Nasdaq caem mais 1% e o KOSPI despenca 4,3%"
+  },
+  {
+   "id": "2026-12-10-nocturno-latam",
+   "fecha": "2026-12-10",
+   "momento": "nocturno",
+   "mercado": "latam",
+   "titular_es": "El real sigue débil en 5.78 en la noche; cobre y petróleo bajan antes del viernes",
+   "titular_en": "The real stays weak at 5.78 overnight; copper and oil fall ahead of Friday",
+   "titular_pt": "O real segue fraco em 5,78 à noite; cobre e petróleo caem antes da sexta"
+  },
+  {
+   "id": "2026-12-10-nocturno-mexico",
+   "fecha": "2026-12-10",
+   "momento": "nocturno",
+   "mercado": "mexico",
+   "titular_es": "El dólar sube a 20.06 pesos en la noche; el IPC enfrenta otra jornada difícil",
+   "titular_en": "The dollar rises to 20.06 pesos overnight; the IPC faces another tough session",
+   "titular_pt": "O dólar sobe a 20,06 pesos à noite; o IPC enfrenta outro pregão difícil"
+  },
+  {
    "id": "2026-12-10-cierre-global",
    "fecha": "2026-12-10",
    "momento": "cierre",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC sube 0.55% y el peso cierra en 19.53, su mejor nivel de la semana; el FIX baja a 19.6127",
    "titular_en": "The IPC rises 0.55% and the peso closes at 19.53, its best level of the week; the FIX falls to 19.6127",
    "titular_pt": "O IPC sobe 0,55% e o peso fecha em 19,53, seu melhor nível da semana; o FIX cai para 19,6127"
-  },
-  {
-   "id": "2026-12-02-mediodia-global",
-   "fecha": "2026-12-02",
-   "momento": "mediodia",
-   "mercado": "global",
-   "titular_es": "El petróleo borra su alza (Brent en 94.85) pese a Ormuz; Nvidia baja 3% tras reconocer Huang desvíos de chips a China",
-   "titular_en": "Oil erases its gain (Brent at $94.85) despite Hormuz; Nvidia falls 3% after Huang acknowledges chip diversions to China",
-   "titular_pt": "O petróleo apaga a alta (Brent em 94,85) apesar de Ormuz; a Nvidia cai 3% após Huang reconhecer desvios de chips para a China"
-  },
-  {
-   "id": "2026-12-02-mediodia-latam",
-   "fecha": "2026-12-02",
-   "momento": "mediodia",
-   "mercado": "latam",
-   "titular_es": "El TSX sube 1.1% y el peso colombiano cae 1.4% con el petróleo; el Ibovespa baja 0.7%",
-   "titular_en": "The TSX rises 1.1% and the Colombian peso falls 1.4% with oil; the Ibovespa slips 0.7%",
-   "titular_pt": "O TSX sobe 1,1% e o peso colombiano cai 1,4% com o petróleo; o Ibovespa recua 0,7%"
-  },
-  {
-   "id": "2026-12-02-mediodia-mexico",
-   "fecha": "2026-12-02",
-   "momento": "mediodia",
-   "mercado": "mexico",
-   "titular_es": "El peso se fortalece a 19.56, su mejor nivel de la semana; el IPC queda plano (+0.07%)",
-   "titular_en": "The peso strengthens to 19.56, its best level of the week; the IPC is flat (+0.07%)",
-   "titular_pt": "O peso se fortalece para 19,56, seu melhor nível da semana; o IPC fica estável (+0,07%)"
   }
  ]
 }
