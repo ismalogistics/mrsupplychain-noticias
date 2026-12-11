@@ -549,3 +549,12 @@ details.nx-sec summary h4 { margin: 0; color: var(--accent); font-size: 12.5px; 
 }
 .nx-th.deep .nx-im { font-family: var(--sans); font-size: .98rem; line-height: 1.6; }
 .ex-vivo li p { margin: 0 0 10px; }
+
+/* ===== v24 · Canal de WhatsApp ===== */
+.nx-soc.wa .ic { background: #1f8a5b; }
+.nx-nl.nx-wa { margin-top: 14px; background: linear-gradient(135deg, #17694a, #0b3b2a); }
+.nx-nl.nx-wa .nx-nl-k { background: #fff; color: #17694a; }
+.nx-nl.nx-wa .nx-nl-p { color: #dff5ea; }
+.nx-nl.nx-wa .nx-nl-btn { color: #0b3b2a; }
+.nx-nl.nx-wa .nx-nl-btn:hover { background: #dff5ea; }
+.nx-nl.nx-wa .nx-nl-logo { background: #0b1f47; object-fit: cover; }
