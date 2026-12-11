@@ -7,3 +7,5 @@ Párrafo aprobado por Isma el 11 de diciembre de 2026 para la siguiente edición
 Imagen opcional: `newsletter/anuncio-canal-whatsapp-v2.jpg`.
 
 Cuando ya haya salido en una edición, anota aquí la fecha y no lo repitas completo: en ediciones posteriores basta una línea con la liga.
+
+Publicado completo en la edición 9 (11 de diciembre de 2026): https://www.linkedin.com/pulse/tasas-arriba-petr%C3%B3leo-abajo-lo-que-la-semana-dej%C3%B3-supply-ismael-lopez-b0nuc
