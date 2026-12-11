@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-11T15:09:57Z",
+ "actualizado": "2026-12-11T17:39:33Z",
  "fecha": "2026-12-11",
  "titular": {
-  "es": "Viernes: el petróleo se desploma 7%, el diésel baja y la construcción jala a la industria mexicana",
-  "en": "Friday: oil plunges 7%, diesel falls and construction lifts Mexican industry",
-  "pt": "Sexta: o petróleo despenca 7%, o diesel cai e a construção puxa a indústria mexicana"
+  "es": "Mediodía: el petróleo barato reanima a Wall Street y al peso; los chips suben 4%",
+  "en": "Midday: cheap oil revives Wall Street and the peso; chips rise 4%",
+  "pt": "Meio-dia: o petróleo barato reanima Wall Street e o peso; os chips sobem 4%"
  },
  "items": [
   {
@@ -17,27 +17,31 @@
    "en": "Energy and fuels",
    "pt": "Energia e combustíveis",
    "titular": {
-    "es": "El petróleo se desploma 7% y el diésel en futuros 3.8% por señales de distensión con Irán",
-    "en": "Oil plunges 7% and diesel futures 3.8% on signs of de-escalation with Iran",
-    "pt": "O petróleo despenca 7% e o diesel em futuros 3,8% com sinais de distensão com o Irã"
+    "es": "Exxon y Chevron caen 5%; el petróleo sigue casi 6% abajo y el diésel en futuros 3.5%",
+    "en": "Exxon and Chevron fall 5%; oil stays almost 6% lower and diesel futures 3.5%",
+    "pt": "Exxon e Chevron caem 5%; o petróleo segue quase 6% abaixo e o diesel em futuros 3,5%"
    },
    "x": {
-    "es": "A las 8:57 CDMX el WTI caía 7.11% a 76.09 dólares, el Brent de febrero 6.80% a 84.05 y el diésel en futuros 3.79% a 3.21 dólares por galón. La Cámara de Representantes aprobó una resolución para frenar la guerra con Irán y Netanyahu dejó el cargo de primer ministro de Israel; el Comando Central de EE. UU. reporta volúmenes récord de petróleo saliendo del Golfo Pérsico, según Reuters. Exxon caía 5.2%.",
-    "en": "At 9:57 a.m. ET WTI was down 7.11% at $76.09, February Brent 6.80% at $84.05 and diesel futures 3.79% at $3.21 a gallon. The US House approved a resolution to curb the Iran war and Netanyahu left office as Israel’s prime minister; US Central Command reports record volumes of oil leaving the Persian Gulf, according to Reuters. Exxon fell 5.2%.",
-    "pt": "Às 8h57 (Cidade do México) o WTI caía 7,11% para 76,09 dólares, o Brent de fevereiro 6,80% para 84,05 e o diesel em futuros 3,79% para 3,21 dólares por galão. A Câmara dos EUA aprovou uma resolução para frear a guerra com o Irã e Netanyahu deixou o cargo de primeiro-ministro de Israel; o Comando Central dos EUA reporta volumes recordes de petróleo saindo do Golfo Pérsico, segundo a Reuters. A Exxon caía 5,2%."
+    "es": "A las 11:28 CDMX el WTI bajaba 5.88% a 77.09 dólares, el Brent de febrero 5.63% a 85.10 y el diésel en futuros 3.50% a 3.22 dólares por galón. Exxon y Chevron caían 5.2% y la energía era el peor sector del S&P 500, según Reuters.",
+    "en": "At 12:28 p.m. ET WTI was down 5.88% at $77.09, February Brent 5.63% at $85.10 and diesel futures 3.50% at $3.22 a gallon. Exxon and Chevron fell 5.2% and energy was the S&P 500’s worst sector, according to Reuters.",
+    "pt": "Às 11h28 (Cidade do México) o WTI caía 5,88% para 77,09 dólares, o Brent de fevereiro 5,63% para 85,10 e o diesel em futuros 3,50% para 3,22 dólares por galão. Exxon e Chevron caíam 5,2% e a energia era o pior setor do S&P 500, segundo a Reuters."
    },
    "scm": {
-    "es": "Pide recargos de combustible más bajos para enero, con cláusula de revisión si Ormuz vuelve a tensarse.",
-    "en": "Ask for lower fuel surcharges for January, with a review clause if Hormuz tightens again.",
-    "pt": "Peça sobretaxas de combustível menores para janeiro, com cláusula de revisão se Ormuz voltar a se tensionar."
+    "es": "Fija recargos de combustible de enero más bajos, con cláusula de revisión.",
+    "en": "Lock lower January fuel surcharges, with a review clause.",
+    "pt": "Fixe sobretaxas de combustível de janeiro menores, com cláusula de revisão."
    },
    "fuentes": [
+    {
+     "t": "Reuters: Wall Street rebota porque la caída del petróleo impulsa la recuperación de la IA (11 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+    },
     {
      "t": "Reuters: el petróleo cae tras el voto de la Cámara de Representantes para frenar la guerra con Irán y la salida de Netanyahu (11 dic 2026)",
      "u": "https://finance.yahoo.com/energy/articles/oil-falls-us-house-vote-021031005.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (11 dic 2026, 09:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (11 dic 2026, 11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -115,34 +119,34 @@
   {
    "id": "semis",
    "dir": "up",
-   "calor": 2,
+   "calor": 3,
    "mx": false,
    "latam": false,
    "es": "Semiconductores",
    "en": "Semiconductors",
    "pt": "Semicondutores",
    "titular": {
-    "es": "Los chips rebotan 1.4% con Broadcom (+3.7%); Nvidia sigue abajo",
-    "en": "Chips rebound 1.4% with Broadcom (+3.7%); Nvidia stays lower",
-    "pt": "Os chips sobem 1,4% com a Broadcom (+3,7%); a Nvidia segue em queda"
+    "es": "Los chips suben 4%: Broadcom gana 7.4% y Micron más de 6%; las neoclouds siguen cayendo",
+    "en": "Chips rise 4%: Broadcom gains 7.4% and Micron more than 6%; neoclouds keep falling",
+    "pt": "Os chips sobem 4%: a Broadcom ganha 7,4% e a Micron mais de 6%; as neoclouds seguem caindo"
    },
    "x": {
-    "es": "A las 9:07 CDMX el índice de semiconductores subía 1.43% y Broadcom 3.7%, mientras Nvidia bajaba 0.6%; la acción de Nvidia ya cayó cerca de la mitad desde su máximo de octubre, y la empresa dijo que conservará la propiedad de los sistemas de cómputo que opere con socios regionales, según Yahoo Finance.",
-    "en": "At 10:07 a.m. ET the semiconductor index was up 1.43% and Broadcom 3.7%, while Nvidia fell 0.6%; Nvidia’s stock has nearly halved from its October high, and the company said it will retain ownership of computer systems it operates with regional partners, according to Yahoo Finance.",
-    "pt": "Às 9h07 (Cidade do México) o índice de semicondutores subia 1,43% e a Broadcom 3,7%, enquanto a Nvidia caía 0,6%; a ação da Nvidia já caiu quase pela metade desde a máxima de outubro, e a empresa disse que manterá a propriedade dos sistemas de computação que opera com parceiros regionais, segundo o Yahoo Finance."
+    "es": "A las 11:37 CDMX el índice de semiconductores subía 4.02%: Broadcom +7.4%, Micron más de 6% y AMD +3.7%, mientras Nvidia subía 0.8%. CoreWeave, IREN y Nebius caían entre 5.9% y 9.3% por las dudas sobre su financiamiento, según Reuters.",
+    "en": "At 12:37 p.m. ET the semiconductor index was up 4.02%: Broadcom +7.4%, Micron more than 6% and AMD +3.7%, while Nvidia rose 0.8%. CoreWeave, IREN and Nebius fell between 5.9% and 9.3% on doubts about their financing, according to Reuters.",
+    "pt": "Às 11h37 (Cidade do México) o índice de semicondutores subia 4,02%: Broadcom +7,4%, Micron mais de 6% e AMD +3,7%, enquanto a Nvidia subia 0,8%. CoreWeave, IREN e Nebius caíam entre 5,9% e 9,3% por dúvidas sobre seu financiamento, segundo a Reuters."
    },
    "scm": {
-    "es": "Si compras servidores con GPU a través de socios regionales de Nvidia, pregunta cómo cambia el modelo de propiedad y servicio.",
-    "en": "If you buy GPU servers through Nvidia regional partners, ask how the ownership and service model changes.",
-    "pt": "Se você compra servidores com GPU por meio de parceiros regionais da Nvidia, pergunte como muda o modelo de propriedade e serviço."
+    "es": "El rebote de los chips no cambia el riesgo de financiamiento de las neoclouds: si les surtes, pide anticipos.",
+    "en": "The chip rebound does not change neocloud financing risk: if you supply them, ask for down payments.",
+    "pt": "A alta dos chips não muda o risco de financiamento das neoclouds: se você as fornece, peça adiantamentos."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: Wall Street oscila porque la caída del petróleo compensa las dudas sobre la IA; ocho de los 10 mayores bancos de EE. UU., en mercado bajista (11 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+     "t": "Reuters: Wall Street rebota porque la caída del petróleo impulsa la recuperación de la IA (11 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (11 dic 2026, 09:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (11 dic 2026, 11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -188,23 +192,23 @@
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "El cobre baja 1.9% y la plata 2.8%; la minería mexicana cae 1.3% en octubre",
-    "en": "Copper falls 1.9% and silver 2.8%; Mexican mining falls 1.3% in October",
-    "pt": "O cobre cai 1,9% e a prata 2,8%; a mineração mexicana cai 1,3% em outubro"
+    "es": "El cobre baja 1.8% a 5.45 y la plata 1.9%; Grupo México cae 1.4%",
+    "en": "Copper falls 1.8% to $5.45 and silver 1.9%; Grupo México falls 1.4%",
+    "pt": "O cobre cai 1,8% para 5,45 e a prata 1,9%; o Grupo México cai 1,4%"
    },
    "x": {
-    "es": "A las 8:57 CDMX el cobre bajaba 1.87% a 5.45 dólares por libra, la plata 2.76% y el oro 0.77%; Grupo México bajaba 1.5% en la BMV. La minería en México cayó 1.3% anual en octubre, según el INEGI citado por EFE.",
-    "en": "At 9:57 a.m. ET copper was down 1.87% at $5.45 per pound, silver 2.76% and gold 0.77%; Grupo México fell 1.5% on the Mexican exchange. Mining in Mexico fell 1.3% year over year in October, according to INEGI as cited by EFE.",
-    "pt": "Às 8h57 (Cidade do México) o cobre caía 1,87% para 5,45 dólares por libra, a prata 2,76% e o ouro 0,77%; o Grupo México caía 1,5% na bolsa mexicana. A mineração no México caiu 1,3% ao ano em outubro, segundo o INEGI citado pela EFE."
+    "es": "A las 11:27 CDMX el cobre bajaba 1.80% a 5.45 dólares por libra y la plata 1.91% a 43.48; Grupo México bajaba 1.4% en la BMV. La minería en México cayó 1.3% anual en octubre, según el INEGI citado por EFE.",
+    "en": "At 12:27 p.m. ET copper was down 1.80% at $5.45 per pound and silver 1.91% at $43.48; Grupo México fell 1.4% on the Mexican exchange. Mining in Mexico fell 1.3% year over year in October, according to INEGI as cited by EFE.",
+    "pt": "Às 11h27 (Cidade do México) o cobre caía 1,80% para 5,45 dólares por libra e a prata 1,91% para 43,48; o Grupo México caía 1,4% na bolsa mexicana. A mineração no México caiu 1,3% ao ano em outubro, segundo o INEGI citado pela EFE."
    },
    "scm": {
-    "es": "Con el cobre en 5.45, su nivel más bajo de la semana, cotiza el primer trimestre.",
-    "en": "With copper at $5.45, its lowest of the week, request first-quarter quotes.",
-    "pt": "Com o cobre em 5,45, o menor nível da semana, cote o primeiro trimestre."
+    "es": "Con el cobre a la baja, cotiza el primer trimestre.",
+    "en": "With copper falling, request first-quarter quotes.",
+    "pt": "Com o cobre em queda, cote o primeiro trimestre."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (11 dic 2026, 09:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (11 dic 2026, 11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {

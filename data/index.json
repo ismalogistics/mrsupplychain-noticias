@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-11-mediodia-global",
+   "fecha": "2026-12-11",
+   "momento": "mediodia",
+   "mercado": "global",
+   "titular_es": "Wall Street rebota con la caída del petróleo: los chips suben 4% y Broadcom 7%; Exxon y Chevron caen más de 5%",
+   "titular_en": "Wall Street rebounds on falling oil: chips rise 4% and Broadcom 7%; Exxon and Chevron fall more than 5%",
+   "titular_pt": "Wall Street se recupera com a queda do petróleo: os chips sobem 4% e a Broadcom 7%; Exxon e Chevron caem mais de 5%"
+  },
+  {
+   "id": "2026-12-11-mediodia-latam",
+   "fecha": "2026-12-11",
+   "momento": "mediodia",
+   "mercado": "latam",
+   "titular_es": "El peso chileno gana 1.6% y el colombiano 1.3% con el dólar débil; el Ibovespa y el TSX casi sin cambio",
+   "titular_en": "The Chilean peso gains 1.6% and the Colombian 1.3% with a weak dollar; the Ibovespa and TSX are nearly flat",
+   "titular_pt": "O peso chileno ganha 1,6% e o colombiano 1,3% com o dólar fraco; Ibovespa e TSX quase estáveis"
+  },
+  {
+   "id": "2026-12-11-mediodia-mexico",
+   "fecha": "2026-12-11",
+   "momento": "mediodia",
+   "mercado": "mexico",
+   "titular_es": "El peso se fortalece a 19.84 con la caída del petróleo y el dólar; el IPC baja 0.2%",
+   "titular_en": "The peso firms to 19.84 with falling oil and the dollar; the IPC falls 0.2%",
+   "titular_pt": "O peso se fortalece para 19,84 com a queda do petróleo e do dólar; o IPC cai 0,2%"
+  },
+  {
    "id": "2026-12-11-apertura-global",
    "fecha": "2026-12-11",
    "momento": "apertura",
@@ -782,33 +809,6 @@
    "titular_es": "El peso se debilita 1% a 19.72 y el IPC baja 0.6%; hoy rige el FIX de 19.6533 y mañana el de 19.6127",
    "titular_en": "The peso weakens 1% to 19.72 and the IPC falls 0.6%; today the 19.6533 FIX applies and tomorrow the 19.6127 one",
    "titular_pt": "O peso se enfraquece 1% para 19,72 e o IPC cai 0,6%; hoje vale o FIX de 19,6533 e amanhã o de 19,6127"
-  },
-  {
-   "id": "2026-12-03-apertura-global",
-   "fecha": "2026-12-03",
-   "momento": "apertura",
-   "mercado": "global",
-   "titular_es": "El bitcoin se desploma 11% tras la alerta de la NSA sobre el cifrado; Wall Street abre a la baja y el petróleo cae 2.4%",
-   "titular_en": "Bitcoin plunges 11% after the NSA encryption alert; Wall Street opens lower and oil falls 2.4%",
-   "titular_pt": "O bitcoin despenca 11% após o alerta da NSA sobre criptografia; Wall Street abre em queda e o petróleo cai 2,4%"
-  },
-  {
-   "id": "2026-12-03-apertura-latam",
-   "fecha": "2026-12-03",
-   "momento": "apertura",
-   "mercado": "latam",
-   "titular_es": "Las monedas de la región se debilitan con la aversión al riesgo; el Ibovespa baja 0.4% y el oro sube 3%",
-   "titular_en": "Regional currencies weaken on risk aversion; the Ibovespa slips 0.4% and gold rises 3%",
-   "titular_pt": "As moedas da região se enfraquecem com a aversão ao risco; o Ibovespa cai 0,4% e o ouro sobe 3%"
-  },
-  {
-   "id": "2026-12-03-apertura-mexico",
-   "fecha": "2026-12-03",
-   "momento": "apertura",
-   "mercado": "mexico",
-   "titular_es": "El peso se debilita a 19.64 con la aversión al riesgo; el IPC queda plano y hoy rige el FIX de 19.6533",
-   "titular_en": "The peso weakens to 19.64 on risk aversion; the IPC is flat and today the 19.6533 FIX applies",
-   "titular_pt": "O peso se enfraquece para 19,64 com a aversão ao risco; o IPC fica estável e hoje vale o FIX de 19,6533"
   }
  ]
 }
