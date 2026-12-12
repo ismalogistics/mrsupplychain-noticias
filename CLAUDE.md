@@ -1,5 +1,6 @@
 # Portal de Noticias · Mr. Supply Chain® México
 
+- **Redacción impecable (obligatorio, Isma, 11 dic 2026):** antes de publicar cualquier texto (brief, tendencia, especial, newsletter de LinkedIn, post de X o LinkedIn, canal de WhatsApp), lee y cumple **REDACCION.md**: se redacta directamente en español de México natural y profesional, sin calcos del inglés ni coloquialismos, y se hace una revisión completa de ortografía, gramática, sintaxis y puntuación antes de publicar. Sin esa revisión no se publica.
 - Antes de publicar cualquier brief, tendencia o especial, lee y cumple **GUIA-VISUAL.md** (en particular, el campo `esencial` de 3 frases en es/en/pt de cada brief).
 - La marca se escribe siempre "Mr. Supply Chain México". El repo es público: nunca guardes contraseñas, llaves ni datos personales.
 - Hostinger despliega `main` en `public_html/noticias`; la GitHub Action regenera `brief/`, `archivo/`, `feed.xml`, `sitemap.xml`, `data/heatmaps.json` y `data/redes.json`.
