@@ -1,289 +1,301 @@
 {
- "actualizado": "2026-12-13T20:55:00-06:00",
- "momento": "nocturno",
+ "actualizado": "2026-12-14T11:10:57Z",
+ "momento": "premercado",
  "briefs": {
   "global": {
-   "id": "2026-12-13-nocturno-global",
-   "fecha": "2026-12-13",
-   "momento": "nocturno",
+   "id": "2026-12-14-premercado-global",
+   "fecha": "2026-12-14",
+   "momento": "premercado",
    "mercado": "global",
-   "hora": "20:50 CDMX",
+   "hora": "05:09 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "Arranque de semana: los futuros suben 0.6% y Asia rebota; Oracle y Banxico marcan la semana",
+    "titular": "El petróleo rebota 1.4% por un nuevo ataque a un petrolero en Ormuz; Asia sube y los futuros pierden casi toda su ganancia antes de Oracle",
     "esencial": [
-     "A las 20:37 CDMX los futuros del S&P 500 subían 0.65% y los del Nasdaq 100 0.62%, tras una semana en que el S&P 500 perdió 3.2%.",
-     "Los titulares del Golfo del fin de semana apenas movieron el petróleo: el WTI sube 0.74% a 77.77 dólares, todavía en su nivel más bajo desde agosto.",
-     "Para supply chain: con el petróleo cerca de 78 dólares, es buen momento para cerrar recargos de combustible del primer trimestre; vigila a Oracle el lunes por el gasto en centros de datos."
+     "A las 4:59 CDMX el WTI subía 1.40% a 78.28 dólares y el Brent de febrero 1.30% a 85.87, después de que un petrolero se incendió al ser alcanzado por un proyectil en el estrecho de Ormuz, según Reuters.",
+     "El Nikkei cerró con +1.94% y el KOSPI con +1.32% por el rebote de los fabricantes de chips; los futuros del S&P 500 subían 0.22% y los del Nasdaq 100 estaban sin cambio, tras subir cerca de 0.6% el domingo en la noche.",
+     "Para supply chain: el petróleo no se queda abajo mientras sigan los ataques en el Golfo; cierra el recargo de combustible de enero con una cláusula de revisión, no con una tarifa fija."
     ],
     "bloques": [
      {
-      "t": "Arranque de semana",
-      "x": "El viernes el S&P 500 cerró con +0.28% y el Nasdaq con +1.09%, pero en la semana perdieron 3.2% y 2.5%, y el Dow 3.5%. En la sesión extendida del viernes el QQQ subió a 642.46 dólares (cierre: 640.57) y Broadcom a 352.00 (cierre: 350.80). El fin de semana hubo titulares en el Golfo, como un reclamo disputado de Irán sobre minas en Ormuz y otro de los hutíes contra Arabia Saudita, pero el crudo apenas reaccionó. El viernes el Senado avanzó, por 85 votos a 14, una extensión del financiamiento del gobierno hasta el 19 de marzo."
+      "t": "Lo que pasó desde el cierre",
+      "x": "El viernes el S&P 500 cerró con +0.28%, pero perdió 3.2% en la semana, su peor semana desde el 20 de noviembre. El petróleo terminó en su nivel más bajo desde agosto: el WTI cerró en 77.20 dólares (−5.8%) y el Brent de febrero en 84.77 (−6.0%). El fin de semana siguieron los ataques: los hutíes dijeron que atacaron el puerto de Yidda y una estación de bombeo del oleoducto Este-Oeste de Arabia Saudita, y este lunes un petrolero se incendió y derramó carga en Ormuz tras ser alcanzado por un proyectil, según Reuters. La Agencia Internacional de Energía recortó en más de un tercio el excedente de petróleo que espera para 2027."
      },
      {
-      "t": "Primera hora de la semana",
-      "x": "A las 20:37 CDMX los futuros del S&P 500 subían 0.65% a 7,114.75, los del Nasdaq 100 0.62% a 26,485 y los del Dow 0.54%. El WTI subía 0.74% a 77.77 dólares y el Brent 0.83% a 85.47; el cobre subía 1.39% a 5.46 dólares por libra y el oro estaba sin cambio en 3,741.10. El bitcoin subía 0.36% a 47,753 dólares (20:47 CDMX)."
+      "t": "La noche en EE. UU., Asia, Europa y futuros",
+      "x": "La sesión nocturna del domingo arrancó con alzas: a las 20:37 CDMX los futuros del S&P 500 subían 0.65% y los del Nasdaq 100 0.62%, según el brief nocturno, aunque con el poco volumen de la noche. La ganancia se fue diluyendo y a las 4:59 CDMX los del S&P 500 subían 0.22% y los del Nasdaq 100 bajaban 0.04%. En Asia el Nikkei cerró con +1.94% en 58,683.56 y el KOSPI con +1.32% en 5,131.24; el Hang Seng subió 0.47%. En Japón, el índice Tankan de los grandes fabricantes subió a +27 desde +24, su nivel más alto desde 1991 y arriba de los +26 esperados, lo que refuerza la expectativa de un alza del Banco de Japón el viernes. En Europa, a las 4:54 CDMX el Euro Stoxx 50 subía 0.11% y el DAX estaba sin cambio. El oro bajaba 1.13% a 3,701.40 dólares y el bitcoin 1.37% a 46,928."
      },
      {
-      "t": "Asia abre",
-      "x": "A las 20:30 CDMX el Nikkei 225 subía 2.10% a 58,771.65 puntos y el KOSPI de Corea 1.77% a 5,153.73 (20:27 CDMX), con rebote de los fabricantes de chips."
-     },
-     {
-      "t": "Qué vigilar antes del premercado",
-      "x": "El lunes 15 reporta Oracle, una prueba para el gasto en centros de datos financiado con deuda; vence la restricción de venta de unos 303 millones de acciones de Anthropic; Japón publica su encuesta Tankan, y los futuros cambian al contrato de marzo. En la semana deciden Banxico, el BCE y el Banco de Inglaterra (jueves 17) y el Banco de Japón (viernes 18). La sesión nocturna de Nasdaq termina a las 2:55 CDMX y el premercado del portal sale a las 5:07."
+      "t": "Qué se espera hoy",
+      "x": "Wall Street abre a las 8:30 CDMX. Después del cierre reporta Oracle, una prueba para el gasto en centros de datos financiado con deuda. Vence la restricción de venta de unos 303 millones de acciones de Anthropic. El resto de la semana trae los precios al productor (martes), las ventas minoristas (miércoles), las decisiones de Banxico, del BCE y del Banco de Inglaterra (jueves) y la del Banco de Japón (viernes)."
      }
     ],
-    "scm": "Para esta semana: 1) el petróleo cerca de 78 dólares es una oportunidad para cerrar recargos de combustible del primer trimestre; 2) si dependes de proveedores de centros de datos, sigue el reporte de Oracle del lunes para anticipar cambios en pedidos."
+    "scm": "El petróleo rebota 1.4% por los ataques en el Golfo: si vas a cerrar el recargo de combustible de enero, pide una cláusula de revisión quincenal en lugar de una tarifa fija. Si surtes a centros de datos, el reporte de Oracle de esta tarde dará pistas sobre sus pedidos de 2027."
    },
    "en": {
-    "titular": "Start of the week: futures rise 0.6% and Asia rebounds; Oracle and Banxico set the week's tone",
+    "titular": "Oil rebounds 1.4% after a new tanker attack in Hormuz; Asia rises and futures give back almost all their gains before Oracle",
     "esencial": [
-     "At 8:37 p.m. Mexico City time S&P 500 futures were up 0.65% and Nasdaq 100 futures 0.62%, after a week in which the S&P 500 lost 3.2%.",
-     "Weekend Gulf headlines barely moved oil: WTI is up 0.74% at $77.77, still near its lowest level since August.",
-     "For supply chain: with oil near $78, it's a good time to lock in first-quarter fuel surcharges; watch Oracle on Monday for data-center spending."
+     "At 5:59 a.m. ET WTI was up 1.40% at $78.28 and February Brent 1.30% at $85.87, after a tanker caught fire when it was hit by a projectile in the Strait of Hormuz, according to Reuters.",
+     "The Nikkei closed +1.94% and the KOSPI +1.32% on a rebound in chipmakers; S&P 500 futures were up 0.22% and Nasdaq 100 futures flat, after rising about 0.6% on Sunday night.",
+     "For supply chain: oil will not stay low while attacks continue in the Gulf; close January’s fuel surcharge with a review clause, not a fixed rate."
     ],
     "bloques": [
      {
-      "t": "Start of the week",
-      "x": "On Friday the S&P 500 closed up 0.28% and the Nasdaq up 1.09%, but for the week they lost 3.2% and 2.5%, and the Dow 3.5%. In Friday's extended session QQQ rose to $642.46 (close: $640.57) and Broadcom to $352.00 (close: $350.80). The weekend brought Gulf headlines, such as a disputed Iranian claim about mines in Hormuz and a Houthi claim against Saudi Arabia, but crude barely reacted. On Friday the Senate advanced, 85 to 14, an extension of government funding through March 19."
+      "t": "What happened since the close",
+      "x": "On Friday the S&P 500 closed +0.28% but lost 3.2% for the week, its worst week since November 20. Oil ended at its lowest since August: WTI settled at $77.20 (−5.8%) and February Brent at $84.77 (−6.0%). Attacks continued over the weekend: the Houthis said they struck the port of Jeddah and a pumping station on Saudi Arabia’s East-West pipeline, and on Monday a tanker caught fire and leaked cargo in Hormuz after being hit by a projectile, according to Reuters. The International Energy Agency cut its expected 2027 oil surplus by more than a third."
      },
      {
-      "t": "First hour of the week",
-      "x": "At 8:37 p.m. Mexico City time S&P 500 futures were up 0.65% at 7,114.75, Nasdaq 100 futures 0.62% at 26,485 and Dow futures 0.54%. WTI rose 0.74% to $77.77 and Brent 0.83% to $85.47; copper rose 1.39% to $5.46 a pound and gold was flat at $3,741.10. Bitcoin rose 0.36% to $47,753 (8:47 p.m.)."
+      "t": "The night in the US, Asia, Europe and futures",
+      "x": "Sunday’s overnight session started strong: at 9:37 p.m. ET S&P 500 futures were up 0.65% and Nasdaq 100 futures 0.62%, according to the overnight brief, though on thin overnight volume. The gain faded, and at 5:59 a.m. ET S&P 500 futures were up 0.22% and Nasdaq 100 futures down 0.04%. In Asia the Nikkei closed +1.94% at 58,683.56 and the KOSPI +1.32% at 5,131.24; the Hang Seng rose 0.47%. In Japan, the Tankan index for large manufacturers rose to +27 from +24, its highest since 1991 and above the +26 expected, reinforcing expectations of a Bank of Japan hike on Friday. In Europe, at 5:54 a.m. ET the Euro Stoxx 50 was up 0.11% and the DAX was flat. Gold fell 1.13% to $3,701.40 and bitcoin 1.37% to $46,928."
      },
      {
-      "t": "Asia opens",
-      "x": "At 8:30 p.m. Mexico City time the Nikkei 225 was up 2.10% at 58,771.65 and Korea's KOSPI 1.77% at 5,153.73 (8:27 p.m.), with chipmakers rebounding."
-     },
-     {
-      "t": "What to watch before pre-market",
-      "x": "On Monday the 15th Oracle reports, a test for debt-funded data-center spending; the lockup on about 303 million Anthropic shares expires; Japan publishes its Tankan survey, and futures roll to the March contract. This week Banxico, the ECB and the Bank of England decide (Thursday the 17th) and the Bank of Japan (Friday the 18th). Nasdaq's overnight session ends at 3:55 a.m. ET and the portal's pre-market brief comes out at 5:07 a.m. Mexico City time."
+      "t": "What to expect today",
+      "x": "Wall Street opens at 9:30 a.m. ET. After the close Oracle reports, a test for debt-financed data center spending. The sale restriction on about 303 million Anthropic shares expires. The rest of the week brings producer prices (Tuesday), retail sales (Wednesday), decisions from Banxico, the ECB and the Bank of England (Thursday) and the Bank of Japan (Friday)."
      }
     ],
-    "scm": "For this week: 1) oil near $78 is an opportunity to lock in first-quarter fuel surcharges; 2) if you rely on data-center suppliers, follow Oracle's report on Monday to anticipate order changes."
+    "scm": "Oil rebounds 1.4% on attacks in the Gulf: if you are closing January’s fuel surcharge, ask for a biweekly review clause instead of a fixed rate. If you supply data centers, Oracle’s report this afternoon will offer clues about its 2027 orders."
    },
    "pt": {
-    "titular": "Início da semana: futuros sobem 0,6% e a Ásia se recupera; Oracle e Banxico marcam a semana",
+    "titular": "O petróleo sobe 1,4% após novo ataque a um petroleiro em Ormuz; a Ásia sobe e os futuros devolvem quase todo o ganho antes da Oracle",
     "esencial": [
-     "Às 20h37 da Cidade do México os futuros do S&P 500 subiam 0,65% e os do Nasdaq 100 0,62%, após uma semana em que o S&P 500 perdeu 3,2%.",
-     "As manchetes do Golfo no fim de semana quase não mexeram no petróleo: o WTI sobe 0,74% a US$ 77,77, ainda perto do menor nível desde agosto.",
-     "Para supply chain: com o petróleo perto de US$ 78, é um bom momento para fechar sobretaxas de combustível do primeiro trimestre; acompanhe a Oracle na segunda pelo gasto em data centers."
+     "Às 4h59 (Cidade do México) o WTI subia 1,40% para 78,28 dólares e o Brent de fevereiro 1,30% para 85,87, depois que um petroleiro pegou fogo ao ser atingido por um projétil no estreito de Ormuz, segundo a Reuters.",
+     "O Nikkei fechou com +1,94% e o KOSPI com +1,32% pela recuperação dos fabricantes de chips; os futuros do S&P 500 subiam 0,22% e os do Nasdaq 100 estavam estáveis, após subir cerca de 0,6% no domingo à noite.",
+     "Para supply chain: o petróleo não fica baixo enquanto continuarem os ataques no Golfo; feche a sobretaxa de combustível de janeiro com cláusula de revisão, não com tarifa fixa."
     ],
     "bloques": [
      {
-      "t": "Início da semana",
-      "x": "Na sexta o S&P 500 fechou com +0,28% e o Nasdaq com +1,09%, mas na semana perderam 3,2% e 2,5%, e o Dow 3,5%. Na sessão estendida de sexta o QQQ subiu a US$ 642,46 (fechamento: US$ 640,57) e a Broadcom a US$ 352,00 (fechamento: US$ 350,80). O fim de semana trouxe manchetes do Golfo, como uma alegação contestada do Irã sobre minas em Ormuz e outra dos houthis contra a Arábia Saudita, mas o petróleo quase não reagiu. Na sexta o Senado avançou, por 85 votos a 14, uma extensão do financiamento do governo até 19 de março."
+      "t": "O que aconteceu desde o fechamento",
+      "x": "Na sexta o S&P 500 fechou com +0,28%, mas perdeu 3,2% na semana, a pior semana desde 20 de novembro. O petróleo terminou no menor nível desde agosto: o WTI fechou em 77,20 dólares (−5,8%) e o Brent de fevereiro em 84,77 (−6,0%). Os ataques continuaram no fim de semana: os houthis disseram ter atacado o porto de Jidá e uma estação de bombeamento do oleoduto Leste-Oeste da Arábia Saudita, e nesta segunda um petroleiro pegou fogo e vazou carga em Ormuz após ser atingido por um projétil, segundo a Reuters. A Agência Internacional de Energia cortou em mais de um terço o excedente de petróleo que espera para 2027."
      },
      {
-      "t": "Primeira hora da semana",
-      "x": "Às 20h37 da Cidade do México os futuros do S&P 500 subiam 0,65% a 7.114,75, os do Nasdaq 100 0,62% a 26.485 e os do Dow 0,54%. O WTI subia 0,74% a US$ 77,77 e o Brent 0,83% a US$ 85,47; o cobre subia 1,39% a US$ 5,46 por libra e o ouro estava estável em US$ 3.741,10. O bitcoin subia 0,36% a US$ 47.753 (20h47)."
+      "t": "A noite nos EUA, Ásia, Europa e futuros",
+      "x": "A sessão noturna de domingo começou forte: às 20h37 (Cidade do México) os futuros do S&P 500 subiam 0,65% e os do Nasdaq 100 0,62%, segundo o brief noturno, embora com o pouco volume da noite. O ganho foi se diluindo e às 4h59 os do S&P 500 subiam 0,22% e os do Nasdaq 100 caíam 0,04%. Na Ásia o Nikkei fechou com +1,94% em 58.683,56 e o KOSPI com +1,32% em 5.131,24; o Hang Seng subiu 0,47%. No Japão, o índice Tankan dos grandes fabricantes subiu para +27, de +24, o maior nível desde 1991 e acima dos +26 esperados, o que reforça a expectativa de alta do Banco do Japão na sexta. Na Europa, às 4h54 o Euro Stoxx 50 subia 0,11% e o DAX estava estável. O ouro caía 1,13% para 3.701,40 dólares e o bitcoin 1,37% para 46.928."
      },
      {
-      "t": "A Ásia abre",
-      "x": "Às 20h30 da Cidade do México o Nikkei 225 subia 2,10% a 58.771,65 pontos e o KOSPI da Coreia 1,77% a 5.153,73 (20h27), com recuperação dos fabricantes de chips."
-     },
-     {
-      "t": "O que vigiar antes do pré-mercado",
-      "x": "Na segunda, dia 15, a Oracle reporta, um teste para o gasto em data centers financiado com dívida; vence o lockup de cerca de 303 milhões de ações da Anthropic; o Japão publica a pesquisa Tankan, e os futuros passam ao contrato de março. Na semana decidem o Banxico, o BCE e o Banco da Inglaterra (quinta, 17) e o Banco do Japão (sexta, 18). A sessão noturna da Nasdaq termina às 2h55 da Cidade do México e o pré-mercado do portal sai às 5h07."
+      "t": "O que se espera hoje",
+      "x": "Wall Street abre às 8h30 (Cidade do México). Depois do fechamento a Oracle divulga resultados, um teste para o gasto em data centers financiado com dívida. Vence a restrição de venda de cerca de 303 milhões de ações da Anthropic. O resto da semana traz os preços ao produtor (terça), as vendas no varejo (quarta), as decisões do Banxico, do BCE e do Banco da Inglaterra (quinta) e a do Banco do Japão (sexta)."
      }
     ],
-    "scm": "Para esta semana: 1) o petróleo perto de US$ 78 é uma oportunidade para fechar sobretaxas de combustível do primeiro trimestre; 2) se depende de fornecedores de data centers, acompanhe o relatório da Oracle na segunda para antecipar mudanças nos pedidos."
+    "scm": "O petróleo sobe 1,4% pelos ataques no Golfo: se vai fechar a sobretaxa de combustível de janeiro, peça cláusula de revisão quinzenal em vez de tarifa fixa. Se você fornece a data centers, o resultado da Oracle desta tarde dará pistas sobre seus pedidos de 2027."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: futuros, divisas, materias primas, Asia y sesión extendida del viernes (11–13 dic 2026)",
+     "t": "Reuters: el petróleo rebota desde su mínimo de cuatro meses por nuevos ataques en Medio Oriente (14 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-rebounds-four-month-lows-015306861.html"
+    },
+    {
+     "t": "Yahoo Finance: los futuros de Wall Street titubean con la IA en la mira; Oracle reporta hoy (14 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html"
+    },
+    {
+     "t": "Reuters: las bolsas europeas suben con bancos y automotrices; Puma cae (14 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-open-higher-strength-083245043.html"
+    },
+    {
+     "t": "Piq: la confianza de los grandes fabricantes de Japón sube a +27 en el Tankan, máximo desde 1991 (14 dic 2026)",
+     "u": "https://piqmarkets.com/story/japan-big-manufacturers-sentiment-hits-27-highest-since-1991-boj-survey-shows"
+    },
+    {
+     "t": "Newsquawk: el Tankan del Banco de Japón, en su nivel más alto desde 1991 (14 dic 2026)",
+     "u": "https://www.newsquawk.com/headlines/boj-tankan-noted-large-manufacturers-sentiment-at-its-highest-since-may1991-while-small-manufacturers-and-nonmanufacturers-indices-were-at-the-highest-since-august-1991"
+    },
+    {
+     "t": "PreMarket Daily: Oracle, petróleo en 77 dólares y futuros del S&P 500 (14 dic 2026)",
+     "u": "https://premarketdaily.com/2026/12/14/oracle-earnings-test-ai-trade-while-crude-oils-collapse-lifts-futures/"
+    },
+    {
+     "t": "Mr. Supply Chain México: brief nocturno del 13 dic 2026",
+     "u": "https://mrsupplychain.ai/noticias/brief/2026-12-13-nocturno-global/"
+    },
+    {
+     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (14 dic 2026, 04:54–05:09 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
-    },
-    {
-     "t": "CNBC: los futuros suben tras una semana de pérdidas (13 dic 2026)",
-     "u": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
-    },
-    {
-     "t": "Yahoo Finance: los futuros suben antes del reporte de Oracle (13 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-oracle-earnings-011304656.html"
-    },
-    {
-     "t": "The Company Chronicle: The Nightcap, el petróleo apenas sube tras los titulares del Golfo (13 dic 2026)",
-     "u": "https://thecompanychronicle.com/story/the-nightcap-december-13-2026"
-    },
-    {
-     "t": "NPR/WUNC: el Senado avanza la extensión del financiamiento al 19 de marzo (11 dic 2026)",
-     "u": "https://www.wunc.org/news/2026-12-11/senate-inches-closer-on-vote-to-avoid-an-end-of-day-government-shutdown"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-13-nocturno-latam",
-   "fecha": "2026-12-13",
-   "momento": "nocturno",
+   "id": "2026-12-14-premercado-latam",
+   "fecha": "2026-12-14",
+   "momento": "premercado",
    "mercado": "latam",
-   "hora": "20:50 CDMX",
+   "hora": "05:09 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "Monedas de la región estables al arrancar la semana; el cobre sube 1.4%",
+    "titular": "El cobre baja 1.7% y el peso chileno se debilita en la madrugada; el petróleo rebota y ayuda a Brasil, Colombia y Canadá",
     "esencial": [
-     "A las 20:23 CDMX el dólar estaba en 5.74 reales y a las 20:46 CDMX en 3,483.28 pesos colombianos, casi sin cambio.",
-     "El cobre sube 1.39% a 5.46 dólares por libra y el Brent 0.83% a 85.47 en la noche.",
-     "Para supply chain: con monedas estables y el petróleo bajo, buena semana para cerrar precios con proveedores de la región antes de los bancos centrales del jueves."
+     "El viernes el Ibovespa cerró con −0.24% en 165,174.38 puntos y el S&P/TSX de Canadá con −0.38% en 34,711.97.",
+     "A las 5:08 CDMX el dólar subía 0.44% a 1,027.09 pesos chilenos, mientras el real (5.74) y el peso colombiano (3,483.28) estaban casi sin cambio; el cobre bajaba 1.72% a 5.37 dólares por libra.",
+     "Para supply chain: con el cobre a la baja, es buen momento para pedir cotizaciones de cobre, cable y componentes eléctricos del primer trimestre."
     ],
     "bloques": [
      {
-      "t": "Monedas en la noche",
-      "x": "A las 20:23 CDMX el dólar estaba en 5.74 reales y a las 20:46 CDMX en 3,483.28 pesos colombianos, ambos casi sin cambio frente al viernes. El peso chileno no tiene cotización nueva desde el viernes, cuando el dólar cerró en 1,022.58. El peso mexicano estaba en 19.86 a las 20:47 CDMX."
+      "t": "Lo que pasó desde el cierre",
+      "x": "El viernes el Ibovespa cerró con −0.24% en 165,174.38 puntos y el S&P/TSX con −0.38% en 34,711.97; en la semana el Ibovespa perdió 3.0% y el TSX 2.1%. En la madrugada, a las 5:08 CDMX, el dólar subía 0.44% a 1,027.09 pesos chilenos y 0.08% a 1.44 dólares canadienses; estaba casi sin cambio en 5.74 reales (5:00 CDMX) y en 3,483.28 pesos colombianos (5:01 CDMX)."
      },
      {
       "t": "Contexto",
-      "x": "La semana pasada el dólar se fortaleció con el alza de la Fed y la inflación de EE. UU., pero el viernes las monedas de la región se recuperaron con la caída del petróleo. En la noche el cobre sube 1.39% a 5.46 dólares por libra y el Brent 0.83% a 85.47 (20:37 CDMX), un respiro para Chile y Perú."
+      "x": "El cobre bajaba 1.72% a 5.37 dólares por libra (4:59 CDMX), después de subir en la noche del domingo, y la plata 2.12%, lo que pesa sobre Chile y Perú. En cambio, el rebote del petróleo (Brent +1.30% a 85.87) ayuda a las petroleras de Brasil, Colombia y Canadá. El índice dólar subía 0.22%."
      },
      {
-      "t": "Qué se espera en la semana",
-      "x": "El jueves 17 deciden Banxico, el BCE y el Banco de Inglaterra, y el viernes 18 el Banco de Japón. En EE. UU. salen las ventas minoristas el miércoles 16."
+      "t": "Qué se espera hoy",
+      "x": "La B3 de Brasil abre a las 7:00 CDMX y la Bolsa de Toronto a las 8:30 CDMX. En la semana deciden Banxico (jueves 17) y el Banco de Japón (viernes 18), y en EE. UU. salen las ventas minoristas el miércoles 16."
      }
     ],
-    "scm": "Para esta semana: 1) aprovecha monedas estables para cerrar precios con proveedores de Brasil, Colombia y Chile antes del jueves; 2) fija tarifas de flete con el petróleo cerca de su nivel más bajo desde agosto."
+    "scm": "Con el cobre 1.7% abajo, pide cotizaciones de cobre, cable y componentes eléctricos del primer trimestre. Si tienes pagos en pesos chilenos, el dólar subió en la madrugada; compara con el cierre del viernes (1,022.58) antes de cerrarlos."
    },
    "en": {
-    "titular": "Regional currencies steady at the start of the week; copper rises 1.4%",
+    "titular": "Copper falls 1.7% and the Chilean peso weakens overnight; the oil rebound helps Brazil, Colombia and Canada",
     "esencial": [
-     "At 8:23 p.m. Mexico City time the dollar stood at 5.74 reais and at 8:46 p.m. at 3,483.28 Colombian pesos, nearly unchanged.",
-     "Copper is up 1.39% at $5.46 a pound and Brent 0.83% at $85.47 overnight.",
-     "For supply chain: with stable currencies and low oil, a good week to lock in prices with regional suppliers before Thursday's central banks."
+     "On Friday the Ibovespa closed −0.24% at 165,174.38 points and Canada's S&P/TSX −0.38% at 34,711.97.",
+     "At 5:08 a.m. Mexico City time the dollar was up 0.44% at 1,027.09 Chilean pesos, while the real (5.74) and the Colombian peso (3,483.28) were nearly unchanged; copper fell 1.72% to $5.37 per pound.",
+     "For supply chain: with copper falling, it is a good time to request first-quarter quotes for copper, cable and electrical components."
     ],
     "bloques": [
      {
-      "t": "Currencies overnight",
-      "x": "At 8:23 p.m. Mexico City time the dollar stood at 5.74 reais and at 8:46 p.m. at 3,483.28 Colombian pesos, both nearly unchanged from Friday. The Chilean peso has no new quote since Friday, when the dollar closed at 1,022.58. The Mexican peso was at 19.86 at 8:47 p.m."
+      "t": "What happened since the close",
+      "x": "On Friday the Ibovespa closed −0.24% at 165,174.38 points and the S&P/TSX −0.38% at 34,711.97; for the week the Ibovespa lost 3.0% and the TSX 2.1%. Overnight, at 6:08 a.m. ET, the dollar was up 0.44% at 1,027.09 Chilean pesos and 0.08% at 1.44 Canadian dollars; it was nearly unchanged at 5.74 reais (6:00 a.m. ET) and 3,483.28 Colombian pesos (6:01 a.m. ET)."
      },
      {
       "t": "Context",
-      "x": "Last week the dollar strengthened on the Fed hike and US inflation, but on Friday the region's currencies recovered as oil fell. Overnight copper is up 1.39% at $5.46 a pound and Brent 0.83% at $85.47 (8:37 p.m.), a breather for Chile and Peru."
+      "x": "Copper fell 1.72% to $5.37 per pound (5:59 a.m. ET), after rising on Sunday night, and silver 2.12%, which weighs on Chile and Peru. On the other hand, the oil rebound (Brent +1.30% at $85.87) helps oil companies in Brazil, Colombia and Canada. The dollar index rose 0.22%."
      },
      {
-      "t": "What to expect this week",
-      "x": "On Thursday the 17th Banxico, the ECB and the Bank of England decide, and on Friday the 18th the Bank of Japan. US retail sales come out on Wednesday the 16th."
+      "t": "What to expect today",
+      "x": "Brazil’s B3 opens at 8:00 a.m. ET and the Toronto Stock Exchange at 9:30 a.m. ET. This week Banxico (Thursday the 17th) and the Bank of Japan (Friday the 18th) decide, and US retail sales come out on Wednesday the 16th."
      }
     ],
-    "scm": "For this week: 1) use stable currencies to lock in prices with suppliers in Brazil, Colombia and Chile before Thursday; 2) lock in freight rates with oil near its lowest level since August."
+    "scm": "With copper 1.7% lower, request first-quarter quotes for copper, cable and electrical components. If you have payments in Chilean pesos, the dollar rose overnight; compare with Friday’s close (1,022.58) before closing them."
    },
    "pt": {
-    "titular": "Moedas da região estáveis no início da semana; o cobre sobe 1,4%",
+    "titular": "O cobre cai 1,7% e o peso chileno enfraquece na madrugada; a alta do petróleo ajuda Brasil, Colômbia e Canadá",
     "esencial": [
-     "Às 20h23 da Cidade do México o dólar estava em 5,74 reais e às 20h46 em 3.483,28 pesos colombianos, quase sem mudança.",
-     "O cobre sobe 1,39% a US$ 5,46 por libra e o Brent 0,83% a US$ 85,47 à noite.",
-     "Para supply chain: com moedas estáveis e petróleo baixo, boa semana para fechar preços com fornecedores da região antes dos bancos centrais de quinta."
+     "Na sexta o Ibovespa fechou com −0,24% em 165.174,38 pontos e o S&P/TSX do Canadá com −0,38% em 34.711,97.",
+     "Às 5h08 (Cidade do México) o dólar subia 0,44% para 1.027,09 pesos chilenos, enquanto o real (5,74) e o peso colombiano (3.483,28) estavam quase estáveis; o cobre caía 1,72% para 5,37 dólares por libra.",
+     "Para supply chain: com o cobre em queda, é um bom momento para pedir cotações de cobre, cabos e componentes elétricos do primeiro trimestre."
     ],
     "bloques": [
      {
-      "t": "Moedas durante a noite",
-      "x": "Às 20h23 da Cidade do México o dólar estava em 5,74 reais e às 20h46 em 3.483,28 pesos colombianos, ambos quase sem mudança frente à sexta. O peso chileno não tem cotação nova desde sexta, quando o dólar fechou em 1.022,58. O peso mexicano estava em 19,86 às 20h47."
+      "t": "O que aconteceu desde o fechamento",
+      "x": "Na sexta o Ibovespa fechou com −0,24% em 165.174,38 pontos e o S&P/TSX com −0,38% em 34.711,97; na semana o Ibovespa perdeu 3,0% e o TSX 2,1%. Na madrugada, às 5h08 (Cidade do México), o dólar subia 0,44% para 1.027,09 pesos chilenos e 0,08% para 1,44 dólar canadense; estava quase estável em R$ 5,74 (5h00) e em 3.483,28 pesos colombianos (5h01)."
      },
      {
       "t": "Contexto",
-      "x": "Na semana passada o dólar se fortaleceu com a alta do Fed e a inflação dos EUA, mas na sexta as moedas da região se recuperaram com a queda do petróleo. À noite o cobre sobe 1,39% a US$ 5,46 por libra e o Brent 0,83% a US$ 85,47 (20h37), um alívio para Chile e Peru."
+      "x": "O cobre caía 1,72% para 5,37 dólares por libra (4h59), depois de subir na noite de domingo, e a prata 2,12%, o que pesa sobre Chile e Peru. Por outro lado, a alta do petróleo (Brent +1,30% a 85,87) ajuda as petroleiras do Brasil, da Colômbia e do Canadá. O índice do dólar subia 0,22%."
      },
      {
-      "t": "O que se espera na semana",
-      "x": "Na quinta, dia 17, decidem o Banxico, o BCE e o Banco da Inglaterra, e na sexta, dia 18, o Banco do Japão. Nos EUA saem as vendas no varejo na quarta, dia 16."
+      "t": "O que se espera hoje",
+      "x": "A B3 abre às 10h (Brasília) e a Bolsa de Toronto às 8h30 (Cidade do México). Na semana decidem o Banxico (quinta 17) e o Banco do Japão (sexta 18), e nos EUA saem as vendas no varejo na quarta 16."
      }
     ],
-    "scm": "Para esta semana: 1) aproveite moedas estáveis para fechar preços com fornecedores do Brasil, da Colômbia e do Chile antes de quinta; 2) fixe tarifas de frete com o petróleo perto do menor nível desde agosto."
+    "scm": "Com o cobre 1,7% abaixo, peça cotações de cobre, cabos e componentes elétricos do primeiro trimestre. Se você tem pagamentos em pesos chilenos, o dólar subiu na madrugada; compare com o fechamento de sexta (1.022,58) antes de fechá-los."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: futuros, divisas, materias primas, Asia y sesión extendida del viernes (11–13 dic 2026)",
+     "t": "Reuters: el petróleo rebota desde su mínimo de cuatro meses por nuevos ataques en Medio Oriente (14 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-rebounds-four-month-lows-015306861.html"
+    },
+    {
+     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (14 dic 2026, 04:54–05:09 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
-     "t": "The Company Chronicle: The Nightcap (13 dic 2026)",
-     "u": "https://thecompanychronicle.com/story/the-nightcap-december-13-2026"
+     "t": "Mr. Supply Chain México: mapa de calor de América",
+     "u": "https://mrsupplychain.ai/noticias/"
     }
    ]
   },
   "mexico": {
-   "id": "2026-12-13-nocturno-mexico",
-   "fecha": "2026-12-13",
-   "momento": "nocturno",
+   "id": "2026-12-14-premercado-mexico",
+   "fecha": "2026-12-14",
+   "momento": "premercado",
    "mercado": "mexico",
-   "hora": "20:50 CDMX",
+   "hora": "05:09 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "El peso arranca la semana en 19.86; Banxico decide el jueves 17",
+    "titular": "El peso se debilita a 19.94 en la madrugada con el dólar más fuerte; hoy rige el FIX de 19.8703 y Banxico decide el jueves",
     "esencial": [
-     "A las 20:47 CDMX el dólar subía 0.23% a 19.86 pesos, tras cerrar el viernes en 19.83.",
-     "Los futuros de Wall Street suben y Asia rebota, lo que da un mejor arranque para el IPC, que perdió 3.4% la semana pasada.",
-     "Para supply chain: mañana rige el FIX de 19.8703; con Banxico el jueves, escalona los pagos en dólares de la semana."
+     "A las 5:09 CDMX el dólar subía 0.65% a 19.94 pesos, con el índice dólar arriba 0.22%; el viernes el peso cerró en 19.83 y el S&P/BMV IPC en 69,131.93 (−0.53%).",
+     "Hoy rige para pagos el FIX de 19.8703 y mañana el de 19.9222, según El Universal; el jueves 17 Banxico decide su tasa, hoy en 6.25%.",
+     "Para supply chain: el FIX de hoy (19.8703) está unos 7 centavos abajo del mercado de la madrugada; si tienes pagos en dólares esta semana, conviene adelantarlos hoy."
     ],
     "bloques": [
      {
-      "t": "Peso en la noche",
-      "x": "A las 20:47 CDMX el dólar subía 0.23% a 19.86 pesos, con el índice dólar (DXY) sin cambio en 105.50. El viernes el peso cerró en 19.83 después de haber pasado de 20 el jueves."
+      "t": "Lo que pasó desde el cierre",
+      "x": "El viernes el S&P/BMV IPC cerró con −0.53% en 69,131.93 puntos y perdió 3.4% en la semana. El peso cerró en 19.83 por dólar. El domingo en la noche el dólar abrió en 19.86 pesos (20:47 CDMX) y a las 5:09 CDMX subía 0.65% a 19.94, mientras el índice dólar subía 0.22% a 105.73."
      },
      {
-      "t": "Qué pega mañana al peso y al IPC",
-      "x": "Los futuros del S&P 500 suben 0.65% y Asia rebota (20:37 CDMX), un mejor arranque para el IPC, que perdió 3.4% la semana pasada y cerró el viernes en 69,131.93. El cobre sube 1.39%, bueno para Grupo México, y el WTI sigue en 77.77 dólares, lo que alivia los costos de combustible."
+      "t": "Contexto",
+      "x": "El dólar se fortalece frente al euro (1.0764 por euro, −0.25%) y al yen antes de una semana con decisiones del BCE, el Banco de Inglaterra y el Banco de Japón. El petróleo rebota 1.4% por los ataques en el Golfo y el cobre baja 1.72% a 5.37 dólares por libra, lo que puede pesar en Grupo México. Los futuros del S&P 500 suben 0.22%."
      },
      {
-      "t": "Agenda local",
-      "x": "El lunes 14 rige para pagos el FIX de 19.8703 y el martes el de 19.9222. El jueves 17 Banxico decide su tasa, hoy en 6.25%, después de que la Fed subió la suya a 4.00%–4.25%."
+      "t": "Qué se espera hoy",
+      "x": "Hoy rige para pagos el FIX de 19.8703 y mañana el de 19.9222. La BMV abre a las 8:30 CDMX. El jueves 17 Banxico anuncia su decisión de tasa, hoy en 6.25%, después de que la Fed subió la suya a 4.00%–4.25%."
      }
     ],
-    "scm": "Para esta semana: 1) escalona los pagos en dólares antes y después de Banxico del jueves; 2) aprovecha el diésel más barato por el petróleo bajo para revisar tarifas de flete con transportistas."
+    "scm": "Si tienes pagos en dólares esta semana, hoy rige el FIX más bajo de los próximos dos días (19.8703), por debajo del mercado de la madrugada (19.94). Evita concentrar compras grandes el jueves, día de la decisión de Banxico."
    },
    "en": {
-    "titular": "The peso starts the week at 19.86; Banxico decides on Thursday the 17th",
+    "titular": "The peso weakens to 19.94 overnight on a stronger dollar; the 19.8703 FIX applies today and Banxico decides Thursday",
     "esencial": [
-     "At 8:47 p.m. Mexico City time the dollar rose 0.23% to 19.86 pesos, after closing Friday at 19.83.",
-     "Wall Street futures are up and Asia is rebounding, a better start for the IPC, which lost 3.4% last week.",
-     "For supply chain: tomorrow the 19.8703 FIX applies; with Banxico on Thursday, stagger this week's dollar payments."
+     "At 5:09 a.m. Mexico City time the dollar was up 0.65% at 19.94 pesos, with the dollar index up 0.22%; on Friday the peso closed at 19.83 and the S&P/BMV IPC at 69,131.93 (−0.53%).",
+     "The 19.8703 FIX applies to payments today and the 19.9222 one tomorrow, according to El Universal; on Thursday the 17th Banxico decides its rate, now 6.25%.",
+     "For supply chain: today’s FIX (19.8703) is about 7 cents below the overnight market; if you have dollar payments this week, it makes sense to move them up to today."
     ],
     "bloques": [
      {
-      "t": "Peso overnight",
-      "x": "At 8:47 p.m. Mexico City time the dollar rose 0.23% to 19.86 pesos, with the dollar index (DXY) flat at 105.50. On Friday the peso closed at 19.83 after crossing 20 on Thursday."
+      "t": "What happened since the close",
+      "x": "On Friday the S&P/BMV IPC closed −0.53% at 69,131.93 points and lost 3.4% for the week. The peso closed at 19.83 per dollar. On Sunday night the dollar opened at 19.86 pesos (8:47 p.m. Mexico City time) and at 5:09 a.m. it was up 0.65% at 19.94, while the dollar index rose 0.22% to 105.73."
      },
      {
-      "t": "What hits the peso and the IPC tomorrow",
-      "x": "S&P 500 futures are up 0.65% and Asia is rebounding (8:37 p.m.), a better start for the IPC, which lost 3.4% last week and closed Friday at 69,131.93. Copper is up 1.39%, good for Grupo México, and WTI holds at $77.77, easing fuel costs."
+      "t": "Context",
+      "x": "The dollar is strengthening against the euro (1.0764 per euro, −0.25%) and the yen ahead of a week with decisions from the ECB, the Bank of England and the Bank of Japan. Oil rebounds 1.4% on attacks in the Gulf and copper falls 1.72% to $5.37 per pound, which may weigh on Grupo México. S&P 500 futures are up 0.22%."
      },
      {
-      "t": "Local calendar",
-      "x": "On Monday the 14th the 19.8703 FIX applies to payments, and Tuesday's is 19.9222. On Thursday the 17th Banxico decides its rate, now 6.25%, after the Fed raised its own to 4.00%–4.25%."
+      "t": "What to expect today",
+      "x": "The 19.8703 FIX applies to payments today and the 19.9222 one tomorrow. The Mexican exchange opens at 8:30 a.m. Mexico City time. On Thursday the 17th Banxico announces its rate decision, now 6.25%, after the Fed raised its rate to 4.00%–4.25%."
      }
     ],
-    "scm": "For this week: 1) stagger dollar payments before and after Banxico on Thursday; 2) use cheaper diesel from low oil prices to review freight rates with carriers."
+    "scm": "If you have dollar payments this week, today the lowest FIX of the next two days applies (19.8703), below the overnight market (19.94). Avoid concentrating large purchases on Thursday, the day of Banxico’s decision."
    },
    "pt": {
-    "titular": "O peso começa a semana em 19,86; o Banxico decide na quinta, dia 17",
+    "titular": "O peso enfraquece para 19,94 na madrugada com o dólar mais forte; hoje vale o FIX de 19,8703 e o Banxico decide na quinta",
     "esencial": [
-     "Às 20h47 da Cidade do México o dólar subia 0,23% a 19,86 pesos, após fechar a sexta em 19,83.",
-     "Os futuros de Wall Street sobem e a Ásia se recupera, um início melhor para o IPC, que perdeu 3,4% na semana passada.",
-     "Para supply chain: amanhã vale o FIX de 19,8703; com o Banxico na quinta, escalone os pagamentos em dólares da semana."
+     "Às 5h09 (Cidade do México) o dólar subia 0,65% para 19,94 pesos, com o índice do dólar em alta de 0,22%; na sexta o peso fechou em 19,83 e o S&P/BMV IPC em 69.131,93 (−0,53%).",
+     "Hoje vale para pagamentos o FIX de 19,8703 e amanhã o de 19,9222, segundo El Universal; na quinta 17 o Banxico decide sua taxa, hoje em 6,25%.",
+     "Para supply chain: o FIX de hoje (19,8703) está cerca de 7 centavos abaixo do mercado da madrugada; se você tem pagamentos em dólares nesta semana, convém antecipá-los para hoje."
     ],
     "bloques": [
      {
-      "t": "Peso durante a noite",
-      "x": "Às 20h47 da Cidade do México o dólar subia 0,23% a 19,86 pesos, com o índice dólar (DXY) estável em 105,50. Na sexta o peso fechou em 19,83 depois de passar de 20 na quinta."
+      "t": "O que aconteceu desde o fechamento",
+      "x": "Na sexta o S&P/BMV IPC fechou com −0,53% em 69.131,93 pontos e perdeu 3,4% na semana. O peso fechou em 19,83 por dólar. No domingo à noite o dólar abriu em 19,86 pesos (20h47, Cidade do México) e às 5h09 subia 0,65% para 19,94, enquanto o índice do dólar subia 0,22% para 105,73."
      },
      {
-      "t": "O que afeta o peso e o IPC amanhã",
-      "x": "Os futuros do S&P 500 sobem 0,65% e a Ásia se recupera (20h37), um início melhor para o IPC, que perdeu 3,4% na semana passada e fechou a sexta em 69.131,93. O cobre sobe 1,39%, bom para o Grupo México, e o WTI segue em US$ 77,77, o que alivia custos de combustível."
+      "t": "Contexto",
+      "x": "O dólar se fortalece frente ao euro (1,0764 por euro, −0,25%) e ao iene antes de uma semana com decisões do BCE, do Banco da Inglaterra e do Banco do Japão. O petróleo sobe 1,4% pelos ataques no Golfo e o cobre cai 1,72% para 5,37 dólares por libra, o que pode pesar sobre o Grupo México. Os futuros do S&P 500 sobem 0,22%."
      },
      {
-      "t": "Agenda local",
-      "x": "Na segunda, dia 14, vale para pagamentos o FIX de 19,8703 e na terça o de 19,9222. Na quinta, dia 17, o Banxico decide sua taxa, hoje em 6,25%, depois que o Fed subiu a sua a 4,00%–4,25%."
+      "t": "O que se espera hoje",
+      "x": "Hoje vale para pagamentos o FIX de 19,8703 e amanhã o de 19,9222. A bolsa mexicana abre às 8h30 (Cidade do México). Na quinta 17 o Banxico anuncia sua decisão de juros, hoje em 6,25%, depois que o Fed subiu os seus para 4,00%–4,25%."
      }
     ],
-    "scm": "Para esta semana: 1) escalone os pagamentos em dólares antes e depois do Banxico de quinta; 2) aproveite o diesel mais barato pelo petróleo baixo para revisar tarifas de frete com transportadoras."
+    "scm": "Se você tem pagamentos em dólares nesta semana, hoje vale o FIX mais baixo dos próximos dois dias (19,8703), abaixo do mercado da madrugada (19,94). Evite concentrar compras grandes na quinta, dia da decisão do Banxico."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: futuros, divisas, materias primas, Asia y sesión extendida del viernes (11–13 dic 2026)",
+     "t": "El Universal: dólar hoy viernes 11 de diciembre, FIX en 19.92 pesos (11 dic 2026)",
+     "u": "https://www.eluniversal.com.mx/consultas/blog/finanzas-personales/dolar-hoy-2026-12-11/"
+    },
+    {
+     "t": "Yahoo Finance: IPC México (^MXX), cierre del 11 dic 2026",
+     "u": "https://finance.yahoo.com/quote/%5EMXX/"
+    },
+    {
+     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (14 dic 2026, 04:54–05:09 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
-     "t": "CNBC: los futuros suben tras una semana de pérdidas (13 dic 2026)",
-     "u": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+     "t": "Mr. Supply Chain México: brief nocturno del 13 dic 2026",
+     "u": "https://mrsupplychain.ai/noticias/brief/2026-12-13-nocturno-global/"
     }
    ]
   }
@@ -291,7 +303,7 @@
  "lectura": {
   "es": {
    "titular": "Wall Street cierra su peor semana desde noviembre pese al rebote de los chips; el petróleo cae 6% y el peso termina en 19.83",
-   "resumen": "El viernes el S&P 500 subió 0.28%, el Nasdaq 1.09% y el Dow bajó 0.31%; en la semana el S&P 500 perdió 3.2%, su peor semana desde el 20 de noviembre. Los chips subieron 4.2% y las aerolíneas se dispararon con el petróleo: el WTI cayó 5.9% a 77.05 dólares y el Brent 6.1% a 84.67. En México el IPC cayó 0.5% y 3.4% en la semana; el peso cerró en 19.83 y Banxico fijó el FIX en 19.9222 (rige el martes); el lunes rige el de 19.8703.",
+   "resumen": "El viernes el S&P 500 subió 0.28%, el Nasdaq 1.09% y el Dow bajó 0.31%; en la semana el S&P 500 perdió 3.2%, su peor semana desde el 20 de noviembre. Los chips subieron 4.2% y las aerolíneas se dispararon con el petróleo: el WTI cayó 5.8% a 77.20 dólares y el Brent 6.0% a 84.77. En México el IPC cayó 0.5% y 3.4% en la semana; el peso cerró en 19.83 y Banxico fijó el FIX en 19.9222 (rige el martes); el lunes rige el de 19.8703.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -393,7 +405,7 @@
   },
   "en": {
    "titular": "Wall Street ends its worst week since November despite a chip rebound; oil falls 6% and the peso ends at 19.83",
-   "resumen": "On Friday the S&P 500 rose 0.28%, the Nasdaq 1.09% and the Dow fell 0.31%; for the week the S&P 500 lost 3.2%, its worst week since November 20. Chips rose 4.2% and airlines soared with oil: WTI fell 5.9% to $77.05 and Brent 6.1% to $84.67. In Mexico the IPC fell 0.5% and 3.4% on the week; the peso closed at 19.83 and Banxico set the FIX at 19.9222 (applies Tuesday); on Monday the 19.8703 one applies.",
+   "resumen": "On Friday the S&P 500 rose 0.28%, the Nasdaq 1.09% and the Dow fell 0.31%; for the week the S&P 500 lost 3.2%, its worst week since November 20. Chips rose 4.2% and airlines soared with oil: WTI fell 5.8% to $77.20 and Brent 6.0% to $84.77. In Mexico the IPC fell 0.5% and 3.4% on the week; the peso closed at 19.83 and Banxico set the FIX at 19.9222 (applies Tuesday); on Monday the 19.8703 one applies.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -495,7 +507,7 @@
   },
   "pt": {
    "titular": "Wall Street fecha sua pior semana desde novembro apesar da alta dos chips; o petróleo cai 6% e o peso termina em 19,83",
-   "resumen": "Na sexta o S&P 500 subiu 0,28%, o Nasdaq 1,09% e o Dow caiu 0,31%; na semana o S&P 500 perdeu 3,2%, sua pior semana desde 20 de novembro. Os chips subiram 4,2% e as aéreas dispararam com o petróleo: o WTI caiu 5,9% para 77,05 dólares e o Brent 6,1% para 84,67. No México o IPC caiu 0,5% e 3,4% na semana; o peso fechou em 19,83 e o Banxico fixou o FIX em 19,9222 (vale na terça); na segunda vale o de 19,8703.",
+   "resumen": "Na sexta o S&P 500 subiu 0,28%, o Nasdaq 1,09% e o Dow caiu 0,31%; na semana o S&P 500 perdeu 3,2%, sua pior semana desde 20 de novembro. Os chips subiram 4,2% e as aéreas dispararam com o petróleo: o WTI caiu 5,8% para 77,20 dólares e o Brent 6,0% para 84,77. No México o IPC caiu 0,5% e 3,4% na semana; o peso fechou em 19,83 e o Banxico fixou o FIX em 19,9222 (vale na terça); na segunda vale o de 19,8703.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -637,8 +649,8 @@
    "nombre": "Euro Stoxx 50",
    "name_en": "Euro Stoxx 50",
    "grupo": "bolsa",
-   "valor": 6075.43,
-   "cambio": -0.74,
+   "valor": 6082.15,
+   "cambio": 0.11,
    "unidad": "puntos",
    "name_pt": "Euro Stoxx 50"
   },
@@ -646,8 +658,8 @@
    "nombre": "Nikkei 225",
    "name_en": "Nikkei 225",
    "grupo": "bolsa",
-   "valor": 58771.65,
-   "cambio": 2.1,
+   "valor": 58683.56,
+   "cambio": 1.94,
    "unidad": "puntos",
    "name_pt": "Nikkei 225"
   },
@@ -655,8 +667,8 @@
    "nombre": "KOSPI",
    "name_en": "KOSPI",
    "grupo": "bolsa",
-   "valor": 5153.73,
-   "cambio": 1.77,
+   "valor": 5131.24,
+   "cambio": 1.32,
    "unidad": "puntos",
    "name_pt": "KOSPI"
   },
@@ -664,8 +676,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.8579,
-   "cambio": 0.23,
+   "valor": 19.943,
+   "cambio": 0.65,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -673,8 +685,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0787,
-   "cambio": 0.17,
+   "valor": 1.0764,
+   "cambio": -0.25,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -682,8 +694,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 161.37,
-   "cambio": -0.1,
+   "valor": 161.96,
+   "cambio": 0.37,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -691,8 +703,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 77.77,
-   "cambio": 0.74,
+   "valor": 78.28,
+   "cambio": 1.4,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -700,8 +712,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 85.47,
-   "cambio": 0.83,
+   "valor": 85.87,
+   "cambio": 1.3,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -718,8 +730,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3741.1,
-   "cambio": -0.07,
+   "valor": 3701.4,
+   "cambio": -1.13,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -727,8 +739,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.464,
-   "cambio": 1.39,
+   "valor": 5.37,
+   "cambio": -1.72,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -763,8 +775,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 47753.07,
-   "cambio": 0.36,
+   "valor": 46928.49,
+   "cambio": -1.37,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
