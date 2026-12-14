@@ -1,15 +1,85 @@
 {
- "actualizado": "2026-12-11T21:19:20Z",
- "fecha": "2026-12-11",
+ "actualizado": "2026-12-14T15:10:24Z",
+ "fecha": "2026-12-14",
  "titular": {
-  "es": "Cierre semanal: Wall Street pierde 3% en la semana; el petróleo cae 6% el viernes",
-  "en": "Weekly close: Wall Street loses 3% on the week; oil falls 6% on Friday",
-  "pt": "Fechamento semanal: Wall Street perde 3% na semana; o petróleo cai 6% na sexta"
+  "es": "Lunes: los chips de memoria impulsan a Wall Street, el petróleo rebota y el cobre baja",
+  "en": "Monday: memory chips lift Wall Street, oil rebounds and copper falls",
+  "pt": "Segunda: os chips de memória impulsionam Wall Street, o petróleo sobe e o cobre cai"
  },
  "items": [
   {
+   "id": "semis",
+   "dir": "up",
+   "calor": 3,
+   "mx": false,
+   "latam": false,
+   "es": "Semiconductores y electrónica",
+   "en": "Semiconductors and electronics",
+   "pt": "Semicondutores e eletrônica",
+   "titular": {
+    "es": "Micron sube 5.7% porque JPMorgan prevé rendimientos de más de 40% en chips de memoria",
+    "en": "Micron rises 5.7% as JPMorgan expects returns above 40% in memory chips",
+    "pt": "A Micron sobe 5,7% porque o JPMorgan prevê retornos acima de 40% em chips de memória"
+   },
+   "x": {
+    "es": "A las 9:07 CDMX Micron subía 5.7% a 800.06 dólares y Broadcom 2.6%, mientras Nvidia estaba prácticamente sin cambio. Según 24/7 Wall St., JPMorgan prevé rendimientos de más de 40% en memoria en dos años y Bank of America elevó a 2 billones de dólares su pronóstico del mercado de memoria para 2030. Micron reporta el jueves.",
+    "en": "At 10:07 a.m. ET Micron was up 5.7% at $800.06 and Broadcom 2.6%, while Nvidia was practically unchanged. According to 24/7 Wall St., JPMorgan expects memory returns above 40% over two years and Bank of America raised its 2030 memory market forecast to $2 trillion. Micron reports Thursday.",
+    "pt": "Às 9h07 (Cidade do México) a Micron subia 5,7% para 800,06 dólares e a Broadcom 2,6%, enquanto a Nvidia estava praticamente estável. Segundo a 24/7 Wall St., o JPMorgan prevê retornos acima de 40% em memória em dois anos e o Bank of America elevou para 2 trilhões de dólares sua previsão do mercado de memória para 2030. A Micron divulga resultados na quinta."
+   },
+   "scm": {
+    "es": "Si compras memoria o módulos para electrónica, asegura volúmenes del primer trimestre: la demanda de la IA sigue presionando la oferta.",
+    "en": "If you buy memory or modules for electronics, secure first-quarter volumes: AI demand keeps pressuring supply.",
+    "pt": "Se você compra memória ou módulos para eletrônicos, garanta os volumes do primeiro trimestre: a demanda da IA continua pressionando a oferta."
+   },
+   "fuentes": [
+    {
+     "t": "24/7 Wall St.: Micron sube 6% porque JPMorgan prevé rendimientos de más de 40% en memoria (14 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/susquehanna-mehdi-hosseini-cut-micron-145733623.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (14 dic 2026, 08:47–09:07 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
+    }
+   ]
+  },
+  {
+   "id": "software",
+   "dir": "up",
+   "calor": 2,
+   "mx": false,
+   "latam": false,
+   "es": "Software e IA para supply chain",
+   "en": "Software and AI for supply chain",
+   "pt": "Software e IA para supply chain",
+   "titular": {
+    "es": "Oracle sube 5.6% antes de su reporte, que pondrá a prueba el gasto en centros de datos",
+    "en": "Oracle rises 5.6% ahead of its report, a test for data center spending",
+    "pt": "A Oracle sobe 5,6% antes do resultado, que testará o gasto em data centers"
+   },
+   "x": {
+    "es": "A las 9:07 CDMX Oracle subía 5.6% a 102.59 dólares. La empresa publica sus resultados después del cierre, y el mercado buscará actualizaciones sobre sus planes de expansión de centros de datos, según Yahoo Finance, después de una semana de dudas sobre el financiamiento de la IA.",
+    "en": "At 10:07 a.m. ET Oracle was up 5.6% at $102.59. The company reports after the close, and the market will look for updates on its data center expansion plans, according to Yahoo Finance, after a week of doubts about AI financing.",
+    "pt": "Às 9h07 (Cidade do México) a Oracle subia 5,6% para 102,59 dólares. A empresa divulga resultados depois do fechamento, e o mercado buscará atualizações sobre seus planos de expansão de data centers, segundo o Yahoo Finance, após uma semana de dúvidas sobre o financiamento da IA."
+   },
+   "scm": {
+    "es": "Si vendes equipo o servicios para centros de datos, espera el reporte de Oracle antes de ajustar tu pronóstico de enero.",
+    "en": "If you sell equipment or services for data centers, wait for Oracle’s report before adjusting your January forecast.",
+    "pt": "Se você vende equipamentos ou serviços para data centers, espere o resultado da Oracle antes de ajustar sua previsão de janeiro."
+   },
+   "fuentes": [
+    {
+     "t": "Yahoo Finance: Wall Street sube con Oracle y la IA en la mira; Trump recibe a Xi Jinping el martes (14 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (14 dic 2026, 08:47–09:07 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
+    }
+   ]
+  },
+  {
    "id": "energia",
-   "dir": "down",
+   "dir": "up",
    "calor": 3,
    "mx": true,
    "latam": true,
@@ -17,168 +87,32 @@
    "en": "Energy and fuels",
    "pt": "Energia e combustíveis",
    "titular": {
-    "es": "El petróleo cae 6% a su nivel más bajo desde agosto; Exxon y Chevron −5% y las aerolíneas se disparan",
-    "en": "Oil falls 6% to its lowest since August; Exxon and Chevron −5% and airlines soar",
-    "pt": "O petróleo cai 6% ao menor nível desde agosto; Exxon e Chevron −5% e as aéreas disparam"
+    "es": "El petróleo sube 1.2% por nuevos ataques a petroleros; Arabia Saudita produjo menos en noviembre",
+    "en": "Oil rises 1.2% on new tanker attacks; Saudi Arabia produced less in November",
+    "pt": "O petróleo sobe 1,2% com novos ataques a petroleiros; a Arábia Saudita produziu menos em novembro"
    },
    "x": {
-    "es": "El WTI cerró con −5.8% en 77.20 dólares y el Brent de febrero con −6.0% en 84.77, su nivel más bajo desde agosto; el diésel en futuros bajó 4.1% a 3.20 dólares por galón. Exxon cayó 5.3% y Chevron 5.5%. Las aerolíneas subieron: United +10.8%, American +9.2%, Delta +6.8% y JetBlue +15%, según Yahoo Finance; la turbosina estaba cerca de 60% más cara que hace un año, según la IATA.",
-    "en": "WTI settled −5.8% at $77.20 and February Brent −6.0% at $84.77, its lowest since August; diesel futures fell 4.1% to $3.20 a gallon. Exxon fell 5.3% and Chevron 5.5%. Airlines rose: United +10.8%, American +9.2%, Delta +6.8% and JetBlue +15%, according to Yahoo Finance; jet fuel was about 60% more expensive than a year ago, according to IATA.",
-    "pt": "O WTI fechou com −5,8% em 77,20 dólares e o Brent de fevereiro com −6,0% em 84,77, o menor nível desde agosto; o diesel em futuros caiu 4,1% para 3,20 dólares por galão. A Exxon caiu 5,3% e a Chevron 5,5%. As aéreas subiram: United +10,8%, American +9,2%, Delta +6,8% e JetBlue +15%, segundo o Yahoo Finance; o querosene de aviação estava cerca de 60% mais caro que há um ano, segundo a IATA."
+    "es": "A las 8:57 CDMX el WTI subía 1.23% a 78.15 dólares y el Brent de febrero 0.91% a 85.54, por nuevos ataques a petroleros en Medio Oriente, según Reuters. Arabia Saudita informó a la OPEP que produjo 9.30 millones de barriles diarios en noviembre, frente a 10.56 millones en octubre. El gas natural bajaba 2.3%.",
+    "en": "At 9:57 a.m. ET WTI was up 1.23% at $78.15 and February Brent 0.91% at $85.54, on new attacks on tankers in the Middle East, according to Reuters. Saudi Arabia told OPEC it produced 9.30 million barrels per day in November, versus 10.56 million in October. Natural gas fell 2.3%.",
+    "pt": "Às 8h57 (Cidade do México) o WTI subia 1,23% para 78,15 dólares e o Brent de fevereiro 0,91% para 85,54, com novos ataques a petroleiros no Oriente Médio, segundo a Reuters. A Arábia Saudita informou à OPEP que produziu 9,30 milhões de barris por dia em novembro, ante 10,56 milhões em outubro. O gás natural caía 2,3%."
    },
    "scm": {
-    "es": "Para el fin de semana: prepara la negociación de recargos de combustible y de flete aéreo de enero, con cláusula de revisión porque Ormuz no está normalizado.",
-    "en": "For the weekend: prepare January fuel and air freight surcharge negotiations, with a review clause because Hormuz has not normalized.",
-    "pt": "Para o fim de semana: prepare a negociação de sobretaxas de combustível e de frete aéreo de janeiro, com cláusula de revisão porque Ormuz não se normalizou."
+    "es": "Mantén la cláusula de revisión en los recargos de combustible de enero: el petróleo recupera parte de la caída del viernes.",
+    "en": "Keep the review clause in January fuel surcharges: oil is recovering part of Friday’s drop.",
+    "pt": "Mantenha a cláusula de revisão nas sobretaxas de combustível de janeiro: o petróleo recupera parte da queda de sexta."
    },
    "fuentes": [
     {
-     "t": "Reuters: el petróleo cae tras el voto de la Cámara de Representantes para frenar la guerra con Irán y la salida de Netanyahu (11 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-falls-us-house-vote-021031005.html"
+     "t": "Reuters: el petróleo rebota desde su mínimo de cuatro meses por nuevos ataques en Medio Oriente (14 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-rebounds-four-month-lows-015306861.html"
     },
     {
-     "t": "Yahoo Finance: las aerolíneas se disparan porque el petróleo cae a su nivel más bajo desde agosto (11 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/article/airline-stocks-surge-as-oil-prices-fall-to-lowest-point-since-august-183231062.html"
+     "t": "Investing.com: la producción de petróleo de Arabia Saudita cae en noviembre, según la OPEP (14 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/saudi-crude-oil-production-drops-143348116.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 11 dic 2026)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (14 dic 2026, 08:47–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
-    }
-   ]
-  },
-  {
-   "id": "construccion",
-   "dir": "up",
-   "calor": 3,
-   "mx": true,
-   "latam": false,
-   "es": "Construcción",
-   "en": "Construction",
-   "pt": "Construção",
-   "titular": {
-    "es": "La construcción en México crece 11.2% anual en octubre; la obra civil, 17.6%",
-    "en": "Construction in Mexico grows 11.2% year over year in October; civil works, 17.6%",
-    "pt": "A construção no México cresce 11,2% ao ano em outubro; as obras civis, 17,6%"
-   },
-   "x": {
-    "es": "La construcción creció 11.2% anual en octubre y 4.6% frente a septiembre: la obra civil subió 17.6% y la edificación 12.1%, según el INEGI citado por EFE. De enero a octubre acumula 4.7%. Cemex subía 0.5% en la BMV.",
-    "en": "Construction grew 11.2% year over year in October and 4.6% from September: civil works rose 17.6% and building 12.1%, according to INEGI as cited by EFE. January through October it is up 4.7%. Cemex rose 0.5% on the Mexican exchange.",
-    "pt": "A construção cresceu 11,2% ao ano em outubro e 4,6% frente a setembro: as obras civis subiram 17,6% e as edificações 12,1%, segundo o INEGI citado pela EFE. De janeiro a outubro acumula 4,7%. A Cemex subia 0,5% na bolsa mexicana."
-   },
-   "scm": {
-    "es": "Si surtes cemento, acero, maquinaria o transporte a obra civil, asegura capacidad para el primer trimestre.",
-    "en": "If you supply cement, steel, machinery or transport to civil works, secure first-quarter capacity.",
-    "pt": "Se você fornece cimento, aço, máquinas ou transporte para obras civis, garanta capacidade para o primeiro trimestre."
-   },
-   "fuentes": [
-    {
-     "t": "Alto Nivel (EFE): la construcción impulsa un crecimiento de 2.5% de la actividad industrial de México en octubre (11 dic 2026)",
-     "u": "https://www.altonivel.com.mx/construccion-crecimiento-actividad-industrial-mexico-octubre/"
-    },
-    {
-     "t": "Infobae (EFE): la producción industrial de México crece 2.5% anual en octubre (11 dic 2026)",
-     "u": "https://www.infobae.com/america/agencias/2026/12/11/la-produccion-industrial-de-mexico-crece-un-25-interanual-en-octubre/"
-    }
-   ]
-  },
-  {
-   "id": "manufactura",
-   "dir": "mixed",
-   "calor": 2,
-   "mx": true,
-   "latam": false,
-   "es": "Manufactura",
-   "en": "Manufacturing",
-   "pt": "Manufatura",
-   "titular": {
-    "es": "Las manufacturas en México crecen apenas 0.5%: la electrónica sube 5.6% y el equipo de transporte cae 2.4%",
-    "en": "Mexican manufacturing grows just 0.5%: electronics up 5.6% and transport equipment down 2.4%",
-    "pt": "A manufatura no México cresce só 0,5%: a eletrônica sobe 5,6% e o equipamento de transporte cai 2,4%"
-   },
-   "x": {
-    "es": "Las manufacturas crecieron 0.5% anual en octubre: los equipos de cómputo, comunicación y electrónicos subieron 5.6% y el equipo de transporte bajó 2.4%, según el INEGI citado por EFE. De enero a octubre acumulan apenas 0.1%.",
-    "en": "Manufacturing grew 0.5% year over year in October: computer, communication and electronic equipment rose 5.6% and transport equipment fell 2.4%, according to INEGI as cited by EFE. January through October it is up just 0.1%.",
-    "pt": "A manufatura cresceu 0,5% ao ano em outubro: os equipamentos de informática, comunicação e eletrônicos subiram 5,6% e o equipamento de transporte caiu 2,4%, segundo o INEGI citado pela EFE. De janeiro a outubro acumula só 0,1%."
-   },
-   "scm": {
-    "es": "Si surtes a la industria automotriz, ajusta tu pronóstico: el equipo de transporte sigue a la baja.",
-    "en": "If you supply the auto industry, adjust your forecast: transport equipment keeps falling.",
-    "pt": "Se você fornece à indústria automotiva, ajuste sua previsão: o equipamento de transporte segue em queda."
-   },
-   "fuentes": [
-    {
-     "t": "Alto Nivel (EFE): la construcción impulsa un crecimiento de 2.5% de la actividad industrial de México en octubre (11 dic 2026)",
-     "u": "https://www.altonivel.com.mx/construccion-crecimiento-actividad-industrial-mexico-octubre/"
-    },
-    {
-     "t": "Infobae (EFE): la producción industrial de México crece 2.5% anual en octubre (11 dic 2026)",
-     "u": "https://www.infobae.com/america/agencias/2026/12/11/la-produccion-industrial-de-mexico-crece-un-25-interanual-en-octubre/"
-    }
-   ]
-  },
-  {
-   "id": "semis",
-   "dir": "up",
-   "calor": 3,
-   "mx": false,
-   "latam": false,
-   "es": "Semiconductores",
-   "en": "Semiconductors",
-   "pt": "Semicondutores",
-   "titular": {
-    "es": "Los chips cierran con +4.2%: Broadcom gana 8.7% y Micron 6.6%; CoreWeave cae 7.2%",
-    "en": "Chips close +4.2%: Broadcom gains 8.7% and Micron 6.6%; CoreWeave falls 7.2%",
-    "pt": "Os chips fecham com +4,2%: a Broadcom ganha 8,7% e a Micron 6,6%; a CoreWeave cai 7,2%"
-   },
-   "x": {
-    "es": "El índice de semiconductores cerró con +4.24%: Broadcom +8.7%, Micron +6.6% y Nvidia +1.6%, según Yahoo Finance. CoreWeave cayó 7.2% por las dudas sobre el financiamiento de los centros de datos de IA. En la semana, el Nasdaq perdió 2.5%.",
-    "en": "The semiconductor index closed +4.24%: Broadcom +8.7%, Micron +6.6% and Nvidia +1.6%, according to Yahoo Finance. CoreWeave fell 7.2% on doubts about AI data center financing. For the week, the Nasdaq lost 2.5%.",
-    "pt": "O índice de semicondutores fechou com +4,24%: Broadcom +8,7%, Micron +6,6% e Nvidia +1,6%, segundo o Yahoo Finance. A CoreWeave caiu 7,2% por dúvidas sobre o financiamento dos data centers de IA. Na semana, o Nasdaq perdeu 2,5%."
-   },
-   "scm": {
-    "es": "Para el fin de semana: si surtes a centros de datos o neoclouds, confirma el financiamiento y pide anticipos antes de producir en enero.",
-    "en": "For the weekend: if you supply data centers or neoclouds, confirm financing and ask for down payments before producing in January.",
-    "pt": "Para o fim de semana: se você fornece a data centers ou neoclouds, confirme o financiamento e peça adiantamentos antes de produzir em janeiro."
-   },
-   "fuentes": [
-    {
-     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq cierran su peor semana desde el 20 de noviembre (11 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 11 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/"
-    }
-   ]
-  },
-  {
-   "id": "retail",
-   "dir": "up",
-   "calor": 1,
-   "mx": false,
-   "latam": false,
-   "es": "Retail y consumo",
-   "en": "Retail and consumer",
-   "pt": "Varejo e consumo",
-   "titular": {
-    "es": "Costco supera lo esperado con gasolina y compras de emergencia; recibió reembolsos de aranceles",
-    "en": "Costco beats expectations on gasoline and emergency purchases; it received tariff refunds",
-    "pt": "A Costco supera o esperado com gasolina e compras de emergência; recebeu reembolsos de tarifas"
-   },
-   "x": {
-    "es": "Costco reportó ventas comparables 7.7% más altas sin gasolina (11% con gasolina) e ingresos de 75,800 millones de dólares; sus socios compraron generadores y víveres de emergencia, y recibió reembolsos de aranceles por 0.26 dólares por acción que usó para bajar precios, según Yahoo Finance.",
-    "en": "Costco reported comparable sales 7.7% higher excluding gasoline (11% with gasoline) and revenue of $75.8 billion; members bought generators and emergency supplies, and it received tariff refunds worth $0.26 per share that it used to lower prices, according to Yahoo Finance.",
-    "pt": "A Costco reportou vendas comparáveis 7,7% maiores sem gasolina (11% com gasolina) e receita de 75,8 bilhões de dólares; os sócios compraram geradores e mantimentos de emergência, e recebeu reembolsos de tarifas de 0,26 dólar por ação que usou para baixar preços, segundo o Yahoo Finance."
-   },
-   "scm": {
-    "es": "Si importaste a EE. UU. bajo los aranceles invalidados, revisa tu reclamo de reembolso: Costco ya los está recibiendo.",
-    "en": "If you imported into the US under the invalidated tariffs, review your refund claim: Costco is already receiving them.",
-    "pt": "Se você importou para os EUA sob as tarifas invalidadas, revise seu pedido de reembolso: a Costco já os está recebendo."
-   },
-   "fuentes": [
-    {
-     "t": "Yahoo Finance: Costco supera lo esperado con más venta de gasolina y compras de emergencia (11 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/article/costco-earnings-beat-expectations-boosted-by-gas-sales-and-customers-stocking-up-on-emergency-provisions-234109918.html"
     }
    ]
   },
@@ -192,28 +126,94 @@
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "El cobre cierra con −1.35% en 5.48 y la plata −1.3%; Grupo México cae 1.5%",
-    "en": "Copper closes −1.35% at $5.48 and silver −1.3%; Grupo México falls 1.5%",
-    "pt": "O cobre fecha com −1,35% em 5,48 e a prata −1,3%; o Grupo México cai 1,5%"
+    "es": "El cobre baja 1.7% y la plata 2.2%; Grupo México cae 1.2%",
+    "en": "Copper falls 1.7% and silver 2.2%; Grupo México falls 1.2%",
+    "pt": "O cobre cai 1,7% e a prata 2,2%; o Grupo México cai 1,2%"
    },
    "x": {
-    "es": "A las 15:15 CDMX el cobre bajaba 1.35% a 5.48 dólares por libra y la plata 1.33% a 43.74; el oro estaba estable en 3,743.90. Grupo México cerró con −1.5% en la BMV. La minería en México cayó 1.3% anual en octubre, según el INEGI.",
-    "en": "At 4:15 p.m. ET copper was down 1.35% at $5.48 per pound and silver 1.33% at $43.74; gold was steady at $3,743.90. Grupo México closed −1.5% on the Mexican exchange. Mining in Mexico fell 1.3% year over year in October, according to INEGI.",
-    "pt": "Às 15h15 (Cidade do México) o cobre caía 1,35% para 5,48 dólares por libra e a prata 1,33% para 43,74; o ouro estava estável em 3.743,90. O Grupo México fechou com −1,5% na bolsa mexicana. A mineração no México caiu 1,3% ao ano em outubro, segundo o INEGI."
+    "es": "A las 8:57 CDMX el cobre bajaba 1.70% a 5.37 dólares por libra, la plata 2.21% y el oro 0.98%, con un dólar más fuerte (+0.35% el índice). En la BMV, Grupo México bajaba 1.2% a las 8:47 CDMX.",
+    "en": "At 9:57 a.m. ET copper was down 1.70% at $5.37 per pound, silver 2.21% and gold 0.98%, with a stronger dollar (index +0.35%). On the Mexican exchange, Grupo México was down 1.2% at 9:47 a.m. ET.",
+    "pt": "Às 8h57 (Cidade do México) o cobre caía 1,70% para 5,37 dólares por libra, a prata 2,21% e o ouro 0,98%, com um dólar mais forte (+0,35% o índice). Na bolsa mexicana, o Grupo México caía 1,2% às 8h47."
    },
    "scm": {
-    "es": "Con el cobre a la baja, prepara el fin de semana tus cotizaciones del primer trimestre.",
-    "en": "With copper falling, prepare your first-quarter quotes over the weekend.",
-    "pt": "Com o cobre em queda, prepare no fim de semana suas cotações do primeiro trimestre."
+    "es": "Aprovecha la baja del cobre para pedir cotizaciones de cobre, cable y componentes eléctricos del primer trimestre.",
+    "en": "Use the drop in copper to request first-quarter quotes for copper, cable and electrical components.",
+    "pt": "Aproveite a queda do cobre para pedir cotações de cobre, cabos e componentes elétricos do primeiro trimestre."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 11 dic 2026)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (14 dic 2026, 08:47–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
-     "t": "Alto Nivel (EFE): la construcción impulsa un crecimiento de 2.5% de la actividad industrial de México en octubre (11 dic 2026)",
-     "u": "https://www.altonivel.com.mx/construccion-crecimiento-actividad-industrial-mexico-octubre/"
+     "t": "Yahoo Finance: IPC México (^MXX), 14 dic 2026",
+     "u": "https://finance.yahoo.com/quote/%5EMXX/"
+    }
+   ]
+  },
+  {
+   "id": "comercio",
+   "dir": "mixed",
+   "calor": 2,
+   "mx": true,
+   "latam": true,
+   "es": "Comercio exterior",
+   "en": "Foreign trade",
+   "pt": "Comércio exterior",
+   "titular": {
+    "es": "Trump recibe a Xi Jinping el martes durante la cumbre del G20 en Miami",
+    "en": "Trump hosts Xi Jinping on Tuesday during the G20 summit in Miami",
+    "pt": "Trump recebe Xi Jinping na terça durante a cúpula do G20 em Miami"
+   },
+   "x": {
+    "es": "Donald Trump ofrecerá una cena bilateral a Xi Jinping en Mar-a-Lago el martes, durante la cumbre de líderes del G20 que se celebra esta semana en Miami, según Yahoo Finance. El jueves, el secretario de Comercio, Howard Lutnick, comparecerá ante legisladores por el manejo de los controles a la exportación de chips.",
+    "en": "Donald Trump will host Xi Jinping for a bilateral dinner at Mar-a-Lago on Tuesday, during the G20 Leaders’ Summit being held in Miami this week, according to Yahoo Finance. On Thursday, Commerce Secretary Howard Lutnick will appear before lawmakers over the handling of chip export controls.",
+    "pt": "Donald Trump oferecerá um jantar bilateral a Xi Jinping em Mar-a-Lago na terça, durante a cúpula de líderes do G20 realizada nesta semana em Miami, segundo o Yahoo Finance. Na quinta, o secretário de Comércio, Howard Lutnick, comparecerá perante legisladores pelo manejo dos controles de exportação de chips."
+   },
+   "scm": {
+    "es": "Si importas de China o exportas a EE. UU., revisa qué partidas arancelarias te afectarían y espera el resultado de la reunión antes de cerrar contratos de 2027.",
+    "en": "If you import from China or export to the US, review which tariff lines would affect you and wait for the meeting’s outcome before closing 2027 contracts.",
+    "pt": "Se você importa da China ou exporta para os EUA, revise quais posições tarifárias o afetariam e espere o resultado da reunião antes de fechar contratos de 2027."
+   },
+   "fuentes": [
+    {
+     "t": "Yahoo Finance: Wall Street sube con Oracle y la IA en la mira; Trump recibe a Xi Jinping el martes (14 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html"
+    }
+   ]
+  },
+  {
+   "id": "aerea",
+   "dir": "down",
+   "calor": 1,
+   "mx": false,
+   "latam": false,
+   "es": "Carga aérea",
+   "en": "Air cargo",
+   "pt": "Carga aérea",
+   "titular": {
+    "es": "Las aerolíneas ceden parte del alza del viernes con el rebote del petróleo; United baja 1.6%",
+    "en": "Airlines give back part of Friday’s gain as oil rebounds; United falls 1.6%",
+    "pt": "As aéreas devolvem parte da alta de sexta com a recuperação do petróleo; a United cai 1,6%"
+   },
+   "x": {
+    "es": "A las 9:07 CDMX United bajaba 1.59%, después de subir 10.8% el viernes por la caída del petróleo. El WTI recupera 1.2% por nuevos ataques a petroleros en Medio Oriente, según Reuters.",
+    "en": "At 10:07 a.m. ET United was down 1.59%, after rising 10.8% on Friday on falling oil. WTI is recovering 1.2% on new attacks on tankers in the Middle East, according to Reuters.",
+    "pt": "Às 9h07 (Cidade do México) a United caía 1,59%, depois de subir 10,8% na sexta com a queda do petróleo. O WTI recupera 1,2% com novos ataques a petroleiros no Oriente Médio, segundo a Reuters."
+   },
+   "scm": {
+    "es": "Si negocias tarifas de carga aérea para enero, pide que el recargo por combustible se ajuste cada quincena.",
+    "en": "If you are negotiating January air freight rates, ask for the fuel surcharge to adjust every two weeks.",
+    "pt": "Se você negocia tarifas de carga aérea para janeiro, peça que a sobretaxa de combustível seja ajustada a cada quinzena."
+   },
+   "fuentes": [
+    {
+     "t": "Reuters: el petróleo rebota desde su mínimo de cuatro meses por nuevos ataques en Medio Oriente (14 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-rebounds-four-month-lows-015306861.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (14 dic 2026, 08:47–09:07 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
     }
    ]
   }

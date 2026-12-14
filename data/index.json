@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-14-apertura-global",
+   "fecha": "2026-12-14",
+   "momento": "apertura",
+   "mercado": "global",
+   "titular_es": "Wall Street abre al alza con los chips de memoria y Oracle antes de su reporte; el petróleo sube 1.2% por los ataques en el Golfo",
+   "titular_en": "Wall Street opens higher on memory chips and Oracle ahead of its report; oil rises 1.2% on attacks in the Gulf",
+   "titular_pt": "Wall Street abre em alta com os chips de memória e a Oracle antes do resultado; o petróleo sobe 1,2% com os ataques no Golfo"
+  },
+  {
+   "id": "2026-12-14-apertura-latam",
+   "fecha": "2026-12-14",
+   "momento": "apertura",
+   "mercado": "latam",
+   "titular_es": "El Ibovespa abre con una baja de 0.4% y las monedas de la región se debilitan frente a un dólar más fuerte; el cobre cae 1.7%",
+   "titular_en": "The Ibovespa opens 0.4% lower and regional currencies weaken against a stronger dollar; copper falls 1.7%",
+   "titular_pt": "O Ibovespa abre em queda de 0,4% e as moedas da região enfraquecem diante de um dólar mais forte; o cobre cai 1,7%"
+  },
+  {
+   "id": "2026-12-14-apertura-mexico",
+   "fecha": "2026-12-14",
+   "momento": "apertura",
+   "mercado": "mexico",
+   "titular_es": "El IPC abre con una baja de 0.2% por Grupo México y el cobre; el peso se recupera a 19.86 y hoy rige el FIX de 19.8703",
+   "titular_en": "The IPC opens 0.2% lower on Grupo México and copper; the peso recovers to 19.86 and the 19.8703 FIX applies today",
+   "titular_pt": "O IPC abre em queda de 0,2% com o Grupo México e o cobre; o peso se recupera para 19,86 e hoje vale o FIX de 19,8703"
+  },
+  {
    "id": "2026-12-14-premercado-global",
    "fecha": "2026-12-14",
    "momento": "premercado",
@@ -782,33 +809,6 @@
    "titular_es": "El consumo privado crece 0.7% en septiembre con importados +5.9%; el peso está en 19.72 y el IPC sube 0.3%",
    "titular_en": "Private consumption grows 0.7% in September with imports +5.9%; the peso stands at 19.72 and the IPC rises 0.3%",
    "titular_pt": "O consumo privado cresce 0,7% em setembro com importados +5,9%; o peso está em 19,72 e o IPC sobe 0,3%"
-  },
-  {
-   "id": "2026-12-04-apertura-global",
-   "fecha": "2026-12-04",
-   "momento": "apertura",
-   "mercado": "global",
-   "titular_es": "Los chips se desploman 6.4% por el reporte sobre OpenAI y EE. UU. pierde 6,000 empleos en noviembre; el Nasdaq cae 2.3%",
-   "titular_en": "Chips plunge 6.4% on the OpenAI report and the US loses 6,000 jobs in November; the Nasdaq falls 2.3%",
-   "titular_pt": "Os chips despencam 6,4% pelo relatório sobre a OpenAI e os EUA perdem 6.000 empregos em novembro; o Nasdaq cai 2,3%"
-  },
-  {
-   "id": "2026-12-04-apertura-latam",
-   "fecha": "2026-12-04",
-   "momento": "apertura",
-   "mercado": "latam",
-   "titular_es": "El Ibovespa sube 0.3% pero el real se debilita 1%; el cobre baja 1.2% y la plata 1.8%",
-   "titular_en": "The Ibovespa rises 0.3% but the real weakens 1%; copper falls 1.2% and silver 1.8%",
-   "titular_pt": "O Ibovespa sobe 0,3% mas o real se enfraquece 1%; o cobre cai 1,2% e a prata 1,8%"
-  },
-  {
-   "id": "2026-12-04-apertura-mexico",
-   "fecha": "2026-12-04",
-   "momento": "apertura",
-   "mercado": "mexico",
-   "titular_es": "El peso recupera terreno a 19.74 tras el dato de empleo de EE. UU.; el IPC sube 0.3% y hoy rige el FIX de 19.6127",
-   "titular_en": "The peso regains ground at 19.74 after the US jobs data; the IPC rises 0.3% and today the 19.6127 FIX applies",
-   "titular_pt": "O peso recupera terreno a 19,74 após o dado de emprego dos EUA; o IPC sobe 0,3% e hoje vale o FIX de 19,6127"
   }
  ]
 }
