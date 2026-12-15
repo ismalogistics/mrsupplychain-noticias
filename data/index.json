@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-15-apertura-global",
+   "fecha": "2026-12-15",
+   "momento": "apertura",
+   "mercado": "global",
+   "titular_es": "Oracle sube 9% y el Nasdaq avanza, pero el Dow baja; los precios al productor de EE. UU. bajan 0.1% por la energía y suben 0.4% sin ella",
+   "titular_en": "Oracle rises 9% and the Nasdaq gains, but the Dow falls; US producer prices fall 0.1% on energy and rise 0.4% without it",
+   "titular_pt": "A Oracle sobe 9% e o Nasdaq avança, mas o Dow cai; os preços ao produtor dos EUA caem 0,1% pela energia e sobem 0,4% sem ela"
+  },
+  {
+   "id": "2026-12-15-apertura-latam",
+   "fecha": "2026-12-15",
+   "momento": "apertura",
+   "mercado": "latam",
+   "titular_es": "El peso chileno se recupera 0.8% y el Ibovespa abre con un alza de 0.7%; la plata sube 2.2%",
+   "titular_en": "The Chilean peso recovers 0.8% and the Ibovespa opens 0.7% higher; silver rises 2.2%",
+   "titular_pt": "O peso chileno se recupera 0,8% e o Ibovespa abre em alta de 0,7%; a prata sobe 2,2%"
+  },
+  {
+   "id": "2026-12-15-apertura-mexico",
+   "fecha": "2026-12-15",
+   "momento": "apertura",
+   "mercado": "mexico",
+   "titular_es": "El IPC abre con una baja de 0.2% por América Móvil; el peso se ubica en 19.83 y hoy rige el FIX de 19.9222",
+   "titular_en": "The IPC opens 0.2% lower on América Móvil; the peso stands at 19.83 and the 19.9222 FIX applies today",
+   "titular_pt": "O IPC abre em queda de 0,2% com a América Móvil; o peso fica em 19,83 e hoje vale o FIX de 19,9222"
+  },
+  {
    "id": "2026-12-15-premercado-global",
    "fecha": "2026-12-15",
    "momento": "premercado",
@@ -782,33 +809,6 @@
    "titular_es": "El peso se debilita a 19.85 y el IPC baja 0.4% con Cemex; hoy rige el FIX de 19.6772",
    "titular_en": "The peso weakens to 19.85 and the IPC falls 0.4% with Cemex; today the 19.6772 FIX applies",
    "titular_pt": "O peso se enfraquece para 19,85 e o IPC cai 0,4% com a Cemex; hoje vale o FIX de 19,6772"
-  },
-  {
-   "id": "2026-12-07-apertura-global",
-   "fecha": "2026-12-07",
-   "momento": "apertura",
-   "mercado": "global",
-   "titular_es": "Los chips caen 4.3% (Micron −8.7%, Nvidia −6.3%) y Tesla 12% al terminar las pláticas de fusión con SpaceX; el Nasdaq baja 1.1%",
-   "titular_en": "Chips fall 4.3% (Micron −8.7%, Nvidia −6.3%) and Tesla 12% as merger talks with SpaceX end; the Nasdaq falls 1.1%",
-   "titular_pt": "Os chips caem 4,3% (Micron −8,7%, Nvidia −6,3%) e a Tesla 12% com o fim das conversas de fusão com a SpaceX; o Nasdaq cai 1,1%"
-  },
-  {
-   "id": "2026-12-07-apertura-latam",
-   "fecha": "2026-12-07",
-   "momento": "apertura",
-   "mercado": "latam",
-   "titular_es": "El real se fortalece 1% y el Ibovespa sube 0.7%; el cobre baja 1.5% tras el ataque en Reko Diq",
-   "titular_en": "The real strengthens 1% and the Ibovespa rises 0.7%; copper falls 1.5% after the Reko Diq attack",
-   "titular_pt": "O real se fortalece 1% e o Ibovespa sobe 0,7%; o cobre cai 1,5% após o ataque em Reko Diq"
-  },
-  {
-   "id": "2026-12-07-apertura-mexico",
-   "fecha": "2026-12-07",
-   "momento": "apertura",
-   "mercado": "mexico",
-   "titular_es": "La confianza del consumidor cae a 43.5 en noviembre; el peso está en 19.77 y el IPC sube 0.2%",
-   "titular_en": "Consumer confidence falls to 43.5 in November; the peso stands at 19.77 and the IPC rises 0.2%",
-   "titular_pt": "A confiança do consumidor cai para 43,5 em novembro; o peso está em 19,77 e o IPC sobe 0,2%"
   }
  ]
 }

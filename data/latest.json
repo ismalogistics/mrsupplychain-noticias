@@ -1,282 +1,275 @@
 {
- "actualizado": "2026-12-15T11:10:14Z",
- "momento": "premercado",
+ "actualizado": "2026-12-15T15:10:13Z",
+ "momento": "apertura",
  "briefs": {
   "global": {
-   "id": "2026-12-15-premercado-global",
+   "id": "2026-12-15-apertura-global",
    "fecha": "2026-12-15",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "global",
-   "hora": "05:10 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:10 CDMX",
    "es": {
-    "titular": "Los futuros suben 0.45% tras el reporte de Oracle, mientras Europa y Corea caen; hoy salen los precios al productor y Trump recibe a Xi",
+    "titular": "Oracle sube 9% y el Nasdaq avanza, pero el Dow baja; los precios al productor de EE. UU. bajan 0.1% por la energía y suben 0.4% sin ella",
     "esencial": [
-     "A las 4:58 CDMX los futuros del S&P 500 y del Nasdaq 100 subían 0.45%, después del reporte de Oracle, que superó las estimaciones; en cambio, el Euro Stoxx 50 bajaba 0.90% y el KOSPI cerró con −2.36%.",
-     "En el G20 de Miami, EE. UU. firmó acuerdos con Vietnam e India que fijarían aranceles de 20% y 17%, respectivamente, según Yahoo Finance y Reuters; esta noche Donald Trump recibe a Xi Jinping en Mar-a-Lago.",
-     "Para supply chain: si compites con proveedores de Vietnam o India en el mercado de EE. UU., revisa cómo quedan tus costos frente a esos nuevos aranceles; a las 7:30 CDMX sale el índice de precios al productor."
+     "A las 9:07 CDMX el Nasdaq subía 0.38%, el S&P 500 estaba prácticamente sin cambio (−0.08%) y el Dow bajaba 0.58%; Oracle ganaba 9.1% por su reporte, mientras el bitcoin llegó a caer a 43,641 dólares, según Yahoo Finance.",
+     "Los precios al productor de EE. UU. bajaron 0.1% en noviembre (5.7% anual, desde 6.3%) por la caída de la energía, pero sin alimentos, energía ni comercio subieron 0.4% mensual; el transporte y almacenamiento subió 0.9%, según la Oficina de Estadísticas Laborales.",
+     "Para supply chain: la inflación de servicios logísticos sigue alta aunque el combustible baje; revisa las tarifas de almacenaje y transporte que vas a renovar para 2027."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "Wall Street cerró el lunes con caídas: el S&P 500 bajó 1.15% a 6,984.58, el Nasdaq 1.18% y el Dow 1.01%. Después del cierre, Oracle reportó ingresos de 22,090 millones de dólares, arriba de lo esperado, aunque con un flujo de efectivo libre negativo de 24,400 millones. En el G20 de Miami, EE. UU. firmó acuerdos con Vietnam e India que fijarían aranceles de 20% y 17%; en el caso de India, el acuerdo entrará en vigor cuando ambos países firmen el texto final, según Reuters. El petróleo baja porque el mercado espera un excedente en 2027, pese al recorte de producción de Arabia Saudita."
+      "t": "Cómo abrió",
+      "x": "En el premercado, los futuros del S&P 500 subían 0.45% a las 4:58 CDMX. Wall Street abrió con alzas, pero las moderó: a las 9:07 CDMX el Nasdaq subía 0.38% a 23,396.71, el S&P 500 bajaba 0.08% a 6,979.21 y el Dow 0.58% a 48,220.25. El VIX bajaba 3.1% a 23.9. En Europa, el Euro Stoxx 50 bajaba 0.70% (8:52 CDMX)."
      },
      {
-      "t": "La noche en EE. UU., Asia, Europa y futuros",
-      "x": "En la sesión nocturna, a las 20:37 CDMX los futuros del S&P 500 subían 0.39%, según el brief nocturno, y a las 4:58 CDMX subían 0.45% a 7,086; los del Nasdaq 100 también 0.45% y los del Dow 0.40%. Oracle subía más de 3% antes de la apertura, según Stocktwits. En Asia, el KOSPI cerró con −2.36% en 5,010.04 por la caída de los fabricantes de chips, el Nikkei con −0.83% y el Hang Seng con −0.45%. En Europa, a las 4:53 CDMX el Euro Stoxx 50 bajaba 0.90% y el DAX 0.79%. El WTI bajaba 0.90% a 76.82 dólares y el Brent de febrero 1.32% a 83.66; el oro subía 0.87% y la plata 1.81%."
+      "t": "Qué lo mueve",
+      "x": "Oracle subía 9.1% después de superar las estimaciones de ingresos y utilidad, y Micron ganaba 3.2%; Nvidia bajaba 0.9%. Los precios al productor de noviembre bajaron 0.1% mensual (se esperaba −0.2%) y su tasa anual pasó de 6.3% a 5.7%, por una caída de 6.8% en la energía. Sin alimentos, energía ni servicios de comercio, subieron 0.4% mensual y 4.9% anual. El transporte y almacenamiento subió 0.9% y los ensambles de circuitos impresos 31.2%, según la Oficina de Estadísticas Laborales. El bitcoin llegó a caer a 43,641 dólares, según Yahoo Finance."
      },
      {
-      "t": "Qué se espera hoy",
-      "x": "A las 7:30 CDMX salen el índice de precios al productor de noviembre en EE. UU. (se espera −0.2% mensual y 5.8% anual, después de 6.5% en octubre, según Yahoo Finance) y el índice manufacturero Empire State de diciembre. Wall Street abre a las 8:30 CDMX. Esta noche, Donald Trump recibe a Xi Jinping en Mar-a-Lago. El miércoles salen las ventas minoristas y el jueves deciden Banxico, el BCE y el Banco de Inglaterra."
+      "t": "Qué vigilar hoy",
+      "x": "Esta noche Donald Trump recibe a Xi Jinping en Mar-a-Lago durante la cumbre del G20. El miércoles salen las ventas minoristas y los PMI preliminares de EE. UU.; el jueves deciden Banxico, el BCE y el Banco de Inglaterra, y Micron reporta después del cierre."
      }
     ],
-    "scm": "Los nuevos aranceles para Vietnam (20%) e India (17%) cambian la competencia en el mercado de EE. UU.: si exportas desde México, compara tus costos puestos en destino con los de esos países. No cierres contratos de importación de China para 2027 antes de conocer el resultado de la cena entre Trump y Xi."
+    "scm": "Los servicios logísticos siguen subiendo aunque el combustible baje: el transporte y almacenamiento subió 0.9% en un mes. Si vas a renovar contratos de almacenaje o transporte para 2027, negocia con base en el costo del combustible y pide cláusulas de revisión. Si compras tarjetas electrónicas, prepara tu presupuesto para precios más altos."
    },
    "en": {
-    "titular": "Futures rise 0.45% after Oracle’s report, while Europe and Korea fall; producer prices come out today and Trump hosts Xi",
+    "titular": "Oracle rises 9% and the Nasdaq gains, but the Dow falls; US producer prices fall 0.1% on energy and rise 0.4% without it",
     "esencial": [
-     "At 5:58 a.m. ET S&P 500 and Nasdaq 100 futures were up 0.45%, after Oracle’s report beat estimates; by contrast, the Euro Stoxx 50 was down 0.90% and the KOSPI closed −2.36%.",
-     "At the G20 in Miami, the US signed agreements with Vietnam and India that would set tariffs of 20% and 17%, respectively, according to Yahoo Finance and Reuters; tonight Donald Trump hosts Xi Jinping at Mar-a-Lago.",
-     "For supply chain: if you compete with suppliers from Vietnam or India in the US market, review how your costs compare under those new tariffs; the producer price index comes out at 8:30 a.m. ET."
+     "At 10:07 a.m. ET the Nasdaq was up 0.38%, the S&P 500 was practically unchanged (−0.08%) and the Dow down 0.58%; Oracle gained 9.1% on its report, while bitcoin fell as low as $43,641, according to Yahoo Finance.",
+     "US producer prices fell 0.1% in November (5.7% year over year, down from 6.3%) on lower energy, but excluding food, energy and trade they rose 0.4% month over month; transportation and warehousing rose 0.9%, according to the Bureau of Labor Statistics.",
+     "For supply chain: logistics services inflation remains high even as fuel falls; review the warehousing and transportation rates you will renew for 2027."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "Wall Street closed lower on Monday: the S&P 500 fell 1.15% to 6,984.58, the Nasdaq 1.18% and the Dow 1.01%. After the close, Oracle reported revenue of $22.09 billion, above expectations, though with negative free cash flow of $24.4 billion. At the G20 in Miami, the US signed agreements with Vietnam and India that would set tariffs of 20% and 17%; in India’s case, the agreement will take effect once both countries sign the final text, according to Reuters. Oil is falling because the market expects a surplus in 2027, despite Saudi Arabia’s production cut."
+      "t": "How it opened",
+      "x": "Before the open, S&P 500 futures were up 0.45% at 5:58 a.m. ET. Wall Street opened higher but pared its gains: at 10:07 a.m. ET the Nasdaq was up 0.38% at 23,396.71, the S&P 500 down 0.08% at 6,979.21 and the Dow down 0.58% at 48,220.25. The VIX fell 3.1% to 23.9. In Europe, the Euro Stoxx 50 was down 0.70% (9:52 a.m. ET)."
      },
      {
-      "t": "The night in the US, Asia, Europe and futures",
-      "x": "In the overnight session, at 9:37 p.m. ET S&P 500 futures were up 0.39%, according to the overnight brief, and at 5:58 a.m. ET they were up 0.45% at 7,086; Nasdaq 100 futures also rose 0.45% and Dow futures 0.40%. Oracle was up more than 3% before the open, according to Stocktwits. In Asia, the KOSPI closed −2.36% at 5,010.04 on falling chipmakers, the Nikkei −0.83% and the Hang Seng −0.45%. In Europe, at 5:53 a.m. ET the Euro Stoxx 50 was down 0.90% and the DAX 0.79%. WTI fell 0.90% to $76.82 and February Brent 1.32% to $83.66; gold rose 0.87% and silver 1.81%."
+      "t": "What is moving it",
+      "x": "Oracle rose 9.1% after beating revenue and earnings estimates, and Micron gained 3.2%; Nvidia fell 0.9%. November producer prices fell 0.1% month over month (−0.2% expected) and their annual rate dropped from 6.3% to 5.7%, on a 6.8% drop in energy. Excluding food, energy and trade services, they rose 0.4% month over month and 4.9% year over year. Transportation and warehousing rose 0.9% and printed circuit assemblies 31.2%, according to the Bureau of Labor Statistics. Bitcoin fell as low as $43,641, according to Yahoo Finance."
      },
      {
-      "t": "What to expect today",
-      "x": "At 8:30 a.m. ET the November US producer price index comes out (−0.2% month over month and 5.8% year over year expected, after 6.5% in October, according to Yahoo Finance), along with the December Empire State manufacturing index. Wall Street opens at 9:30 a.m. ET. Tonight, Donald Trump hosts Xi Jinping at Mar-a-Lago. Retail sales come out on Wednesday, and on Thursday Banxico, the ECB and the Bank of England decide."
+      "t": "What to watch today",
+      "x": "Tonight Donald Trump hosts Xi Jinping at Mar-a-Lago during the G20 summit. On Wednesday US retail sales and flash PMIs come out; on Thursday Banxico, the ECB and the Bank of England decide, and Micron reports after the close."
      }
     ],
-    "scm": "The new tariffs for Vietnam (20%) and India (17%) change competition in the US market: if you export from Mexico, compare your landed costs with those countries’. Do not close 2027 import contracts from China before knowing the outcome of the Trump–Xi dinner."
+    "scm": "Logistics services keep rising even as fuel falls: transportation and warehousing rose 0.9% in one month. If you are renewing warehousing or transportation contracts for 2027, negotiate based on fuel costs and ask for review clauses. If you buy electronic boards, budget for higher prices."
    },
    "pt": {
-    "titular": "Os futuros sobem 0,45% após o resultado da Oracle, enquanto Europa e Coreia caem; hoje saem os preços ao produtor e Trump recebe Xi",
+    "titular": "A Oracle sobe 9% e o Nasdaq avança, mas o Dow cai; os preços ao produtor dos EUA caem 0,1% pela energia e sobem 0,4% sem ela",
     "esencial": [
-     "Às 4h58 (Cidade do México) os futuros do S&P 500 e do Nasdaq 100 subiam 0,45%, após o resultado da Oracle, que superou as estimativas; já o Euro Stoxx 50 caía 0,90% e o KOSPI fechou com −2,36%.",
-     "No G20 de Miami, os EUA assinaram acordos com o Vietnã e a Índia que fixariam tarifas de 20% e 17%, respectivamente, segundo o Yahoo Finance e a Reuters; nesta noite Donald Trump recebe Xi Jinping em Mar-a-Lago.",
-     "Para supply chain: se você compete com fornecedores do Vietnã ou da Índia no mercado dos EUA, revise como ficam seus custos diante dessas novas tarifas; às 7h30 (Cidade do México) sai o índice de preços ao produtor."
+     "Às 9h07 (Cidade do México) o Nasdaq subia 0,38%, o S&P 500 estava praticamente estável (−0,08%) e o Dow caía 0,58%; a Oracle ganhava 9,1% pelo resultado, enquanto o bitcoin chegou a cair para 43.641 dólares, segundo o Yahoo Finance.",
+     "Os preços ao produtor dos EUA caíram 0,1% em novembro (5,7% em 12 meses, ante 6,3%) pela queda da energia, mas sem alimentos, energia e comércio subiram 0,4% no mês; transporte e armazenagem subiram 0,9%, segundo o Escritório de Estatísticas do Trabalho.",
+     "Para supply chain: a inflação de serviços logísticos segue alta mesmo com o combustível em queda; revise as tarifas de armazenagem e transporte que você vai renovar para 2027."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Wall Street fechou a segunda em queda: o S&P 500 caiu 1,15% para 6.984,58, o Nasdaq 1,18% e o Dow 1,01%. Após o fechamento, a Oracle divulgou receita de 22,09 bilhões de dólares, acima do esperado, embora com fluxo de caixa livre negativo de 24,4 bilhões. No G20 de Miami, os EUA assinaram acordos com o Vietnã e a Índia que fixariam tarifas de 20% e 17%; no caso da Índia, o acordo entrará em vigor quando os dois países assinarem o texto final, segundo a Reuters. O petróleo cai porque o mercado espera um excedente em 2027, apesar do corte de produção da Arábia Saudita."
+      "t": "Como abriu",
+      "x": "Antes da abertura, os futuros do S&P 500 subiam 0,45% às 4h58 (Cidade do México). Wall Street abriu em alta, mas moderou os ganhos: às 9h07 o Nasdaq subia 0,38% para 23.396,71, o S&P 500 caía 0,08% para 6.979,21 e o Dow 0,58% para 48.220,25. O VIX caía 3,1% para 23,9. Na Europa, o Euro Stoxx 50 caía 0,70% (8h52)."
      },
      {
-      "t": "A noite nos EUA, Ásia, Europa e futuros",
-      "x": "Na sessão noturna, às 20h37 (Cidade do México) os futuros do S&P 500 subiam 0,39%, segundo o brief noturno, e às 4h58 subiam 0,45% para 7.086; os do Nasdaq 100 também 0,45% e os do Dow 0,40%. A Oracle subia mais de 3% antes da abertura, segundo a Stocktwits. Na Ásia, o KOSPI fechou com −2,36% em 5.010,04 pela queda dos fabricantes de chips, o Nikkei com −0,83% e o Hang Seng com −0,45%. Na Europa, às 4h53 o Euro Stoxx 50 caía 0,90% e o DAX 0,79%. O WTI caía 0,90% para 76,82 dólares e o Brent de fevereiro 1,32% para 83,66; o ouro subia 0,87% e a prata 1,81%."
+      "t": "O que move o mercado",
+      "x": "A Oracle subia 9,1% depois de superar as estimativas de receita e lucro, e a Micron ganhava 3,2%; a Nvidia caía 0,9%. Os preços ao produtor de novembro caíram 0,1% no mês (esperava-se −0,2%) e sua taxa em 12 meses passou de 6,3% para 5,7%, por uma queda de 6,8% na energia. Sem alimentos, energia e serviços de comércio, subiram 0,4% no mês e 4,9% em 12 meses. Transporte e armazenagem subiram 0,9% e as montagens de circuitos impressos 31,2%, segundo o Escritório de Estatísticas do Trabalho. O bitcoin chegou a cair para 43.641 dólares, segundo o Yahoo Finance."
      },
      {
-      "t": "O que se espera hoje",
-      "x": "Às 7h30 (Cidade do México) saem o índice de preços ao produtor de novembro nos EUA (espera-se −0,2% no mês e 5,8% em 12 meses, após 6,5% em outubro, segundo o Yahoo Finance) e o índice industrial Empire State de dezembro. Wall Street abre às 8h30. Nesta noite, Donald Trump recebe Xi Jinping em Mar-a-Lago. Na quarta saem as vendas no varejo e na quinta decidem o Banxico, o BCE e o Banco da Inglaterra."
+      "t": "O que observar hoje",
+      "x": "Nesta noite Donald Trump recebe Xi Jinping em Mar-a-Lago durante a cúpula do G20. Na quarta saem as vendas no varejo e os PMIs preliminares dos EUA; na quinta decidem o Banxico, o BCE e o Banco da Inglaterra, e a Micron divulga resultados após o fechamento."
      }
     ],
-    "scm": "As novas tarifas para o Vietnã (20%) e a Índia (17%) mudam a concorrência no mercado dos EUA: se você exporta do México, compare seus custos colocados no destino com os desses países. Não feche contratos de importação da China para 2027 antes de conhecer o resultado do jantar entre Trump e Xi."
+    "scm": "Os serviços logísticos continuam subindo mesmo com o combustível em queda: transporte e armazenagem subiram 0,9% em um mês. Se você vai renovar contratos de armazenagem ou transporte para 2027, negocie com base no custo do combustível e peça cláusulas de revisão. Se você compra placas eletrônicas, prepare o orçamento para preços mais altos."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: los futuros suben con Oracle; EE. UU. firma acuerdos arancelarios con Vietnam e India en el G20 (15 dic 2026)",
+     "t": "Yahoo Finance: el Dow baja y el S&P 500 y el Nasdaq moderan sus alzas; Oracle sube y el bitcoin cae (15 dic 2026)",
      "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
+    },
+    {
+     "t": "Oficina de Estadísticas Laborales de EE. UU.: índice de precios al productor, noviembre de 2026 (15 dic 2026)",
+     "u": "https://www.bls.gov/news.release/ppi.nr0.htm"
+    },
+    {
+     "t": "Stock Analysis: la inflación al productor en EE. UU. baja de 6.3% a 5.7% en noviembre por la caída de la energía (15 dic 2026)",
+     "u": "https://stockanalysis.com/news/ppi-inflation-november-2026/"
     },
     {
      "t": "Reuters: el petróleo baja por la expectativa de excedente, aunque Arabia Saudita recorta su producción (15 dic 2026)",
      "u": "https://finance.yahoo.com/news/oil-slips-surplus-concerns-even-014200363.html"
     },
     {
-     "t": "Reuters: India y EE. UU. cierran un acuerdo comercial y apuntan a 500,000 millones de dólares de comercio en 2030 (15 dic 2026)",
-     "u": "https://finance.yahoo.com/news/india-us-likely-sign-trade-160610772.html"
-    },
-    {
-     "t": "Stocktwits: los futuros suben antes del índice de precios al productor (15 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-ahead-ppi-104840260.html"
-    },
-    {
-     "t": "Mr. Supply Chain México: brief nocturno del 14 dic 2026",
-     "u": "https://mrsupplychain.ai/noticias/brief/2026-12-14-nocturno-global/"
-    },
-    {
-     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (15 dic 2026, 04:53–05:08 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (15 dic 2026, 08:47–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-15-premercado-latam",
+   "id": "2026-12-15-apertura-latam",
    "fecha": "2026-12-15",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "latam",
-   "hora": "05:10 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:10 CDMX",
    "es": {
-    "titular": "Las monedas de la región, estables en la madrugada tras caer cerca de 1% el lunes; el petróleo baja 0.9%",
+    "titular": "El peso chileno se recupera 0.8% y el Ibovespa abre con un alza de 0.7%; la plata sube 2.2%",
     "esencial": [
-     "El lunes el Ibovespa cerró con −0.98% en 163,550.44 puntos y el S&P/TSX de Canadá con −0.92% en 34,393.97.",
-     "En la madrugada el dólar estaba prácticamente sin cambio frente a las monedas de la región: 1,030.55 pesos chilenos (5:07 CDMX), 5.77 reales (5:00 CDMX) y 3,508.99 pesos colombianos (4:01 CDMX).",
-     "Para supply chain: tras el alza del dólar del lunes, escalona los pagos en pesos chilenos y colombianos; el petróleo baja 0.9% y el cobre se mantiene en 5.31 dólares por libra."
+     "A las 8:52 CDMX el Ibovespa subía 0.69% a 164,682.38 puntos; a las 9:07 CDMX el S&P/TSX de Canadá subía 0.07%.",
+     "A las 9:07 CDMX el dólar bajaba 0.80% a 1,023.43 pesos chilenos y 0.41% a 3,499.14 pesos colombianos, y estaba casi sin cambio en 5.77 reales; el cobre subía 0.60% a 5.34 dólares por libra y la plata 2.23%.",
+     "Para supply chain: el peso chileno recupera parte de la caída del lunes; si tienes pagos en esa moneda, hoy salen más baratos que ayer."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "El lunes el Ibovespa cerró con −0.98% en 163,550.44 puntos y el S&P/TSX con −0.92% en 34,393.97, y el dólar subió cerca de 1% frente a los pesos chileno y colombiano. En la madrugada, el dólar estaba en 1,030.55 pesos chilenos (−0.11%, 5:07 CDMX), 5.77 reales (+0.08%, 5:00 CDMX), 3,508.99 pesos colombianos (−0.13%, 4:01 CDMX) y 1.44 dólares canadienses."
+      "t": "Cómo abrió",
+      "x": "En el premercado, las monedas de la región estaban estables. La B3 abrió al alza: a las 8:52 CDMX el Ibovespa subía 0.69% a 164,682.38 puntos. El S&P/TSX subía 0.07% a 34,419.24 a las 9:07 CDMX."
      },
      {
-      "t": "Contexto",
-      "x": "El petróleo baja (WTI −0.90% a 76.82 dólares) por la expectativa de un excedente en 2027, lo que pesa sobre las petroleras de Brasil, Colombia y Canadá. El cobre se mantiene en 5.31 dólares por libra y la plata sube 1.8%. En el G20, EE. UU. firmó acuerdos arancelarios con Vietnam e India, y esta noche Donald Trump recibe a Xi Jinping."
+      "t": "Monedas",
+      "x": "A las 9:07 CDMX el dólar bajaba 0.80% a 1,023.43 pesos chilenos y 0.41% a 3,499.14 pesos colombianos, y estaba casi sin cambio en 5.77 reales (+0.05%). El peso mexicano se ubicaba en 19.83 (+0.20% el dólar)."
      },
      {
-      "t": "Qué se espera hoy",
-      "x": "La B3 abre a las 7:00 CDMX y la Bolsa de Toronto a las 8:30 CDMX. A las 7:30 CDMX salen los precios al productor de EE. UU. El jueves 17 decide Banxico y el viernes 18 el Banco de Japón."
+      "t": "Qué lo mueve",
+      "x": "Los metales se recuperan: la plata subía 2.23% y el cobre 0.60% a 5.34 dólares por libra (8:57 CDMX), lo que ayuda al peso chileno. El índice dólar estaba sin cambio. El petróleo bajaba 0.88% (WTI en 76.84 dólares) por la expectativa de un excedente en 2027."
      }
     ],
-    "scm": "Después del alza del dólar del lunes, escalona tus pagos en pesos chilenos y colombianos esta semana. Con el cobre en 5.31 dólares por libra, sigue siendo buen momento para cotizar el primer trimestre."
+    "scm": "El peso chileno recupera 0.8%: si tienes pagos en esa moneda, hoy salen más baratos que el lunes. Con el cobre en 5.34 dólares por libra, sigue siendo buen momento para cotizar el primer trimestre."
    },
    "en": {
-    "titular": "Regional currencies steady overnight after falling about 1% on Monday; oil falls 0.9%",
+    "titular": "The Chilean peso recovers 0.8% and the Ibovespa opens 0.7% higher; silver rises 2.2%",
     "esencial": [
-     "On Monday the Ibovespa closed −0.98% at 163,550.44 points and Canada's S&P/TSX −0.92% at 34,393.97.",
-     "Overnight the dollar was practically unchanged against regional currencies: 1,030.55 Chilean pesos (6:07 a.m. ET), 5.77 reais (6:00 a.m. ET) and 3,508.99 Colombian pesos (5:01 a.m. ET).",
-     "For supply chain: after Monday’s dollar rally, stagger payments in Chilean and Colombian pesos; oil is down 0.9% and copper holds at $5.31 per pound."
+     "At 9:52 a.m. ET the Ibovespa was up 0.69% at 164,682.38 points; at 10:07 a.m. ET Canada's S&P/TSX was up 0.07%.",
+     "At 10:07 a.m. ET the dollar was down 0.80% at 1,023.43 Chilean pesos and 0.41% at 3,499.14 Colombian pesos, and nearly unchanged at 5.77 reais; copper rose 0.60% to $5.34 per pound and silver 2.23%.",
+     "For supply chain: the Chilean peso recovers part of Monday’s drop; if you have payments in that currency, they are cheaper today than yesterday."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "On Monday the Ibovespa closed −0.98% at 163,550.44 points and the S&P/TSX −0.92% at 34,393.97, and the dollar rose about 1% against the Chilean and Colombian pesos. Overnight, the dollar stood at 1,030.55 Chilean pesos (−0.11%, 6:07 a.m. ET), 5.77 reais (+0.08%, 6:00 a.m. ET), 3,508.99 Colombian pesos (−0.13%, 5:01 a.m. ET) and 1.44 Canadian dollars."
+      "t": "How it opened",
+      "x": "Before the open, regional currencies were steady. B3 opened higher: at 9:52 a.m. ET the Ibovespa was up 0.69% at 164,682.38 points. The S&P/TSX was up 0.07% at 34,419.24 at 10:07 a.m. ET."
      },
      {
-      "t": "Context",
-      "x": "Oil is falling (WTI −0.90% at $76.82) on expectations of a surplus in 2027, which weighs on oil companies in Brazil, Colombia and Canada. Copper holds at $5.31 per pound and silver is up 1.8%. At the G20, the US signed tariff agreements with Vietnam and India, and tonight Donald Trump hosts Xi Jinping."
+      "t": "Currencies",
+      "x": "At 10:07 a.m. ET the dollar was down 0.80% at 1,023.43 Chilean pesos and 0.41% at 3,499.14 Colombian pesos, and nearly unchanged at 5.77 reais (+0.05%). The Mexican peso stood at 19.83 (dollar +0.20%)."
      },
      {
-      "t": "What to expect today",
-      "x": "B3 opens at 8:00 a.m. ET and the Toronto Stock Exchange at 9:30 a.m. ET. US producer prices come out at 8:30 a.m. ET. On Thursday the 17th Banxico decides and on Friday the 18th the Bank of Japan."
+      "t": "What is moving it",
+      "x": "Metals are recovering: silver rose 2.23% and copper 0.60% to $5.34 per pound (9:57 a.m. ET), which helps the Chilean peso. The dollar index was unchanged. Oil fell 0.88% (WTI at $76.84) on expectations of a surplus in 2027."
      }
     ],
-    "scm": "After Monday’s dollar rally, stagger your payments in Chilean and Colombian pesos this week. With copper at $5.31 per pound, it is still a good time to request first-quarter quotes."
+    "scm": "The Chilean peso recovers 0.8%: if you have payments in that currency, they are cheaper today than on Monday. With copper at $5.34 per pound, it is still a good time to request first-quarter quotes."
    },
    "pt": {
-    "titular": "As moedas da região, estáveis na madrugada após caírem cerca de 1% na segunda; o petróleo cai 0,9%",
+    "titular": "O peso chileno se recupera 0,8% e o Ibovespa abre em alta de 0,7%; a prata sobe 2,2%",
     "esencial": [
-     "Na segunda o Ibovespa fechou com −0,98% em 163.550,44 pontos e o S&P/TSX do Canadá com −0,92% em 34.393,97.",
-     "Na madrugada o dólar estava praticamente estável frente às moedas da região: 1.030,55 pesos chilenos (5h07, Cidade do México), R$ 5,77 (5h00) e 3.508,99 pesos colombianos (4h01).",
-     "Para supply chain: após a alta do dólar na segunda, escalone os pagamentos em pesos chilenos e colombianos; o petróleo cai 0,9% e o cobre se mantém em 5,31 dólares por libra."
+     "Às 8h52 (Cidade do México) o Ibovespa subia 0,69% para 164.682,38 pontos; às 9h07 o S&P/TSX do Canadá subia 0,07%.",
+     "Às 9h07 o dólar caía 0,80% para 1.023,43 pesos chilenos e 0,41% para 3.499,14 pesos colombianos, e estava quase estável em R$ 5,77; o cobre subia 0,60% para 5,34 dólares por libra e a prata 2,23%.",
+     "Para supply chain: o peso chileno recupera parte da queda de segunda; se você tem pagamentos nessa moeda, hoje saem mais baratos que ontem."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Na segunda o Ibovespa fechou com −0,98% em 163.550,44 pontos e o S&P/TSX com −0,92% em 34.393,97, e o dólar subiu cerca de 1% frente aos pesos chileno e colombiano. Na madrugada, o dólar estava em 1.030,55 pesos chilenos (−0,11%, 5h07, Cidade do México), R$ 5,77 (+0,08%, 5h00), 3.508,99 pesos colombianos (−0,13%, 4h01) e 1,44 dólar canadense."
+      "t": "Como abriu",
+      "x": "Antes da abertura, as moedas da região estavam estáveis. A B3 abriu em alta: às 8h52 (Cidade do México) o Ibovespa subia 0,69% para 164.682,38 pontos. O S&P/TSX subia 0,07% para 34.419,24 às 9h07."
      },
      {
-      "t": "Contexto",
-      "x": "O petróleo cai (WTI −0,90% para 76,82 dólares) pela expectativa de excedente em 2027, o que pesa sobre as petroleiras do Brasil, da Colômbia e do Canadá. O cobre se mantém em 5,31 dólares por libra e a prata sobe 1,8%. No G20, os EUA assinaram acordos tarifários com o Vietnã e a Índia, e nesta noite Donald Trump recebe Xi Jinping."
+      "t": "Moedas",
+      "x": "Às 9h07 o dólar caía 0,80% para 1.023,43 pesos chilenos e 0,41% para 3.499,14 pesos colombianos, e estava quase estável em R$ 5,77 (+0,05%). O peso mexicano estava em 19,83 (dólar +0,20%)."
      },
      {
-      "t": "O que se espera hoje",
-      "x": "A B3 abre às 10h (Brasília) e a Bolsa de Toronto às 8h30 (Cidade do México). Às 7h30 (Cidade do México) saem os preços ao produtor dos EUA. Na quinta 17 decide o Banxico e na sexta 18 o Banco do Japão."
+      "t": "O que move o mercado",
+      "x": "Os metais se recuperam: a prata subia 2,23% e o cobre 0,60% para 5,34 dólares por libra (8h57), o que ajuda o peso chileno. O índice do dólar estava estável. O petróleo caía 0,88% (WTI em 76,84 dólares) pela expectativa de excedente em 2027."
      }
     ],
-    "scm": "Após a alta do dólar na segunda, escalone seus pagamentos em pesos chilenos e colombianos nesta semana. Com o cobre em 5,31 dólares por libra, continua sendo um bom momento para cotar o primeiro trimestre."
+    "scm": "O peso chileno recupera 0,8%: se você tem pagamentos nessa moeda, hoje saem mais baratos que na segunda. Com o cobre em 5,34 dólares por libra, continua sendo um bom momento para cotar o primeiro trimestre."
    },
    "fuentes": [
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (15 dic 2026, 08:47–09:07 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
+    },
     {
      "t": "Reuters: el petróleo baja por la expectativa de excedente, aunque Arabia Saudita recorta su producción (15 dic 2026)",
      "u": "https://finance.yahoo.com/news/oil-slips-surplus-concerns-even-014200363.html"
     },
     {
-     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (15 dic 2026, 04:53–05:08 CDMX)",
-     "u": "https://finance.yahoo.com/markets/"
-    },
-    {
      "t": "Mr. Supply Chain México: mapa de calor de América",
      "u": "https://mrsupplychain.ai/noticias/"
-    },
-    {
-     "t": "Mr. Supply Chain México: brief nocturno del 14 dic 2026",
-     "u": "https://mrsupplychain.ai/noticias/brief/2026-12-14-nocturno-global/"
     }
    ]
   },
   "mexico": {
-   "id": "2026-12-15-premercado-mexico",
+   "id": "2026-12-15-apertura-mexico",
    "fecha": "2026-12-15",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "mexico",
-   "hora": "05:10 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:10 CDMX",
    "es": {
-    "titular": "El peso amanece estable en 19.79; hoy rige el FIX de 19.9222, el miércoles el de 19.8735, y hay subasta de Cetes",
+    "titular": "El IPC abre con una baja de 0.2% por América Móvil; el peso se ubica en 19.83 y hoy rige el FIX de 19.9222",
     "esencial": [
-     "A las 5:08 CDMX el dólar estaba en 19.79 pesos (−0.03%); el lunes el S&P/BMV IPC cerró con −1.12% en 68,358.04 puntos.",
-     "Hoy rige para pagos el FIX de 19.9222 y el miércoles el de 19.8735, que Banxico fijó el lunes, según El Universal y Sinaloa en Línea.",
-     "Para supply chain: el FIX de hoy está 13 centavos arriba del mercado de la madrugada; si puedes, deja tus pagos en dólares para el miércoles."
+     "A las 8:47 CDMX el S&P/BMV IPC bajaba 0.24% a 68,191.20 puntos, con América Móvil −2.2% y Walmex −0.6%.",
+     "A las 9:07 CDMX el dólar subía 0.20% a 19.83 pesos; hoy rige para pagos el FIX de 19.9222 y mañana el de 19.8735, según El Universal y Sinaloa en Línea.",
+     "Para supply chain: el FIX de hoy está unos 9 centavos arriba del mercado; si puedes, deja tus pagos en dólares para mañana."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "El lunes el S&P/BMV IPC cerró con −1.12% en 68,358.04 puntos y el peso terminó en 19.81 por dólar, con una apreciación de 0.25%, según The Mexican Times. Banxico fijó el FIX en 19.8735, que rige el miércoles. En la noche el dólar se mantuvo en 19.81 (20:47 CDMX) y a las 5:08 CDMX estaba en 19.79 pesos (−0.03%)."
+      "t": "Cómo abrió",
+      "x": "En el premercado, el dólar estaba en 19.79 pesos (5:08 CDMX). La Bolsa Mexicana abrió a la baja: a las 8:47 CDMX el S&P/BMV IPC bajaba 0.24% a 68,191.20 puntos; América Móvil caía 2.2%, Walmex 0.6% y Cemex 0.4%, mientras Grupo México estaba sin cambio. A las 9:07 CDMX el dólar subía 0.20% a 19.83 pesos."
      },
      {
-      "t": "Contexto",
-      "x": "Los futuros del S&P 500 suben 0.45% tras el reporte de Oracle, lo que podría ayudar al IPC en la apertura. En el G20, EE. UU. firmó acuerdos con Vietnam e India con aranceles de 20% y 17%, según Yahoo Finance y Reuters; para México sigue pendiente qué medidas tomará EE. UU. después de declarar irrazonables, bajo la Sección 301, las prácticas que generan exceso de capacidad en la manufactura mexicana. El cobre está sin cambio en 5.31 dólares por libra."
+      "t": "Qué lo mueve",
+      "x": "Wall Street abrió con alzas que luego moderó, y los precios al productor de EE. UU. mostraron una inflación subyacente persistente (0.4% mensual). El Treasury a 10 años subía a 4.88%. Sigue pendiente qué medidas tomará EE. UU. después de declarar irrazonables, bajo la Sección 301, las prácticas que generan exceso de capacidad en la manufactura mexicana; en el G20 ya firmó acuerdos con Vietnam e India."
      },
      {
-      "t": "Qué se espera hoy",
-      "x": "Hoy rige el FIX de 19.9222 y el miércoles el de 19.8735. Hoy hay subasta semanal de Cetes. La BMV abre a las 8:30 CDMX. El jueves 17 Banxico anuncia su decisión de tasa, que hoy está en 6.25%."
+      "t": "Qué vigilar hoy",
+      "x": "Hoy rige el FIX de 19.9222 y mañana el de 19.8735; Banxico publicará hoy el FIX que regirá el jueves. Hoy hay subasta semanal de Cetes. El jueves 17 Banxico anuncia su decisión de tasa, hoy en 6.25%."
      }
     ],
-    "scm": "El FIX de hoy (19.9222) está unos 13 centavos arriba del mercado de la madrugada (19.79); si puedes, programa tus pagos en dólares para el miércoles (19.8735). Si exportas a EE. UU., compara tus costos con los de proveedores de Vietnam e India, que tendrán aranceles de 20% y 17%."
+    "scm": "El FIX de hoy (19.9222) está unos 9 centavos arriba del mercado (19.83): si puedes, programa tus pagos en dólares para mañana (19.8735). Evita concentrar compras grandes el jueves, día de la decisión de Banxico."
    },
    "en": {
-    "titular": "The peso opens steady at 19.79; the 19.9222 FIX applies today, the 19.8735 one on Wednesday, and there is a Cetes auction",
+    "titular": "The IPC opens 0.2% lower on América Móvil; the peso stands at 19.83 and the 19.9222 FIX applies today",
     "esencial": [
-     "At 5:08 a.m. Mexico City time the dollar was at 19.79 pesos (−0.03%); on Monday the S&P/BMV IPC closed −1.12% at 68,358.04 points.",
-     "The 19.9222 FIX applies to payments today and the 19.8735 one on Wednesday, set by Banxico on Monday, according to El Universal and Sinaloa en Línea.",
-     "For supply chain: today’s FIX is 13 cents above the overnight market; if you can, move your dollar payments to Wednesday."
+     "At 8:47 a.m. Mexico City time the S&P/BMV IPC was down 0.24% at 68,191.20 points, with América Móvil −2.2% and Walmex −0.6%.",
+     "At 9:07 a.m. the dollar was up 0.20% at 19.83 pesos; the 19.9222 FIX applies to payments today and the 19.8735 one tomorrow, according to El Universal and Sinaloa en Línea.",
+     "For supply chain: today’s FIX is about 9 cents above the market; if you can, move your dollar payments to tomorrow."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "On Monday the S&P/BMV IPC closed −1.12% at 68,358.04 points and the peso ended at 19.81 per dollar, a 0.25% appreciation, according to The Mexican Times. Banxico set the FIX at 19.8735, which applies on Wednesday. Overnight the dollar held at 19.81 (8:47 p.m. Mexico City time) and at 5:08 a.m. it was at 19.79 pesos (−0.03%)."
+      "t": "How it opened",
+      "x": "Before the open, the dollar stood at 19.79 pesos (5:08 a.m. Mexico City time). The Mexican exchange opened lower: at 8:47 a.m. the S&P/BMV IPC was down 0.24% at 68,191.20 points; América Móvil fell 2.2%, Walmex 0.6% and Cemex 0.4%, while Grupo México was unchanged. At 9:07 a.m. the dollar was up 0.20% at 19.83 pesos."
      },
      {
-      "t": "Context",
-      "x": "S&P 500 futures are up 0.45% after Oracle’s report, which could help the IPC at the open. At the G20, the US signed agreements with Vietnam and India with tariffs of 20% and 17%, according to Yahoo Finance and Reuters; for Mexico, it remains unclear what measures the US will take after declaring unreasonable, under Section 301, the practices that create overcapacity in Mexican manufacturing. Copper is unchanged at $5.31 per pound."
+      "t": "What is moving it",
+      "x": "Wall Street opened higher and then pared gains, and US producer prices showed persistent core inflation (0.4% month over month). The 10-year Treasury yield rose to 4.88%. It remains unclear what measures the US will take after declaring unreasonable, under Section 301, the practices that create overcapacity in Mexican manufacturing; at the G20 it has already signed agreements with Vietnam and India."
      },
      {
-      "t": "What to expect today",
-      "x": "The 19.9222 FIX applies today and the 19.8735 one on Wednesday. There is a weekly Cetes auction today. The Mexican exchange opens at 8:30 a.m. Mexico City time. On Thursday the 17th Banxico announces its rate decision; the rate is now 6.25%."
+      "t": "What to watch today",
+      "x": "The 19.9222 FIX applies today and the 19.8735 one tomorrow; Banxico will publish today the FIX that applies on Thursday. There is a weekly Cetes auction today. On Thursday the 17th Banxico announces its rate decision; the rate is now 6.25%."
      }
     ],
-    "scm": "Today’s FIX (19.9222) is about 13 cents above the overnight market (19.79); if you can, schedule your dollar payments for Wednesday (19.8735). If you export to the US, compare your costs with those of suppliers from Vietnam and India, which will face tariffs of 20% and 17%."
+    "scm": "Today’s FIX (19.9222) is about 9 cents above the market (19.83): if you can, schedule your dollar payments for tomorrow (19.8735). Avoid concentrating large purchases on Thursday, the day of Banxico’s decision."
    },
    "pt": {
-    "titular": "O peso amanhece estável em 19,79; hoje vale o FIX de 19,9222, na quarta o de 19,8735, e há leilão de Cetes",
+    "titular": "O IPC abre em queda de 0,2% com a América Móvil; o peso fica em 19,83 e hoje vale o FIX de 19,9222",
     "esencial": [
-     "Às 5h08 (Cidade do México) o dólar estava em 19,79 pesos (−0,03%); na segunda o S&P/BMV IPC fechou com −1,12% em 68.358,04 pontos.",
-     "Hoje vale para pagamentos o FIX de 19,9222 e na quarta o de 19,8735, fixado pelo Banxico na segunda, segundo El Universal e Sinaloa en Línea.",
-     "Para supply chain: o FIX de hoje está 13 centavos acima do mercado da madrugada; se puder, deixe seus pagamentos em dólares para quarta."
+     "Às 8h47 (Cidade do México) o S&P/BMV IPC caía 0,24% para 68.191,20 pontos, com América Móvil −2,2% e Walmex −0,6%.",
+     "Às 9h07 o dólar subia 0,20% para 19,83 pesos; hoje vale para pagamentos o FIX de 19,9222 e amanhã o de 19,8735, segundo El Universal e Sinaloa en Línea.",
+     "Para supply chain: o FIX de hoje está cerca de 9 centavos acima do mercado; se puder, deixe seus pagamentos em dólares para amanhã."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Na segunda o S&P/BMV IPC fechou com −1,12% em 68.358,04 pontos e o peso terminou em 19,81 por dólar, com valorização de 0,25%, segundo The Mexican Times. O Banxico fixou o FIX em 19,8735, que vale na quarta. À noite o dólar se manteve em 19,81 (20h47, Cidade do México) e às 5h08 estava em 19,79 pesos (−0,03%)."
+      "t": "Como abriu",
+      "x": "Antes da abertura, o dólar estava em 19,79 pesos (5h08, Cidade do México). A bolsa mexicana abriu em queda: às 8h47 o S&P/BMV IPC caía 0,24% para 68.191,20 pontos; a América Móvil caía 2,2%, o Walmex 0,6% e a Cemex 0,4%, enquanto o Grupo México estava estável. Às 9h07 o dólar subia 0,20% para 19,83 pesos."
      },
      {
-      "t": "Contexto",
-      "x": "Os futuros do S&P 500 sobem 0,45% após o resultado da Oracle, o que pode ajudar o IPC na abertura. No G20, os EUA assinaram acordos com o Vietnã e a Índia com tarifas de 20% e 17%, segundo o Yahoo Finance e a Reuters; para o México, segue pendente que medidas os EUA tomarão depois de declarar irrazoáveis, pela Seção 301, as práticas que geram excesso de capacidade na manufatura mexicana. O cobre está estável em 5,31 dólares por libra."
+      "t": "O que move o mercado",
+      "x": "Wall Street abriu em alta e depois moderou os ganhos, e os preços ao produtor dos EUA mostraram inflação subjacente persistente (0,4% no mês). O rendimento do Treasury de 10 anos subia para 4,88%. Segue pendente que medidas os EUA tomarão depois de declarar irrazoáveis, pela Seção 301, as práticas que geram excesso de capacidade na manufatura mexicana; no G20 já assinaram acordos com o Vietnã e a Índia."
      },
      {
-      "t": "O que se espera hoje",
-      "x": "Hoje vale o FIX de 19,9222 e na quarta o de 19,8735. Hoje há leilão semanal de Cetes. A bolsa mexicana abre às 8h30 (Cidade do México). Na quinta 17 o Banxico anuncia sua decisão de juros; a taxa está hoje em 6,25%."
+      "t": "O que observar hoje",
+      "x": "Hoje vale o FIX de 19,9222 e amanhã o de 19,8735; o Banxico publicará hoje o FIX que valerá na quinta. Hoje há leilão semanal de Cetes. Na quinta 17 o Banxico anuncia sua decisão de juros; a taxa está hoje em 6,25%."
      }
     ],
-    "scm": "O FIX de hoje (19,9222) está cerca de 13 centavos acima do mercado da madrugada (19,79); se puder, programe seus pagamentos em dólares para quarta (19,8735). Se você exporta para os EUA, compare seus custos com os de fornecedores do Vietnã e da Índia, que terão tarifas de 20% e 17%."
+    "scm": "O FIX de hoje (19,9222) está cerca de 9 centavos acima do mercado (19,83): se puder, programe seus pagamentos em dólares para amanhã (19,8735). Evite concentrar compras grandes na quinta, dia da decisão do Banxico."
    },
    "fuentes": [
+    {
+     "t": "Yahoo Finance: IPC México (^MXX), 15 dic 2026",
+     "u": "https://finance.yahoo.com/quote/%5EMXX/"
+    },
     {
      "t": "El Universal: precio del dólar hoy 14/12/2026, FIX en 19.8735",
      "u": "https://www.eluniversal.com.mx/consultas/precio-dolar-hoy/"
@@ -286,28 +279,16 @@
      "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-14-diciembre/"
     },
     {
-     "t": "The Mexican Times: el peso cierra en 19.8111 y suma una apreciación de 0.25% (14 dic 2026)",
-     "u": "https://www.mexicantimes.com.mx/el-peso-cierra-en-19-8111-y-suma-una-apreciacion-de-0-25-por-ciento/"
-    },
-    {
-     "t": "Yahoo Finance: IPC México (^MXX), cierre del 14 dic 2026",
-     "u": "https://finance.yahoo.com/quote/%5EMXX/"
-    },
-    {
-     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (15 dic 2026, 04:53–05:08 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (15 dic 2026, 08:47–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
-    },
-    {
-     "t": "Mr. Supply Chain México: brief nocturno del 14 dic 2026",
-     "u": "https://mrsupplychain.ai/noticias/brief/2026-12-14-nocturno-global/"
     }
    ]
   }
  },
  "lectura": {
   "es": {
-   "titular": "Wall Street cae 1.2% con los fabricantes de chips y el cobre se hunde 2.9%; Oracle supera estimaciones y el peso cierra en 19.82",
-   "resumen": "El S&P 500 cerró con −1.15% en 6,984.58 y el Nasdaq con −1.18%; los chips cayeron 3.1% y el dólar se fortaleció después de que Musalem, de la Fed de San Luis, pidiera más alzas de tasas. El cobre cayó 2.9% y la plata 3.9%; el petróleo cerró casi sin cambio (WTI 77.52). Después del cierre, Oracle reportó ingresos de 22,090 millones de dólares, arriba de lo esperado. En México el IPC cayó 1.1%, el peso cerró en 19.82 y Banxico fijó el FIX en 19.8735.",
+   "titular": "Oracle sube 9% y el Nasdaq avanza, pero el Dow baja; los precios al productor de EE. UU. bajan por la energía y suben sin ella",
+   "resumen": "A las 9:07 CDMX el Nasdaq subía 0.38%, el S&P 500 estaba prácticamente sin cambio y el Dow bajaba 0.58%; Oracle ganaba 9.1% por su reporte. Los precios al productor de noviembre bajaron 0.1% mensual (5.7% anual) por la energía, pero sin alimentos, energía ni comercio subieron 0.4%; el transporte y almacenamiento subió 0.9%. En México el IPC bajaba 0.2% y el peso estaba en 19.83; hoy rige el FIX de 19.9222.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -408,8 +389,8 @@
    ]
   },
   "en": {
-   "titular": "Wall Street falls 1.2% on chipmakers and copper sinks 2.9%; Oracle beats estimates and the peso closes at 19.82",
-   "resumen": "The S&P 500 closed −1.15% at 6,984.58 and the Nasdaq −1.18%; chips fell 3.1% and the dollar strengthened after St. Louis Fed President Musalem called for more rate hikes. Copper fell 2.9% and silver 3.9%; oil closed almost unchanged (WTI $77.52). After the close, Oracle reported revenue of $22.09 billion, above expectations. In Mexico the IPC fell 1.1%, the peso closed at 19.82 and Banxico set the FIX at 19.8735.",
+   "titular": "Oracle rises 9% and the Nasdaq gains, but the Dow falls; US producer prices fall on energy and rise without it",
+   "resumen": "At 10:07 a.m. ET the Nasdaq was up 0.38%, the S&P 500 practically unchanged and the Dow down 0.58%; Oracle gained 9.1% on its report. November producer prices fell 0.1% month over month (5.7% year over year) on energy, but excluding food, energy and trade they rose 0.4%; transportation and warehousing rose 0.9%. In Mexico the IPC fell 0.2% and the peso stood at 19.83; the 19.9222 FIX applies today.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -510,8 +491,8 @@
    ]
   },
   "pt": {
-   "titular": "Wall Street cai 1,2% com os fabricantes de chips e o cobre despenca 2,9%; a Oracle supera estimativas e o peso fecha em 19,82",
-   "resumen": "O S&P 500 fechou com −1,15% em 6.984,58 e o Nasdaq com −1,18%; os chips caíram 3,1% e o dólar se fortaleceu depois que Musalem, do Fed de St. Louis, pediu mais altas de juros. O cobre caiu 2,9% e a prata 3,9%; o petróleo fechou quase estável (WTI 77,52). Após o fechamento, a Oracle divulgou receita de 22,09 bilhões de dólares, acima do esperado. No México o IPC caiu 1,1%, o peso fechou em 19,82 e o Banxico fixou o FIX em 19,8735.",
+   "titular": "A Oracle sobe 9% e o Nasdaq avança, mas o Dow cai; os preços ao produtor dos EUA caem pela energia e sobem sem ela",
+   "resumen": "Às 9h07 (Cidade do México) o Nasdaq subia 0,38%, o S&P 500 estava praticamente estável e o Dow caía 0,58%; a Oracle ganhava 9,1% pelo resultado. Os preços ao produtor de novembro caíram 0,1% no mês (5,7% em 12 meses) pela energia, mas sem alimentos, energia e comércio subiram 0,4%; transporte e armazenagem subiram 0,9%. No México o IPC caía 0,2% e o peso estava em 19,83; hoje vale o FIX de 19,9222.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -617,8 +598,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 68358.04,
-   "cambio": -1.12,
+   "valor": 68191.2,
+   "cambio": -0.24,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -626,8 +607,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 6984.58,
-   "cambio": -1.15,
+   "valor": 6979.21,
+   "cambio": -0.08,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -635,8 +616,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 23308.75,
-   "cambio": -1.18,
+   "valor": 23396.71,
+   "cambio": 0.38,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -644,8 +625,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 48499.55,
-   "cambio": -1.01,
+   "valor": 48220.25,
+   "cambio": -0.58,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -653,8 +634,8 @@
    "nombre": "Euro Stoxx 50",
    "name_en": "Euro Stoxx 50",
    "grupo": "bolsa",
-   "valor": 6020.2,
-   "cambio": -0.9,
+   "valor": 6032.76,
+   "cambio": -0.7,
    "unidad": "puntos",
    "name_pt": "Euro Stoxx 50"
   },
@@ -680,8 +661,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.789,
-   "cambio": -0.03,
+   "valor": 19.834,
+   "cambio": 0.2,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -689,8 +670,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0745,
-   "cambio": -0.02,
+   "valor": 1.0753,
+   "cambio": 0.06,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -698,8 +679,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 161.9,
-   "cambio": 0.11,
+   "valor": 161.95,
+   "cambio": 0.15,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -707,8 +688,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 76.82,
-   "cambio": -0.9,
+   "valor": 76.84,
+   "cambio": -0.88,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -716,8 +697,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 83.66,
-   "cambio": -1.32,
+   "valor": 83.88,
+   "cambio": -1.06,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -734,8 +715,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3721.6,
-   "cambio": 0.87,
+   "valor": 3713.5,
+   "cambio": 0.65,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -743,8 +724,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.31,
-   "cambio": -0.05,
+   "valor": 5.34,
+   "cambio": 0.6,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -752,8 +733,8 @@
    "nombre": "Treasury 10 años",
    "name_en": "10-yr Treasury",
    "grupo": "bono",
-   "valor": 4.86,
-   "cambio": -2,
+   "valor": 4.88,
+   "cambio": 2,
    "unidad": "%",
    "name_pt": "Título do Tesouro 10 anos"
   },
@@ -779,8 +760,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 45428.18,
-   "cambio": -0.59,
+   "valor": 44889.06,
+   "cambio": -1.77,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
@@ -791,6 +772,12 @@
    "es": "Rige para pagos el FIX de 19.9222",
    "en": "The 19.9222 FIX applies to payments",
    "pt": "Vale para pagamentos o FIX de 19,9222"
+  },
+  {
+   "fecha": "2026-12-16",
+   "es": "Rige para pagos el FIX de 19.8735",
+   "en": "The 19.8735 FIX applies to payments",
+   "pt": "Vale para pagamentos o FIX de 19,8735"
   }
  ]
 }
