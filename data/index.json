@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-15-mediodia-global",
+   "fecha": "2026-12-15",
+   "momento": "mediodia",
+   "mercado": "global",
+   "titular_es": "El Dow cae 1.4% por la inflación al productor y el petróleo baja 2.1%; Oracle amplía su alza a 11%",
+   "titular_en": "The Dow falls 1.4% on producer inflation and oil drops 2.1%; Oracle extends its gain to 11%",
+   "titular_pt": "O Dow cai 1,4% pela inflação ao produtor e o petróleo recua 2,1%; a Oracle amplia a alta para 11%"
+  },
+  {
+   "id": "2026-12-15-mediodia-latam",
+   "fecha": "2026-12-15",
+   "momento": "mediodia",
+   "mercado": "latam",
+   "titular_es": "El peso chileno se aprecia 1.6% con el repunte de la plata; el Ibovespa y el TSX bajan",
+   "titular_en": "The Chilean peso appreciates 1.6% on silver’s rebound; the Ibovespa and the TSX fall",
+   "titular_pt": "O peso chileno se valoriza 1,6% com a alta da prata; Ibovespa e TSX caem"
+  },
+  {
+   "id": "2026-12-15-mediodia-mexico",
+   "fecha": "2026-12-15",
+   "momento": "mediodia",
+   "mercado": "mexico",
+   "titular_es": "El peso se debilita a 19.90 y el IPC se mantiene casi sin cambio; Cemex y Grupo México bajan",
+   "titular_en": "The peso weakens to 19.90 and the IPC holds almost unchanged; Cemex and Grupo México fall",
+   "titular_pt": "O peso enfraquece para 19,90 e o IPC fica quase estável; Cemex e Grupo México caem"
+  },
+  {
    "id": "2026-12-15-apertura-global",
    "fecha": "2026-12-15",
    "momento": "apertura",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC cae 0.8% con Cemex −4.4% y el peso cierra en 19.82; mañana rige el FIX de 19.7427",
    "titular_en": "The IPC falls 0.8% with Cemex −4.4% and the peso closes at 19.82; tomorrow the 19.7427 FIX applies",
    "titular_pt": "O IPC cai 0,8% com a Cemex −4,4% e o peso fecha em 19,82; amanhã vale o FIX de 19,7427"
-  },
-  {
-   "id": "2026-12-07-mediodia-global",
-   "fecha": "2026-12-07",
-   "momento": "mediodia",
-   "mercado": "global",
-   "titular_es": "Bloomberg Intelligence recorta 40% su pronóstico de inversión en centros de datos por retrasos de energía y proveedores; los chips caen 4.6%",
-   "titular_en": "Bloomberg Intelligence cuts its data-center investment forecast 40% on power and supplier delays; chips fall 4.6%",
-   "titular_pt": "A Bloomberg Intelligence corta 40% sua previsão de investimento em data centers por atrasos de energia e fornecedores; os chips caem 4,6%"
-  },
-  {
-   "id": "2026-12-07-mediodia-latam",
-   "fecha": "2026-12-07",
-   "momento": "mediodia",
-   "mercado": "latam",
-   "titular_es": "El real se fortalece 0.8% y el Ibovespa sube 0.2%; el cobre baja 1.8% y la plata 2.8%",
-   "titular_en": "The real strengthens 0.8% and the Ibovespa rises 0.2%; copper falls 1.8% and silver 2.8%",
-   "titular_pt": "O real se fortalece 0,8% e o Ibovespa sobe 0,2%; o cobre cai 1,8% e a prata 2,8%"
-  },
-  {
-   "id": "2026-12-07-mediodia-mexico",
-   "fecha": "2026-12-07",
-   "momento": "mediodia",
-   "mercado": "mexico",
-   "titular_es": "El peso se debilita a 19.85 y el IPC baja 0.4% con Cemex; hoy rige el FIX de 19.6772",
-   "titular_en": "The peso weakens to 19.85 and the IPC falls 0.4% with Cemex; today the 19.6772 FIX applies",
-   "titular_pt": "O peso se enfraquece para 19,85 e o IPC cai 0,4% com a Cemex; hoje vale o FIX de 19,6772"
   }
  ]
 }
