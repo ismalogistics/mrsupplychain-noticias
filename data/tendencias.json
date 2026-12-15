@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-15T17:40:05Z",
+ "actualizado": "2026-12-15T21:18:35Z",
  "fecha": "2026-12-15",
  "titular": {
-  "es": "Mediodía: Oracle sube 11%, el Dow cae por la inflación y el petróleo toca un mínimo desde agosto",
-  "en": "Midday: Oracle rises 11%, the Dow falls on inflation and oil hits a low since August",
-  "pt": "Meio-dia: a Oracle sobe 11%, o Dow cai pela inflação e o petróleo toca a mínima desde agosto"
+  "es": "Cierre: el Dow borra sus ganancias del año, Nvidia toca mínimos y el petróleo cae 2%",
+  "en": "Close: the Dow erases its gains for the year, Nvidia hits lows and oil falls 2%",
+  "pt": "Fechamento: o Dow apaga os ganhos do ano, a Nvidia toca mínimas e o petróleo cai 2%"
  },
  "items": [
   {
@@ -17,14 +17,14 @@
    "en": "Software and AI for supply chain",
    "pt": "Software e IA para supply chain",
    "titular": {
-    "es": "Oracle amplía su alza a 11% y Cloudflare firma un contrato de 8,600 millones con un laboratorio de IA",
-    "en": "Oracle extends its gain to 11% and Cloudflare signs an $8.6 billion contract with an AI lab",
-    "pt": "A Oracle amplia a alta para 11% e a Cloudflare fecha um contrato de 8,6 bilhões com um laboratório de IA"
+    "es": "Oracle cierra con +9.9% y Cloudflare con +10.3% por un contrato de 8,600 millones con un laboratorio de IA",
+    "en": "Oracle closes +9.9% and Cloudflare +10.3% on an $8.6 billion contract with an AI lab",
+    "pt": "A Oracle fecha com +9,9% e a Cloudflare com +10,3% por um contrato de 8,6 bilhões com um laboratório de IA"
    },
    "x": {
-    "es": "A las 11:38 CDMX Oracle subía 10.95% a 109.40 dólares tras superar las estimaciones de ingresos y utilidad. Cloudflare subía después de firmar un contrato de siete años por más de 8,600 millones de dólares con un laboratorio de IA de EE. UU., el mayor de su historia, según Yahoo Finance.",
-    "en": "At 12:38 p.m. ET Oracle was up 10.95% at $109.40 after beating revenue and earnings estimates. Cloudflare rose after signing a seven-year contract worth more than $8.6 billion with a US AI lab, the largest in its history, according to Yahoo Finance.",
-    "pt": "Às 11h38 (Cidade do México) a Oracle subia 10,95% para 109,40 dólares após superar as estimativas de receita e lucro. A Cloudflare subia depois de fechar um contrato de sete anos de mais de 8,6 bilhões de dólares com um laboratório de IA dos EUA, o maior de sua história, segundo o Yahoo Finance."
+    "es": "Oracle cerró con +9.86% en 108.32 dólares tras superar las estimaciones de ingresos y utilidad, aunque la construcción de centros de datos sigue consumiendo efectivo. Cloudflare subió 10.27% después de firmar un contrato de siete años por más de 8,600 millones de dólares con un laboratorio de IA de EE. UU., según Yahoo Finance.",
+    "en": "Oracle closed +9.86% at $108.32 after beating revenue and earnings estimates, although its data center build-out keeps consuming cash. Cloudflare rose 10.27% after signing a seven-year contract worth more than $8.6 billion with a US AI lab, according to Yahoo Finance.",
+    "pt": "A Oracle fechou com +9,86% em 108,32 dólares após superar as estimativas de receita e lucro, embora a construção de data centers continue consumindo caixa. A Cloudflare subiu 10,27% depois de fechar um contrato de sete anos de mais de 8,6 bilhões de dólares com um laboratório de IA dos EUA, segundo o Yahoo Finance."
    },
    "scm": {
     "es": "La demanda de cómputo para IA sigue creciendo: si surtes a centros de datos, exige anticipos y plazos de pago cortos.",
@@ -33,11 +33,11 @@
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: el Dow baja y el S&P 500 y el Nasdaq moderan sus alzas; Oracle sube y el bitcoin cae (15 dic 2026)",
+     "t": "Yahoo Finance: el Dow borra sus ganancias de 2026 y Nvidia cierra en su nivel más bajo desde mayo de 2025 (15 dic 2026)",
      "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (15 dic 2026, 11:17–11:38 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 15 dic 2026, 14:55–15:15 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -79,35 +79,35 @@
   },
   {
    "id": "semis",
-   "dir": "mixed",
-   "calor": 2,
+   "dir": "down",
+   "calor": 3,
    "mx": false,
    "latam": false,
    "es": "Semiconductores y electrónica",
    "en": "Semiconductors and electronics",
    "pt": "Semicondutores e eletrônica",
    "titular": {
-    "es": "Micron sube 3.9%, pero Nvidia cae 2.5%",
-    "en": "Micron rises 3.9%, but Nvidia falls 2.5%",
-    "pt": "A Micron sobe 3,9%, mas a Nvidia cai 2,5%"
+    "es": "Nvidia cae 3.6% y cierra en su nivel más bajo desde mayo de 2025; su valor de mercado, 50% abajo de su máximo",
+    "en": "Nvidia falls 3.6% and closes at its lowest since May 2025; its market value is 50% below its peak",
+    "pt": "A Nvidia cai 3,6% e fecha no menor nível desde maio de 2025; seu valor de mercado está 50% abaixo do pico"
    },
    "x": {
-    "es": "A las 11:38 CDMX Micron subía 3.85%, Broadcom 1.48% y el índice de semiconductores 0.95%, mientras Nvidia bajaba 2.48%. En los precios al productor de noviembre, los ensambles de circuitos impresos, tarjetas, módulos y módems subieron 31.2%, según la Oficina de Estadísticas Laborales. Micron reporta el jueves.",
-    "en": "At 12:38 p.m. ET Micron was up 3.85%, Broadcom 1.48% and the semiconductor index 0.95%, while Nvidia fell 2.48%. In November producer prices, printed circuit assemblies, boards, modules and modems rose 31.2%, according to the Bureau of Labor Statistics. Micron reports Thursday.",
-    "pt": "Às 11h38 (Cidade do México) a Micron subia 3,85%, a Broadcom 1,48% e o índice de semicondutores 0,95%, enquanto a Nvidia caía 2,48%. Nos preços ao produtor de novembro, as montagens de circuitos impressos, placas, módulos e modems subiram 31,2%, segundo o Escritório de Estatísticas do Trabalho. A Micron divulga resultados na quinta."
+    "es": "Nvidia cerró con −3.56% en 119.22 dólares, su nivel más bajo desde mayo de 2025; su valor de mercado es cerca de 50% menor que en su máximo de octubre, según Yahoo Finance. Pesan las preocupaciones en el Congreso de EE. UU. sobre chips que llegan a China. El índice de semiconductores bajó 0.52%; Micron subió 0.49% y reporta el jueves.",
+    "en": "Nvidia closed −3.56% at $119.22, its lowest since May 2025; its market value is about 50% below its October peak, according to Yahoo Finance. Concerns in the US Congress about chips reaching China weigh on it. The semiconductor index fell 0.52%; Micron rose 0.49% and reports Thursday.",
+    "pt": "A Nvidia fechou com −3,56% em 119,22 dólares, o menor nível desde maio de 2025; seu valor de mercado está cerca de 50% abaixo do pico de outubro, segundo o Yahoo Finance. Pesam as preocupações no Congresso dos EUA sobre chips que chegam à China. O índice de semicondutores caiu 0,52%; a Micron subiu 0,49% e divulga resultados na quinta."
    },
    "scm": {
-    "es": "Si compras tarjetas o módulos electrónicos, ajusta tu presupuesto del primer trimestre y asegura volúmenes.",
-    "en": "If you buy electronic boards or modules, adjust your first-quarter budget and secure volumes.",
-    "pt": "Se você compra placas ou módulos eletrônicos, ajuste o orçamento do primeiro trimestre e garanta volumes."
+    "es": "Si dependes de proveedores de chips, vigila cambios en los controles de exportación que puedan afectar tus asignaciones de 2027.",
+    "en": "If you depend on chip suppliers, watch for changes in export controls that could affect your 2027 allocations.",
+    "pt": "Se você depende de fornecedores de chips, acompanhe mudanças nos controles de exportação que possam afetar suas alocações de 2027."
    },
    "fuentes": [
     {
-     "t": "Oficina de Estadísticas Laborales de EE. UU.: índice de precios al productor, noviembre de 2026 (15 dic 2026)",
-     "u": "https://www.bls.gov/news.release/ppi.nr0.htm"
+     "t": "Yahoo Finance: el Dow borra sus ganancias de 2026 y Nvidia cierra en su nivel más bajo desde mayo de 2025 (15 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (15 dic 2026, 11:17–11:38 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 15 dic 2026, 14:55–15:15 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -122,14 +122,14 @@
    "en": "Energy and fuels",
    "pt": "Energia e combustíveis",
    "titular": {
-    "es": "El petróleo cae 2.1% y el Brent toca su nivel más bajo desde principios de agosto; el diésel baja 1.8%",
-    "en": "Oil falls 2.1% and Brent touches its lowest since early August; diesel falls 1.8%",
-    "pt": "O petróleo cai 2,1% e o Brent toca o menor nível desde o início de agosto; o diesel cai 1,8%"
+    "es": "El petróleo cierra con −2.1% por la expectativa de un excedente en 2027; Exxon cae 3%",
+    "en": "Oil closes −2.1% on expectations of a 2027 surplus; Exxon falls 3%",
+    "pt": "O petróleo fecha com −2,1% pela expectativa de excedente em 2027; a Exxon cai 3%"
    },
    "x": {
-    "es": "A las 11:28 CDMX el WTI bajaba 2.09% a 75.90 dólares, el Brent de febrero 2.12% a 82.98 y el diésel en futuros 1.79% a 3.09 dólares por galón. El mercado espera que la oferta supere a la demanda en 2027 y las señales políticas apuntan a menos riesgo, según Invezz. Exxon bajaba 2.2%.",
-    "en": "At 12:28 p.m. ET WTI was down 2.09% at $75.90, February Brent 2.12% at $82.98 and diesel futures 1.79% at $3.09 a gallon. The market expects supply to exceed demand in 2027 and political signals point to lower risk, according to Invezz. Exxon fell 2.2%.",
-    "pt": "Às 11h28 (Cidade do México) o WTI caía 2,09% para 75,90 dólares, o Brent de fevereiro 2,12% para 82,98 e o diesel em futuros 1,79% para 3,09 dólares por galão. O mercado espera que a oferta supere a demanda em 2027 e os sinais políticos apontam para menos risco, segundo a Invezz. A Exxon caía 2,2%."
+    "es": "El WTI cerró con −2.10% en 75.89 dólares y el Brent de febrero con −2.01% en 83.08, según cotizaciones de Yahoo Finance; el diésel en futuros bajó 0.4% a 3.14 dólares por galón. La preocupación por la demanda pesó más que las amenazas al transporte marítimo en Medio Oriente, según Piq. Exxon cayó 3.04%.",
+    "en": "WTI closed −2.10% at $75.89 and February Brent −2.01% at $83.08, according to Yahoo Finance quotes; diesel futures fell 0.4% to $3.14 a gallon. Demand worries outweighed threats to shipping in the Middle East, according to Piq. Exxon fell 3.04%.",
+    "pt": "O WTI fechou com −2,10% em 75,89 dólares e o Brent de fevereiro com −2,01% em 83,08, segundo cotações do Yahoo Finance; o diesel em futuros caiu 0,4% para 3,14 dólares por galão. A preocupação com a demanda pesou mais que as ameaças ao transporte marítimo no Oriente Médio, segundo a Piq. A Exxon caiu 3,04%."
    },
    "scm": {
     "es": "Negocia el recargo de combustible de enero con base en el diésel actual y con cláusula de revisión quincenal.",
@@ -138,11 +138,15 @@
    },
    "fuentes": [
     {
+     "t": "Piq: el Brent cae 2.3% a 82.86 dólares porque la preocupación por la demanda pesa más que las amenazas al transporte marítimo (15 dic 2026)",
+     "u": "https://piqmarkets.com/story/brent-falls-2-3-to-82-86-as-demand-worries-outweigh-shipping-threats"
+    },
+    {
      "t": "Invezz: el Brent toca su nivel más bajo desde principios de agosto por el temor a un excedente (15 dic 2026)",
      "u": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (15 dic 2026, 11:17–11:38 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 15 dic 2026, 14:55–15:15 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -184,7 +188,7 @@
   },
   {
    "id": "mineria",
-   "dir": "up",
+   "dir": "mixed",
    "calor": 2,
    "mx": true,
    "latam": true,
@@ -192,14 +196,14 @@
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "La plata sube 2.4% y el oro 1.0%; Grupo México baja 1.4%",
-    "en": "Silver rises 2.4% and gold 1.0%; Grupo México falls 1.4%",
-    "pt": "A prata sobe 2,4% e o ouro 1,0%; o Grupo México cai 1,4%"
+    "es": "La plata sube 2.2% y el oro 1%, pero Grupo México cae 2.4%",
+    "en": "Silver rises 2.2% and gold 1%, but Grupo México falls 2.4%",
+    "pt": "A prata sobe 2,2% e o ouro 1%, mas o Grupo México cai 2,4%"
    },
    "x": {
-    "es": "A las 11:27 CDMX la plata subía 2.40% a 43.13 dólares, el oro 0.95% y el cobre estaba casi sin cambio en 5.31 dólares por libra. En la BMV, Grupo México bajaba 1.35% (11:17 CDMX).",
-    "en": "At 12:27 p.m. ET silver was up 2.40% at $43.13, gold 0.95% and copper almost unchanged at $5.31 per pound. On the Mexican exchange, Grupo México was down 1.35% (12:17 p.m. ET).",
-    "pt": "Às 11h27 (Cidade do México) a prata subia 2,40% para 43,13 dólares, o ouro 0,95% e o cobre estava quase estável em 5,31 dólares por libra. Na bolsa mexicana, o Grupo México caía 1,35% (11h17)."
+    "es": "A las 15:05 CDMX la plata subía 2.19% a 43.04 dólares, el oro 1.01% a 3,726.80 y el cobre 0.17% a 5.32 dólares por libra. En la BMV, Grupo México cerró con −2.4% (cifra preliminar).",
+    "en": "At 4:05 p.m. ET silver was up 2.19% at $43.04, gold 1.01% at $3,726.80 and copper 0.17% at $5.32 per pound. On the Mexican exchange, Grupo México closed −2.4% (preliminary figure).",
+    "pt": "Às 15h05 (Cidade do México) a prata subia 2,19% para 43,04 dólares, o ouro 1,01% para 3.726,80 e o cobre 0,17% para 5,32 dólares por libra. Na bolsa mexicana, o Grupo México fechou com −2,4% (dado preliminar)."
    },
    "scm": {
     "es": "El cobre sigue cerca de sus niveles bajos: aprovecha para cotizar cobre y cable del primer trimestre.",
@@ -208,7 +212,7 @@
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (15 dic 2026, 11:17–11:38 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 15 dic 2026, 14:55–15:15 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]

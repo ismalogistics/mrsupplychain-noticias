@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-15-cierre-global",
+   "fecha": "2026-12-15",
+   "momento": "cierre",
+   "mercado": "global",
+   "titular_es": "El Dow cae 1.6% y borra sus ganancias del año; Nvidia cierra en su nivel más bajo desde mayo de 2025 y el petróleo baja 2.1%",
+   "titular_en": "The Dow falls 1.6% and erases its gains for the year; Nvidia closes at its lowest since May 2025 and oil falls 2.1%",
+   "titular_pt": "O Dow cai 1,6% e apaga os ganhos do ano; a Nvidia fecha no menor nível desde maio de 2025 e o petróleo cai 2,1%"
+  },
+  {
+   "id": "2026-12-15-cierre-latam",
+   "fecha": "2026-12-15",
+   "momento": "cierre",
+   "mercado": "latam",
+   "titular_es": "El peso chileno se aprecia 3% y el dólar baja a 1,001 pesos; el Ibovespa y el TSX bajan",
+   "titular_en": "The Chilean peso appreciates 3% and the dollar falls to 1,001 pesos; the Ibovespa and the TSX fall",
+   "titular_pt": "O peso chileno se valoriza 3% e o dólar cai para 1.001 pesos; o Ibovespa e o TSX caem"
+  },
+  {
+   "id": "2026-12-15-cierre-mexico",
+   "fecha": "2026-12-15",
+   "momento": "cierre",
+   "mercado": "mexico",
+   "titular_es": "El peso se debilita a 19.91 antes de la decisión de Banxico y el IPC baja 0.4%; el FIX queda en 19.8737",
+   "titular_en": "The peso weakens to 19.91 ahead of Banxico’s decision and the IPC falls 0.4%; the FIX is set at 19.8737",
+   "titular_pt": "O peso enfraquece para 19,91 antes da decisão do Banxico e o IPC cai 0,4%; o FIX fica em 19,8737"
+  },
+  {
    "id": "2026-12-15-mediodia-global",
    "fecha": "2026-12-15",
    "momento": "mediodia",
@@ -782,33 +809,6 @@
    "titular_es": "El peso se mantiene en 19.81 en la noche; el rebote de los futuros y el cobre dan un respiro antes de la Fed",
    "titular_en": "The peso holds at 19.81 overnight; the futures bounce and copper give a breather before the Fed",
    "titular_pt": "O peso se mantém em 19,81 à noite; a alta dos futuros e o cobre dão um alívio antes do Fed"
-  },
-  {
-   "id": "2026-12-07-cierre-global",
-   "fecha": "2026-12-07",
-   "momento": "cierre",
-   "mercado": "global",
-   "titular_es": "Wall Street cae a su nivel más bajo desde noviembre por Nvidia y Tesla; el petróleo cierra en 89.89 y el diésel baja 2.9%",
-   "titular_en": "Wall Street falls to its lowest since November on Nvidia and Tesla; oil settles at $89.89 and diesel falls 2.9%",
-   "titular_pt": "Wall Street cai ao menor nível desde novembro por Nvidia e Tesla; o petróleo fecha a 89,89 e o diesel cai 2,9%"
-  },
-  {
-   "id": "2026-12-07-cierre-latam",
-   "fecha": "2026-12-07",
-   "momento": "cierre",
-   "mercado": "latam",
-   "titular_es": "El Ibovespa cae 0.8% y el TSX 0.5% con los metales; el real y el peso chileno se fortalecen",
-   "titular_en": "The Ibovespa falls 0.8% and the TSX 0.5% with metals; the real and Chilean peso strengthen",
-   "titular_pt": "O Ibovespa cai 0,8% e o TSX 0,5% com os metais; o real e o peso chileno se fortalecem"
-  },
-  {
-   "id": "2026-12-07-cierre-mexico",
-   "fecha": "2026-12-07",
-   "momento": "cierre",
-   "mercado": "mexico",
-   "titular_es": "El IPC cae 0.8% con Cemex −4.4% y el peso cierra en 19.82; mañana rige el FIX de 19.7427",
-   "titular_en": "The IPC falls 0.8% with Cemex −4.4% and the peso closes at 19.82; tomorrow the 19.7427 FIX applies",
-   "titular_pt": "O IPC cai 0,8% com a Cemex −4,4% e o peso fecha em 19,82; amanhã vale o FIX de 19,7427"
   }
  ]
 }

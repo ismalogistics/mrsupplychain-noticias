@@ -1,90 +1,91 @@
 {
- "actualizado": "2026-12-15T17:40:05Z",
- "momento": "mediodia",
+ "actualizado": "2026-12-15T21:18:35Z",
+ "momento": "cierre",
  "briefs": {
   "global": {
-   "id": "2026-12-15-mediodia-global",
+   "id": "2026-12-15-cierre-global",
    "fecha": "2026-12-15",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "global",
-   "hora": "11:40 CDMX",
+   "hora": "15:20 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El Dow cae 1.4% por la inflación al productor y el petróleo baja 2.1%; Oracle amplía su alza a 11%",
+    "titular": "El Dow cae 1.6% y borra sus ganancias del año; Nvidia cierra en su nivel más bajo desde mayo de 2025 y el petróleo baja 2.1%",
     "esencial": [
-     "A las 11:38 CDMX el Dow bajaba 1.38% a 47,830.70, el S&P 500 0.76% y el Nasdaq 0.10%, después de abrir con alzas; Oracle subía 10.95% y Nvidia bajaba 2.48%.",
-     "El WTI bajaba 2.09% a 75.90 dólares y el Brent de febrero 2.12% a 82.98, en su nivel más bajo desde principios de agosto, porque el mercado espera un excedente de crudo en 2027, según Invezz.",
-     "Para supply chain: el diésel en futuros baja 1.8% a 3.09 dólares por galón; es buen momento para negociar el recargo de combustible de enero, con cláusula de revisión."
+     "El S&P 500 cerró con −1.30% en 6,893.46, el Dow con −1.62% en 47,713.51 y el Nasdaq con −0.87%; con esta caída, el Dow quedó en terreno negativo en 2026, según Yahoo Finance.",
+     "Nvidia cayó 3.56% y cerró en su nivel más bajo desde mayo de 2025; su valor de mercado es cerca de 50% menor que en su máximo de octubre. Oracle, en cambio, subió 9.9% por su reporte.",
+     "Para supply chain: el WTI bajó 2.1% a 75.89 dólares por la expectativa de un excedente en 2027; es buen momento para negociar el recargo de combustible de enero, con cláusula de revisión."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, Oracle subía 9.1% por su reporte y el Nasdaq 0.4%, mientras los precios al productor de noviembre mostraban una inflación subyacente de 0.4% mensual."
+      "t": "Qué pasó",
+      "x": "El S&P 500 cerró con −1.30% en 6,893.46, el Dow con −1.62% en 47,713.51 y el Nasdaq con −0.87% en 23,106.43, después de abrir con alzas. El Dow quedó en terreno negativo en el año, según Yahoo Finance. Nvidia cayó 3.56% y cerró en su nivel más bajo desde mayo de 2025, mientras Oracle subió 9.9% y Cloudflare 10.3%. Exxon perdió 3.0%. El VIX subió 2.8% a 25.3. El WTI cerró con −2.1% en 75.89 dólares y el Brent de febrero con −2.0% en 83.08, según cotizaciones de Yahoo Finance."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:38 CDMX el Dow bajaba 1.38% a 47,830.70, el S&P 500 0.76% a 6,931.53 y el Nasdaq 0.10% a 23,286.43. Oracle subía 10.95%, Micron 3.85% y Broadcom 1.48%, mientras Nvidia bajaba 2.48% y Exxon 2.23%. El VIX subía 2.6% a 25.3. En Europa, el Euro Stoxx 50 cerró con −1.10%."
+      "t": "Por qué",
+      "x": "Volvieron las dudas sobre la Fed y la inteligencia artificial, según Yahoo Finance. Los precios al productor de noviembre mostraron que, sin alimentos, energía ni comercio, la inflación al mayoreo siguió subiendo (0.4% mensual), lo que refuerza la idea de más alzas de tasas en 2027. En Nvidia pesan las preocupaciones en el Congreso de EE. UU. sobre chips que llegan a China. El petróleo bajó porque el mercado espera que la oferta supere a la demanda en 2027, pese a las amenazas al transporte marítimo en Medio Oriente, según Piq e Invezz."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "El giro a la baja del Dow, que según Investor’s Business Daily llegó a perder 500 puntos por la preocupación sobre la inflación al productor, y la caída del petróleo: el Brent tocó su nivel más bajo desde principios de agosto por la expectativa de un excedente en 2027, según Invezz. El bitcoin llegó a caer a 43,641 dólares, según Yahoo Finance. Cloudflare subía después de firmar un contrato de 8,600 millones de dólares a siete años con un laboratorio de IA."
+      "t": "Qué se espera",
+      "x": "La sesión nocturna de Nasdaq empieza hoy a las 20:00 CDMX; esta noche Donald Trump recibe a Xi Jinping en Mar-a-Lago durante la cumbre del G20. Mañana, miércoles 16, salen a las 7:30 CDMX las ventas minoristas de EE. UU. y después los PMI preliminares de EE. UU., Europa y Japón. El jueves deciden Banxico, el BCE y el Banco de Inglaterra, y Micron reporta después del cierre."
      }
     ],
-    "scm": "El diésel en futuros baja 1.8% y el petróleo está en su nivel más bajo desde agosto: negocia el recargo de combustible de enero con cláusula de revisión. Los servicios de transporte y almacenaje, en cambio, siguen subiendo: sepáralos del combustible en tus contratos de 2027."
+    "scm": "El petróleo cerró cerca de sus niveles más bajos desde agosto: negocia el recargo de combustible de enero con cláusula de revisión. Los servicios de transporte y almacenaje siguen subiendo, así que en tus contratos de 2027 separa el combustible del resto de la tarifa."
    },
    "en": {
-    "titular": "The Dow falls 1.4% on producer inflation and oil drops 2.1%; Oracle extends its gain to 11%",
+    "titular": "The Dow falls 1.6% and erases its gains for the year; Nvidia closes at its lowest since May 2025 and oil falls 2.1%",
     "esencial": [
-     "At 12:38 p.m. ET the Dow was down 1.38% at 47,830.70, the S&P 500 0.76% and the Nasdaq 0.10%, after opening higher; Oracle was up 10.95% and Nvidia down 2.48%.",
-     "WTI fell 2.09% to $75.90 and February Brent 2.12% to $82.98, its lowest since early August, because the market expects a crude surplus in 2027, according to Invezz.",
-     "For supply chain: diesel futures are down 1.8% at $3.09 a gallon; it is a good time to negotiate January’s fuel surcharge, with a review clause."
+     "The S&P 500 closed −1.30% at 6,893.46, the Dow −1.62% at 47,713.51 and the Nasdaq −0.87%; with this drop, the Dow turned negative for 2026, according to Yahoo Finance.",
+     "Nvidia fell 3.56% and closed at its lowest since May 2025; its market value is about 50% below its October peak. Oracle, by contrast, rose 9.9% on its report.",
+     "For supply chain: WTI fell 2.1% to $75.89 on expectations of a surplus in 2027; it is a good time to negotiate January’s fuel surcharge, with a review clause."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, Oracle was up 9.1% on its report and the Nasdaq 0.4%, while November producer prices showed core inflation of 0.4% month over month."
+      "t": "What happened",
+      "x": "The S&P 500 closed −1.30% at 6,893.46, the Dow −1.62% at 47,713.51 and the Nasdaq −0.87% at 23,106.43, after opening higher. The Dow turned negative for the year, according to Yahoo Finance. Nvidia fell 3.56% and closed at its lowest since May 2025, while Oracle rose 9.9% and Cloudflare 10.3%. Exxon lost 3.0%. The VIX rose 2.8% to 25.3. WTI closed −2.1% at $75.89 and February Brent −2.0% at $83.08, according to Yahoo Finance quotes."
      },
      {
-      "t": "How it is going",
-      "x": "At 12:38 p.m. ET the Dow was down 1.38% at 47,830.70, the S&P 500 0.76% at 6,931.53 and the Nasdaq 0.10% at 23,286.43. Oracle was up 10.95%, Micron 3.85% and Broadcom 1.48%, while Nvidia fell 2.48% and Exxon 2.23%. The VIX rose 2.6% to 25.3. In Europe, the Euro Stoxx 50 closed −1.10%."
+      "t": "Why",
+      "x": "Doubts about the Fed and artificial intelligence returned, according to Yahoo Finance. November producer prices showed that, excluding food, energy and trade, wholesale inflation kept rising (0.4% month over month), reinforcing the view of more rate hikes in 2027. Nvidia is weighed down by concerns in the US Congress about chips reaching China. Oil fell because the market expects supply to exceed demand in 2027, despite threats to shipping in the Middle East, according to Piq and Invezz."
      },
      {
-      "t": "What surprised",
-      "x": "The Dow’s turn lower, which according to Investor’s Business Daily reached a 500-point loss on worries about producer inflation, and the drop in oil: Brent touched its lowest since early August on expectations of a surplus in 2027, according to Invezz. Bitcoin fell as low as $43,641, according to Yahoo Finance. Cloudflare rose after signing an $8.6 billion, seven-year contract with an AI lab."
+      "t": "What to expect",
+      "x": "Nasdaq’s overnight session starts tonight at 9:00 p.m. ET; tonight Donald Trump hosts Xi Jinping at Mar-a-Lago during the G20 summit. Tomorrow, Wednesday the 16th, US retail sales come out at 8:30 a.m. ET, followed by flash PMIs for the US, Europe and Japan. On Thursday Banxico, the ECB and the Bank of England decide, and Micron reports after the close."
      }
     ],
-    "scm": "Diesel futures are down 1.8% and oil is at its lowest since August: negotiate January’s fuel surcharge with a review clause. Transportation and warehousing services, on the other hand, keep rising: separate them from fuel in your 2027 contracts."
+    "scm": "Oil closed near its lowest levels since August: negotiate January’s fuel surcharge with a review clause. Transportation and warehousing services keep rising, so separate fuel from the rest of the rate in your 2027 contracts."
    },
    "pt": {
-    "titular": "O Dow cai 1,4% pela inflação ao produtor e o petróleo recua 2,1%; a Oracle amplia a alta para 11%",
+    "titular": "O Dow cai 1,6% e apaga os ganhos do ano; a Nvidia fecha no menor nível desde maio de 2025 e o petróleo cai 2,1%",
     "esencial": [
-     "Às 11h38 (Cidade do México) o Dow caía 1,38% para 47.830,70, o S&P 500 0,76% e o Nasdaq 0,10%, depois de abrir em alta; a Oracle subia 10,95% e a Nvidia caía 2,48%.",
-     "O WTI caía 2,09% para 75,90 dólares e o Brent de fevereiro 2,12% para 82,98, no menor nível desde o início de agosto, porque o mercado espera um excedente de petróleo em 2027, segundo a Invezz.",
-     "Para supply chain: o diesel em futuros cai 1,8% para 3,09 dólares por galão; é um bom momento para negociar a sobretaxa de combustível de janeiro, com cláusula de revisão."
+     "O S&P 500 fechou com −1,30% em 6.893,46, o Dow com −1,62% em 47.713,51 e o Nasdaq com −0,87%; com essa queda, o Dow ficou no negativo em 2026, segundo o Yahoo Finance.",
+     "A Nvidia caiu 3,56% e fechou no menor nível desde maio de 2025; seu valor de mercado está cerca de 50% abaixo do pico de outubro. A Oracle, por outro lado, subiu 9,9% pelo resultado.",
+     "Para supply chain: o WTI caiu 2,1% para 75,89 dólares pela expectativa de excedente em 2027; é um bom momento para negociar a sobretaxa de combustível de janeiro, com cláusula de revisão."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, a Oracle subia 9,1% pelo resultado e o Nasdaq 0,4%, enquanto os preços ao produtor de novembro mostravam inflação subjacente de 0,4% no mês."
+      "t": "O que aconteceu",
+      "x": "O S&P 500 fechou com −1,30% em 6.893,46, o Dow com −1,62% em 47.713,51 e o Nasdaq com −0,87% em 23.106,43, depois de abrir em alta. O Dow ficou no negativo no ano, segundo o Yahoo Finance. A Nvidia caiu 3,56% e fechou no menor nível desde maio de 2025, enquanto a Oracle subiu 9,9% e a Cloudflare 10,3%. A Exxon perdeu 3,0%. O VIX subiu 2,8% para 25,3. O WTI fechou com −2,1% em 75,89 dólares e o Brent de fevereiro com −2,0% em 83,08, segundo cotações do Yahoo Finance."
      },
      {
-      "t": "Como está",
-      "x": "Às 11h38 (Cidade do México) o Dow caía 1,38% para 47.830,70, o S&P 500 0,76% para 6.931,53 e o Nasdaq 0,10% para 23.286,43. A Oracle subia 10,95%, a Micron 3,85% e a Broadcom 1,48%, enquanto a Nvidia caía 2,48% e a Exxon 2,23%. O VIX subia 2,6% para 25,3. Na Europa, o Euro Stoxx 50 fechou com −1,10%."
+      "t": "Por quê",
+      "x": "Voltaram as dúvidas sobre o Fed e a inteligência artificial, segundo o Yahoo Finance. Os preços ao produtor de novembro mostraram que, sem alimentos, energia e comércio, a inflação no atacado continuou subindo (0,4% no mês), o que reforça a ideia de mais altas de juros em 2027. Na Nvidia pesam as preocupações no Congresso dos EUA sobre chips que chegam à China. O petróleo caiu porque o mercado espera que a oferta supere a demanda em 2027, apesar das ameaças ao transporte marítimo no Oriente Médio, segundo Piq e Invezz."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "A virada para baixo do Dow, que segundo o Investor’s Business Daily chegou a perder 500 pontos pela preocupação com a inflação ao produtor, e a queda do petróleo: o Brent tocou o menor nível desde o início de agosto pela expectativa de excedente em 2027, segundo a Invezz. O bitcoin chegou a cair para 43.641 dólares, segundo o Yahoo Finance. A Cloudflare subia depois de fechar um contrato de 8,6 bilhões de dólares por sete anos com um laboratório de IA."
+      "t": "O que se espera",
+      "x": "A sessão noturna da Nasdaq começa hoje às 20h (Cidade do México); nesta noite Donald Trump recebe Xi Jinping em Mar-a-Lago durante a cúpula do G20. Amanhã, quarta 16, saem às 7h30 (Cidade do México) as vendas no varejo dos EUA e depois os PMIs preliminares dos EUA, da Europa e do Japão. Na quinta decidem o Banxico, o BCE e o Banco da Inglaterra, e a Micron divulga resultados após o fechamento."
      }
     ],
-    "scm": "O diesel em futuros cai 1,8% e o petróleo está no menor nível desde agosto: negocie a sobretaxa de combustível de janeiro com cláusula de revisão. Já os serviços de transporte e armazenagem continuam subindo: separe-os do combustível nos contratos de 2027."
+    "scm": "O petróleo fechou perto dos menores níveis desde agosto: negocie a sobretaxa de combustível de janeiro com cláusula de revisão. Os serviços de transporte e armazenagem continuam subindo, então nos contratos de 2027 separe o combustível do restante da tarifa."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: el Dow baja y el S&P 500 y el Nasdaq moderan sus alzas; Oracle sube y el bitcoin cae (15 dic 2026)",
+     "t": "Yahoo Finance: el Dow borra sus ganancias de 2026 y Nvidia cierra en su nivel más bajo desde mayo de 2025 (15 dic 2026)",
      "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
     },
     {
-     "t": "Investor's Business Daily: el Dow cae 500 puntos por la inflación al productor; Oracle sube (15 dic 2026)",
-     "u": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-sinks.html"
+     "t": "Piq: el Brent cae 2.3% a 82.86 dólares porque la preocupación por la demanda pesa más que las amenazas al transporte marítimo (15 dic 2026)",
+     "u": "https://piqmarkets.com/story/brent-falls-2-3-to-82-86-as-demand-worries-outweigh-shipping-threats"
     },
     {
      "t": "Invezz: el Brent toca su nivel más bajo desde principios de agosto por el temor a un excedente (15 dic 2026)",
@@ -95,94 +96,107 @@
      "u": "https://www.bls.gov/news.release/ppi.nr0.htm"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (15 dic 2026, 11:17–11:38 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 15 dic 2026, 14:55–15:15 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-15-mediodia-latam",
+   "id": "2026-12-15-cierre-latam",
    "fecha": "2026-12-15",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "latam",
-   "hora": "11:40 CDMX",
+   "hora": "15:20 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El peso chileno se aprecia 1.6% con el repunte de la plata; el Ibovespa y el TSX bajan",
+    "titular": "El peso chileno se aprecia 3% y el dólar baja a 1,001 pesos; el Ibovespa y el TSX bajan",
     "esencial": [
-     "A las 11:23 CDMX el Ibovespa bajaba 0.19% a 163,241.16 puntos y, a las 11:38 CDMX, el S&P/TSX de Canadá 0.35%.",
-     "A las 11:36 CDMX el dólar bajaba 1.61% a 1,015.02 pesos chilenos; en cambio, subía 0.29% a 5.79 reales y estaba casi sin cambio en 3,514.85 pesos colombianos.",
-     "Para supply chain: el peso chileno recupera la caída del lunes; si tienes pagos en esa moneda, hoy salen más baratos que el viernes."
+     "El Ibovespa cerró con −0.40% en 162,890.62 puntos y el S&P/TSX de Canadá con −0.50% en 34,220.90, según cifras preliminares.",
+     "A las 15:13 CDMX el dólar bajaba 2.98% a 1,000.93 pesos chilenos y 0.74% a 3,487.49 pesos colombianos, según Yahoo Finance; subía 0.14% a 5.78 reales.",
+     "Para supply chain: los pagos en pesos chilenos salen hoy cerca de 3% más baratos que el lunes; si tienes compromisos en esa moneda, es buen momento para cubrirlos."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, el Ibovespa subía 0.69% y el dólar bajaba 0.8% frente al peso chileno."
+      "t": "Qué pasó",
+      "x": "El Ibovespa cerró con −0.40% en 162,890.62 puntos y el S&P/TSX con −0.50% en 34,220.90, según cifras preliminares. La plata subió 2.19% y el cobre 0.17% a 5.32 dólares por libra, mientras el petróleo bajó 2.1%."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:23 CDMX el Ibovespa bajaba 0.19% a 163,241.16 puntos y, a las 11:38 CDMX, el S&P/TSX 0.35% a 34,274.41. A las 11:36 CDMX el dólar bajaba 1.61% a 1,015.02 pesos chilenos, subía 0.29% a 5.79 reales y estaba en 3,514.85 pesos colombianos (+0.04%)."
+      "t": "Monedas",
+      "x": "A las 15:13 CDMX el dólar bajaba 2.98% a 1,000.93 pesos chilenos, según Yahoo Finance, y a las 15:14 CDMX 0.74% a 3,487.49 pesos colombianos; a las 15:15 CDMX subía 0.14% a 5.78 reales. En cambio, el peso mexicano se debilitó a 19.91."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "La fuerza del peso chileno, que borró la caída del lunes con el repunte de la plata (+2.40%) y la estabilidad del cobre (5.31 dólares por libra). La caída del petróleo (−2.1%) pesa sobre las petroleras de Brasil, Colombia y Canadá, y el Ibovespa perdió el alza de la apertura."
+      "t": "Por qué",
+      "x": "El dólar se debilitó en el mundo (−0.15% el índice) y los metales preciosos subieron, lo que favoreció al peso chileno. La caída del petróleo pesó sobre las petroleras de Brasil, Colombia y Canadá, y las bolsas de la región siguieron a Wall Street a la baja."
+     },
+     {
+      "t": "Qué se espera",
+      "x": "Esta noche Donald Trump recibe a Xi Jinping en Mar-a-Lago. Mañana salen las ventas minoristas de EE. UU.; el jueves decide Banxico y el viernes el Banco de Japón."
      }
     ],
-    "scm": "El peso chileno se aprecia 1.6%: si tienes pagos en esa moneda, hoy salen más baratos que el viernes. La caída del petróleo abarata el combustible en toda la región."
+    "scm": "Los pagos en pesos chilenos salen hoy cerca de 3% más baratos que el lunes: si tienes compromisos en esa moneda, considera cubrirlos. La caída del petróleo abarata el combustible en toda la región."
    },
    "en": {
-    "titular": "The Chilean peso appreciates 1.6% on silver’s rebound; the Ibovespa and the TSX fall",
+    "titular": "The Chilean peso appreciates 3% and the dollar falls to 1,001 pesos; the Ibovespa and the TSX fall",
     "esencial": [
-     "At 12:23 p.m. ET the Ibovespa was down 0.19% at 163,241.16 points and, at 12:38 p.m. ET, Canada's S&P/TSX 0.35%.",
-     "At 12:36 p.m. ET the dollar was down 1.61% at 1,015.02 Chilean pesos; by contrast, it was up 0.29% at 5.79 reais and nearly unchanged at 3,514.85 Colombian pesos.",
-     "For supply chain: the Chilean peso recovers Monday’s drop; if you have payments in that currency, they are cheaper today than on Friday."
+     "The Ibovespa closed −0.40% at 162,890.62 points and Canada's S&P/TSX −0.50% at 34,220.90, according to preliminary figures.",
+     "At 4:13 p.m. ET the dollar was down 2.98% at 1,000.93 Chilean pesos and 0.74% at 3,487.49 Colombian pesos, according to Yahoo Finance; it was up 0.14% at 5.78 reais.",
+     "For supply chain: payments in Chilean pesos are about 3% cheaper today than on Monday; if you have commitments in that currency, it is a good time to cover them."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, the Ibovespa was up 0.69% and the dollar was down 0.8% against the Chilean peso."
+      "t": "What happened",
+      "x": "The Ibovespa closed −0.40% at 162,890.62 points and the S&P/TSX −0.50% at 34,220.90, according to preliminary figures. Silver rose 2.19% and copper 0.17% to $5.32 per pound, while oil fell 2.1%."
      },
      {
-      "t": "How it is going",
-      "x": "At 12:23 p.m. ET the Ibovespa was down 0.19% at 163,241.16 points and, at 12:38 p.m. ET, the S&P/TSX 0.35% at 34,274.41. At 12:36 p.m. ET the dollar was down 1.61% at 1,015.02 Chilean pesos, up 0.29% at 5.79 reais and at 3,514.85 Colombian pesos (+0.04%)."
+      "t": "Currencies",
+      "x": "At 4:13 p.m. ET the dollar was down 2.98% at 1,000.93 Chilean pesos, according to Yahoo Finance, and at 4:14 p.m. ET 0.74% at 3,487.49 Colombian pesos; at 4:15 p.m. ET it was up 0.14% at 5.78 reais. The Mexican peso, by contrast, weakened to 19.91."
      },
      {
-      "t": "What surprised",
-      "x": "The strength of the Chilean peso, which erased Monday’s drop on silver’s rebound (+2.40%) and steady copper ($5.31 per pound). The drop in oil (−2.1%) weighs on oil companies in Brazil, Colombia and Canada, and the Ibovespa lost its gain from the open."
+      "t": "Why",
+      "x": "The dollar weakened globally (index −0.15%) and precious metals rose, which favored the Chilean peso. The drop in oil weighed on oil companies in Brazil, Colombia and Canada, and the region’s stock markets followed Wall Street lower."
+     },
+     {
+      "t": "What to expect",
+      "x": "Tonight Donald Trump hosts Xi Jinping at Mar-a-Lago. US retail sales come out tomorrow; Banxico decides on Thursday and the Bank of Japan on Friday."
      }
     ],
-    "scm": "The Chilean peso appreciates 1.6%: if you have payments in that currency, they are cheaper today than on Friday. The drop in oil makes fuel cheaper across the region."
+    "scm": "Payments in Chilean pesos are about 3% cheaper today than on Monday: if you have commitments in that currency, consider covering them. The drop in oil makes fuel cheaper across the region."
    },
    "pt": {
-    "titular": "O peso chileno se valoriza 1,6% com a alta da prata; Ibovespa e TSX caem",
+    "titular": "O peso chileno se valoriza 3% e o dólar cai para 1.001 pesos; o Ibovespa e o TSX caem",
     "esencial": [
-     "Às 11h23 (Cidade do México) o Ibovespa caía 0,19% para 163.241,16 pontos e, às 11h38, o S&P/TSX do Canadá 0,35%.",
-     "Às 11h36 o dólar caía 1,61% para 1.015,02 pesos chilenos; já subia 0,29% para R$ 5,79 e estava quase estável em 3.514,85 pesos colombianos.",
-     "Para supply chain: o peso chileno recupera a queda de segunda; se você tem pagamentos nessa moeda, hoje saem mais baratos que na sexta."
+     "O Ibovespa fechou com −0,40% em 162.890,62 pontos e o S&P/TSX do Canadá com −0,50% em 34.220,90, segundo dados preliminares.",
+     "Às 15h13 (Cidade do México) o dólar caía 2,98% para 1.000,93 pesos chilenos e 0,74% para 3.487,49 pesos colombianos, segundo o Yahoo Finance; subia 0,14% para R$ 5,78.",
+     "Para supply chain: os pagamentos em pesos chilenos saem hoje cerca de 3% mais baratos que na segunda; se você tem compromissos nessa moeda, é um bom momento para cobri-los."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, o Ibovespa subia 0,69% e o dólar caía 0,8% frente ao peso chileno."
+      "t": "O que aconteceu",
+      "x": "O Ibovespa fechou com −0,40% em 162.890,62 pontos e o S&P/TSX com −0,50% em 34.220,90, segundo dados preliminares. A prata subiu 2,19% e o cobre 0,17% para 5,32 dólares por libra, enquanto o petróleo caiu 2,1%."
      },
      {
-      "t": "Como está",
-      "x": "Às 11h23 (Cidade do México) o Ibovespa caía 0,19% para 163.241,16 pontos e, às 11h38, o S&P/TSX 0,35% para 34.274,41. Às 11h36 o dólar caía 1,61% para 1.015,02 pesos chilenos, subia 0,29% para R$ 5,79 e estava em 3.514,85 pesos colombianos (+0,04%)."
+      "t": "Moedas",
+      "x": "Às 15h13 (Cidade do México) o dólar caía 2,98% para 1.000,93 pesos chilenos, segundo o Yahoo Finance, e às 15h14 0,74% para 3.487,49 pesos colombianos; às 15h15 subia 0,14% para R$ 5,78. Já o peso mexicano enfraqueceu para 19,91."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "A força do peso chileno, que apagou a queda de segunda com a alta da prata (+2,40%) e a estabilidade do cobre (5,31 dólares por libra). A queda do petróleo (−2,1%) pesa sobre as petroleiras do Brasil, da Colômbia e do Canadá, e o Ibovespa perdeu a alta da abertura."
+      "t": "Por quê",
+      "x": "O dólar enfraqueceu no mundo (−0,15% o índice) e os metais preciosos subiram, o que favoreceu o peso chileno. A queda do petróleo pesou sobre as petroleiras do Brasil, da Colômbia e do Canadá, e as bolsas da região acompanharam a queda de Wall Street."
+     },
+     {
+      "t": "O que se espera",
+      "x": "Nesta noite Donald Trump recebe Xi Jinping em Mar-a-Lago. Amanhã saem as vendas no varejo dos EUA; na quinta decide o Banxico e na sexta o Banco do Japão."
      }
     ],
-    "scm": "O peso chileno se valoriza 1,6%: se você tem pagamentos nessa moeda, hoje saem mais baratos que na sexta. A queda do petróleo barateia o combustível em toda a região."
+    "scm": "Os pagamentos em pesos chilenos saem hoje cerca de 3% mais baratos que na segunda: se você tem compromissos nessa moeda, considere cobri-los. A queda do petróleo barateia o combustível em toda a região."
    },
    "fuentes": [
     {
-     "t": "Invezz: el Brent toca su nivel más bajo desde principios de agosto por el temor a un excedente (15 dic 2026)",
-     "u": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/"
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 15 dic 2026, 14:55–15:15 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (15 dic 2026, 11:17–11:38 CDMX)",
-     "u": "https://finance.yahoo.com/markets/"
+     "t": "Piq: el Brent cae 2.3% a 82.86 dólares porque la preocupación por la demanda pesa más que las amenazas al transporte marítimo (15 dic 2026)",
+     "u": "https://piqmarkets.com/story/brent-falls-2-3-to-82-86-as-demand-worries-outweigh-shipping-threats"
     },
     {
      "t": "Mr. Supply Chain México: mapa de calor de América",
@@ -191,79 +205,80 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-15-mediodia-mexico",
+   "id": "2026-12-15-cierre-mexico",
    "fecha": "2026-12-15",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "mexico",
-   "hora": "11:40 CDMX",
+   "hora": "15:20 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El peso se debilita a 19.90 y el IPC se mantiene casi sin cambio; Cemex y Grupo México bajan",
+    "titular": "El peso se debilita a 19.91 antes de la decisión de Banxico y el IPC baja 0.4%; el FIX queda en 19.8737",
     "esencial": [
-     "A las 11:18 CDMX el S&P/BMV IPC estaba casi sin cambio (−0.08%) en 68,305.85 puntos, con Cemex −1.8%, América Móvil −1.8% y Grupo México −1.4%.",
-     "A las 11:38 CDMX el dólar subía 0.52% a 19.90 pesos; hoy rige para pagos el FIX de 19.9222 y mañana el de 19.8735.",
-     "Para supply chain: el peso se acerca al FIX de hoy; si tienes pagos en dólares, el de mañana (19.8735) sigue siendo más bajo."
+     "El S&P/BMV IPC cerró con −0.38% en 68,097.26 puntos, según cifras preliminares, con Grupo México −2.4%, Cemex −2.2% y América Móvil −2.0%.",
+     "A las 15:15 CDMX el dólar subía 0.57% a 19.91 pesos; Banxico fijó hoy el FIX en 19.8737, prácticamente igual que el lunes, y regirá el jueves 17, según Criptoinforme y Sinaloa en Línea.",
+     "Para supply chain: mañana rige el FIX de 19.8735, unos 4 centavos debajo del mercado de hoy (19.91); conviene liquidar los pagos en dólares mañana, antes de la decisión de Banxico."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, el IPC bajaba 0.24% por América Móvil y el peso estaba en 19.83."
+      "t": "Qué pasó",
+      "x": "El S&P/BMV IPC cerró con −0.38% en 68,097.26 puntos, según cifras preliminares. Grupo México cayó 2.4%, Cemex 2.2%, América Móvil 2.0% y Walmex 0.8%. El peso se debilitó: a las 15:15 CDMX el dólar subía 0.57% a 19.91 pesos; Infobae reportó un cierre promedio de 19.89, con datos de Dow Jones. Banxico fijó el FIX en 19.8737, prácticamente sin cambio frente al del lunes (19.8735), según Criptoinforme y Sinaloa en Línea."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:18 CDMX el S&P/BMV IPC estaba casi sin cambio (−0.08%) en 68,305.85 puntos. Cemex caía 1.8%, América Móvil 1.8% y Grupo México 1.4%, mientras Walmex bajaba 0.2%. A las 11:38 CDMX el dólar subía 0.52% a 19.90 pesos."
+      "t": "Por qué",
+      "x": "El peso perdió terreno aunque el dólar se debilitó en el mundo (−0.15% el índice), en vísperas de la decisión de Banxico del jueves y de la cena de Donald Trump con Xi Jinping. La bolsa siguió la caída de Wall Street. Sigue pendiente qué medidas tomará EE. UU. después de declarar irrazonables, bajo la Sección 301, las prácticas que generan exceso de capacidad en la manufactura mexicana."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "El peso se debilitó aunque el índice dólar bajaba 0.13% en el mundo, en contraste con el peso chileno, que se apreciaba 1.6%. El Treasury a 10 años bajaba a 4.84%. Mañana se conoce el resultado de la cena de Donald Trump con Xi Jinping, y el jueves decide Banxico."
+      "t": "Qué se espera",
+      "x": "Mañana rige para pagos el FIX de 19.8735 y el jueves el de 19.8737. El jueves 17 Banxico anuncia su decisión de tasa, que hoy está en 6.25%. Mañana se publican las ventas minoristas de EE. UU."
      }
     ],
-    "scm": "El dólar sube a 19.90, cerca del FIX de hoy (19.9222): si tienes pagos pendientes, el FIX de mañana (19.8735) sigue siendo la mejor opción de la semana hasta ahora. Evita concentrar compras grandes el jueves, día de la decisión de Banxico."
+    "scm": "Mañana rige el FIX de 19.8735, unos 4 centavos debajo del mercado de hoy (19.91): conviene liquidar mañana tus pagos en dólares. Evita concentrar compras grandes el jueves, día de la decisión de Banxico."
    },
    "en": {
-    "titular": "The peso weakens to 19.90 and the IPC holds almost unchanged; Cemex and Grupo México fall",
+    "titular": "The peso weakens to 19.91 ahead of Banxico’s decision and the IPC falls 0.4%; the FIX is set at 19.8737",
     "esencial": [
-     "At 11:18 a.m. Mexico City time the S&P/BMV IPC was almost unchanged (−0.08%) at 68,305.85 points, with Cemex −1.8%, América Móvil −1.8% and Grupo México −1.4%.",
-     "At 11:38 a.m. the dollar was up 0.52% at 19.90 pesos; the 19.9222 FIX applies to payments today and the 19.8735 one tomorrow.",
-     "For supply chain: the peso is approaching today’s FIX; if you have dollar payments, tomorrow’s (19.8735) is still lower."
+     "The S&P/BMV IPC closed −0.38% at 68,097.26 points, according to preliminary figures, with Grupo México −2.4%, Cemex −2.2% and América Móvil −2.0%.",
+     "At 3:15 p.m. Mexico City time the dollar was up 0.57% at 19.91 pesos; Banxico set today’s FIX at 19.8737, practically the same as Monday’s, and it will apply on Thursday the 17th, according to Criptoinforme and Sinaloa en Línea.",
+     "For supply chain: tomorrow the 19.8735 FIX applies, about 4 cents below today’s market (19.91); it makes sense to settle dollar payments tomorrow, before Banxico’s decision."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, the IPC was down 0.24% on América Móvil and the peso stood at 19.83."
+      "t": "What happened",
+      "x": "The S&P/BMV IPC closed −0.38% at 68,097.26 points, according to preliminary figures. Grupo México fell 2.4%, Cemex 2.2%, América Móvil 2.0% and Walmex 0.8%. The peso weakened: at 3:15 p.m. Mexico City time the dollar was up 0.57% at 19.91 pesos; Infobae reported an average close of 19.89, citing Dow Jones data. Banxico set the FIX at 19.8737, practically unchanged from Monday’s (19.8735), according to Criptoinforme and Sinaloa en Línea."
      },
      {
-      "t": "How it is going",
-      "x": "At 11:18 a.m. Mexico City time the S&P/BMV IPC was almost unchanged (−0.08%) at 68,305.85 points. Cemex fell 1.8%, América Móvil 1.8% and Grupo México 1.4%, while Walmex slipped 0.2%. At 11:38 a.m. the dollar was up 0.52% at 19.90 pesos."
+      "t": "Why",
+      "x": "The peso lost ground even though the dollar weakened globally (index −0.15%), ahead of Banxico’s decision on Thursday and Donald Trump’s dinner with Xi Jinping. The exchange followed Wall Street lower. It remains unclear what measures the US will take after declaring unreasonable, under Section 301, the practices that create overcapacity in Mexican manufacturing."
      },
      {
-      "t": "What surprised",
-      "x": "The peso weakened even though the dollar index fell 0.13% globally, in contrast with the Chilean peso, which appreciated 1.6%. The 10-year Treasury yield fell to 4.84%. Tomorrow brings the outcome of Donald Trump’s dinner with Xi Jinping, and Banxico decides on Thursday."
+      "t": "What to expect",
+      "x": "Tomorrow the 19.8735 FIX applies to payments and on Thursday the 19.8737 one. On Thursday the 17th Banxico announces its rate decision; the rate is now 6.25%. US retail sales come out tomorrow."
      }
     ],
-    "scm": "The dollar rises to 19.90, close to today’s FIX (19.9222): if you have pending payments, tomorrow’s FIX (19.8735) is still the best option of the week so far. Avoid concentrating large purchases on Thursday, the day of Banxico’s decision."
+    "scm": "Tomorrow the 19.8735 FIX applies, about 4 cents below today’s market (19.91): it makes sense to settle your dollar payments tomorrow. Avoid concentrating large purchases on Thursday, the day of Banxico’s decision."
    },
    "pt": {
-    "titular": "O peso enfraquece para 19,90 e o IPC fica quase estável; Cemex e Grupo México caem",
+    "titular": "O peso enfraquece para 19,91 antes da decisão do Banxico e o IPC cai 0,4%; o FIX fica em 19,8737",
     "esencial": [
-     "Às 11h18 (Cidade do México) o S&P/BMV IPC estava quase estável (−0,08%) em 68.305,85 pontos, com Cemex −1,8%, América Móvil −1,8% e Grupo México −1,4%.",
-     "Às 11h38 o dólar subia 0,52% para 19,90 pesos; hoje vale para pagamentos o FIX de 19,9222 e amanhã o de 19,8735.",
-     "Para supply chain: o peso se aproxima do FIX de hoje; se você tem pagamentos em dólares, o de amanhã (19,8735) continua mais baixo."
+     "O S&P/BMV IPC fechou com −0,38% em 68.097,26 pontos, segundo dados preliminares, com Grupo México −2,4%, Cemex −2,2% e América Móvil −2,0%.",
+     "Às 15h15 (Cidade do México) o dólar subia 0,57% para 19,91 pesos; o Banxico fixou hoje o FIX em 19,8737, praticamente igual ao de segunda, e ele valerá na quinta 17, segundo Criptoinforme e Sinaloa en Línea.",
+     "Para supply chain: amanhã vale o FIX de 19,8735, cerca de 4 centavos abaixo do mercado de hoje (19,91); convém liquidar os pagamentos em dólares amanhã, antes da decisão do Banxico."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, o IPC caía 0,24% com a América Móvil e o peso estava em 19,83."
+      "t": "O que aconteceu",
+      "x": "O S&P/BMV IPC fechou com −0,38% em 68.097,26 pontos, segundo dados preliminares. O Grupo México caiu 2,4%, a Cemex 2,2%, a América Móvil 2,0% e o Walmex 0,8%. O peso enfraqueceu: às 15h15 (Cidade do México) o dólar subia 0,57% para 19,91 pesos; a Infobae informou um fechamento médio de 19,89, com dados da Dow Jones. O Banxico fixou o FIX em 19,8737, praticamente estável frente ao de segunda (19,8735), segundo Criptoinforme e Sinaloa en Línea."
      },
      {
-      "t": "Como está",
-      "x": "Às 11h18 (Cidade do México) o S&P/BMV IPC estava quase estável (−0,08%) em 68.305,85 pontos. A Cemex caía 1,8%, a América Móvil 1,8% e o Grupo México 1,4%, enquanto o Walmex recuava 0,2%. Às 11h38 o dólar subia 0,52% para 19,90 pesos."
+      "t": "Por quê",
+      "x": "O peso perdeu terreno embora o dólar tenha enfraquecido no mundo (−0,15% o índice), às vésperas da decisão do Banxico na quinta e do jantar de Donald Trump com Xi Jinping. A bolsa acompanhou a queda de Wall Street. Segue pendente que medidas os EUA tomarão depois de declarar irrazoáveis, pela Seção 301, as práticas que geram excesso de capacidade na manufatura mexicana."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O peso enfraqueceu embora o índice do dólar caísse 0,13% no mundo, em contraste com o peso chileno, que se valorizava 1,6%. O rendimento do Treasury de 10 anos caía para 4,84%. Amanhã se conhece o resultado do jantar de Donald Trump com Xi Jinping, e na quinta decide o Banxico."
+      "t": "O que se espera",
+      "x": "Amanhã vale para pagamentos o FIX de 19,8735 e na quinta o de 19,8737. Na quinta 17 o Banxico anuncia sua decisão de juros; a taxa está hoje em 6,25%. Amanhã saem as vendas no varejo dos EUA."
      }
     ],
-    "scm": "O dólar sobe para 19,90, perto do FIX de hoje (19,9222): se você tem pagamentos pendentes, o FIX de amanhã (19,8735) continua sendo a melhor opção da semana até agora. Evite concentrar compras grandes na quinta, dia da decisão do Banxico."
+    "scm": "Amanhã vale o FIX de 19,8735, cerca de 4 centavos abaixo do mercado de hoje (19,91): convém liquidar amanhã seus pagamentos em dólares. Evite concentrar compras grandes na quinta, dia da decisão do Banxico."
    },
    "fuentes": [
     {
@@ -271,15 +286,19 @@
      "u": "https://finance.yahoo.com/quote/%5EMXX/"
     },
     {
-     "t": "El Universal: precio del dólar hoy 14/12/2026, FIX en 19.8735",
-     "u": "https://www.eluniversal.com.mx/consultas/precio-dolar-hoy/"
+     "t": "Criptoinforme: USDT hoy en México, 15 de diciembre; el FIX es de 19.8737 (15 dic 2026)",
+     "u": "https://criptoinforme.com/mercado/usdt-hoy-mexico-15-diciembre-2026/"
     },
     {
-     "t": "Sinaloa en Línea: precio del dólar hoy 14 de diciembre; el FIX baja a 19.87 (14 dic 2026)",
-     "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-14-diciembre/"
+     "t": "Sinaloa en Línea: precio del dólar hoy 15 de diciembre; el FIX queda en 19.87 (15 dic 2026)",
+     "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-15-diciembre/"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (15 dic 2026, 11:17–11:38 CDMX)",
+     "t": "Infobae: precio del dólar hoy en México, cotización de cierre del 15 de diciembre (15 dic 2026)",
+     "u": "https://www.infobae.com/mexico/2026/12/15/precio-del-dolar-hoy-en-mexico-cotizacion-de-cierre-del-15-de-diciembre/"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 15 dic 2026, 14:55–15:15 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -287,8 +306,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "El Dow cae 1.4% por la inflación al productor y el petróleo baja 2.1%; Oracle sube 11% y el peso se debilita a 19.90",
-   "resumen": "A media sesión el Dow bajaba 1.38% y el S&P 500 0.76%, después de abrir con alzas, por la preocupación sobre la inflación al productor; Oracle subía 11%. El petróleo bajaba 2.1% (WTI en 75.90) y el Brent tocó su nivel más bajo desde principios de agosto por la expectativa de un excedente en 2027. En México el IPC estaba casi sin cambio y el peso se debilitaba a 19.90; hoy rige el FIX de 19.9222.",
+   "titular": "El Dow cae 1.6% y borra sus ganancias del año; Nvidia cierra en su nivel más bajo desde mayo de 2025, el petróleo baja 2.1% y el peso cierra en 19.91",
+   "resumen": "El S&P 500 cerró con −1.30% y el Dow con −1.62%, con lo que quedó en terreno negativo en 2026; Nvidia cayó 3.6% y Oracle subió 9.9%. El WTI bajó 2.1% a 75.89 dólares por la expectativa de un excedente en 2027. En México el IPC cayó 0.4% (preliminar), el peso se debilitó a 19.91 y Banxico fijó el FIX en 19.8737; mañana rige el de 19.8735. El peso chileno se apreció cerca de 3%.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -389,8 +408,8 @@
    ]
   },
   "en": {
-   "titular": "The Dow falls 1.4% on producer inflation and oil drops 2.1%; Oracle rises 11% and the peso weakens to 19.90",
-   "resumen": "By midday the Dow was down 1.38% and the S&P 500 0.76%, after opening higher, on worries about producer inflation; Oracle was up 11%. Oil fell 2.1% (WTI at $75.90) and Brent touched its lowest since early August on expectations of a surplus in 2027. In Mexico the IPC was almost unchanged and the peso weakened to 19.90; the 19.9222 FIX applies today.",
+   "titular": "The Dow falls 1.6% and erases its gains for the year; Nvidia closes at its lowest since May 2025, oil falls 2.1% and the peso closes at 19.91",
+   "resumen": "The S&P 500 closed −1.30% and the Dow −1.62%, turning negative for 2026; Nvidia fell 3.6% and Oracle rose 9.9%. WTI fell 2.1% to $75.89 on expectations of a surplus in 2027. In Mexico the IPC fell 0.4% (preliminary), the peso weakened to 19.91 and Banxico set the FIX at 19.8737; tomorrow the 19.8735 one applies. The Chilean peso appreciated about 3%.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -491,8 +510,8 @@
    ]
   },
   "pt": {
-   "titular": "O Dow cai 1,4% pela inflação ao produtor e o petróleo recua 2,1%; a Oracle sobe 11% e o peso enfraquece para 19,90",
-   "resumen": "No meio da sessão o Dow caía 1,38% e o S&P 500 0,76%, depois de abrir em alta, pela preocupação com a inflação ao produtor; a Oracle subia 11%. O petróleo caía 2,1% (WTI em 75,90) e o Brent tocou o menor nível desde o início de agosto pela expectativa de excedente em 2027. No México o IPC estava quase estável e o peso enfraquecia para 19,90; hoje vale o FIX de 19,9222.",
+   "titular": "O Dow cai 1,6% e apaga os ganhos do ano; a Nvidia fecha no menor nível desde maio de 2025, o petróleo cai 2,1% e o peso fecha em 19,91",
+   "resumen": "O S&P 500 fechou com −1,30% e o Dow com −1,62%, ficando no negativo em 2026; a Nvidia caiu 3,6% e a Oracle subiu 9,9%. O WTI caiu 2,1% para 75,89 dólares pela expectativa de excedente em 2027. No México o IPC caiu 0,4% (preliminar), o peso enfraqueceu para 19,91 e o Banxico fixou o FIX em 19,8737; amanhã vale o de 19,8735. O peso chileno se valorizou cerca de 3%.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -598,8 +617,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 68305.85,
-   "cambio": -0.08,
+   "valor": 68097.26,
+   "cambio": -0.38,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -607,8 +626,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 6931.53,
-   "cambio": -0.76,
+   "valor": 6893.46,
+   "cambio": -1.3,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -616,8 +635,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 23286.43,
-   "cambio": -0.1,
+   "valor": 23106.43,
+   "cambio": -0.87,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -625,8 +644,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 47830.7,
-   "cambio": -1.38,
+   "valor": 47713.51,
+   "cambio": -1.62,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -661,8 +680,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.897,
-   "cambio": 0.52,
+   "valor": 19.906,
+   "cambio": 0.57,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -670,8 +689,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0769,
-   "cambio": 0.2,
+   "valor": 1.0774,
+   "cambio": 0.25,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -688,8 +707,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 75.9,
-   "cambio": -2.09,
+   "valor": 75.89,
+   "cambio": -2.1,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -697,8 +716,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 82.98,
-   "cambio": -2.12,
+   "valor": 83.08,
+   "cambio": -2.01,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -715,8 +734,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3724.8,
-   "cambio": 0.95,
+   "valor": 3726.8,
+   "cambio": 1.01,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -724,8 +743,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.31,
-   "cambio": 0.08,
+   "valor": 5.32,
+   "cambio": 0.17,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -760,19 +779,13 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 44844.64,
-   "cambio": -1.87,
+   "valor": 45267.5,
+   "cambio": -0.94,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
  ],
  "agenda": [
-  {
-   "fecha": "2026-12-15",
-   "es": "Rige para pagos el FIX de 19.9222",
-   "en": "The 19.9222 FIX applies to payments",
-   "pt": "Vale para pagamentos o FIX de 19,9222"
-  },
   {
    "fecha": "2026-12-16",
    "es": "Rige para pagos el FIX de 19.8735",
