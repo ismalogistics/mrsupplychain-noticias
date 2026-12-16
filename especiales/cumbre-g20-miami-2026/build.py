@@ -176,9 +176,9 @@ def todas_fuentes():
 TITULO = L('Cumbre del G20 en Miami: lo que deja la Declaración de Doral a supply chain en México y Latinoamérica',
            'G20 summit in Miami: what the Doral Declaration means for supply chains in Mexico and Latin America',
            'Cúpula do G20 em Miami: o que a Declaração de Doral deixa para supply chain no México e na América Latina')
-DEK = L('Quién llegó, dónde se sentó, de qué se habló y qué se firmó: minerales críticos, energía y rutas marítimas entraron al texto; los aranceles se siguen negociando país por país. Lo que significa para México, Brasil, Argentina y el resto de la región, y qué hacer en tu operación.',
-        'Who came, where they sat, what was discussed and what was signed: critical minerals, energy and sea routes made it into the text; tariffs are still negotiated country by country. What it means for Mexico, Brazil, Argentina and the rest of the region, and what to do in your operation.',
-        'Quem veio, onde se sentou, do que se falou e o que se assinou: minerais críticos, energia e rotas marítimas entraram no texto; as tarifas seguem negociadas país a país. O que significa para México, Brasil, Argentina e o resto da região, e o que fazer na sua operação.')
+DEK = L('La simbología de la cumbre, lo que se firmó y lo que quedó fuera: minerales críticos, energía y rutas marítimas entraron al texto; los aranceles se siguen negociando país por país. Lo que significa para México, Brasil, Argentina y el resto de la región, y qué hacer en tu operación.',
+        'The summit’s symbolism, what was signed and what was left out: critical minerals, energy and sea routes made it into the text; tariffs are still negotiated country by country. What it means for Mexico, Brazil, Argentina and the rest of the region, and what to do in your operation.',
+        'O simbolismo da cúpula, o que se assinou e o que ficou de fora: minerais críticos, energia e rotas marítimas entraram no texto; as tarifas seguem negociadas país a país. O que significa para México, Brasil, Argentina e o resto da região, e o que fazer na sua operação.')
 DESC = 'Especial: la cumbre del G20 en Miami (14 y 15 dic 2026) y la Declaración de Doral vistas desde supply chain: asistentes, simbología, acuerdos, México, Brasil, Argentina y Latinoamérica, tregua EE. UU.–China, sección 301, minerales críticos, rutas marítimas y recomendaciones. Mr. Supply Chain México.'
 
 CSS = r'''
@@ -383,7 +383,7 @@ def pagina():
           'url': URL, 'mainEntityOfPage': URL, 'image': [URL + 'og.png?v=2'], 'articleSection': 'Especial',
           'author': {'@type': 'Organization', 'name': f'Mesa de mercados {MARCA}', 'url': SITE},
           'publisher': {'@type': 'Organization', 'name': MARCA, 'url': 'https://mrsupplychain.ai/'}}
-    toc = [('al-momento', L('Al momento', 'Live', 'Ao vivo')), ('quien', L('Quién y dónde', 'Who and where', 'Quem e onde')), ('recuento', L('Cronología', 'Timeline', 'Cronologia')),
+    toc = [('al-momento', L('Al momento', 'Live', 'Ao vivo')), ('quien', L('Simbología', 'Symbolism', 'Simbolismo')), ('recuento', L('Cronología', 'Timeline', 'Cronologia')),
            ('highlights', L('Qué se sabe', 'What is known', 'O que se sabe')), ('latam', L('Latinoamérica', 'Latin America', 'América Latina')), ('impactos', L('Impactos', 'Impacts', 'Impactos')),
            ('lecciones', L('Lecciones', 'Lessons', 'Lições')), ('acciones', L('Recomendaciones', 'Recommendations', 'Recomendações')),
            ('fuentes', L('Fuentes', 'Sources', 'Fontes'))]
@@ -453,7 +453,7 @@ def pagina():
       <nav class="ex-toc" aria-label="Contenido">{toc_html}</nav>
 
       <section class="ex-sec" id="quien">
-        <h2 class="nx-h2">{sp(L("Quién llegó, dónde se sentó y quién habló", "Who came, where they sat and who spoke", "Quem veio, onde se sentou e quem falou"))}</h2>
+        <h2 class="nx-h2">{sp(L("La cumbre por dentro: asistencia, simbología y acuerdos", "Inside the summit: attendance, symbolism and agreements", "A cúpula por dentro: presença, simbolismo e acordos"))}</h2>
         {blk(L("En una cumbre sin consenso, la escenografía también comunica: quién está junto al anfitrión, quién falta, cuánto dura cada sesión y qué se firma en los pasillos. Separamos los hechos de nuestra lectura.", "At a summit without consensus, the staging also communicates: who stands next to the host, who is missing, how long each session lasts and what gets signed in the hallways. We separate facts from our reading.", "Numa cúpula sem consenso, a encenação também comunica: quem está ao lado do anfitrião, quem falta, quanto dura cada sessão e o que se assina nos corredores. Separamos os fatos da nossa leitura."), cls='ex-intro')}
         {tarjetas_html(SIMBOLOS)}
       </section>
@@ -543,7 +543,7 @@ def og():
     y = 128
     for line in ['Cumbre del G20', 'en Miami: lo que deja', 'a supply chain', 'en Latinoamérica']:
         d.text((60, y), line, font=f1, fill='#ffffff'); y += 58
-    d.text((60, y + 16), 'Quién y dónde · Acuerdos · México y LATAM', font=font('DejaVuSans', 22), fill='#9fc0ff')
+    d.text((60, y + 16), 'Simbología · Acuerdos · México y LATAM', font=font('DejaVuSans', 22), fill='#9fc0ff')
     d.text((60, y + 46), 'Impactos · Recomendaciones para SCM', font=font('DejaVuSans', 22), fill='#9fc0ff')
     d.text((60, 566), 'Mr. Supply Chain® México · Noticias', font=font('DejaVuSans-Bold', 20), fill='#ffffff')
     im.save(os.path.join(AQUI, 'og.png'), optimize=True)
