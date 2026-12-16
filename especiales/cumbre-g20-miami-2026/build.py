@@ -121,12 +121,24 @@ def cifras_html(items, cls='ex-kpis'):
 PARO = '../caidas-digitales-nsa-2026/'
 
 
+def blk_hl(d, hls):
+    """Como blk(), pero resalta en azul y negritas las ideas principales (hls: lista de L())."""
+    out = []
+    for l in LANGS:
+        t = E(d[l])
+        for h in hls:
+            f = E(h[l]); assert f in t, (l, h[l][:40])
+            t = t.replace(f, f'<strong class="hl">{f}</strong>', 1)
+        out.append(f'<div data-lang="{l}"><p>{t}</p></div>')
+    return ''.join(out)
+
+
 def tarjetas_html(lista):
     out = []
     for x in lista:
         link = (f'<p class="ex-more"><a href="{PARO}">{sp(L("Ver el especial de las caídas de noviembre →", "See the November outages special →", "Ver o especial das quedas de novembro →"))}</a></p>' if x.get('link') else '')
         src = f'<p class="ex-src">{fuentes_html(x["f"])}</p>' if x['f'] else ''
-        out.append(f'<article class="ex-card"><h3>{sp(x["t"])}<span class="ex-rate">{sp(x["tag"])}</span></h3>{blk(x["x"])}{link}{src}</article>')
+        out.append(f'<article class="ex-card"><h3>{sp(x["t"])}<span class="ex-rate">{sp(x["tag"])}</span></h3>{blk_hl(x["x"], x.get("hl", []))}{link}{src}</article>')
     return '<div class="ex-cards">' + ''.join(out) + '</div>'
 
 
@@ -190,6 +202,8 @@ DEK = L('La simbología de la cumbre, lo que se firmó y lo que quedó fuera: mi
 DESC = 'Especial: la cumbre del G20 en Miami (14 y 15 dic 2026) y la Declaración de Doral vistas desde supply chain: asistentes, simbología, acuerdos, México, Brasil, Argentina y Latinoamérica, tregua EE. UU.–China, sección 301, minerales críticos, rutas marítimas y recomendaciones. Mr. Supply Chain México.'
 
 CSS = r'''
+.ex-card .hl{color:#163e86;font-weight:800}
+
 .acc-h{display:block;font-family:var(--sans);font-weight:800;color:var(--ink,#111);margin-bottom:4px;line-height:1.35}
 
 .tl{list-style:none;margin:22px 0 0;padding:0;position:relative}

@@ -241,6 +241,19 @@ IMPACTOS = [
      'f': ['aqui', 'comunas']},
 ]
 
+# Ideas principales de cada impacto (se resaltan en azul y negritas; deben aparecer tal cual en el texto)
+_IMP_HL = [
+    L('la ventaja de cercanía puede no alcanzar para compensar la diferencia de costo puesto en destino', 'the proximity advantage may not be enough to offset the difference in landed cost', 'a vantagem da proximidade pode não bastar para compensar a diferença de custo posto no destino'),
+    L('el abasto de tierras raras, imanes y otros insumos para motores, baterías y semiconductores sigue expuesto a restricciones de exportación', 'the supply of rare earths, magnets and other inputs for motors, batteries and semiconductors remains exposed to export restrictions', 'o abastecimento de terras raras, ímãs e outros insumos para motores, baterias e semicondutores segue exposto a restrições de exportação'),
+    L('el costo puede depender del origen de cada componente, no sólo del país de embarque', 'the cost may depend on the origin of each component, not just the shipping country', 'o custo pode depender da origem de cada componente, não só do país de embarque'),
+    L('fletes, seguros y tiempos de tránsito pueden moverse con cualquier incidente', 'freight, insurance and transit times can move with any incident', 'fretes, seguros e tempos de trânsito podem se mover com qualquer incidente'),
+    L('la política energética seguirá siendo nacional', 'energy policy will remain national', 'a política energética seguirá nacional'),
+    L('el costo de los insumos y la disponibilidad de fletes siguen siendo la variable a vigilar en cada ciclo de siembra', 'input costs and freight availability remain the variable to watch in every planting cycle', 'o custo dos insumos e a disponibilidade de fretes seguem sendo a variável a vigiar em cada ciclo de plantio'),
+    L('las reglas de uso de IA en planeación, compras o almacenes las fijará cada país y cada cliente, no el G20', 'the rules for using AI in planning, procurement or warehouses will be set by each country and each customer, not by the G20', 'as regras de uso de IA em planejamento, compras ou armazéns serão definidas por cada país e cada cliente, não pelo G20'),
+]
+for _x, _h in zip(IMPACTOS, _IMP_HL):
+    _x['hl'] = [_h]
+
 # ------------------------------------------------------------------ Lecciones
 LECCIONES = [
     {'t': L('El G20 ya no fija las reglas del comercio', 'The G20 no longer sets the rules of trade', 'O G20 já não define as regras do comércio'),
