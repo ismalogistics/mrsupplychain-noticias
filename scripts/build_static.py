@@ -21,7 +21,7 @@ DATA = os.path.join(ROOT, 'data')
 SITE = 'https://mrsupplychain.ai/noticias/'
 MARCA = 'Mr. Supply Chain® México'
 # Páginas especiales (carpeta, fecha de última modificación ISO)
-ESPECIALES = [('alerta-cifrado-ia-2026', '2026-12-15T08:45:00-06:00'), ('ciberataque-sap-2026', '2026-12-10T08:50:00-06:00'), ('paro-aereo-eeuu-2026', '2026-12-12T09:10:00-06:00'), ('caidas-digitales-nsa-2026', '2026-11-24T17:45:00-06:00'), ('elecciones-eeuu-2026', '2026-11-05T16:00:00-06:00')]
+ESPECIALES = [('cumbre-g20-miami-2026', '2026-12-16T07:30:00-06:00'), ('alerta-cifrado-ia-2026', '2026-12-15T08:45:00-06:00'), ('ciberataque-sap-2026', '2026-12-10T08:50:00-06:00'), ('paro-aereo-eeuu-2026', '2026-12-12T09:10:00-06:00'), ('caidas-digitales-nsa-2026', '2026-11-24T17:45:00-06:00'), ('elecciones-eeuu-2026', '2026-11-05T16:00:00-06:00')]
 MOM = {'es': {'premercado': 'Premercado', 'apertura': 'Apertura', 'mediodia': 'Mediodía', 'cierre': 'Cierre', 'nocturno': 'Noche'},
        'en': {'premercado': 'Pre-market', 'apertura': 'Open', 'mediodia': 'Midday', 'cierre': 'Close', 'nocturno': 'Overnight'},
        'pt': {'premercado': 'Pré-mercado', 'apertura': 'Abertura', 'mediodia': 'Meio-dia', 'cierre': 'Fechamento', 'nocturno': 'Noturno'}}
@@ -262,7 +262,7 @@ def pagina_brief(b, prev_b, next_b):
   <meta name="theme-color" content="#163e86">
   <link rel="apple-touch-icon" href="/noticias/app/apple-touch-icon.png">
   <meta name="apple-mobile-web-app-title" content="MSC México">
-  <link rel="stylesheet" href="../../news.css?v=27">
+  <link rel="stylesheet" href="../../news.css?v=28">
   <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
   <script src="../../art.js?v=2" defer></script>
   <script src="../../static.js?v=4" defer></script>
@@ -343,7 +343,7 @@ def pagina_archivo(lista):
   <meta name="theme-color" content="#163e86">
   <link rel="apple-touch-icon" href="/noticias/app/apple-touch-icon.png">
   <meta name="apple-mobile-web-app-title" content="MSC México">
-  <link rel="stylesheet" href="../news.css?v=27">
+  <link rel="stylesheet" href="../news.css?v=28">
   <script src="../static.js?v=4" defer></script>
   <script src="../ui.js?v=3" defer></script>
 </head>

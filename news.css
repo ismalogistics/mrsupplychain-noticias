@@ -513,6 +513,7 @@ details.nx-sec summary h4 { margin: 0; color: var(--accent); font-size: 12.5px; 
 .nx-promo:hover { transform: translateY(-2px); box-shadow: 0 18px 34px -20px rgba(8,22,49,.9); }
 #especial-elecciones { margin-top: 32px; margin-bottom: -16px; }
 #especial-paro-aereo { margin-top: 22px; margin-bottom: 4px; }
+#especial-g20 { margin-top: 18px; }
 .nx-promo.live { background: linear-gradient(135deg, #a83246, #5c1424); box-shadow: 0 14px 34px -18px rgba(92,20,36,.9); }
 .nx-promo.live .nx-promo-k { background: #fff; color: #a83246; display: inline-flex; align-items: center; gap: 7px; }
 .nx-promo.live .nx-promo-k::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #a83246; animation: nxlive 1.6s infinite; }

@@ -10,10 +10,10 @@
   };
   var data = null, cur = null, box = null;
   // Especial destacado arriba del hero (se oculta solo después de HASTA).
-  var ESP = { url: BASE + 'especiales/alerta-cifrado-ia-2026/?utm_source=home&utm_medium=banner&utm_campaign=cifrado2026', hasta: '2026-12-11T23:59:00-06:00',
-    es: { k: 'Última hora · Especial', h: 'Alerta del cifrado', s: 'La IA adelanta la migración poscuántica: la NSA, CISA y la Casa Blanca piden acelerar. Qué se sabe, qué no y qué hacer en tu cadena de suministro.', b: 'Ver el especial' },
-    en: { k: 'Breaking · Special', h: 'Encryption alert', s: 'AI pulls the post-quantum migration forward: the NSA, CISA and the White House ask to speed up. What is known, what is not and what to do in your supply chain.', b: 'See the special' },
-    pt: { k: 'Última hora · Especial', h: 'Alerta da criptografia', s: 'A IA antecipa a migração pós-quântica: a NSA, a CISA e a Casa Branca pedem para acelerar. O que se sabe, o que não e o que fazer na sua cadeia de suprimentos.', b: 'Ver o especial' } };
+  var ESP = { url: BASE + 'especiales/cumbre-g20-miami-2026/?utm_source=home&utm_medium=banner&utm_campaign=g20miami2026', hasta: '2026-12-23T23:59:00-06:00',
+    es: { k: 'Especial · G20 Miami', h: 'Lo que deja la cumbre del G20', s: 'Quién llegó, dónde se sentó y qué se firmó en Doral, y lo que significa para supply chain en México y Latinoamérica.', b: 'Ver el especial' },
+    en: { k: 'Special · G20 Miami', h: 'What the G20 summit leaves behind', s: 'Who came, where they sat and what was signed in Doral, and what it means for supply chains in Mexico and Latin America.', b: 'See the special' },
+    pt: { k: 'Especial · G20 Miami', h: 'O que a cúpula do G20 deixa', s: 'Quem veio, onde se sentou e o que se assinou em Doral, e o que significa para supply chain no México e na América Latina.', b: 'Ver o especial' } };
   var espBox = null, espCur = null;
   function renderEsp() {
     var l = lang(); if (!espBox || l === espCur) return; espCur = l; var E = ESP[l];
