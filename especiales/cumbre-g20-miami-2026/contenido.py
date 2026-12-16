@@ -90,6 +90,18 @@ RECUENTO = [
             'Leaders adopted the Doral Declaration without Brazil’s backing. On the sidelines, Sheinbaum, Lula and Carney announced a cooperation framework among Mexico, Brazil and Canada, and Mexico’s foreign ministry said Mexico will chair the G20 in 2029. The summit closed with a private dinner between Trump and Xi, with no announcements on the trade truce.',
             'Os líderes adotaram a Declaração de Doral sem o apoio do Brasil. À margem, Sheinbaum, Lula e Carney anunciaram um marco de cooperação entre México, Brasil e Canadá, e a chancelaria mexicana informou que o México presidirá o G20 em 2029. A cúpula terminou com um jantar privado entre Trump e Xi, sem anúncios sobre a trégua comercial.'),
      'f': ['aqui', 'dum', 'sre', 'gsm']},
+    {'d': '2026-12-21', 'futuro': True, 't': L('Se reanudan las pláticas México–EE. UU.', 'Mexico-US talks resume', 'Retomam-se as conversas México–EUA'),
+     'tag': L('próxima semana', 'next week', 'próxima semana'),
+     'x': L('Sheinbaum anunció nuevas reuniones comerciales para la próxima semana. Está en juego el acuerdo arancelario sobre acero, aluminio y vehículos, en paralelo a la revisión del T-MEC.',
+            'Sheinbaum announced new trade meetings for next week. At stake is the tariff deal on steel, aluminum and vehicles, alongside the USMCA review.',
+            'Sheinbaum anunciou novas reuniões comerciais para a próxima semana. Está em jogo o acordo tarifário sobre aço, alumínio e veículos, em paralelo à revisão do T-MEC (USMCA).'),
+     'f': ['mnd']},
+    {'d': '2027-01-10', 'futuro': True, 't': L('Vence la tregua comercial EE. UU.–China', 'The US-China trade truce expires', 'Vence a trégua comercial EUA–China'),
+     'tag': L('fecha límite', 'deadline', 'prazo final'),
+     'x': L('Si no se prorroga, pueden volver aranceles más altos y restricciones a la exportación de tierras raras. Greer habló de una extensión corta, sin anuncio hasta ahora.',
+            'If it is not extended, higher tariffs and rare earth export restrictions may return. Greer spoke of a short extension, with no announcement so far.',
+            'Se não for prorrogada, podem voltar tarifas mais altas e restrições à exportação de terras raras. Greer falou de uma extensão curta, sem anúncio até agora.'),
+     'f': ['greer', 'reuters_xi']},
 ]
 
 KPIS = [

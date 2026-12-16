@@ -131,11 +131,19 @@ def tarjetas_html(lista):
 
 
 def recuento_html():
+    hoy = ACTUALIZADO[:10]
     out = []
-    for x in RECUENTO:
-        link = (f'<p class="ex-more"><a href="{PARO}">{sp(L("Ver el especial completo del paro aéreo →", "See the full air shutdown special →", "Ver o especial completo da paralisação aérea →"))}</a></p>' if x.get('link') else '')
-        out.append(f'<article class="ex-card"><p class="ex-date">{sp(fecha_corta(x["d"]))}</p><h3>{sp(x["t"])}<span class="ex-rate">{sp(x["tag"])}</span></h3>{blk(x["x"])}{link}<p class="ex-src">{fuentes_html(x["f"])}</p></article>')
-    return '<div class="ex-cards rc">' + ''.join(out) + '</div>'
+    for n, x in enumerate(RECUENTO):
+        fut = x.get('futuro')
+        cls = 'tl-item' + (' fut' if fut else '') + (' hoy' if x['d'] == hoy else '') + (' der' if n % 2 else ' izq')
+        lab = (f'<span class="tl-fut">{sp(L("Próximo", "Upcoming", "Próximo"))}</span>' if fut else '')
+        out.append(f'<li class="{cls}"><span class="tl-dot" aria-hidden="true"></span><div class="tl-card">'
+                   f'<p class="tl-date"><time datetime="{x["d"]}">{sp(fecha_corta(x["d"]))}</time>{lab}<span class="ex-rate">{sp(x["tag"])}</span></p>'
+                   f'<h3>{sp(x["t"])}</h3>{blk(x["x"])}<p class="ex-src">{fuentes_html(x["f"])}</p></div></li>')
+    # hoy marker between pasado y futuro
+    k = next((i for i, x in enumerate(RECUENTO) if x.get('futuro')), len(RECUENTO))
+    out.insert(k, f'<li class="tl-now" aria-hidden="true"><span>{sp(L("Hoy", "Today", "Hoje"))}</span></li>')
+    return '<ol class="tl">' + ''.join(out) + '</ol>'
 
 
 def _split(t):
@@ -182,6 +190,37 @@ DEK = L('La simbología de la cumbre, lo que se firmó y lo que quedó fuera: mi
 DESC = 'Especial: la cumbre del G20 en Miami (14 y 15 dic 2026) y la Declaración de Doral vistas desde supply chain: asistentes, simbología, acuerdos, México, Brasil, Argentina y Latinoamérica, tregua EE. UU.–China, sección 301, minerales críticos, rutas marítimas y recomendaciones. Mr. Supply Chain México.'
 
 CSS = r'''
+.tl{list-style:none;margin:22px 0 0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:linear-gradient(#163e86,#163e86 82%,rgba(22,62,134,.25));border-radius:2px}
+.tl-item{position:relative;width:50%;padding:0 34px 26px 0;box-sizing:border-box}
+.tl-item.der{margin-left:50%;padding:0 0 26px 34px}
+.tl-dot{position:absolute;top:18px;width:16px;height:16px;border-radius:50%;background:#fff;border:4px solid #163e86;box-sizing:border-box;z-index:1}
+.tl-item.izq .tl-dot{right:-8px}.tl-item.der .tl-dot{left:-8px}
+.tl-card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 18px;position:relative;box-shadow:0 8px 20px -16px rgba(11,31,71,.45)}
+.tl-card::after{content:"";position:absolute;top:20px;width:12px;height:12px;background:var(--panel);border:1px solid var(--line);transform:rotate(45deg)}
+.tl-item.izq .tl-card::after{right:-7px;border-left:0;border-bottom:0}.tl-item.der .tl-card::after{left:-7px;border-right:0;border-top:0}
+.tl-card h3{margin:4px 0 6px;font-family:var(--serif);font-size:1.15rem;line-height:1.3}
+.tl-card p{margin:0;font-size:15px;line-height:1.55}
+.tl-date{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.tl-date time{font:800 12.5px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#163e86}
+.tl-card .ex-src{margin-top:8px}
+.tl-fut{font:800 10.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#a83246;border:1px solid #a83246;border-radius:999px;padding:3px 7px}
+.tl-item.fut .tl-dot{border-color:#a83246;background:#fbf8f8}
+.tl-item+.tl-item{margin-top:-90px}
+.tl-item.fut .tl-card{border-style:dashed;background:#fbf8f8}
+.tl-item.fut .tl-card::after{background:#fbf8f8;border-style:dashed}
+.tl-item.fut .tl-date time{color:#a83246}
+.tl-now{position:relative;height:34px;margin:0 0 22px}
+.tl-now span{position:absolute;left:50%;top:0;transform:translateX(-50%);background:#a83246;color:#fff;font:800 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:9px 14px;border-radius:999px;z-index:1;box-shadow:0 0 0 5px var(--bg, #f7f6f2)}
+@media (max-width:760px){
+.tl-item+.tl-item{margin-top:0}
+.tl::before{left:9px}
+.tl-item,.tl-item.der{width:auto;margin-left:0;padding:0 0 20px 34px}
+.tl-item.izq .tl-dot,.tl-item.der .tl-dot{left:1px;right:auto}
+.tl-item.izq .tl-card::after,.tl-item.der .tl-card::after{left:-7px;right:auto;border-left:1px solid var(--line);border-bottom:1px solid var(--line);border-right:0;border-top:0}
+.tl-now span{left:0;transform:none}
+}
+
 .ex-page .nx-article{max-width:1120px}
 .ex-hero{padding:8px 0 4px}
 .ex-hero.has-img{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);column-gap:36px;align-items:start}
@@ -383,7 +422,7 @@ def pagina():
           'url': URL, 'mainEntityOfPage': URL, 'image': [URL + 'og.png?v=2'], 'articleSection': 'Especial',
           'author': {'@type': 'Organization', 'name': f'Mesa de mercados {MARCA}', 'url': SITE},
           'publisher': {'@type': 'Organization', 'name': MARCA, 'url': 'https://mrsupplychain.ai/'}}
-    toc = [('al-momento', L('Al momento', 'Live', 'Ao vivo')), ('quien', L('Simbología', 'Symbolism', 'Simbolismo')), ('recuento', L('Cronología', 'Timeline', 'Cronologia')),
+    toc = [('al-momento', L('Al momento', 'Live', 'Ao vivo')), ('quien', L('Simbología', 'Symbolism', 'Simbolismo')), ('recuento', L('Línea de tiempo', 'Timeline', 'Linha do tempo')),
            ('highlights', L('Qué se sabe', 'What is known', 'O que se sabe')), ('latam', L('Latinoamérica', 'Latin America', 'América Latina')), ('impactos', L('Impactos', 'Impacts', 'Impactos')),
            ('lecciones', L('Lecciones', 'Lessons', 'Lições')), ('acciones', L('Recomendaciones', 'Recommendations', 'Recomendações')),
            ('fuentes', L('Fuentes', 'Sources', 'Fontes'))]
@@ -459,10 +498,10 @@ def pagina():
       </section>
 
       <section class="ex-sec" id="recuento">
-        <h2 class="nx-h2">{sp(L("La cronología: de marzo a Doral", "The timeline: from March to Doral", "A cronologia: de março a Doral"))}</h2>
-        {blk(L("El año de la presidencia estadounidense en seis momentos: de las investigaciones arancelarias de marzo a la cena del martes.", "The year of the US presidency in six moments: from the March tariff investigations to Tuesday’s dinner.", "O ano da presidência americana em seis momentos: das investigações tarifárias de março ao jantar de terça."), cls='ex-intro')}
+        <h2 class="nx-h2">{sp(L("Línea de tiempo: de marzo a Doral y lo que sigue", "Timeline: from March to Doral and what comes next", "Linha do tempo: de março a Doral e o que vem a seguir"))}</h2>
+        {blk(L("El año de la presidencia estadounidense en seis momentos, de las investigaciones arancelarias de marzo a la cena del martes, y las dos fechas que siguen.", "The year of the US presidency in six moments, from the March tariff investigations to Tuesday’s dinner, and the two dates that come next.", "O ano da presidência americana em seis momentos, das investigações tarifárias de março ao jantar de terça, e as duas datas que vêm a seguir."), cls='ex-intro')}
         {cifras_html(KPIS, cls='ex-kpis six')}
-        <div class="ex-ca">{recuento_html()}</div>
+        {recuento_html()}
       </section>
 
       <section class="ex-sec" id="highlights">
