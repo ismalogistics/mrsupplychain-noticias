@@ -6,7 +6,7 @@ import os, sys, json, html, re
 from urllib.parse import quote
 from datetime import datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from contenido import (L, ACTUALIZACIONES, ESTADO, RECUENTO, KPIS, HIGHLIGHTS, HIGHLIGHTS_F, SIMBOLOS, REGION, IMPACTOS, LECCIONES, ACCIONES, FUENTES)
+from contenido import (L, ACTUALIZACIONES, ESTADO, RECUENTO, KPIS, HIGHLIGHTS, HIGHLIGHTS_F, SIMBOLOS, REGION, IMPACTOS, LECCIONES, ACCIONES, ACCIONES_H, FUENTES)
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 SLUG = 'cumbre-g20-miami-2026'
@@ -190,6 +190,8 @@ DEK = L('La simbología de la cumbre, lo que se firmó y lo que quedó fuera: mi
 DESC = 'Especial: la cumbre del G20 en Miami (14 y 15 dic 2026) y la Declaración de Doral vistas desde supply chain: asistentes, simbología, acuerdos, México, Brasil, Argentina y Latinoamérica, tregua EE. UU.–China, sección 301, minerales críticos, rutas marítimas y recomendaciones. Mr. Supply Chain México.'
 
 CSS = r'''
+.acc-h{display:block;font-family:var(--sans);font-weight:800;color:var(--ink,#111);margin-bottom:4px;line-height:1.35}
+
 .tl{list-style:none;margin:22px 0 0;padding:0;position:relative}
 .tl::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:linear-gradient(#163e86,#163e86 82%,rgba(22,62,134,.25));border-radius:2px}
 .tl-item{position:relative;width:50%;padding:0 34px 26px 0;box-sizing:border-box}
@@ -427,7 +429,7 @@ def pagina():
            ('lecciones', L('Lecciones', 'Lessons', 'Lições')), ('acciones', L('Recomendaciones', 'Recommendations', 'Recomendações')),
            ('fuentes', L('Fuentes', 'Sources', 'Fontes'))]
     toc_html = ''.join(f'<a href="#{i}">{sp(t)}</a>' for i, t in toc)
-    acciones = ''.join(f'<li>{blk(a)}</li>' for a in ACCIONES)
+    acciones = ''.join('<li>' + ''.join(f'<div data-lang="{l}"><p><b class="acc-h">{E(h[l])}</b> {E(a[l])}</p></div>' for l in LANGS) + '</li>' for h, a in zip(ACCIONES_H, ACCIONES))
     has_img = os.path.exists(os.path.join(AQUI, 'hero.jpg'))
     fecha_lbl = (lambda f: L('Actualizado: ' + f['es'], 'Updated: ' + f['en'], 'Atualizado: ' + f['pt']))(fecha_hora(ACTUALIZADO))
     return f'''<!doctype html>
