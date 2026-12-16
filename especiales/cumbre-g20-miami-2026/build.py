@@ -159,8 +159,8 @@ def recuento_html():
 
 
 def _split(t):
-    k = t.find('. ')
-    return (t[:k + 1], t[k + 2:]) if k > 0 else (t, '')
+    o = _oraciones(t)  # respeta abreviaturas como "EE. UU."
+    return (o[0], ' '.join(o[1:])) if o else (t, '')
 
 
 def highlights_html():
