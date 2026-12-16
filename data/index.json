@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-16-apertura-global",
+   "fecha": "2026-12-16",
+   "momento": "apertura",
+   "mercado": "global",
+   "titular_es": "Los chips suben 4.7% con Micron y Nvidia, pero el Dow baja; las ventas minoristas de EE. UU. no cambian y el dólar toca su máximo en 21 meses",
+   "titular_en": "Chips rise 4.7% on Micron and Nvidia, but the Dow falls; US retail sales are flat and the dollar hits a 21-month high",
+   "titular_pt": "Os chips sobem 4,7% com Micron e Nvidia, mas o Dow cai; as vendas no varejo dos EUA ficam estáveis e o dólar toca a máxima em 21 meses"
+  },
+  {
+   "id": "2026-12-16-apertura-latam",
+   "fecha": "2026-12-16",
+   "momento": "apertura",
+   "mercado": "latam",
+   "titular_es": "El peso chileno cede 1% y el TSX baja 0.7% con el dólar fuerte; el Ibovespa sube un poco",
+   "titular_en": "The Chilean peso slips 1% and the TSX falls 0.7% on a strong dollar; the Ibovespa edges up",
+   "titular_pt": "O peso chileno recua 1% e o TSX cai 0,7% com o dólar forte; o Ibovespa sobe pouco"
+  },
+  {
+   "id": "2026-12-16-apertura-mexico",
+   "fecha": "2026-12-16",
+   "momento": "apertura",
+   "mercado": "mexico",
+   "titular_es": "El IPC cae 1% y el peso se debilita a 19.96 con el dólar en su máximo de 21 meses; hoy rige el FIX de 19.8735",
+   "titular_en": "The IPC falls 1% and the peso weakens to 19.96 with the dollar at a 21-month high; the 19.8735 FIX applies today",
+   "titular_pt": "O IPC cai 1% e o peso enfraquece para 19,96 com o dólar na máxima de 21 meses; hoje vale o FIX de 19,8735"
+  },
+  {
    "id": "2026-12-16-premercado-global",
    "fecha": "2026-12-16",
    "momento": "premercado",
@@ -782,33 +809,6 @@
    "titular_es": "El peso se debilita a 19.92 antes de la Fed; el IPC está sin cambio y Walmex cae 1.2%",
    "titular_en": "The peso weakens to 19.92 ahead of the Fed; the IPC is flat and Walmex falls 1.2%",
    "titular_pt": "O peso se enfraquece para 19,92 antes do Fed; o IPC está estável e o Walmex cai 1,2%"
-  },
-  {
-   "id": "2026-12-08-apertura-global",
-   "fecha": "2026-12-08",
-   "momento": "apertura",
-   "mercado": "global",
-   "titular_es": "El déficit comercial de EE. UU. sube 15% a 120,300 millones por las importaciones de IA; Wall Street rebota el día que arranca la Fed",
-   "titular_en": "The US trade deficit rises 15% to $120.3 billion on AI imports; Wall Street rebounds as the Fed meeting begins",
-   "titular_pt": "O déficit comercial dos EUA sobe 15% para 120,3 bilhões pelas importações de IA; Wall Street sobe no dia em que começa o Fed"
-  },
-  {
-   "id": "2026-12-08-apertura-latam",
-   "fecha": "2026-12-08",
-   "momento": "apertura",
-   "mercado": "latam",
-   "titular_es": "El real se debilita 1.5% y el Ibovespa cae 1.1%; el cobre sube 0.6% y el TSX 0.3%",
-   "titular_en": "The real weakens 1.5% and the Ibovespa falls 1.1%; copper rises 0.6% and the TSX 0.3%",
-   "titular_pt": "O real se enfraquece 1,5% e o Ibovespa cai 1,1%; o cobre sobe 0,6% e o TSX 0,3%"
-  },
-  {
-   "id": "2026-12-08-apertura-mexico",
-   "fecha": "2026-12-08",
-   "momento": "apertura",
-   "mercado": "mexico",
-   "titular_es": "El peso abre en 19.89 y el FIX sube a 19.8195; el IPC sube 0.3% con Grupo México",
-   "titular_en": "The peso opens at 19.89 and the FIX rises to 19.8195; the IPC rises 0.3% with Grupo México",
-   "titular_pt": "O peso abre em 19,89 e o FIX sobe para 19,8195; o IPC sobe 0,3% com o Grupo México"
   }
  ]
 }
