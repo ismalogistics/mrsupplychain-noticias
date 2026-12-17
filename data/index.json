@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-17-cierre-global",
+   "fecha": "2026-12-17",
+   "momento": "cierre",
+   "mercado": "global",
+   "titular_es": "El Nasdaq sube 4.1% y los chips 8.7% con Nvidia; el petróleo cierra 4% arriba y Micron reporta ventas récord",
+   "titular_en": "The Nasdaq rises 4.1% and chips 8.7% led by Nvidia; oil settles 4% higher and Micron reports record sales",
+   "titular_pt": "O Nasdaq sobe 4,1% e os chips 8,7% com a Nvidia; o petróleo fecha 4% em alta e a Micron informa vendas recordes"
+  },
+  {
+   "id": "2026-12-17-cierre-latam",
+   "fecha": "2026-12-17",
+   "momento": "cierre",
+   "mercado": "latam",
+   "titular_es": "El real gana 1.7% y el Ibovespa sube 0.8%; el cobre sube 3.7% y el petróleo 4%",
+   "titular_en": "The real gains 1.7% and the Ibovespa rises 0.8%; copper rises 3.7% and oil 4%",
+   "titular_pt": "O real ganha 1,7% e o Ibovespa sobe 0,8%; o cobre sobe 3,7% e o petróleo 4%"
+  },
+  {
+   "id": "2026-12-17-cierre-mexico",
+   "fecha": "2026-12-17",
+   "momento": "cierre",
+   "mercado": "mexico",
+   "titular_es": "Banxico mantiene la tasa en 6.25% y prevé dejarla así por un tiempo prolongado; el IPC sube 1.1% y el peso cierra en 19.89",
+   "titular_en": "Banxico holds the rate at 6.25% and expects to keep it there for a prolonged period; the IPC rises 1.1% and the peso closes at 19.89",
+   "titular_pt": "O Banxico mantém a taxa em 6,25% e prevê deixá-la assim por um tempo prolongado; o IPC sobe 1,1% e o peso fecha em 19,89"
+  },
+  {
    "id": "2026-12-17-mediodia-global",
    "fecha": "2026-12-17",
    "momento": "mediodia",
@@ -782,33 +809,6 @@
    "titular_es": "El peso se debilita a 19.82 en la noche mientras caen los futuros de Wall Street",
    "titular_en": "The peso weakens to 19.82 overnight as Wall Street futures fall",
    "titular_pt": "O peso se enfraquece a 19,82 à noite enquanto caem os futuros de Wall Street"
-  },
-  {
-   "id": "2026-12-09-cierre-global",
-   "fecha": "2026-12-09",
-   "momento": "cierre",
-   "mercado": "global",
-   "titular_es": "La Fed sube su tasa a 4.00%–4.25% y anticipa dos alzas más en 2027; Wall Street cierra plano y los chips suben 3.3%",
-   "titular_en": "The Fed raises its rate to 4.00%–4.25% and sees two more hikes in 2027; Wall Street closes flat and chips rise 3.3%",
-   "titular_pt": "O Fed sobe os juros para 4,00%–4,25% e prevê mais duas altas em 2027; Wall Street fecha estável e os chips sobem 3,3%"
-  },
-  {
-   "id": "2026-12-09-cierre-latam",
-   "fecha": "2026-12-09",
-   "momento": "cierre",
-   "mercado": "latam",
-   "titular_es": "El TSX sube 0.7% con los metales y el real se fortalece a 5.68; el Copom decide la Selic al cierre",
-   "titular_en": "The TSX rises 0.7% with metals and the real firms to 5.68; Copom decides the Selic after the close",
-   "titular_pt": "O TSX sobe 0,7% com os metais e o real se fortalece para 5,68; o Copom decide a Selic após o fechamento"
-  },
-  {
-   "id": "2026-12-09-cierre-mexico",
-   "fecha": "2026-12-09",
-   "momento": "cierre",
-   "mercado": "mexico",
-   "titular_es": "El peso cierra en 19.76 pese al alza de la Fed; Banxico fija el FIX en 19.7590 y el IPC sube 0.3%",
-   "titular_en": "The peso closes at 19.76 despite the Fed hike; Banxico sets the FIX at 19.7590 and the IPC rises 0.3%",
-   "titular_pt": "O peso fecha em 19,76 apesar da alta do Fed; o Banxico fixa o FIX em 19,7590 e o IPC sobe 0,3%"
   }
  ]
 }
