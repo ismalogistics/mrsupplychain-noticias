@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-17-premercado-global",
+   "fecha": "2026-12-17",
+   "momento": "premercado",
+   "mercado": "global",
+   "titular_es": "Los futuros del Nasdaq suben 1.9% y el petróleo sigue al alza por los ataques a petroleros; hoy deciden el BCE, el Banco de Inglaterra y Banxico",
+   "titular_en": "Nasdaq futures rise 1.9% and oil keeps climbing on tanker attacks; the ECB, the Bank of England and Banxico decide today",
+   "titular_pt": "Os futuros do Nasdaq sobem 1,9% e o petróleo segue em alta com os ataques a petroleiros; hoje decidem o BCE, o Banco da Inglaterra e o Banxico"
+  },
+  {
+   "id": "2026-12-17-premercado-latam",
+   "fecha": "2026-12-17",
+   "momento": "premercado",
+   "mercado": "latam",
+   "titular_es": "El cobre sube 3.1% y favorece a Chile y Perú; el petróleo sigue al alza y el peso chileno se recupera",
+   "titular_en": "Copper rises 3.1% and favors Chile and Peru; oil keeps climbing and the Chilean peso recovers",
+   "titular_pt": "O cobre sobe 3,1% e favorece Chile e Peru; o petróleo segue em alta e o peso chileno se recupera"
+  },
+  {
+   "id": "2026-12-17-premercado-mexico",
+   "fecha": "2026-12-17",
+   "momento": "premercado",
+   "mercado": "mexico",
+   "titular_es": "El peso se recupera a 19.86 en la víspera de Banxico, que anuncia su decisión a las 13:00; se espera que mantenga la tasa en 6.25%",
+   "titular_en": "The peso recovers to 19.86 ahead of Banxico, which announces its decision at 1:00 p.m.; it is expected to hold the rate at 6.25%",
+   "titular_pt": "O peso se recupera para 19,86 na véspera do Banxico, que anuncia sua decisão às 13h; espera-se que mantenha a taxa em 6,25%"
+  },
+  {
    "id": "2026-12-16-nocturno-global",
    "fecha": "2026-12-16",
    "momento": "nocturno",
@@ -41,9 +68,9 @@
    "fecha": "2026-12-16",
    "momento": "cierre",
    "mercado": "latam",
-   "titular_es": "El peso chileno pierde 1.4% con la caída de la plata; el Ibovespa sube 0.8% y el TSX baja",
-   "titular_en": "The Chilean peso loses 1.4% as silver falls; the Ibovespa rises 0.8% and the TSX falls",
-   "titular_pt": "O peso chileno perde 1,4% com a queda da prata; o Ibovespa sobe 0,8% e o TSX cai"
+   "titular_es": "El peso chileno pierde 1.4% con la caída de la plata; el Ibovespa sube 0.7% y el TSX baja",
+   "titular_en": "The Chilean peso loses 1.4% as silver falls; the Ibovespa rises 0.7% and the TSX falls",
+   "titular_pt": "O peso chileno perde 1,4% com a queda da prata; o Ibovespa sobe 0,7% e o TSX cai"
   },
   {
    "id": "2026-12-16-cierre-mexico",
@@ -782,33 +809,6 @@
    "titular_es": "La inflación sube a 3.88% en noviembre por la luz y el jitomate, pero la subyacente baja a 3.65%; el peso se fortalece a 19.77",
    "titular_en": "Inflation rises to 3.88% in November on electricity and tomatoes, but core falls to 3.65%; the peso firms to 19.77",
    "titular_pt": "A inflação sobe para 3,88% em novembro pela energia elétrica e pelo tomate, mas o núcleo cai para 3,65%; o peso se fortalece para 19,77"
-  },
-  {
-   "id": "2026-12-09-premercado-global",
-   "fecha": "2026-12-09",
-   "momento": "premercado",
-   "mercado": "global",
-   "titular_es": "Los futuros del Nasdaq caen 0.9% y los chips vuelven a la venta el día de la Fed; el Nikkei baja 1.1%",
-   "titular_en": "Nasdaq futures fall 0.9% and chips are sold again on Fed day; the Nikkei falls 1.1%",
-   "titular_pt": "Os futuros do Nasdaq caem 0,9% e os chips voltam a ser vendidos no dia do Fed; o Nikkei cai 1,1%"
-  },
-  {
-   "id": "2026-12-09-premercado-latam",
-   "fecha": "2026-12-09",
-   "momento": "premercado",
-   "mercado": "latam",
-   "titular_es": "Día de bancos centrales en América: el Banco de Canadá subiría a 2.75% y el Copom mantendría la Selic en 13.75%",
-   "titular_en": "Central bank day in the Americas: the Bank of Canada would hike to 2.75% and Copom would hold the Selic at 13.75%",
-   "titular_pt": "Dia de bancos centrais nas Américas: o Banco do Canadá subiria para 2,75% e o Copom manteria a Selic em 13,75%"
-  },
-  {
-   "id": "2026-12-09-premercado-mexico",
-   "fecha": "2026-12-09",
-   "momento": "premercado",
-   "mercado": "mexico",
-   "titular_es": "El peso amanece en 19.81 antes de la inflación de noviembre y la Fed; hoy rige el FIX de 19.8195",
-   "titular_en": "The peso opens at 19.81 ahead of November inflation and the Fed; today the 19.8195 FIX applies",
-   "titular_pt": "O peso amanhece em 19,81 antes da inflação de novembro e do Fed; hoje vale o FIX de 19,8195"
   }
  ]
 }
