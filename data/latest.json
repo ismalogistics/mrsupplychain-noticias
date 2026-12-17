@@ -1,179 +1,187 @@
 {
- "actualizado": "2026-12-17T15:10:15Z",
- "momento": "apertura",
+ "actualizado": "2026-12-17T17:39:49Z",
+ "momento": "mediodia",
  "briefs": {
   "global": {
-   "id": "2026-12-17-apertura-global",
+   "id": "2026-12-17-mediodia-global",
    "fecha": "2026-12-17",
-   "momento": "apertura",
+   "momento": "mediodia",
    "mercado": "global",
-   "hora": "09:12 CDMX",
+   "hora": "11:42 CDMX",
    "es": {
-    "titular": "El Nasdaq sube 3% con Nvidia (+8.9%) y el petróleo gana 3.2%; el BCE sube su tasa y el Banco de Inglaterra la mantiene",
+    "titular": "El Nasdaq sube 3.7% y Nvidia 10%; el petróleo gana 3.8% y el diésel supera los 3.35 dólares",
     "esencial": [
-     "A las 9:07 CDMX el Nasdaq subía 3.02%, el S&P 500 2.21% y el Dow 1.22%; el índice de semiconductores ganaba 6.1%, con Nvidia +8.9% y AMD +7.3%.",
-     "El BCE subió su tasa de depósito de 2.50% a 2.75%, mientras el Banco de Inglaterra la mantuvo en 4% por 5 votos contra 4, contra lo que esperaba el mercado.",
-     "Para supply chain: el WTI sube 3.2% a 80.42 dólares y el diésel 3.1%; mantén la cláusula de revisión en los recargos de combustible y revisa los seguros de las cargas que pasan por el Golfo."
+     "A las 11:37 CDMX el Nasdaq subía 3.67%, el S&P 500 2.79% y el Dow 1.94%; el índice de semiconductores ganaba 7.1%, con Nvidia +10.2% y AMD +9.2%.",
+     "El WTI subía 3.78% a 80.89 dólares y el Brent de febrero 3.64% a 89.32 (11:27 CDMX), por los ataques a petroleros en el Golfo, según Reuters.",
+     "Para supply chain: el diésel en futuros sube 3.8% a 3.36 dólares por galón; mantén la cláusula de revisión en los recargos de combustible y revisa los seguros de las cargas que pasan por el Golfo."
     ],
     "bloques": [
      {
       "t": "Lo que se esperaba",
-      "x": "En el premercado, los futuros del Nasdaq subían 1.9% y el petróleo seguía al alza por los ataques a petroleros en el Golfo. Se esperaba que el BCE y el Banco de Inglaterra subieran sus tasas."
+      "x": "En la apertura, el Nasdaq subía 3.0% y el S&P 500 2.2%, con Nvidia +8.9%, y el WTI superaba los 80 dólares (+3.2%). El BCE subió su tasa a 2.75% y el Banco de Inglaterra la mantuvo en 4%."
      },
      {
-      "t": "Cómo abrió",
-      "x": "A las 9:07 CDMX el Nasdaq subía 3.02% a 24,155.81, el S&P 500 2.21% a 7,128.43 y el Dow 1.22% a 48,502.34. Nvidia ganaba 8.9%, AMD 7.3%, Broadcom 5.9% y Micron 3.3%, antes de su reporte de esta tarde. El VIX bajaba 9.7% a 21.47. El WTI subía 3.18% a 80.42 dólares y el Brent de febrero 2.84% a 88.63 (8:57 CDMX)."
+      "t": "Cómo va",
+      "x": "A las 11:37 CDMX el Nasdaq subía 3.67% a 24,308.94, el S&P 500 2.79% a 7,168.69 y el Dow 1.94% a 48,848.19. Nvidia ganaba 10.2%, AMD 9.2%, Oracle 6.2%, Broadcom 6.1% y Micron 4.7%. El VIX bajaba 12.4% a 20.82. En Europa, el Euro Stoxx 50 cerró con +1.72% y el DAX con +1.42%."
      },
      {
-      "t": "Lo que importa",
-      "x": "Las solicitudes de subsidio por desempleo bajaron a 181,000, cuando se esperaban 195,000, según Yahoo Finance. El BCE subió su tasa de depósito a 2.75% y elevó a 3.1% su pronóstico de inflación para el próximo año; el Banco de Inglaterra la mantuvo en 4%, por 5 votos contra 4, según Euronews. Howard Lutnick, secretario de Comercio, comparece ante el Comité Bancario del Senado por las preocupaciones sobre chips que llegan a China. El rendimiento del Treasury a 10 años subía a 4.98%."
+      "t": "Lo que sorprendió",
+      "x": "El alza se amplió: Nvidia subió 10% después de reportes de que Anthropic negocia comprarle equipo por unos 17,000 millones de dólares, según Yahoo Finance. Micron firmó un acuerdo de 600 millones de dólares con Wolfspeed, aunque Wells Fargo bajó su recomendación, según 24/7 Wall St. El petróleo amplió su alza a 3.8% y el bitcoin subía 5% a 46,179 dólares."
      }
     ],
-    "scm": "El petróleo y el diésel suben más de 3%: mantén la cláusula de revisión en los recargos de combustible y revisa rutas y seguros de las cargas que pasan por el Golfo. Con el BCE subiendo tasas, si compras en euros, cubre tus pagos del primer trimestre."
+    "scm": "El diésel sube 3.8% por los ataques a petroleros en el Golfo: mantén la cláusula de revisión en los recargos de combustible de enero y revisa rutas y seguros de las cargas que pasan por Medio Oriente."
    },
    "en": {
-    "titular": "The Nasdaq rises 3% on Nvidia (+8.9%) and oil gains 3.2%; the ECB raises its rate and the Bank of England holds",
+    "titular": "The Nasdaq rises 3.7% and Nvidia 10%; oil gains 3.8% and diesel tops $3.35",
     "esencial": [
-     "At 10:07 a.m. ET the Nasdaq was up 3.02%, the S&P 500 2.21% and the Dow 1.22%; the semiconductor index gained 6.1%, with Nvidia +8.9% and AMD +7.3%.",
-     "The ECB raised its deposit rate from 2.50% to 2.75%, while the Bank of England held at 4% in a 5–4 vote, against market expectations.",
-     "For supply chain: WTI rises 3.2% to $80.42 and diesel 3.1%; keep the review clause in fuel surcharges and check insurance for cargo passing through the Gulf."
+     "At 12:37 p.m. ET the Nasdaq was up 3.67%, the S&P 500 2.79% and the Dow 1.94%; the semiconductor index gained 7.1%, with Nvidia +10.2% and AMD +9.2%.",
+     "WTI rose 3.78% to $80.89 and February Brent 3.64% to $89.32 (12:27 p.m. ET), on tanker attacks in the Gulf, according to Reuters.",
+     "For supply chain: diesel futures rise 3.8% to $3.36 a gallon; keep the review clause in fuel surcharges and check insurance for cargo passing through the Gulf."
     ],
     "bloques": [
      {
       "t": "What was expected",
-      "x": "Before the open, Nasdaq futures were up 1.9% and oil kept rising on tanker attacks in the Gulf. The ECB and the Bank of England were expected to raise rates."
+      "x": "At the open, the Nasdaq was up 3.0% and the S&P 500 2.2%, with Nvidia +8.9%, and WTI topped $80 (+3.2%). The ECB raised its rate to 2.75% and the Bank of England held at 4%."
      },
      {
-      "t": "How it opened",
-      "x": "At 10:07 a.m. ET the Nasdaq was up 3.02% at 24,155.81, the S&P 500 2.21% at 7,128.43 and the Dow 1.22% at 48,502.34. Nvidia gained 8.9%, AMD 7.3%, Broadcom 5.9% and Micron 3.3%, ahead of its report this afternoon. The VIX fell 9.7% to 21.47. WTI rose 3.18% to $80.42 and February Brent 2.84% to $88.63 (9:57 a.m. ET)."
+      "t": "How it is going",
+      "x": "At 12:37 p.m. ET the Nasdaq was up 3.67% at 24,308.94, the S&P 500 2.79% at 7,168.69 and the Dow 1.94% at 48,848.19. Nvidia gained 10.2%, AMD 9.2%, Oracle 6.2%, Broadcom 6.1% and Micron 4.7%. The VIX fell 12.4% to 20.82. In Europe, the Euro Stoxx 50 closed +1.72% and the DAX +1.42%."
      },
      {
-      "t": "What matters",
-      "x": "Jobless claims fell to 181,000, when 195,000 were expected, according to Yahoo Finance. The ECB raised its deposit rate to 2.75% and lifted its inflation forecast for next year to 3.1%; the Bank of England held at 4%, in a 5–4 vote, according to Euronews. Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee over concerns about chips reaching China. The 10-year Treasury yield rose to 4.98%."
+      "t": "What surprised",
+      "x": "The rally widened: Nvidia rose 10% after reports that Anthropic is in talks to buy about $17 billion of its hardware, according to Yahoo Finance. Micron signed a $600 million deal with Wolfspeed, although Wells Fargo downgraded the stock, according to 24/7 Wall St. Oil extended its gain to 3.8% and bitcoin was up 5% at $46,179."
      }
     ],
-    "scm": "Oil and diesel rise more than 3%: keep the review clause in fuel surcharges and review routes and insurance for cargo passing through the Gulf. With the ECB raising rates, if you buy in euros, hedge your first-quarter payments."
+    "scm": "Diesel rises 3.8% on tanker attacks in the Gulf: keep the review clause in January’s fuel surcharges and review routes and insurance for cargo passing through the Middle East."
    },
    "pt": {
-    "titular": "O Nasdaq sobe 3% com a Nvidia (+8,9%) e o petróleo ganha 3,2%; o BCE sobe os juros e o Banco da Inglaterra os mantém",
+    "titular": "O Nasdaq sobe 3,7% e a Nvidia 10%; o petróleo ganha 3,8% e o diesel passa de 3,35 dólares",
     "esencial": [
-     "Às 9h07 (Cidade do México) o Nasdaq subia 3,02%, o S&P 500 2,21% e o Dow 1,22%; o índice de semicondutores ganhava 6,1%, com Nvidia +8,9% e AMD +7,3%.",
-     "O BCE elevou a taxa de depósito de 2,50% para 2,75%, enquanto o Banco da Inglaterra a manteve em 4% por 5 votos a 4, contra o que o mercado esperava.",
-     "Para supply chain: o WTI sobe 3,2% para 80,42 dólares e o diesel 3,1%; mantenha a cláusula de revisão nas sobretaxas de combustível e revise os seguros das cargas que passam pelo Golfo."
+     "Às 11h37 (Cidade do México) o Nasdaq subia 3,67%, o S&P 500 2,79% e o Dow 1,94%; o índice de semicondutores ganhava 7,1%, com Nvidia +10,2% e AMD +9,2%.",
+     "O WTI subia 3,78% para 80,89 dólares e o Brent de fevereiro 3,64% para 89,32 (11h27), pelos ataques a petroleiros no Golfo, segundo a Reuters.",
+     "Para supply chain: o diesel em futuros sobe 3,8% para 3,36 dólares por galão; mantenha a cláusula de revisão nas sobretaxas de combustível e revise os seguros das cargas que passam pelo Golfo."
     ],
     "bloques": [
      {
       "t": "O que se esperava",
-      "x": "No pré-mercado, os futuros do Nasdaq subiam 1,9% e o petróleo seguia em alta pelos ataques a petroleiros no Golfo. Esperava-se que o BCE e o Banco da Inglaterra subissem os juros."
+      "x": "Na abertura, o Nasdaq subia 3,0% e o S&P 500 2,2%, com a Nvidia +8,9%, e o WTI passava de 80 dólares (+3,2%). O BCE elevou a taxa para 2,75% e o Banco da Inglaterra a manteve em 4%."
      },
      {
-      "t": "Como abriu",
-      "x": "Às 9h07 (Cidade do México) o Nasdaq subia 3,02% para 24.155,81, o S&P 500 2,21% para 7.128,43 e o Dow 1,22% para 48.502,34. A Nvidia ganhava 8,9%, a AMD 7,3%, a Broadcom 5,9% e a Micron 3,3%, antes do resultado desta tarde. O VIX caía 9,7% para 21,47. O WTI subia 3,18% para 80,42 dólares e o Brent de fevereiro 2,84% para 88,63 (8h57)."
+      "t": "Como está",
+      "x": "Às 11h37 (Cidade do México) o Nasdaq subia 3,67% para 24.308,94, o S&P 500 2,79% para 7.168,69 e o Dow 1,94% para 48.848,19. A Nvidia ganhava 10,2%, a AMD 9,2%, a Oracle 6,2%, a Broadcom 6,1% e a Micron 4,7%. O VIX caía 12,4% para 20,82. Na Europa, o Euro Stoxx 50 fechou com +1,72% e o DAX com +1,42%."
      },
      {
-      "t": "O que importa",
-      "x": "Os pedidos de seguro-desemprego caíram para 181 mil, quando se esperavam 195 mil, segundo o Yahoo Finance. O BCE elevou a taxa de depósito para 2,75% e subiu para 3,1% sua previsão de inflação para o próximo ano; o Banco da Inglaterra a manteve em 4%, por 5 votos a 4, segundo a Euronews. Howard Lutnick, secretário de Comércio, depõe no Comitê Bancário do Senado sobre as preocupações com chips que chegam à China. O rendimento do Treasury de 10 anos subia para 4,98%."
+      "t": "O que surpreendeu",
+      "x": "A alta se ampliou: a Nvidia subiu 10% após notícias de que a Anthropic negocia comprar cerca de 17 bilhões de dólares em equipamentos da empresa, segundo o Yahoo Finance. A Micron fechou um acordo de 600 milhões de dólares com a Wolfspeed, embora o Wells Fargo tenha rebaixado a recomendação, segundo o 24/7 Wall St. O petróleo ampliou a alta para 3,8% e o bitcoin subia 5% para 46.179 dólares."
      }
     ],
-    "scm": "O petróleo e o diesel sobem mais de 3%: mantenha a cláusula de revisão nas sobretaxas de combustível e revise rotas e seguros das cargas que passam pelo Golfo. Com o BCE subindo os juros, se você compra em euros, proteja seus pagamentos do primeiro trimestre."
+    "scm": "O diesel sobe 3,8% pelos ataques a petroleiros no Golfo: mantenha a cláusula de revisão nas sobretaxas de combustível de janeiro e revise rotas e seguros das cargas que passam pelo Oriente Médio."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq suben por segundo día; las solicitudes de subsidio bajan a 181,000 y el BCE sube su tasa (17 dic 2026)",
+     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq suben con fuerza por el alza de los chips mientras Lutnick comparece en el Senado (17 dic 2026)",
      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
     },
     {
-     "t": "Euronews: el Banco de Inglaterra mantiene su tasa en 4% por sorpresa (17 dic 2026)",
-     "u": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move"
+     "t": "Yahoo Finance: Nvidia sube 10% mientras el mercado sigue la comparecencia de Lutnick y espera el reporte de Micron (17 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"
+    },
+    {
+     "t": "24/7 Wall St.: Wells Fargo baja su recomendación de Micron; Micron firma un acuerdo de 600 millones de dólares con Wolfspeed (17 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-joe-quatrochi-just-165629139.html"
     },
     {
      "t": "Reuters: el petróleo extiende sus alzas por nuevos ataques a petroleros en Medio Oriente (17 dic 2026)",
      "u": "https://finance.yahoo.com/energy/articles/oil-prices-rise-middle-east-012801310.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (17 dic 2026, 08:47–09:08 CDMX)",
+     "t": "Euronews: el Banco de Inglaterra mantiene su tasa en 4% por sorpresa (17 dic 2026)",
+     "u": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (17 dic 2026, 11:00–11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-17-apertura-latam",
+   "id": "2026-12-17-mediodia-latam",
    "fecha": "2026-12-17",
-   "momento": "apertura",
+   "momento": "mediodia",
    "mercado": "latam",
-   "hora": "09:12 CDMX",
+   "hora": "11:42 CDMX",
    "es": {
-    "titular": "El Ibovespa sube 0.9% y el real gana 0.6%; el cobre sube 3% y el petróleo 3.2%",
+    "titular": "El real gana 1.1% y el Ibovespa sube 1%; el cobre sube 3.6% y el petróleo 3.8%",
     "esencial": [
-     "A las 8:52 CDMX el Ibovespa subía 0.88% a 165,054.25 puntos y, a las 9:07 CDMX, el S&P/TSX de Canadá 0.76%.",
-     "A las 9:07 CDMX el dólar bajaba 0.62% a 5.73 reales y 0.38% a 3,458.49 pesos colombianos; frente al peso chileno estaba casi sin cambio, en 1,014.77.",
-     "Para supply chain: el cobre sube 3% a 5.45 dólares por libra; si compras cable o componentes eléctricos, cotiza pronto."
+     "A las 11:22 CDMX el Ibovespa subía 0.97% a 165,199.77 puntos y, a las 11:37 CDMX, el S&P/TSX de Canadá 0.95%.",
+     "A las 11:37 CDMX el dólar bajaba 1.10% a 5.70 reales y 0.12% a 3,467.77 pesos colombianos; a las 11:31 CDMX, 0.23% a 1,013 pesos chilenos.",
+     "Para supply chain: el cobre sube 3.6% a 5.48 dólares por libra; si compras cable o componentes eléctricos, cotiza pronto."
     ],
     "bloques": [
      {
       "t": "Lo que se esperaba",
-      "x": "En el premercado, el cobre subía 3.1% y el petróleo seguía al alza por segundo día por los ataques a petroleros en el Golfo."
+      "x": "En la apertura, el Ibovespa subía 0.9%, el real ganaba 0.6% y el cobre y el petróleo subían cerca de 3%."
      },
      {
-      "t": "Cómo abrió",
-      "x": "A las 8:52 CDMX el Ibovespa subía 0.88% a 165,054.25 puntos y, a las 9:07 CDMX, el S&P/TSX 0.76% a 34,500.45. El dólar bajaba 0.62% a 5.73 reales y 0.38% a 3,458.49 pesos colombianos, y estaba casi sin cambio frente al peso chileno (1,014.77)."
+      "t": "Cómo va",
+      "x": "A las 11:22 CDMX el Ibovespa subía 0.97% a 165,199.77 puntos y, a las 11:37 CDMX, el S&P/TSX 0.95% a 34,566.86. El dólar bajaba 1.10% a 5.70 reales, 0.12% a 3,467.77 pesos colombianos y 0.23% a 1,013 pesos chilenos (11:31 CDMX)."
      },
      {
-      "t": "Lo que importa",
-      "x": "El cobre subía 2.99% a 5.45 dólares por libra y la plata 4.24% (8:57 CDMX), lo que favorece a Chile y Perú. El petróleo sube 3.2% y apoya a Brasil y Colombia. Banxico decide a las 13:00 CDMX y esta noche el Banco de Japón."
+      "t": "Lo que sorprendió",
+      "x": "El real amplió su ganancia a 1.1% con el retroceso del dólar y el alza del petróleo (+3.8%). El cobre subía 3.59% a 5.48 dólares por libra y la plata 4.10% (11:27 CDMX), lo que favorece a Chile, Perú y a la bolsa de Canadá."
      }
     ],
-    "scm": "El cobre y el petróleo suben 3%: cotiza pronto cable y componentes eléctricos, y mantén la cláusula de revisión en los fletes. Los pagos en reales cuestan hoy algo más en dólares."
+    "scm": "El cobre y el petróleo suben más de 3.5%: cotiza pronto cable y componentes eléctricos, y mantén la cláusula de revisión en los fletes. Los pagos en reales cuestan hoy más en dólares."
    },
    "en": {
-    "titular": "The Ibovespa rises 0.9% and the real gains 0.6%; copper rises 3% and oil 3.2%",
+    "titular": "The real gains 1.1% and the Ibovespa rises 1%; copper rises 3.6% and oil 3.8%",
     "esencial": [
-     "At 9:52 a.m. ET the Ibovespa was up 0.88% at 165,054.25 points and, at 10:07 a.m. ET, Canada's S&P/TSX 0.76%.",
-     "At 10:07 a.m. ET the dollar was down 0.62% at 5.73 reais and 0.38% at 3,458.49 Colombian pesos; against the Chilean peso it was almost unchanged at 1,014.77.",
-     "For supply chain: copper rises 3% to $5.45 per pound; if you buy cable or electrical components, get quotes soon."
+     "At 12:22 p.m. ET the Ibovespa was up 0.97% at 165,199.77 points and, at 12:37 p.m. ET, Canada's S&P/TSX 0.95%.",
+     "At 12:37 p.m. ET the dollar was down 1.10% at 5.70 reais and 0.12% at 3,467.77 Colombian pesos; at 12:31 p.m. ET, 0.23% at 1,013 Chilean pesos.",
+     "For supply chain: copper rises 3.6% to $5.48 per pound; if you buy cable or electrical components, get quotes soon."
     ],
     "bloques": [
      {
       "t": "What was expected",
-      "x": "Before the open, copper was up 3.1% and oil kept rising for a second day on tanker attacks in the Gulf."
+      "x": "At the open, the Ibovespa was up 0.9%, the real gained 0.6% and copper and oil were up about 3%."
      },
      {
-      "t": "How it opened",
-      "x": "At 9:52 a.m. ET the Ibovespa was up 0.88% at 165,054.25 points and, at 10:07 a.m. ET, the S&P/TSX 0.76% at 34,500.45. The dollar fell 0.62% to 5.73 reais and 0.38% to 3,458.49 Colombian pesos, and was almost unchanged against the Chilean peso (1,014.77)."
+      "t": "How it is going",
+      "x": "At 12:22 p.m. ET the Ibovespa was up 0.97% at 165,199.77 points and, at 12:37 p.m. ET, the S&P/TSX 0.95% at 34,566.86. The dollar fell 1.10% to 5.70 reais, 0.12% to 3,467.77 Colombian pesos and 0.23% to 1,013 Chilean pesos (12:31 p.m. ET)."
      },
      {
-      "t": "What matters",
-      "x": "Copper rose 2.99% to $5.45 per pound and silver 4.24% (9:57 a.m. ET), which favors Chile and Peru. Oil rises 3.2% and supports Brazil and Colombia. Banxico decides at 2:00 p.m. ET and the Bank of Japan tonight."
+      "t": "What surprised",
+      "x": "The real extended its gain to 1.1% as the dollar retreated and oil rose (+3.8%). Copper rose 3.59% to $5.48 per pound and silver 4.10% (12:27 p.m. ET), which favors Chile, Peru and Canada’s stock market."
      }
     ],
-    "scm": "Copper and oil rise 3%: get quotes for cable and electrical components soon, and keep the review clause in freight rates. Payments in reais cost somewhat more in dollars today."
+    "scm": "Copper and oil rise more than 3.5%: get quotes for cable and electrical components soon, and keep the review clause in freight rates. Payments in reais cost more in dollars today."
    },
    "pt": {
-    "titular": "O Ibovespa sobe 0,9% e o real ganha 0,6%; o cobre sobe 3% e o petróleo 3,2%",
+    "titular": "O real ganha 1,1% e o Ibovespa sobe 1%; o cobre sobe 3,6% e o petróleo 3,8%",
     "esencial": [
-     "Às 8h52 (Cidade do México) o Ibovespa subia 0,88% para 165.054,25 pontos e, às 9h07, o S&P/TSX do Canadá 0,76%.",
-     "Às 9h07 o dólar caía 0,62% para R$ 5,73 e 0,38% para 3.458,49 pesos colombianos; frente ao peso chileno estava quase estável, em 1.014,77.",
-     "Para supply chain: o cobre sobe 3% para 5,45 dólares por libra; se você compra cabos ou componentes elétricos, faça cotações logo."
+     "Às 11h22 (Cidade do México) o Ibovespa subia 0,97% para 165.199,77 pontos e, às 11h37, o S&P/TSX do Canadá 0,95%.",
+     "Às 11h37 o dólar caía 1,10% para R$ 5,70 e 0,12% para 3.467,77 pesos colombianos; às 11h31, 0,23% para 1.013 pesos chilenos.",
+     "Para supply chain: o cobre sobe 3,6% para 5,48 dólares por libra; se você compra cabos ou componentes elétricos, faça cotações logo."
     ],
     "bloques": [
      {
       "t": "O que se esperava",
-      "x": "No pré-mercado, o cobre subia 3,1% e o petróleo seguia em alta pelo segundo dia pelos ataques a petroleiros no Golfo."
+      "x": "Na abertura, o Ibovespa subia 0,9%, o real ganhava 0,6% e o cobre e o petróleo subiam cerca de 3%."
      },
      {
-      "t": "Como abriu",
-      "x": "Às 8h52 (Cidade do México) o Ibovespa subia 0,88% para 165.054,25 pontos e, às 9h07, o S&P/TSX 0,76% para 34.500,45. O dólar caía 0,62% para R$ 5,73 e 0,38% para 3.458,49 pesos colombianos, e estava quase estável frente ao peso chileno (1.014,77)."
+      "t": "Como está",
+      "x": "Às 11h22 (Cidade do México) o Ibovespa subia 0,97% para 165.199,77 pontos e, às 11h37, o S&P/TSX 0,95% para 34.566,86. O dólar caía 1,10% para R$ 5,70, 0,12% para 3.467,77 pesos colombianos e 0,23% para 1.013 pesos chilenos (11h31)."
      },
      {
-      "t": "O que importa",
-      "x": "O cobre subia 2,99% para 5,45 dólares por libra e a prata 4,24% (8h57), o que favorece Chile e Peru. O petróleo sobe 3,2% e apoia Brasil e Colômbia. O Banxico decide às 13h (Cidade do México) e o Banco do Japão esta noite."
+      "t": "O que surpreendeu",
+      "x": "O real ampliou o ganho para 1,1% com a queda do dólar e a alta do petróleo (+3,8%). O cobre subia 3,59% para 5,48 dólares por libra e a prata 4,10% (11h27), o que favorece Chile, Peru e a bolsa do Canadá."
      }
     ],
-    "scm": "O cobre e o petróleo sobem 3%: faça logo cotações de cabos e componentes elétricos e mantenha a cláusula de revisão nos fretes. Os pagamentos em reais custam hoje um pouco mais em dólares."
+    "scm": "O cobre e o petróleo sobem mais de 3,5%: faça logo cotações de cabos e componentes elétricos e mantenha a cláusula de revisão nos fretes. Os pagamentos em reais custam hoje mais em dólares."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (17 dic 2026, 08:47–09:08 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (17 dic 2026, 11:00–11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
@@ -187,79 +195,79 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-17-apertura-mexico",
+   "id": "2026-12-17-mediodia-mexico",
    "fecha": "2026-12-17",
-   "momento": "apertura",
+   "momento": "mediodia",
    "mercado": "mexico",
-   "hora": "09:12 CDMX",
+   "hora": "11:42 CDMX",
    "es": {
-    "titular": "El peso devuelve su ganancia de la madrugada y opera en 19.96 antes de Banxico; el IPC abre casi sin cambio",
+    "titular": "El IPC sube 0.3% con Grupo México y el peso se fortalece a 19.92 antes de la decisión de Banxico",
     "esencial": [
-     "A las 8:47 CDMX el S&P/BMV IPC bajaba 0.11% a 67,352.17 puntos, con Grupo México +1.6% por el alza del cobre y Walmex −0.9%.",
-     "A las 9:07 CDMX el dólar estaba en 19.96 pesos (−0.05%), después de tocar 19.86 en la madrugada; hoy rige el FIX de 19.8737.",
-     "Para supply chain: Banxico decide a las 13:00 CDMX y se espera que mantenga la tasa en 6.25%; liquida hoy los pagos en dólares, porque el viernes rige el FIX de 19.9660."
+     "A las 11:17 CDMX el S&P/BMV IPC subía 0.26% a 67,604.96 puntos, con Grupo México +1.9% y América Móvil +1.1%.",
+     "A las 11:37 CDMX el dólar bajaba 0.25% a 19.92 pesos; hoy rige el FIX de 19.8737 y el viernes, el de 19.9660.",
+     "Para supply chain: Banxico decide a las 13:00 CDMX y se espera que mantenga la tasa en 6.25%; liquida hoy los pagos en dólares al FIX."
     ],
     "bloques": [
      {
       "t": "Lo que se esperaba",
-      "x": "En el premercado, el peso se recuperaba a 19.86 con el dólar en retroceso, y se esperaba que Banxico mantuviera su tasa en 6.25%."
+      "x": "En la apertura, el IPC estaba casi sin cambio (−0.1%) y el peso en 19.96, antes de la decisión de Banxico."
      },
      {
-      "t": "Cómo abrió",
-      "x": "A las 8:47 CDMX el S&P/BMV IPC bajaba 0.11% a 67,352.17 puntos. Grupo México subía 1.6% y Cemex 0.6%, mientras Walmex bajaba 0.9% y América Móvil subía 0.2%. A las 9:07 CDMX el dólar estaba en 19.96 pesos (−0.05%)."
+      "t": "Cómo va",
+      "x": "A las 11:17 CDMX el S&P/BMV IPC subía 0.26% a 67,604.96 puntos. Grupo México ganaba 1.9%, América Móvil 1.1% y Cemex 0.7%, mientras Walmex bajaba 0.6%. A las 11:37 CDMX el dólar bajaba 0.25% a 19.92 pesos."
      },
      {
-      "t": "Lo que importa",
-      "x": "Banxico anuncia su decisión a las 13:00 CDMX; la encuesta de Citi prevé que mantenga la tasa en 6.25%, según Bloomberg Línea. Es el último voto del subgobernador Jonathan Heath. El rendimiento del Treasury a 10 años sube a 4.98% y el petróleo 3.2%."
+      "t": "Lo que sorprendió",
+      "x": "El IPC pasó a terreno positivo con el alza del cobre (+3.6%), que impulsa a Grupo México, y el peso se fortaleció con el retroceso del dólar en el mundo (−0.41% el índice). Banxico anuncia a las 13:00 CDMX; la encuesta de Citi prevé que mantenga la tasa en 6.25%."
      }
     ],
-    "scm": "Hoy rige el FIX de 19.8737 y el viernes, el de 19.9660: conviene liquidar hoy tus pagos en dólares. Evita concentrar compras grandes alrededor de las 13:00, hora de la decisión de Banxico."
+    "scm": "Hoy rige el FIX de 19.8737 y el viernes, el de 19.9660: liquida hoy tus pagos en dólares. Evita concentrar compras grandes alrededor de las 13:00, hora de la decisión de Banxico."
    },
    "en": {
-    "titular": "The peso gives back its overnight gain and trades at 19.96 ahead of Banxico; the IPC opens almost unchanged",
+    "titular": "The IPC rises 0.3% on Grupo México and the peso strengthens to 19.92 ahead of Banxico’s decision",
     "esencial": [
-     "At 8:47 a.m. Mexico City time the S&P/BMV IPC was down 0.11% at 67,352.17 points, with Grupo México +1.6% on higher copper and Walmex −0.9%.",
-     "At 9:07 a.m. the dollar stood at 19.96 pesos (−0.05%), after touching 19.86 overnight; the 19.8737 FIX applies today.",
-     "For supply chain: Banxico decides at 1:00 p.m. Mexico City time and is expected to hold the rate at 6.25%; settle dollar payments today, because Friday’s FIX is 19.9660."
+     "At 11:17 a.m. Mexico City time the S&P/BMV IPC was up 0.26% at 67,604.96 points, with Grupo México +1.9% and América Móvil +1.1%.",
+     "At 11:37 a.m. the dollar was down 0.25% at 19.92 pesos; the 19.8737 FIX applies today and the 19.9660 one on Friday.",
+     "For supply chain: Banxico decides at 1:00 p.m. Mexico City time and is expected to hold the rate at 6.25%; settle dollar payments today at the FIX."
     ],
     "bloques": [
      {
       "t": "What was expected",
-      "x": "Before the open, the peso was recovering to 19.86 with the dollar retreating, and Banxico was expected to hold its rate at 6.25%."
+      "x": "At the open, the IPC was almost unchanged (−0.1%) and the peso at 19.96, ahead of Banxico’s decision."
      },
      {
-      "t": "How it opened",
-      "x": "At 8:47 a.m. Mexico City time the S&P/BMV IPC was down 0.11% at 67,352.17 points. Grupo México rose 1.6% and Cemex 0.6%, while Walmex fell 0.9% and América Móvil rose 0.2%. At 9:07 a.m. the dollar stood at 19.96 pesos (−0.05%)."
+      "t": "How it is going",
+      "x": "At 11:17 a.m. Mexico City time the S&P/BMV IPC was up 0.26% at 67,604.96 points. Grupo México gained 1.9%, América Móvil 1.1% and Cemex 0.7%, while Walmex fell 0.6%. At 11:37 a.m. the dollar was down 0.25% at 19.92 pesos."
      },
      {
-      "t": "What matters",
-      "x": "Banxico announces its decision at 1:00 p.m. Mexico City time; Citi’s survey expects a hold at 6.25%, according to Bloomberg Línea. It is Deputy Governor Jonathan Heath’s last vote. The 10-year Treasury yield rises to 4.98% and oil 3.2%."
+      "t": "What surprised",
+      "x": "The IPC turned positive with the rise in copper (+3.6%), which lifts Grupo México, and the peso strengthened as the dollar retreated globally (−0.41% the index). Banxico announces at 1:00 p.m. Mexico City time; Citi’s survey expects a hold at 6.25%."
      }
     ],
-    "scm": "Today the 19.8737 FIX applies and on Friday the 19.9660 one: it pays to settle your dollar payments today. Avoid concentrating large purchases around 1:00 p.m., when Banxico decides."
+    "scm": "Today the 19.8737 FIX applies and on Friday the 19.9660 one: settle your dollar payments today. Avoid concentrating large purchases around 1:00 p.m., when Banxico decides."
    },
    "pt": {
-    "titular": "O peso devolve o ganho da madrugada e opera em 19,96 antes do Banxico; o IPC abre quase estável",
+    "titular": "O IPC sobe 0,3% com o Grupo México e o peso se fortalece para 19,92 antes da decisão do Banxico",
     "esencial": [
-     "Às 8h47 (Cidade do México) o S&P/BMV IPC caía 0,11% para 67.352,17 pontos, com Grupo México +1,6% pela alta do cobre e Walmex −0,9%.",
-     "Às 9h07 o dólar estava em 19,96 pesos (−0,05%), depois de tocar 19,86 na madrugada; hoje vale o FIX de 19,8737.",
-     "Para supply chain: o Banxico decide às 13h (Cidade do México) e espera-se que mantenha a taxa em 6,25%; liquide hoje os pagamentos em dólares, porque na sexta vale o FIX de 19,9660."
+     "Às 11h17 (Cidade do México) o S&P/BMV IPC subia 0,26% para 67.604,96 pontos, com Grupo México +1,9% e América Móvil +1,1%.",
+     "Às 11h37 o dólar caía 0,25% para 19,92 pesos; hoje vale o FIX de 19,8737 e na sexta, o de 19,9660.",
+     "Para supply chain: o Banxico decide às 13h (Cidade do México) e espera-se que mantenha a taxa em 6,25%; liquide hoje os pagamentos em dólares pelo FIX."
     ],
     "bloques": [
      {
       "t": "O que se esperava",
-      "x": "No pré-mercado, o peso se recuperava para 19,86 com o dólar em queda, e esperava-se que o Banxico mantivesse a taxa em 6,25%."
+      "x": "Na abertura, o IPC estava quase estável (−0,1%) e o peso em 19,96, antes da decisão do Banxico."
      },
      {
-      "t": "Como abriu",
-      "x": "Às 8h47 (Cidade do México) o S&P/BMV IPC caía 0,11% para 67.352,17 pontos. O Grupo México subia 1,6% e a Cemex 0,6%, enquanto o Walmex caía 0,9% e a América Móvil subia 0,2%. Às 9h07 o dólar estava em 19,96 pesos (−0,05%)."
+      "t": "Como está",
+      "x": "Às 11h17 (Cidade do México) o S&P/BMV IPC subia 0,26% para 67.604,96 pontos. O Grupo México ganhava 1,9%, a América Móvil 1,1% e a Cemex 0,7%, enquanto o Walmex caía 0,6%. Às 11h37 o dólar caía 0,25% para 19,92 pesos."
      },
      {
-      "t": "O que importa",
-      "x": "O Banxico anuncia sua decisão às 13h (Cidade do México); a pesquisa do Citi prevê manutenção em 6,25%, segundo a Bloomberg Línea. É o último voto do vice-governador Jonathan Heath. O rendimento do Treasury de 10 anos sobe para 4,98% e o petróleo 3,2%."
+      "t": "O que surpreendeu",
+      "x": "O IPC passou para o terreno positivo com a alta do cobre (+3,6%), que impulsiona o Grupo México, e o peso se fortaleceu com a queda do dólar no mundo (−0,41% o índice). O Banxico anuncia às 13h (Cidade do México); a pesquisa do Citi prevê manutenção em 6,25%."
      }
     ],
-    "scm": "Hoje vale o FIX de 19,8737 e na sexta, o de 19,9660: convém liquidar hoje seus pagamentos em dólares. Evite concentrar compras grandes perto das 13h, horário da decisão do Banxico."
+    "scm": "Hoje vale o FIX de 19,8737 e na sexta, o de 19,9660: liquide hoje seus pagamentos em dólares. Evite concentrar compras grandes perto das 13h, horário da decisão do Banxico."
    },
    "fuentes": [
     {
@@ -279,7 +287,7 @@
      "u": "https://www.banxico.org.mx/tipcamb/llenarTiposCambioAction.do?idioma=en"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (17 dic 2026, 08:47–09:08 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (17 dic 2026, 11:00–11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -287,8 +295,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "El Nasdaq sube 3% con Nvidia y el petróleo gana 3.2%; el BCE sube su tasa, el Banco de Inglaterra la mantiene y Banxico decide a las 13:00",
-   "resumen": "A las 9:07 CDMX el Nasdaq subía 3.02% y el S&P 500 2.21%, con los semiconductores +6.1% y Nvidia +8.9%. Las solicitudes de subsidio por desempleo bajaron a 181,000. El BCE subió su tasa de depósito a 2.75% y el Banco de Inglaterra la mantuvo en 4%. El WTI sube 3.2% a 80.42 dólares y el diésel 3.1% por los ataques a petroleros en el Golfo. En México el IPC está casi sin cambio y el peso opera en 19.96; hoy rige el FIX de 19.8737 y Banxico decide a las 13:00.",
+   "titular": "El Nasdaq sube 3.7% con Nvidia (+10%) y el petróleo 3.8%; el IPC pasa a terreno positivo y el peso se fortalece a 19.92 antes de Banxico",
+   "resumen": "A media sesión el Nasdaq subía 3.67% y el S&P 500 2.79%, con los semiconductores +7.1% y Nvidia +10.2%. El WTI subía 3.8% a 80.89 dólares y el diésel 3.8% por los ataques a petroleros en el Golfo; el cobre ganaba 3.6%. En México el IPC subía 0.3% y el peso se fortalecía a 19.92; Banxico decide a las 13:00 y hoy rige el FIX de 19.8737.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -389,8 +397,8 @@
    ]
   },
   "en": {
-   "titular": "The Nasdaq rises 3% on Nvidia and oil gains 3.2%; the ECB raises its rate, the Bank of England holds and Banxico decides at 1:00 p.m.",
-   "resumen": "At 10:07 a.m. ET the Nasdaq was up 3.02% and the S&P 500 2.21%, with semiconductors +6.1% and Nvidia +8.9%. Jobless claims fell to 181,000. The ECB raised its deposit rate to 2.75% and the Bank of England held at 4%. WTI rises 3.2% to $80.42 and diesel 3.1% on tanker attacks in the Gulf. In Mexico the IPC is almost unchanged and the peso trades at 19.96; the 19.8737 FIX applies today and Banxico decides at 1:00 p.m. Mexico City time.",
+   "titular": "The Nasdaq rises 3.7% on Nvidia (+10%) and oil 3.8%; the IPC turns positive and the peso strengthens to 19.92 ahead of Banxico",
+   "resumen": "By midday the Nasdaq was up 3.67% and the S&P 500 2.79%, with semiconductors +7.1% and Nvidia +10.2%. WTI rose 3.8% to $80.89 and diesel 3.8% on tanker attacks in the Gulf; copper gained 3.6%. In Mexico the IPC was up 0.3% and the peso strengthened to 19.92; Banxico decides at 1:00 p.m. Mexico City time and the 19.8737 FIX applies today.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -491,8 +499,8 @@
    ]
   },
   "pt": {
-   "titular": "O Nasdaq sobe 3% com a Nvidia e o petróleo ganha 3,2%; o BCE sobe os juros, o Banco da Inglaterra os mantém e o Banxico decide às 13h",
-   "resumen": "Às 9h07 (Cidade do México) o Nasdaq subia 3,02% e o S&P 500 2,21%, com os semicondutores +6,1% e a Nvidia +8,9%. Os pedidos de seguro-desemprego caíram para 181 mil. O BCE elevou a taxa de depósito para 2,75% e o Banco da Inglaterra a manteve em 4%. O WTI sobe 3,2% para 80,42 dólares e o diesel 3,1% pelos ataques a petroleiros no Golfo. No México o IPC está quase estável e o peso opera em 19,96; hoje vale o FIX de 19,8737 e o Banxico decide às 13h.",
+   "titular": "O Nasdaq sobe 3,7% com a Nvidia (+10%) e o petróleo 3,8%; o IPC passa ao positivo e o peso se fortalece para 19,92 antes do Banxico",
+   "resumen": "No meio da sessão o Nasdaq subia 3,67% e o S&P 500 2,79%, com os semicondutores +7,1% e a Nvidia +10,2%. O WTI subia 3,8% para 80,89 dólares e o diesel 3,8% pelos ataques a petroleiros no Golfo; o cobre ganhava 3,6%. No México o IPC subia 0,3% e o peso se fortalecia para 19,92; o Banxico decide às 13h e hoje vale o FIX de 19,8737.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -598,8 +606,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 67352.17,
-   "cambio": -0.11,
+   "valor": 67604.96,
+   "cambio": 0.26,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -607,8 +615,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7128.43,
-   "cambio": 2.21,
+   "valor": 7168.69,
+   "cambio": 2.79,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -616,8 +624,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 24155.81,
-   "cambio": 3.02,
+   "valor": 24308.94,
+   "cambio": 3.67,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -625,8 +633,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 48502.34,
-   "cambio": 1.22,
+   "valor": 48848.19,
+   "cambio": 1.94,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -634,8 +642,8 @@
    "nombre": "Euro Stoxx 50",
    "name_en": "Euro Stoxx 50",
    "grupo": "bolsa",
-   "valor": 6031.74,
-   "cambio": 1.4,
+   "valor": 6051.28,
+   "cambio": 1.72,
    "unidad": "puntos",
    "name_pt": "Euro Stoxx 50"
   },
@@ -661,8 +669,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.959,
-   "cambio": -0.05,
+   "valor": 19.921,
+   "cambio": -0.25,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -670,8 +678,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0699,
-   "cambio": 0.22,
+   "valor": 1.0717,
+   "cambio": 0.39,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -679,8 +687,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 161.48,
-   "cambio": -0.41,
+   "valor": 161.54,
+   "cambio": -0.38,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -688,8 +696,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 80.42,
-   "cambio": 3.18,
+   "valor": 80.89,
+   "cambio": 3.78,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -697,8 +705,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 88.63,
-   "cambio": 2.84,
+   "valor": 89.32,
+   "cambio": 3.64,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -715,8 +723,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3688.6,
-   "cambio": 1.37,
+   "valor": 3710.4,
+   "cambio": 1.97,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -724,8 +732,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.45,
-   "cambio": 2.99,
+   "valor": 5.48,
+   "cambio": 3.59,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -734,7 +742,7 @@
    "name_en": "10-yr Treasury",
    "grupo": "bono",
    "valor": 4.98,
-   "cambio": 8,
+   "cambio": 9,
    "unidad": "%",
    "name_pt": "Título do Tesouro 10 anos"
   },
@@ -760,8 +768,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 45689.8,
-   "cambio": 3.88,
+   "valor": 46179.48,
+   "cambio": 5.0,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
