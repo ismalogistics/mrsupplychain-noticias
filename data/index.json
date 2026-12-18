@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-17-nocturno-global",
+   "fecha": "2026-12-17",
+   "momento": "nocturno",
+   "mercado": "global",
+   "titular_es": "Micron cae hasta 9% fuera de horario y frena el rebote de los chips; los futuros del Nasdaq bajan 1%",
+   "titular_en": "Micron falls as much as 9% after hours and halts the chip rebound; Nasdaq futures drop 1%",
+   "titular_pt": "A Micron cai até 9% fora do horário e freia a recuperação dos chips; os futuros do Nasdaq caem 1%"
+  },
+  {
+   "id": "2026-12-17-nocturno-latam",
+   "fecha": "2026-12-17",
+   "momento": "nocturno",
+   "mercado": "latam",
+   "titular_es": "Las monedas de la región, estables en la noche; el petróleo cede poco tras subir 4%",
+   "titular_en": "Regional currencies steady overnight; oil eases slightly after rising 4%",
+   "titular_pt": "As moedas da região, estáveis à noite; o petróleo cede pouco após subir 4%"
+  },
+  {
+   "id": "2026-12-17-nocturno-mexico",
+   "fecha": "2026-12-17",
+   "momento": "nocturno",
+   "mercado": "mexico",
+   "titular_es": "El peso en 19.95 en la noche, un día después de que Banxico mantuviera su tasa",
+   "titular_en": "The peso at 19.95 overnight, a day after Banxico held its rate",
+   "titular_pt": "O peso em 19,95 à noite, um dia depois de o Banxico manter os juros"
+  },
+  {
    "id": "2026-12-17-cierre-global",
    "fecha": "2026-12-17",
    "momento": "cierre",
@@ -782,33 +809,6 @@
    "titular_es": "El peso amanece en 19.77 antes de la inflación de EE. UU.; hoy rige el FIX de 19.9158",
    "titular_en": "The peso opens at 19.77 ahead of US inflation; today the 19.9158 FIX applies",
    "titular_pt": "O peso amanhece em 19,77 antes da inflação dos EUA; hoje vale o FIX de 19,9158"
-  },
-  {
-   "id": "2026-12-09-nocturno-global",
-   "fecha": "2026-12-09",
-   "momento": "nocturno",
-   "mercado": "global",
-   "titular_es": "Los futuros del Nasdaq borran el impulso de Broadcom y caen 1.3% en la noche tras el alza de la Fed",
-   "titular_en": "Nasdaq futures erase Broadcom's boost and fall 1.3% overnight after the Fed hike",
-   "titular_pt": "Os futuros do Nasdaq apagam o impulso da Broadcom e caem 1,3% à noite após a alta do Fed"
-  },
-  {
-   "id": "2026-12-09-nocturno-latam",
-   "fecha": "2026-12-09",
-   "momento": "nocturno",
-   "mercado": "latam",
-   "titular_es": "El real se fortalece a 5.68 tras el Copom; el cobre baja 1.25% en la noche",
-   "titular_en": "The real strengthens to 5.68 after Copom; copper falls 1.25% overnight",
-   "titular_pt": "O real se fortalece a 5,68 após o Copom; o cobre cai 1,25% à noite"
-  },
-  {
-   "id": "2026-12-09-nocturno-mexico",
-   "fecha": "2026-12-09",
-   "momento": "nocturno",
-   "mercado": "mexico",
-   "titular_es": "El peso se debilita a 19.82 en la noche mientras caen los futuros de Wall Street",
-   "titular_en": "The peso weakens to 19.82 overnight as Wall Street futures fall",
-   "titular_pt": "O peso se enfraquece a 19,82 à noite enquanto caem os futuros de Wall Street"
   }
  ]
 }

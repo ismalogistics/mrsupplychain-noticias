@@ -1,305 +1,285 @@
 {
- "actualizado": "2026-12-17T21:19:05Z",
- "momento": "cierre",
+ "actualizado": "2026-12-17T20:55:00-06:00",
+ "momento": "nocturno",
  "briefs": {
   "global": {
-   "id": "2026-12-17-cierre-global",
+   "id": "2026-12-17-nocturno-global",
    "fecha": "2026-12-17",
-   "momento": "cierre",
+   "momento": "nocturno",
    "mercado": "global",
-   "hora": "15:25 CDMX",
+   "hora": "20:50 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "El Nasdaq sube 4.1% y los chips 8.7% con Nvidia; el petróleo cierra 4% arriba y Micron reporta ventas récord",
+    "titular": "Micron cae hasta 9% fuera de horario y frena el rebote de los chips; los futuros del Nasdaq bajan 1%",
     "esencial": [
-     "El S&P 500 cerró con +3.19% en 7,196.60, el Nasdaq con +4.14% y el Dow con +2.21%; el índice de semiconductores subió 8.65%, con Nvidia +11.8% y AMD +11.6%.",
-     "El Brent de febrero cerró en 89.66 dólares (+4.04%) y el WTI en 81.51 (+4.05%): Irán atacó al menos ocho petroleros en 24 horas, la cifra más alta en un solo día desde que empezó la guerra en febrero, según fuentes de seguridad marítima citadas por Reuters.",
-     "Para supply chain: el diésel en futuros subió 3.7% a 3.35 dólares por galón; mantén la cláusula de revisión en los recargos de combustible y revisa seguros y fletes de las cargas que pasan por el Golfo."
+     "Micron llegó a caer 9% después del cierre, pese a ventas récord, por su plan de inversión de 24,000 millones de dólares en seis meses y por la débil demanda de consumo en China.",
+     "A las 20:37 CDMX los futuros del Nasdaq 100 bajaban 1.01% y los del S&P 500 0.56%, después de una de las mejores sesiones del año.",
+     "Para supply chain: Micron confirma que la IA sigue absorbiendo memoria mientras la electrónica de consumo se enfría; si compras memoria o equipo electrónico, revisa tus contratos para 2027."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "El S&P 500 cerró con +3.19% en 7,196.60, el Nasdaq con +4.14% en 24,420.18 y el Dow con +2.21% en 48,973.79. El índice de semiconductores subió 8.65%: Nvidia ganó 11.8%, AMD 11.6%, Broadcom 7.9% y Micron 7.2%. El VIX bajó 15.7% a 20.05. Después del cierre, Micron reportó ventas récord de 63,613 millones de dólares en su trimestre, frente a 13,643 millones un año antes. El Brent de febrero cerró en 89.66 dólares (+4.04%) y el WTI en 81.51 (+4.05%), según Reuters. En Europa, el Euro Stoxx 50 cerró con +1.72%."
+      "t": "Del cierre a la noche",
+      "x": "El S&P 500 cerró con +3.19% y el Nasdaq con +4.14%, impulsados por los fabricantes de chips. En la sesión extendida, Micron bajó a 803.00 dólares a las 18:59 CDMX desde 859.81 al cierre (−6.6%); según Investing.com, llegó a caer 9%. Superó las estimaciones y su pronóstico también, pero inquietó su plan de inversión de 24,000 millones de dólares para el primer semestre de su año fiscal 2027. Reuters agrega que Micron citó los controles de exportación y la débil demanda de consumo en China. Nvidia cedió a 135.04 desde 137.77."
      },
      {
-      "t": "Por qué",
-      "x": "Nvidia subió por reportes de que negocia con proveedores de nube un modelo de ingresos compartidos para sus servidores fuera de EE. UU., y de que Anthropic negocia comprarle equipo por unos 17,000 millones de dólares, según Yahoo Finance, mientras Howard Lutnick comparecía en el Senado por los controles de exportación de chips. En el petróleo, los ataques a petroleros en el Golfo y cerca de Basora reavivaron el temor a interrupciones del suministro; seis de los ocho buques atacados llevaban crudo, según Reuters."
+      "t": "Primera hora de la noche",
+      "x": "A las 20:37 CDMX los futuros del Nasdaq 100 bajaban 1.01% a 27,388.75, los del S&P 500 0.56% a 7,220 y los del Dow 0.22%. El WTI bajaba 0.38% a 80.60 dólares y el Brent 0.26% a 89.43 (20:31 CDMX), después de subir más de 4% en el día; el oro bajaba 0.89% y el cobre 0.60% a 5.45 dólares por libra. El bitcoin bajaba 1.02% a 44,313 dólares (20:47 CDMX)."
      },
      {
-      "t": "Qué se espera",
-      "x": "La sesión nocturna de Nasdaq empieza a las 20:00 CDMX y, hacia las 21:00 CDMX, decide el Banco de Japón (se espera un alza de 1.25% a 1.50%). Nike reporta hoy después del cierre. Mañana, viernes 18, rige en México el FIX de 19.9660."
+      "t": "Asia abre",
+      "x": "A las 20:30 CDMX el Nikkei 225 subía 0.98% a 60,352.19 puntos y el KOSPI 0.06% a 5,156.98 (20:27 CDMX). El yen estaba cerca de su nivel más débil desde julio frente al dólar, antes de la decisión del Banco de Japón, según Reuters."
+     },
+     {
+      "t": "Qué vigilar antes del premercado",
+      "x": "El Banco de Japón anuncia su decisión entre las 20:30 y las 21:30 CDMX, sin hora fija; se espera un alza de 1.25% a 1.50%, su nivel más alto en 31 años. El gobernador Kazuo Ueda da conferencia a las 0:30 CDMX. La sesión nocturna de Nasdaq termina a las 2:55 CDMX y el premercado del portal sale a las 5:07."
      }
     ],
-    "scm": "Los ataques a petroleros en el Golfo llegaron a su mayor nivel desde febrero y el diésel subió 3.7%: mantén la cláusula de revisión en los recargos de combustible de enero, revisa seguros y rutas de tus cargas por Medio Oriente y espera fletes marítimos más altos."
+    "scm": "Para mañana: 1) si compras memoria, servidores o electrónicos, negocia ya volúmenes y precios de 2027, porque la demanda de IA mantiene presionada la oferta; 2) con el petróleo arriba de 80 dólares tras los ataques a petroleros, revisa recargos de combustible en tus fletes."
    },
    "en": {
-    "titular": "The Nasdaq rises 4.1% and chips 8.7% led by Nvidia; oil settles 4% higher and Micron reports record sales",
+    "titular": "Micron falls as much as 9% after hours and halts the chip rebound; Nasdaq futures drop 1%",
     "esencial": [
-     "The S&P 500 closed +3.19% at 7,196.60, the Nasdaq +4.14% and the Dow +2.21%; the semiconductor index rose 8.65%, with Nvidia +11.8% and AMD +11.6%.",
-     "February Brent settled at $89.66 (+4.04%) and WTI at $81.51 (+4.05%): Iran hit at least eight tankers in 24 hours, the most in a single day since the war began in February, according to maritime security sources cited by Reuters.",
-     "For supply chain: diesel futures rose 3.7% to $3.35 a gallon; keep the review clause in fuel surcharges and review insurance and freight for cargo passing through the Gulf."
+     "Micron fell as much as 9% after the close, despite record sales, over its plan to invest $24 billion in six months and weak consumer demand in China.",
+     "At 8:37 p.m. Mexico City time Nasdaq 100 futures were down 1.01% and S&P 500 futures 0.56%, after one of the best sessions of the year.",
+     "For supply chain: Micron confirms that AI keeps absorbing memory while consumer electronics cool; if you buy memory or electronic equipment, review your 2027 contracts."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "The S&P 500 closed +3.19% at 7,196.60, the Nasdaq +4.14% at 24,420.18 and the Dow +2.21% at 48,973.79. The semiconductor index rose 8.65%: Nvidia gained 11.8%, AMD 11.6%, Broadcom 7.9% and Micron 7.2%. The VIX fell 15.7% to 20.05. After the close, Micron reported record quarterly sales of $63.613 billion, versus $13.643 billion a year earlier. February Brent settled at $89.66 (+4.04%) and WTI at $81.51 (+4.05%), according to Reuters. In Europe, the Euro Stoxx 50 closed +1.72%."
+      "t": "From the close into the night",
+      "x": "The S&P 500 closed up 3.19% and the Nasdaq 4.14%, driven by chipmakers. In the extended session, Micron fell to $803.00 at 6:59 p.m. Mexico City time from $859.81 at the close (−6.6%); according to Investing.com, it fell as much as 9%. It beat estimates and so did its outlook, but its plan to invest $24 billion in the first half of fiscal 2027 unsettled investors. Reuters adds that Micron cited export controls and weak consumer demand in China. Nvidia eased to $135.04 from $137.77."
      },
      {
-      "t": "Why",
-      "x": "Nvidia rose on reports that it is negotiating a revenue-sharing model with cloud providers for its servers outside the US, and that Anthropic is in talks to buy about $17 billion of its hardware, according to Yahoo Finance, while Howard Lutnick testified in the Senate on chip export controls. In oil, attacks on tankers in the Gulf and near Basra revived fears of supply disruptions; six of the eight ships hit were carrying crude, according to Reuters."
+      "t": "First hour of the night",
+      "x": "At 8:37 p.m. Mexico City time Nasdaq 100 futures were down 1.01% at 27,388.75, S&P 500 futures 0.56% at 7,220 and Dow futures 0.22%. WTI fell 0.38% to $80.60 and Brent 0.26% to $89.43 (8:31 p.m.), after rising more than 4% during the day; gold fell 0.89% and copper 0.60% to $5.45 a pound. Bitcoin fell 1.02% to $44,313 (8:47 p.m.)."
      },
      {
-      "t": "What to expect",
-      "x": "The Nasdaq overnight session starts at 9:00 p.m. ET and, around 10:00 p.m. ET, the Bank of Japan decides (a hike from 1.25% to 1.50% is expected). Nike reports after today’s close. Tomorrow, Friday the 18th, the 19.9660 FIX applies in Mexico."
+      "t": "Asia opens",
+      "x": "At 8:30 p.m. Mexico City time the Nikkei 225 was up 0.98% at 60,352.19 and the KOSPI 0.06% at 5,156.98 (8:27 p.m.). The yen was near its weakest level since July against the dollar ahead of the Bank of Japan's decision, according to Reuters."
+     },
+     {
+      "t": "What to watch before pre-market",
+      "x": "The Bank of Japan announces its decision between 8:30 and 9:30 p.m. Mexico City time, with no fixed time; a hike from 1.25% to 1.50%, its highest level in 31 years, is expected. Governor Kazuo Ueda holds a press conference at 12:30 a.m. Nasdaq's overnight session ends at 2:55 a.m. and the portal's pre-market brief comes out at 5:07 a.m. Mexico City time."
      }
     ],
-    "scm": "Tanker attacks in the Gulf reached their highest level since February and diesel rose 3.7%: keep the review clause in January’s fuel surcharges, review insurance and routes for your Middle East cargo and expect higher ocean freight."
+    "scm": "For tomorrow: 1) if you buy memory, servers or electronics, negotiate 2027 volumes and prices now, because AI demand keeps supply tight; 2) with oil above $80 after the tanker attacks, review fuel surcharges on your freight."
    },
    "pt": {
-    "titular": "O Nasdaq sobe 4,1% e os chips 8,7% com a Nvidia; o petróleo fecha 4% em alta e a Micron informa vendas recordes",
+    "titular": "A Micron cai até 9% fora do horário e freia a recuperação dos chips; os futuros do Nasdaq caem 1%",
     "esencial": [
-     "O S&P 500 fechou com +3,19% em 7.196,60, o Nasdaq com +4,14% e o Dow com +2,21%; o índice de semicondutores subiu 8,65%, com Nvidia +11,8% e AMD +11,6%.",
-     "O Brent de fevereiro fechou em 89,66 dólares (+4,04%) e o WTI em 81,51 (+4,05%): o Irã atacou pelo menos oito petroleiros em 24 horas, o maior número num só dia desde o início da guerra em fevereiro, segundo fontes de segurança marítima citadas pela Reuters.",
-     "Para supply chain: o diesel em futuros subiu 3,7% para 3,35 dólares por galão; mantenha a cláusula de revisão nas sobretaxas de combustível e revise seguros e fretes das cargas que passam pelo Golfo."
+     "A Micron chegou a cair 9% após o fechamento, apesar de vendas recorde, por seu plano de investir US$ 24 bilhões em seis meses e pela fraca demanda de consumo na China.",
+     "Às 20h37 da Cidade do México os futuros do Nasdaq 100 caíam 1,01% e os do S&P 500 0,56%, após uma das melhores sessões do ano.",
+     "Para supply chain: a Micron confirma que a IA segue absorvendo memória enquanto a eletrônica de consumo esfria; se compra memória ou equipamentos eletrônicos, revise seus contratos para 2027."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "O S&P 500 fechou com +3,19% em 7.196,60, o Nasdaq com +4,14% em 24.420,18 e o Dow com +2,21% em 48.973,79. O índice de semicondutores subiu 8,65%: a Nvidia ganhou 11,8%, a AMD 11,6%, a Broadcom 7,9% e a Micron 7,2%. O VIX caiu 15,7% para 20,05. Após o fechamento, a Micron informou vendas recordes de 63,613 bilhões de dólares no trimestre, frente a 13,643 bilhões um ano antes. O Brent de fevereiro fechou em 89,66 dólares (+4,04%) e o WTI em 81,51 (+4,05%), segundo a Reuters. Na Europa, o Euro Stoxx 50 fechou com +1,72%."
+      "t": "Do fechamento à noite",
+      "x": "O S&P 500 fechou com +3,19% e o Nasdaq com +4,14%, impulsionados pelos fabricantes de chips. Na sessão estendida, a Micron caiu a US$ 803,00 às 18h59 da Cidade do México desde US$ 859,81 no fechamento (−6,6%); segundo a Investing.com, chegou a cair 9%. Superou as estimativas e sua previsão também, mas preocupou seu plano de investir US$ 24 bilhões no primeiro semestre do ano fiscal 2027. A Reuters acrescenta que a Micron citou os controles de exportação e a fraca demanda de consumo na China. A Nvidia cedeu a US$ 135,04 desde US$ 137,77."
      },
      {
-      "t": "Por quê",
-      "x": "A Nvidia subiu com notícias de que negocia com provedores de nuvem um modelo de receita compartilhada para seus servidores fora dos EUA, e de que a Anthropic negocia comprar cerca de 17 bilhões de dólares em equipamentos da empresa, segundo o Yahoo Finance, enquanto Howard Lutnick depunha no Senado sobre os controles de exportação de chips. No petróleo, os ataques a petroleiros no Golfo e perto de Basra reacenderam o temor de interrupções no abastecimento; seis dos oito navios atacados levavam petróleo, segundo a Reuters."
+      "t": "Primeira hora da noite",
+      "x": "Às 20h37 da Cidade do México os futuros do Nasdaq 100 caíam 1,01% a 27.388,75, os do S&P 500 0,56% a 7.220 e os do Dow 0,22%. O WTI caía 0,38% a US$ 80,60 e o Brent 0,26% a US$ 89,43 (20h31), após subir mais de 4% no dia; o ouro caía 0,89% e o cobre 0,60% a US$ 5,45 por libra. O bitcoin caía 1,02% a US$ 44.313 (20h47)."
      },
      {
-      "t": "O que esperar",
-      "x": "A sessão noturna do Nasdaq começa às 20h (Cidade do México) e, por volta das 21h, decide o Banco do Japão (espera-se alta de 1,25% para 1,50%). A Nike divulga resultados hoje após o fechamento. Amanhã, sexta-feira 18, vale no México o FIX de 19,9660."
+      "t": "A Ásia abre",
+      "x": "Às 20h30 da Cidade do México o Nikkei 225 subia 0,98% a 60.352,19 pontos e o KOSPI 0,06% a 5.156,98 (20h27). O iene estava perto do nível mais fraco desde julho frente ao dólar, antes da decisão do Banco do Japão, segundo a Reuters."
+     },
+     {
+      "t": "O que vigiar antes do pré-mercado",
+      "x": "O Banco do Japão anuncia sua decisão entre 20h30 e 21h30 da Cidade do México, sem hora fixa; espera-se alta de 1,25% para 1,50%, o nível mais alto em 31 anos. O presidente Kazuo Ueda dá entrevista à 0h30. A sessão noturna da Nasdaq termina às 2h55 e o pré-mercado do portal sai às 5h07 da Cidade do México."
      }
     ],
-    "scm": "Os ataques a petroleiros no Golfo chegaram ao maior nível desde fevereiro e o diesel subiu 3,7%: mantenha a cláusula de revisão nas sobretaxas de combustível de janeiro, revise seguros e rotas das cargas pelo Oriente Médio e espere fretes marítimos mais altos."
+    "scm": "Para amanhã: 1) se compra memória, servidores ou eletrônicos, negocie já volumes e preços de 2027, porque a demanda de IA mantém a oferta apertada; 2) com o petróleo acima de US$ 80 após os ataques a petroleiros, revise sobretaxas de combustível nos fretes."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: el Nasdaq sube 4% y el Dow y el S&P 500 avanzan con Nvidia al frente de las tecnológicas (17 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
-    },
-    {
-     "t": "Yahoo Finance: Nvidia sube casi 12% por un reporte sobre un nuevo modelo de negocio con proveedores de nube (17 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"
-    },
-    {
-     "t": "Micron Technology (GlobeNewswire): resultados récord del primer trimestre del año fiscal 2027 (17 dic 2026)",
-     "u": "https://finance.yahoo.com/technology/articles/micron-technology-inc-reports-record-210100143.html"
-    },
-    {
-     "t": "Reuters: el petróleo cierra 4% arriba por los ataques a petroleros en Medio Oriente (17 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-prices-rise-middle-east-012801310.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 17 dic 2026, 14:55–15:16 CDMX)",
+     "t": "Yahoo Finance: futuros, divisas, materias primas, Asia y sesión extendida (17 dic 2026, 16:00–20:47 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
+    },
+    {
+     "t": "Investing.com vía Yahoo Finance: los futuros caen; Micron baja pese a sus resultados (17 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-micron-011252482.html"
+    },
+    {
+     "t": "Reuters vía Yahoo Finance: las bolsas de Asia suben y el yen, débil antes del Banco de Japón (18 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-us-tech-015018982.html"
+    },
+    {
+     "t": "investingLive: calendario de Asia del 18 dic 2026, Banco de Japón",
+     "u": "https://investinglive.com/central-banks/economic-calendar-in-asia-december-18-2026-bank-of-japan-rate-hike-expected/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-17-cierre-latam",
+   "id": "2026-12-17-nocturno-latam",
    "fecha": "2026-12-17",
-   "momento": "cierre",
+   "momento": "nocturno",
    "mercado": "latam",
-   "hora": "15:25 CDMX",
+   "hora": "20:50 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "El real gana 1.7% y el Ibovespa sube 0.8%; el cobre sube 3.7% y el petróleo 4%",
+    "titular": "Las monedas de la región, estables en la noche; el petróleo cede poco tras subir 4%",
     "esencial": [
-     "El Ibovespa cerró con +0.83% en 164,967.31 puntos y el S&P/TSX de Canadá con +0.84% en 34,530.09, según cifras preliminares.",
-     "A las 15:15 CDMX el dólar bajaba 1.66% a 5.67 reales y 0.70% a 3,447.49 pesos colombianos; a las 13:52 CDMX, 0.26% a 1,012.68 pesos chilenos.",
-     "Para supply chain: el cobre subió 3.7% a 5.49 dólares por libra y el petróleo 4%; cotiza pronto cable y componentes eléctricos y mantén la cláusula de revisión en los fletes."
+     "A las 20:33 CDMX el dólar estaba en 3,443.29 pesos colombianos (−0.88%); el real cerró en 5.66 y el peso chileno en 1,012.68.",
+     "El WTI y el Brent ceden menos de 0.4% en la noche, después de subir más de 4% en el día por los ataques a petroleros en el Golfo.",
+     "Para supply chain: el petróleo sigue cerca de 80 dólares; si tus fletes en la región tienen recargo por combustible, prevé un ajuste en enero."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "El Ibovespa cerró con +0.83% en 164,967.31 puntos y el S&P/TSX con +0.84% en 34,530.09, según cifras preliminares. El cobre subió 3.72% a 5.49 dólares por libra, la plata 4.66% y el oro 2.29% (15:05 CDMX); el petróleo cerró 4% arriba."
+      "t": "Monedas en la noche",
+      "x": "A las 20:33 CDMX el dólar estaba en 3,443.29 pesos colombianos (−0.88%). El real no tenía cotización nueva desde las 18:43 CDMX, cuando el dólar estaba en 5.66 reales, y el peso chileno desde las 16:00 CDMX, en 1,012.68. El peso mexicano estaba en 19.95 a las 20:47 CDMX."
      },
      {
-      "t": "Monedas",
-      "x": "A las 15:15 CDMX el dólar bajaba 1.66% a 5.67 reales y 0.70% a 3,447.49 pesos colombianos; a las 13:52 CDMX, 0.26% a 1,012.68 pesos chilenos, según Yahoo Finance. El peso mexicano se fortaleció a 19.89."
+      "t": "Contexto",
+      "x": "El jueves el Ibovespa subió 0.83% y el TSX de Canadá 0.84%, con el retroceso del dólar en el mundo y el alza de los metales. En la noche el WTI baja 0.38% a 80.60 dólares y el cobre 0.60% a 5.45 por libra (20:37 CDMX), tras sus fuertes alzas del día."
      },
      {
-      "t": "Por qué",
-      "x": "El dólar retrocedió en el mundo (−0.53% el índice) y el petróleo subió 4% por los ataques a petroleros en el Golfo, lo que favoreció al real y al peso colombiano. El alza de los metales impulsó a las mineras de Canadá, Chile y Perú."
-     },
-     {
-      "t": "Qué se espera",
-      "x": "Esta noche decide el Banco de Japón. Mañana, viernes, Brasil y Colombia cierran su semana con la referencia del petróleo, que suma más de 7% en dos días."
+      "t": "Qué se espera mañana",
+      "x": "Esta noche decide el Banco de Japón; se espera un alza de 1.25% a 1.50%. Mañana viernes Brasil y Colombia cierran la semana con el petróleo, que suma más de 7% en dos días."
      }
     ],
-    "scm": "El cobre y el petróleo subieron cerca de 4%: cotiza pronto cable y componentes eléctricos y mantén la cláusula de revisión en los fletes. Los pagos en reales cuestan hoy 1.7% más en dólares que ayer."
+    "scm": "Para mañana: 1) prevé ajustes de recargo por combustible en fletes regionales de enero; 2) si cobras en reales o pesos colombianos, aprovecha su fortaleza reciente para cubrir pagos en dólares."
    },
    "en": {
-    "titular": "The real gains 1.7% and the Ibovespa rises 0.8%; copper rises 3.7% and oil 4%",
+    "titular": "Regional currencies steady overnight; oil eases slightly after rising 4%",
     "esencial": [
-     "The Ibovespa closed +0.83% at 164,967.31 points and Canada's S&P/TSX +0.84% at 34,530.09, according to preliminary figures.",
-     "At 4:15 p.m. ET the dollar was down 1.66% at 5.67 reais and 0.70% at 3,447.49 Colombian pesos; at 2:52 p.m. ET, 0.26% at 1,012.68 Chilean pesos.",
-     "For supply chain: copper rose 3.7% to $5.49 per pound and oil 4%; get quotes for cable and electrical components soon and keep the review clause in freight rates."
+     "At 8:33 p.m. Mexico City time the dollar stood at 3,443.29 Colombian pesos (−0.88%); the real closed at 5.66 and the Chilean peso at 1,012.68.",
+     "WTI and Brent are down less than 0.4% overnight, after rising more than 4% during the day on attacks on tankers in the Gulf.",
+     "For supply chain: oil remains near $80; if your regional freight carries a fuel surcharge, expect an adjustment in January."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "The Ibovespa closed +0.83% at 164,967.31 points and the S&P/TSX +0.84% at 34,530.09, according to preliminary figures. Copper rose 3.72% to $5.49 per pound, silver 4.66% and gold 2.29% (4:05 p.m. ET); oil settled 4% higher."
+      "t": "Currencies overnight",
+      "x": "At 8:33 p.m. Mexico City time the dollar stood at 3,443.29 Colombian pesos (−0.88%). The real had no new quote since 6:43 p.m., when the dollar stood at 5.66 reais, and the Chilean peso since 4:00 p.m., at 1,012.68. The Mexican peso was at 19.95 at 8:47 p.m."
      },
      {
-      "t": "Currencies",
-      "x": "At 4:15 p.m. ET the dollar was down 1.66% at 5.67 reais and 0.70% at 3,447.49 Colombian pesos; at 2:52 p.m. ET, 0.26% at 1,012.68 Chilean pesos, according to Yahoo Finance. The Mexican peso strengthened to 19.89."
+      "t": "Context",
+      "x": "On Thursday the Ibovespa rose 0.83% and Canada's TSX 0.84%, as the dollar eased worldwide and metals rose. Overnight WTI is down 0.38% at $80.60 and copper 0.60% at $5.45 a pound (8:37 p.m.), after strong gains during the day."
      },
      {
-      "t": "Why",
-      "x": "The dollar retreated globally (−0.53% the index) and oil rose 4% on tanker attacks in the Gulf, which favored the real and the Colombian peso. The rise in metals lifted miners in Canada, Chile and Peru."
-     },
-     {
-      "t": "What to expect",
-      "x": "The Bank of Japan decides tonight. Tomorrow, Friday, Brazil and Colombia close their week with oil up more than 7% in two days."
+      "t": "What to expect tomorrow",
+      "x": "The Bank of Japan decides tonight; a hike from 1.25% to 1.50% is expected. On Friday Brazil and Colombia close the week with oil up more than 7% in two days."
      }
     ],
-    "scm": "Copper and oil rose about 4%: get quotes for cable and electrical components soon and keep the review clause in freight rates. Payments in reais cost 1.7% more in dollars today than yesterday."
+    "scm": "For tomorrow: 1) expect fuel-surcharge adjustments on regional freight in January; 2) if you collect in reais or Colombian pesos, use their recent strength to hedge dollar payments."
    },
    "pt": {
-    "titular": "O real ganha 1,7% e o Ibovespa sobe 0,8%; o cobre sobe 3,7% e o petróleo 4%",
+    "titular": "As moedas da região, estáveis à noite; o petróleo cede pouco após subir 4%",
     "esencial": [
-     "O Ibovespa fechou com +0,83% em 164.967,31 pontos e o S&P/TSX do Canadá com +0,84% em 34.530,09, segundo dados preliminares.",
-     "Às 15h15 (Cidade do México) o dólar caía 1,66% para R$ 5,67 e 0,70% para 3.447,49 pesos colombianos; às 13h52, 0,26% para 1.012,68 pesos chilenos.",
-     "Para supply chain: o cobre subiu 3,7% para 5,49 dólares por libra e o petróleo 4%; faça logo cotações de cabos e componentes elétricos e mantenha a cláusula de revisão nos fretes."
+     "Às 20h33 da Cidade do México o dólar estava em 3.443,29 pesos colombianos (−0,88%); o real fechou em 5,66 e o peso chileno em 1.012,68.",
+     "O WTI e o Brent cedem menos de 0,4% à noite, após subirem mais de 4% no dia pelos ataques a petroleiros no Golfo.",
+     "Para supply chain: o petróleo segue perto de US$ 80; se seus fretes na região têm sobretaxa de combustível, preveja um reajuste em janeiro."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "O Ibovespa fechou com +0,83% em 164.967,31 pontos e o S&P/TSX com +0,84% em 34.530,09, segundo dados preliminares. O cobre subiu 3,72% para 5,49 dólares por libra, a prata 4,66% e o ouro 2,29% (15h05); o petróleo fechou 4% em alta."
+      "t": "Moedas durante a noite",
+      "x": "Às 20h33 da Cidade do México o dólar estava em 3.443,29 pesos colombianos (−0,88%). O real não tinha cotação nova desde as 18h43, quando o dólar estava em 5,66 reais, e o peso chileno desde as 16h00, em 1.012,68. O peso mexicano estava em 19,95 às 20h47."
      },
      {
-      "t": "Moedas",
-      "x": "Às 15h15 (Cidade do México) o dólar caía 1,66% para R$ 5,67 e 0,70% para 3.447,49 pesos colombianos; às 13h52, 0,26% para 1.012,68 pesos chilenos, segundo o Yahoo Finance. O peso mexicano se fortaleceu para 19,89."
+      "t": "Contexto",
+      "x": "Na quinta o Ibovespa subiu 0,83% e o TSX do Canadá 0,84%, com o recuo do dólar no mundo e a alta dos metais. À noite o WTI cai 0,38% a US$ 80,60 e o cobre 0,60% a US$ 5,45 por libra (20h37), após fortes altas no dia."
      },
      {
-      "t": "Por quê",
-      "x": "O dólar recuou no mundo (−0,53% o índice) e o petróleo subiu 4% pelos ataques a petroleiros no Golfo, o que favoreceu o real e o peso colombiano. A alta dos metais impulsionou as mineradoras do Canadá, Chile e Peru."
-     },
-     {
-      "t": "O que esperar",
-      "x": "O Banco do Japão decide esta noite. Amanhã, sexta, Brasil e Colômbia fecham a semana com o petróleo acumulando mais de 7% em dois dias."
+      "t": "O que se espera amanhã",
+      "x": "O Banco do Japão decide esta noite; espera-se alta de 1,25% para 1,50%. Na sexta o Brasil e a Colômbia fecham a semana com o petróleo, que acumula mais de 7% em dois dias."
      }
     ],
-    "scm": "O cobre e o petróleo subiram cerca de 4%: faça logo cotações de cabos e componentes elétricos e mantenha a cláusula de revisão nos fretes. Os pagamentos em reais custam hoje 1,7% mais em dólares que ontem."
+    "scm": "Para amanhã: 1) preveja reajustes de sobretaxa de combustível nos fretes regionais de janeiro; 2) se recebe em reais ou pesos colombianos, aproveite a força recente para cobrir pagamentos em dólares."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 17 dic 2026, 14:55–15:16 CDMX)",
+     "t": "Yahoo Finance: futuros, divisas, materias primas, Asia y sesión extendida (17 dic 2026, 16:00–20:47 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
-     "t": "Reuters: el petróleo cierra 4% arriba por los ataques a petroleros en Medio Oriente (17 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-prices-rise-middle-east-012801310.html"
-    },
-    {
-     "t": "Mr. Supply Chain México: mapa de calor de América",
-     "u": "https://mrsupplychain.ai/noticias/"
+     "t": "Reuters vía Yahoo Finance: las bolsas de Asia suben y el yen, débil antes del Banco de Japón (18 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-us-tech-015018982.html"
     }
    ]
   },
   "mexico": {
-   "id": "2026-12-17-cierre-mexico",
+   "id": "2026-12-17-nocturno-mexico",
    "fecha": "2026-12-17",
-   "momento": "cierre",
+   "momento": "nocturno",
    "mercado": "mexico",
-   "hora": "15:25 CDMX",
+   "hora": "20:50 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "Banxico mantiene la tasa en 6.25% y prevé dejarla así por un tiempo prolongado; el IPC sube 1.1% y el peso cierra en 19.89",
+    "titular": "El peso en 19.95 en la noche, un día después de que Banxico mantuviera su tasa",
     "esencial": [
-     "Banxico mantuvo su tasa en 6.25% por 4 votos contra 1 (Jonathan Heath votó por subirla a 6.50%) y dijo que mantenerla en ese nivel por un tiempo prolongado apoyará la convergencia de la inflación a su meta, según Excélsior.",
-     "El S&P/BMV IPC cerró con +1.12% en 68,181.06 puntos, según cifras preliminares, con Grupo México +4.4%; a las 15:16 CDMX el dólar bajaba 0.41% a 19.89 pesos.",
-     "Para supply chain: el FIX de hoy quedó en 19.9257 y regirá el lunes 21; mañana rige el de 19.9660, el más alto de la semana, así que conviene posponer al lunes los pagos en dólares que no sean urgentes."
+     "A las 20:47 CDMX el dólar estaba en 19.95 pesos (+0.25%), después de cerrar la tarde en 19.89.",
+     "Los futuros de Wall Street bajan por la caída de Micron, una señal menos favorable para el IPC, que hoy subió 1.12%.",
+     "Para supply chain: mañana rige el FIX de 19.9660; Banxico subió sus pronósticos de inflación, así que conviene revisar las cláusulas de ajuste de precio en contratos con proveedores locales."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "Banxico mantuvo su tasa en 6.25%, como se esperaba, por 4 votos contra 1: el subgobernador Jonathan Heath, en su última reunión, votó por subirla a 6.50%. El S&P/BMV IPC cerró con +1.12% en 68,181.06 puntos, según cifras preliminares; Grupo México ganó 4.4%, Cemex 1.5% y América Móvil 1.5%. A las 15:16 CDMX el dólar bajaba 0.41% a 19.89 pesos. El FIX de hoy quedó en 19.9257, según Sinaloa en Línea."
+      "t": "Peso en la noche",
+      "x": "A las 20:47 CDMX el dólar estaba en 19.95 pesos (+0.25%), con el índice dólar (DXY) en 105.95 (−0.09%, 20:37 CDMX). En la tarde el peso se había fortalecido a 19.89, tras la decisión de Banxico de mantener su tasa en 6.25%."
      },
      {
-      "t": "Por qué",
-      "x": "Banxico subió sus pronósticos de inflación general: 4.0% para el cuarto trimestre de 2026 (antes 3.7%) y 3.8% para el primero de 2027 (antes 3.4%), aunque sigue esperando llegar a la meta de 3% a fines de 2027; dijo que los riesgos para la inflación están sesgados al alza, según Excélsior. La bolsa subió con el cobre (+3.7%) y el peso, con el retroceso del dólar en el mundo (−0.53% el índice)."
+      "t": "Qué pega mañana al peso y al IPC",
+      "x": "Los futuros del S&P 500 bajan 0.56% (20:37 CDMX) por la caída de Micron fuera de horario, lo que apunta a una apertura más débil para el IPC, que cerró en 68,181.06 (+1.12%). El cobre baja 0.60% en la noche tras subir 3.7% en el día, un factor para Grupo México. Del Banco de Japón, que decide esta noche, depende el ánimo de los mercados emergentes."
      },
      {
-      "t": "Qué se espera",
-      "x": "Mañana, viernes 18, rige para pagos el FIX de 19.9660 y el lunes 21, el de 19.9257. Esta noche decide el Banco de Japón."
+      "t": "Agenda local",
+      "x": "Mañana viernes 18 rige para pagos el FIX de 19.9660 y el lunes 21, el de 19.9257."
      }
     ],
-    "scm": "Mañana rige el FIX de 19.9660, el más alto de la semana, y el lunes el de 19.9257: si puedes, pospón al lunes los pagos en dólares que no sean urgentes. Con la tasa de Banxico sin cambio por un tiempo prolongado, el costo del financiamiento de inventario en pesos se mantendrá estable."
+    "scm": "Para mañana: 1) usa el FIX de 19.9660 en tus pagos en dólares y compáralo con el mercado; 2) con la inflación esperada al alza, revisa las cláusulas de ajuste de precio en contratos locales de 2027."
    },
    "en": {
-    "titular": "Banxico holds the rate at 6.25% and expects to keep it there for a prolonged period; the IPC rises 1.1% and the peso closes at 19.89",
+    "titular": "The peso at 19.95 overnight, a day after Banxico held its rate",
     "esencial": [
-     "Banxico held its rate at 6.25% in a 4–1 vote (Jonathan Heath voted to raise it to 6.50%) and said keeping it at that level for a prolonged period will support inflation’s convergence to target, according to Excélsior.",
-     "The S&P/BMV IPC closed +1.12% at 68,181.06 points, according to preliminary figures, with Grupo México +4.4%; at 3:16 p.m. Mexico City time the dollar was down 0.41% at 19.89 pesos.",
-     "For supply chain: today’s FIX was 19.9257 and will apply on Monday the 21st; tomorrow the 19.9660 one applies, the highest of the week, so it pays to postpone non-urgent dollar payments to Monday."
+     "At 8:47 p.m. Mexico City time the dollar stood at 19.95 pesos (+0.25%), after ending the afternoon at 19.89.",
+     "Wall Street futures are falling on Micron's drop, a less favorable signal for the IPC, which rose 1.12% today.",
+     "For supply chain: tomorrow the 19.9660 FIX applies; Banxico raised its inflation forecasts, so review price-adjustment clauses in contracts with local suppliers."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "Banxico held its rate at 6.25%, as expected, in a 4–1 vote: Deputy Governor Jonathan Heath, at his last meeting, voted to raise it to 6.50%. The S&P/BMV IPC closed +1.12% at 68,181.06 points, according to preliminary figures; Grupo México gained 4.4%, Cemex 1.5% and América Móvil 1.5%. At 3:16 p.m. Mexico City time the dollar was down 0.41% at 19.89 pesos. Today’s FIX was 19.9257, according to Sinaloa en Línea."
+      "t": "Peso overnight",
+      "x": "At 8:47 p.m. Mexico City time the dollar stood at 19.95 pesos (+0.25%), with the dollar index (DXY) at 105.95 (−0.09%, 8:37 p.m.). In the afternoon the peso had strengthened to 19.89, after Banxico decided to hold its rate at 6.25%."
      },
      {
-      "t": "Why",
-      "x": "Banxico raised its headline inflation forecasts: 4.0% for the fourth quarter of 2026 (from 3.7%) and 3.8% for the first quarter of 2027 (from 3.4%), although it still expects to reach the 3% target by late 2027; it said inflation risks are tilted to the upside, according to Excélsior. Stocks rose with copper (+3.7%) and the peso with the global dollar retreat (−0.53% the index)."
+      "t": "What hits the peso and the IPC tomorrow",
+      "x": "S&P 500 futures are down 0.56% (8:37 p.m.) on Micron's after-hours drop, pointing to a weaker open for the IPC, which closed at 68,181.06 (+1.12%). Copper is down 0.60% overnight after rising 3.7% during the day, a factor for Grupo México. The mood in emerging markets hinges on the Bank of Japan, which decides tonight."
      },
      {
-      "t": "What to expect",
-      "x": "Tomorrow, Friday the 18th, the 19.9660 FIX applies to payments and on Monday the 21st, the 19.9257 one. The Bank of Japan decides tonight."
+      "t": "Local calendar",
+      "x": "On Friday the 18th the 19.9660 FIX applies to payments and on Monday the 21st, the 19.9257 FIX."
      }
     ],
-    "scm": "Tomorrow the 19.9660 FIX applies, the highest of the week, and on Monday the 19.9257 one: if you can, postpone non-urgent dollar payments to Monday. With Banxico’s rate unchanged for a prolonged period, the cost of financing inventory in pesos will remain stable."
+    "scm": "For tomorrow: 1) use the 19.9660 FIX for your dollar payments and compare it with the market; 2) with higher expected inflation, review price-adjustment clauses in 2027 local contracts."
    },
    "pt": {
-    "titular": "O Banxico mantém a taxa em 6,25% e prevê deixá-la assim por um tempo prolongado; o IPC sobe 1,1% e o peso fecha em 19,89",
+    "titular": "O peso em 19,95 à noite, um dia depois de o Banxico manter os juros",
     "esencial": [
-     "O Banxico manteve a taxa em 6,25% por 4 votos a 1 (Jonathan Heath votou por subi-la para 6,50%) e disse que mantê-la nesse nível por um tempo prolongado apoiará a convergência da inflação à meta, segundo o Excélsior.",
-     "O S&P/BMV IPC fechou com +1,12% em 68.181,06 pontos, segundo dados preliminares, com Grupo México +4,4%; às 15h16 (Cidade do México) o dólar caía 0,41% para 19,89 pesos.",
-     "Para supply chain: o FIX de hoje ficou em 19,9257 e valerá na segunda 21; amanhã vale o de 19,9660, o mais alto da semana, então convém adiar para segunda os pagamentos em dólares que não sejam urgentes."
+     "Às 20h47 da Cidade do México o dólar estava em 19,95 pesos (+0,25%), após fechar a tarde em 19,89.",
+     "Os futuros de Wall Street caem pela queda da Micron, um sinal menos favorável para o IPC, que hoje subiu 1,12%.",
+     "Para supply chain: amanhã vale o FIX de 19,9660; o Banxico elevou suas previsões de inflação, então convém revisar as cláusulas de reajuste de preço em contratos com fornecedores locais."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "O Banxico manteve a taxa em 6,25%, como se esperava, por 4 votos a 1: o vice-governador Jonathan Heath, em sua última reunião, votou por subi-la para 6,50%. O S&P/BMV IPC fechou com +1,12% em 68.181,06 pontos, segundo dados preliminares; o Grupo México ganhou 4,4%, a Cemex 1,5% e a América Móvil 1,5%. Às 15h16 (Cidade do México) o dólar caía 0,41% para 19,89 pesos. O FIX de hoje ficou em 19,9257, segundo o Sinaloa en Línea."
+      "t": "Peso durante a noite",
+      "x": "Às 20h47 da Cidade do México o dólar estava em 19,95 pesos (+0,25%), com o índice dólar (DXY) em 105,95 (−0,09%, 20h37). À tarde o peso havia se fortalecido a 19,89, após a decisão do Banxico de manter os juros em 6,25%."
      },
      {
-      "t": "Por quê",
-      "x": "O Banxico elevou suas previsões de inflação geral: 4,0% para o quarto trimestre de 2026 (antes 3,7%) e 3,8% para o primeiro de 2027 (antes 3,4%), embora ainda espere chegar à meta de 3% no fim de 2027; disse que os riscos para a inflação estão inclinados para cima, segundo o Excélsior. A bolsa subiu com o cobre (+3,7%) e o peso, com a queda do dólar no mundo (−0,53% o índice)."
+      "t": "O que afeta o peso e o IPC amanhã",
+      "x": "Os futuros do S&P 500 caem 0,56% (20h37) pela queda da Micron fora do horário, o que aponta para uma abertura mais fraca do IPC, que fechou em 68.181,06 (+1,12%). O cobre cai 0,60% à noite após subir 3,7% no dia, um fator para o Grupo México. O ânimo dos mercados emergentes depende do Banco do Japão, que decide esta noite."
      },
      {
-      "t": "O que esperar",
-      "x": "Amanhã, sexta-feira 18, vale para pagamentos o FIX de 19,9660 e na segunda 21, o de 19,9257. O Banco do Japão decide esta noite."
+      "t": "Agenda local",
+      "x": "Na sexta, dia 18, vale para pagamentos o FIX de 19,9660 e na segunda, dia 21, o de 19,9257."
      }
     ],
-    "scm": "Amanhã vale o FIX de 19,9660, o mais alto da semana, e na segunda o de 19,9257: se puder, adie para segunda os pagamentos em dólares que não sejam urgentes. Com a taxa do Banxico sem mudança por um tempo prolongado, o custo de financiar estoque em pesos ficará estável."
+    "scm": "Para amanhã: 1) use o FIX de 19,9660 nos pagamentos em dólares e compare-o com o mercado; 2) com a inflação esperada em alta, revise as cláusulas de reajuste de preço em contratos locais de 2027."
    },
    "fuentes": [
     {
-     "t": "Excélsior: Banxico mantiene su tasa en 6.25% en votación dividida; Heath votó por subirla (17 dic 2026)",
-     "u": "https://www.excelsior.com.mx/finanzas/banxico-mantiene-tasa-interes-6-25-votacion-dividida-heath-voto-por-subirla"
-    },
-    {
-     "t": "Expansión: Banxico mantiene la tasa de interés en 6.25% en su último anuncio de 2026 (17 dic 2026)",
-     "u": "https://expansion.mx/economia/2026/12/17/banxico-mantiene-tasa-interes-6-25-ultimo-anuncio-2026"
-    },
-    {
-     "t": "Sinaloa en Línea: el FIX baja a 19.9257 el 17 de diciembre (17 dic 2026)",
-     "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-17-diciembre/"
-    },
-    {
-     "t": "Yahoo Finance: IPC México (^MXX), 17 dic 2026",
-     "u": "https://finance.yahoo.com/quote/%5EMXX/"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 17 dic 2026, 14:55–15:16 CDMX)",
+     "t": "Yahoo Finance: futuros, divisas, materias primas, Asia y sesión extendida (17 dic 2026, 16:00–20:47 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
+    },
+    {
+     "t": "Reuters vía Yahoo Finance: las bolsas de Asia suben y el yen, débil antes del Banco de Japón (18 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-us-tech-015018982.html"
     }
    ]
   }
@@ -662,8 +642,8 @@
    "nombre": "Nikkei 225",
    "name_en": "Nikkei 225",
    "grupo": "bolsa",
-   "valor": 59765.96,
-   "cambio": 2.99,
+   "valor": 60352.19,
+   "cambio": 0.98,
    "unidad": "puntos",
    "name_pt": "Nikkei 225"
   },
@@ -671,8 +651,8 @@
    "nombre": "KOSPI",
    "name_en": "KOSPI",
    "grupo": "bolsa",
-   "valor": 5153.66,
-   "cambio": 2.26,
+   "valor": 5156.98,
+   "cambio": 0.06,
    "unidad": "puntos",
    "name_pt": "KOSPI"
   },
@@ -680,8 +660,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.888,
-   "cambio": -0.41,
+   "valor": 19.9469,
+   "cambio": 0.25,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -707,8 +687,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 81.51,
-   "cambio": 4.05,
+   "valor": 80.6,
+   "cambio": -0.38,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -716,8 +696,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 89.66,
-   "cambio": 4.04,
+   "valor": 89.43,
+   "cambio": -0.26,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -734,8 +714,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3722.3,
-   "cambio": 2.29,
+   "valor": 3701.3,
+   "cambio": -0.89,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -743,8 +723,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.49,
-   "cambio": 3.72,
+   "valor": 5.448,
+   "cambio": -0.6,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -779,8 +759,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 45993.39,
-   "cambio": 4.57,
+   "valor": 44313.42,
+   "cambio": -1.02,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
