@@ -1,183 +1,179 @@
 {
- "actualizado": "2026-12-18T15:10:10Z",
- "momento": "apertura",
+ "actualizado": "2026-12-18T17:39:25Z",
+ "momento": "mediodia",
  "briefs": {
   "global": {
-   "id": "2026-12-18-apertura-global",
+   "id": "2026-12-18-mediodia-global",
    "fecha": "2026-12-18",
-   "momento": "apertura",
+   "momento": "mediodia",
    "mercado": "global",
-   "hora": "09:12 CDMX",
+   "hora": "11:42 CDMX",
    "es": {
-    "titular": "Micron cae 10% y arrastra a los chips (−3%); el Dow sube 0.6% y el Brent llega a 90 dólares",
+    "titular": "Wall Street amplía su rebote: el Dow sube 1.6% y el S&P 500 1.5% pese a la caída de Micron; la confianza del consumidor llega a su nivel más alto en 10 meses",
     "esencial": [
-     "A las 9:07 CDMX el Dow subía 0.58%, el S&P 500 0.28% y el Nasdaq 0.07%, mientras el índice de semiconductores bajaba 2.9% y Micron se desplomaba 10%.",
-     "Micron reportó ventas récord, pero advirtió que los controles de exportación y el financiamiento de centros de datos afectan su perspectiva de demanda, sobre todo en memoria NAND, según TIKR.",
-     "Para supply chain: el Brent subía 0.42% a 90.04 dólares y va camino de ganar más de 6% en la semana; mantén la cláusula de revisión en los recargos de combustible."
+     "A las 11:37 CDMX el Dow subía 1.64%, el S&P 500 1.55% y el Nasdaq 1.60%, mientras Micron bajaba 7.6% y el índice de semiconductores estaba casi sin cambio.",
+     "La confianza del consumidor de la Universidad de Michigan subió en diciembre a su nivel más alto en 10 meses, según Yahoo Finance; hoy vencen opciones sobre acciones por unos 8.3 billones de dólares, un récord, según Reuters.",
+     "Para supply chain: el Brent se mantiene en 90 dólares y el diésel en 3.35 dólares por galón; mantén la cláusula de revisión en los recargos de combustible."
     ],
     "bloques": [
      {
       "t": "Lo que se esperaba",
-      "x": "En el premercado, los futuros del Nasdaq bajaban 0.5% por la caída de Micron (−5.4%) y de Nike (−3%), y se anticipaba volatilidad por el triple vencimiento de opciones y futuros."
+      "x": "En la apertura, Micron caía 10% y arrastraba a los chips (−2.9%), mientras el Dow subía 0.6% y el S&P 500 0.3%."
      },
      {
-      "t": "Cómo abrió",
-      "x": "A las 9:07 CDMX el Dow subía 0.58% a 49,258.27, el S&P 500 0.28% a 7,216.63 y el Nasdaq 0.07% a 24,436.19. El índice de semiconductores bajaba 2.9%: Micron perdía 10.0%, AMD 2.4%, Nvidia 1.7% y Broadcom 1.3%. Nike bajaba 4.7%. El VIX cedía 3.8% a 19.60. En Europa, a las 8:52 CDMX el Euro Stoxx 50 y el DAX subían 0.98%."
+      "t": "Cómo va",
+      "x": "A las 11:37 CDMX el Dow subía 1.64% a 49,776.64, el S&P 500 1.55% a 7,307.90 y el Nasdaq 1.60% a 24,810.68. Micron bajaba 7.6%, pero Nvidia subía 1.4%, AMD 1.1% y Amazon 2.4%; Nike bajaba 4.0%. El VIX cedía 12.3% a 17.87. En Europa, el Euro Stoxx 50 y el DAX cerraron con +1.15%."
      },
      {
-      "t": "Lo que importa",
-      "x": "Micron advirtió sobre \"ciertos factores que afectan\" su perspectiva de demanda, entre ellos los controles de exportación y el financiamiento de centros de datos, con mayor impacto en la memoria NAND; SK Hynix cayó 6%, según TIKR. En el petróleo, el Brent subía 0.42% a 90.04 dólares (8:57 CDMX) y va camino de ganar más de 6% en la semana, aunque JPMorgan señaló que las exportaciones de crudo de la región van 10% arriba de su nivel previo a la guerra, según Reuters. Hoy sale una encuesta clave de inflación, según Investor's Business Daily."
+      "t": "Lo que sorprendió",
+      "x": "El rebote se amplió a todos los sectores del S&P 500: Apple subía 2.9%, Microsoft 2.5%, la energía 2.4% y los bancos 1.9%, y el VIX bajó de 20 puntos por primera vez en unas dos semanas, según Reuters. La confianza del consumidor de la Universidad de Michigan llegó a su nivel más alto en 10 meses, según Yahoo Finance. En cambio, John Williams, presidente de la Fed de Nueva York, dijo que los cambios en la inflación apuntan a la necesidad de una política monetaria más restrictiva, según Reuters."
      }
     ],
-    "scm": "El petróleo sostiene su alza semanal: mantén la cláusula de revisión en los recargos de combustible. Si compras memoria, la advertencia de Micron apunta a más holgura en NAND que en DRAM; revisa con tus proveedores los precios del primer trimestre."
+    "scm": "El consumo de EE. UU. muestra más confianza antes de las fiestas, pero la Fed de Nueva York apunta a tasas más altas: mantén tus pronósticos de enero y revisa el costo de financiar inventario en dólares."
    },
    "en": {
-    "titular": "Micron falls 10% and drags chips (−3%); the Dow rises 0.6% and Brent reaches $90",
+    "titular": "Wall Street extends its rebound: the Dow rises 1.6% and the S&P 500 1.5% despite Micron’s drop; consumer sentiment hits a 10-month high",
     "esencial": [
-     "At 10:07 a.m. ET the Dow was up 0.58%, the S&P 500 0.28% and the Nasdaq 0.07%, while the semiconductor index fell 2.9% and Micron plunged 10%.",
-     "Micron reported record sales but warned that export controls and data-center financing are weighing on its demand outlook, especially for NAND memory, according to TIKR.",
-     "For supply chain: Brent rose 0.42% to $90.04 and is on track to gain more than 6% this week; keep the review clause in fuel surcharges."
+     "At 12:37 p.m. ET the Dow was up 1.64%, the S&P 500 1.55% and the Nasdaq 1.60%, while Micron fell 7.6% and the semiconductor index was almost unchanged.",
+     "The University of Michigan consumer sentiment index rose in December to a 10-month high, according to Yahoo Finance; options tied to about $8.3 trillion in stocks expire today, a record, according to Reuters.",
+     "For supply chain: Brent holds at $90 and diesel at $3.35 a gallon; keep the review clause in fuel surcharges."
     ],
     "bloques": [
      {
       "t": "What was expected",
-      "x": "Before the open, Nasdaq futures were down 0.5% on the drop in Micron (−5.4%) and Nike (−3%), and volatility was expected from triple witching of options and futures."
+      "x": "At the open, Micron was down 10% and dragging chips (−2.9%), while the Dow was up 0.6% and the S&P 500 0.3%."
      },
      {
-      "t": "How it opened",
-      "x": "At 10:07 a.m. ET the Dow was up 0.58% at 49,258.27, the S&P 500 0.28% at 7,216.63 and the Nasdaq 0.07% at 24,436.19. The semiconductor index fell 2.9%: Micron lost 10.0%, AMD 2.4%, Nvidia 1.7% and Broadcom 1.3%. Nike fell 4.7%. The VIX eased 3.8% to 19.60. In Europe, at 9:52 a.m. ET the Euro Stoxx 50 and the DAX were up 0.98%."
+      "t": "How it is going",
+      "x": "At 12:37 p.m. ET the Dow was up 1.64% at 49,776.64, the S&P 500 1.55% at 7,307.90 and the Nasdaq 1.60% at 24,810.68. Micron fell 7.6%, but Nvidia rose 1.4%, AMD 1.1% and Amazon 2.4%; Nike fell 4.0%. The VIX eased 12.3% to 17.87. In Europe, the Euro Stoxx 50 and the DAX closed +1.15%."
      },
      {
-      "t": "What matters",
-      "x": "Micron warned about \"certain factors impacting\" its demand outlook, including export controls and data-center financing, with a bigger impact on NAND memory; SK Hynix fell 6%, according to TIKR. In oil, Brent rose 0.42% to $90.04 (9:57 a.m. ET) and is on track to gain more than 6% this week, although JPMorgan noted that the region’s crude exports are running 10% above pre-war levels, according to Reuters. A key inflation survey comes out today, according to Investor's Business Daily."
+      "t": "What surprised",
+      "x": "The rebound broadened to every S&P 500 sector: Apple rose 2.9%, Microsoft 2.5%, energy 2.4% and financials 1.9%, and the VIX fell below 20 for the first time in about two weeks, according to Reuters. The University of Michigan consumer sentiment index reached a 10-month high, according to Yahoo Finance. By contrast, New York Fed President John Williams said changing inflation drivers point to the need for tighter monetary policy, according to Reuters."
      }
     ],
-    "scm": "Oil holds its weekly gain: keep the review clause in fuel surcharges. If you buy memory, Micron’s warning points to more slack in NAND than in DRAM; review first-quarter prices with your suppliers."
+    "scm": "US consumers show more confidence ahead of the holidays, but the New York Fed points to higher rates: keep your January forecasts and review the cost of financing inventory in dollars."
    },
    "pt": {
-    "titular": "A Micron cai 10% e arrasta os chips (−3%); o Dow sobe 0,6% e o Brent chega a 90 dólares",
+    "titular": "Wall Street amplia a recuperação: o Dow sobe 1,6% e o S&P 500 1,5% apesar da queda da Micron; a confiança do consumidor chega ao maior nível em 10 meses",
     "esencial": [
-     "Às 9h07 (Cidade do México) o Dow subia 0,58%, o S&P 500 0,28% e o Nasdaq 0,07%, enquanto o índice de semicondutores caía 2,9% e a Micron despencava 10%.",
-     "A Micron informou vendas recordes, mas advertiu que os controles de exportação e o financiamento de data centers afetam sua perspectiva de demanda, sobretudo em memória NAND, segundo a TIKR.",
-     "Para supply chain: o Brent subia 0,42% para 90,04 dólares e caminha para ganhar mais de 6% na semana; mantenha a cláusula de revisão nas sobretaxas de combustível."
+     "Às 11h37 (Cidade do México) o Dow subia 1,64%, o S&P 500 1,55% e o Nasdaq 1,60%, enquanto a Micron caía 7,6% e o índice de semicondutores estava quase estável.",
+     "A confiança do consumidor da Universidade de Michigan subiu em dezembro ao maior nível em 10 meses, segundo o Yahoo Finance; hoje vencem opções sobre ações de cerca de 8,3 trilhões de dólares, um recorde, segundo a Reuters.",
+     "Para supply chain: o Brent se mantém em 90 dólares e o diesel em 3,35 dólares por galão; mantenha a cláusula de revisão nas sobretaxas de combustível."
     ],
     "bloques": [
      {
       "t": "O que se esperava",
-      "x": "No pré-mercado, os futuros do Nasdaq caíam 0,5% com a queda da Micron (−5,4%) e da Nike (−3%), e esperava-se volatilidade pelo triplo vencimento de opções e futuros."
+      "x": "Na abertura, a Micron caía 10% e arrastava os chips (−2,9%), enquanto o Dow subia 0,6% e o S&P 500 0,3%."
      },
      {
-      "t": "Como abriu",
-      "x": "Às 9h07 (Cidade do México) o Dow subia 0,58% para 49.258,27, o S&P 500 0,28% para 7.216,63 e o Nasdaq 0,07% para 24.436,19. O índice de semicondutores caía 2,9%: a Micron perdia 10,0%, a AMD 2,4%, a Nvidia 1,7% e a Broadcom 1,3%. A Nike caía 4,7%. O VIX cedia 3,8% para 19,60. Na Europa, às 8h52 o Euro Stoxx 50 e o DAX subiam 0,98%."
+      "t": "Como está",
+      "x": "Às 11h37 (Cidade do México) o Dow subia 1,64% para 49.776,64, o S&P 500 1,55% para 7.307,90 e o Nasdaq 1,60% para 24.810,68. A Micron caía 7,6%, mas a Nvidia subia 1,4%, a AMD 1,1% e a Amazon 2,4%; a Nike caía 4,0%. O VIX cedia 12,3% para 17,87. Na Europa, o Euro Stoxx 50 e o DAX fecharam com +1,15%."
      },
      {
-      "t": "O que importa",
-      "x": "A Micron advertiu sobre \"certos fatores que afetam\" sua perspectiva de demanda, entre eles os controles de exportação e o financiamento de data centers, com maior impacto na memória NAND; a SK Hynix caiu 6%, segundo a TIKR. No petróleo, o Brent subia 0,42% para 90,04 dólares (8h57) e caminha para ganhar mais de 6% na semana, embora o JPMorgan tenha apontado que as exportações de petróleo da região estão 10% acima do nível anterior à guerra, segundo a Reuters. Hoje sai uma pesquisa-chave de inflação, segundo o Investor's Business Daily."
+      "t": "O que surpreendeu",
+      "x": "A recuperação se ampliou a todos os setores do S&P 500: a Apple subia 2,9%, a Microsoft 2,5%, a energia 2,4% e os bancos 1,9%, e o VIX caiu abaixo de 20 pontos pela primeira vez em cerca de duas semanas, segundo a Reuters. A confiança do consumidor da Universidade de Michigan chegou ao maior nível em 10 meses, segundo o Yahoo Finance. Já John Williams, presidente do Fed de Nova York, disse que as mudanças na inflação apontam para a necessidade de uma política monetária mais restritiva, segundo a Reuters."
      }
     ],
-    "scm": "O petróleo sustenta a alta semanal: mantenha a cláusula de revisão nas sobretaxas de combustível. Se você compra memória, o alerta da Micron aponta mais folga em NAND do que em DRAM; revise com seus fornecedores os preços do primeiro trimestre."
+    "scm": "O consumidor dos EUA mostra mais confiança antes das festas, mas o Fed de Nova York aponta juros mais altos: mantenha suas previsões de janeiro e revise o custo de financiar estoque em dólares."
    },
    "fuentes": [
     {
-     "t": "Investor's Business Daily: el Dow sube antes de una encuesta de inflación; Micron se desploma tras su reporte (18 dic 2026)",
-     "u": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-rises.html"
-    },
-    {
-     "t": "TIKR: SK Hynix cae 6% después de que Micron advirtió sobre factores que afectan su perspectiva de demanda (18 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-sinks-6-micron-145725803.html"
-    },
-    {
-     "t": "Reuters: los futuros de EE. UU. bajan tras el rally de los chips; Micron y Nike caen después de sus resultados (18 dic 2026)",
+     "t": "Reuters: Wall Street sube con las grandes tecnológicas y los bancos, que compensan la advertencia de Micron (18 dic 2026)",
      "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html"
+    },
+    {
+     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq suben después del reporte de Micron (18 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
     },
     {
      "t": "Reuters: el petróleo va camino de una ganancia semanal por los ataques a petroleros en Medio Oriente (18 dic 2026)",
      "u": "https://finance.yahoo.com/energy/articles/oil-heads-5-weekly-gain-043244612.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (18 dic 2026, 08:47–09:08 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (18 dic 2026, 11:00–11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-18-apertura-latam",
+   "id": "2026-12-18-mediodia-latam",
    "fecha": "2026-12-18",
-   "momento": "apertura",
+   "momento": "mediodia",
    "mercado": "latam",
-   "hora": "09:12 CDMX",
+   "hora": "11:42 CDMX",
    "es": {
-    "titular": "El Ibovespa baja 0.7% y el TSX sube 0.5%; los metales preciosos caen más de 2%",
+    "titular": "El TSX sube 1.1% y el peso colombiano gana 0.5%; el Ibovespa, casi sin cambio",
     "esencial": [
-     "A las 8:52 CDMX el Ibovespa bajaba 0.67% a 163,920.23 puntos y, a las 9:07 CDMX, el S&P/TSX de Canadá subía 0.49%.",
-     "A las 9:07 CDMX el dólar subía 0.37% a 5.69 reales y estaba casi sin cambio frente al peso chileno (1,013.02) y al colombiano (3,445.54).",
-     "Para supply chain: el cobre cede 0.9% a 5.43 dólares por libra; si tienes compras de cable pendientes, aprovecha la baja para cotizar."
+     "A las 11:37 CDMX el S&P/TSX de Canadá subía 1.07% a 34,898.99 puntos y, a las 11:22 CDMX, el Ibovespa estaba casi sin cambio (−0.03%).",
+     "A las 11:37 CDMX el dólar bajaba 0.48% a 3,426.91 pesos colombianos y 0.16% a 5.66 reales; a las 11:36 CDMX, 0.18% a 1,010.90 pesos chilenos.",
+     "Para supply chain: el cobre cede 0.5% a 5.45 dólares por libra y el Brent se mantiene en 90 dólares; mantén la cláusula de revisión en los fletes."
     ],
     "bloques": [
      {
       "t": "Lo que se esperaba",
-      "x": "En el premercado, los metales cedían después de su fuerte alza del jueves y las monedas de la región estaban estables."
+      "x": "En la apertura, el Ibovespa bajaba 0.7%, el TSX subía 0.5% y los metales preciosos caían más de 2%."
      },
      {
-      "t": "Cómo abrió",
-      "x": "A las 8:52 CDMX el Ibovespa bajaba 0.67% a 163,920.23 puntos y, a las 9:07 CDMX, el S&P/TSX subía 0.49% a 34,697.72. El dólar subía 0.37% a 5.69 reales y estaba casi sin cambio frente al peso chileno (1,013.02) y al colombiano (3,445.54)."
+      "t": "Cómo va",
+      "x": "A las 11:37 CDMX el S&P/TSX subía 1.07% a 34,898.99 puntos y, a las 11:22 CDMX, el Ibovespa estaba en 164,972.30 (−0.03%). El dólar bajaba 0.48% a 3,426.91 pesos colombianos, 0.16% a 5.66 reales y 0.18% a 1,010.90 pesos chilenos (11:36 CDMX)."
      },
      {
-      "t": "Lo que importa",
-      "x": "A las 8:57 CDMX el oro bajaba 2.29%, la plata 2.83% y el cobre 0.86% a 5.43 dólares por libra, con el dólar al alza. El Brent sube a 90.04 dólares y va camino de ganar más de 6% en la semana, según Reuters."
+      "t": "Lo que sorprendió",
+      "x": "El Ibovespa recuperó casi toda su caída de la apertura y las monedas de la región se fortalecieron, aunque el peso mexicano siguió arriba de 20 por dólar. El oro bajaba 1.90% y el cobre 0.53% (11:27 CDMX)."
      }
     ],
-    "scm": "El cobre cede y el petróleo se mantiene cerca de 90 dólares: aprovecha la baja para cotizar cable y componentes eléctricos, y mantén la cláusula de revisión en los fletes."
+    "scm": "El petróleo se mantiene cerca de 90 dólares: mantén la cláusula de revisión en los fletes. Los pagos en pesos colombianos cuestan hoy algo más en dólares."
    },
    "en": {
-    "titular": "The Ibovespa falls 0.7% and the TSX rises 0.5%; precious metals fall more than 2%",
+    "titular": "The TSX rises 1.1% and the Colombian peso gains 0.5%; the Ibovespa is almost unchanged",
     "esencial": [
-     "At 9:52 a.m. ET the Ibovespa was down 0.67% at 163,920.23 points and, at 10:07 a.m. ET, Canada's S&P/TSX was up 0.49%.",
-     "At 10:07 a.m. ET the dollar was up 0.37% at 5.69 reais and almost unchanged against the Chilean peso (1,013.02) and the Colombian peso (3,445.54).",
-     "For supply chain: copper eases 0.9% to $5.43 per pound; if you have pending cable purchases, use the dip to get quotes."
+     "At 12:37 p.m. ET Canada's S&P/TSX was up 1.07% at 34,898.99 points and, at 12:22 p.m. ET, the Ibovespa was almost unchanged (−0.03%).",
+     "At 12:37 p.m. ET the dollar was down 0.48% at 3,426.91 Colombian pesos and 0.16% at 5.66 reais; at 12:36 p.m. ET, 0.18% at 1,010.90 Chilean pesos.",
+     "For supply chain: copper eases 0.5% to $5.45 per pound and Brent holds at $90; keep the review clause in freight rates."
     ],
     "bloques": [
      {
       "t": "What was expected",
-      "x": "Before the open, metals were easing after Thursday’s strong gains and the region’s currencies were stable."
+      "x": "At the open, the Ibovespa was down 0.7%, the TSX up 0.5% and precious metals were falling more than 2%."
      },
      {
-      "t": "How it opened",
-      "x": "At 9:52 a.m. ET the Ibovespa was down 0.67% at 163,920.23 points and, at 10:07 a.m. ET, the S&P/TSX was up 0.49% at 34,697.72. The dollar rose 0.37% to 5.69 reais and was almost unchanged against the Chilean peso (1,013.02) and the Colombian peso (3,445.54)."
+      "t": "How it is going",
+      "x": "At 12:37 p.m. ET the S&P/TSX was up 1.07% at 34,898.99 points and, at 12:22 p.m. ET, the Ibovespa stood at 164,972.30 (−0.03%). The dollar fell 0.48% to 3,426.91 Colombian pesos, 0.16% to 5.66 reais and 0.18% to 1,010.90 Chilean pesos (12:36 p.m. ET)."
      },
      {
-      "t": "What matters",
-      "x": "At 9:57 a.m. ET gold was down 2.29%, silver 2.83% and copper 0.86% at $5.43 per pound, with the dollar rising. Brent rises to $90.04 and is on track to gain more than 6% this week, according to Reuters."
+      "t": "What surprised",
+      "x": "The Ibovespa recovered almost all of its opening loss and the region’s currencies strengthened, although the Mexican peso stayed above 20 per dollar. Gold fell 1.90% and copper 0.53% (12:27 p.m. ET)."
      }
     ],
-    "scm": "Copper eases and oil holds near $90: use the dip to get quotes for cable and electrical components, and keep the review clause in freight rates."
+    "scm": "Oil holds near $90: keep the review clause in freight rates. Payments in Colombian pesos cost somewhat more in dollars today."
    },
    "pt": {
-    "titular": "O Ibovespa cai 0,7% e o TSX sobe 0,5%; os metais preciosos caem mais de 2%",
+    "titular": "O TSX sobe 1,1% e o peso colombiano ganha 0,5%; o Ibovespa, quase estável",
     "esencial": [
-     "Às 8h52 (Cidade do México) o Ibovespa caía 0,67% para 163.920,23 pontos e, às 9h07, o S&P/TSX do Canadá subia 0,49%.",
-     "Às 9h07 o dólar subia 0,37% para R$ 5,69 e estava quase estável frente ao peso chileno (1.013,02) e ao colombiano (3.445,54).",
-     "Para supply chain: o cobre cede 0,9% para 5,43 dólares por libra; se você tem compras de cabos pendentes, aproveite a queda para cotar."
+     "Às 11h37 (Cidade do México) o S&P/TSX do Canadá subia 1,07% para 34.898,99 pontos e, às 11h22, o Ibovespa estava quase estável (−0,03%).",
+     "Às 11h37 o dólar caía 0,48% para 3.426,91 pesos colombianos e 0,16% para R$ 5,66; às 11h36, 0,18% para 1.010,90 pesos chilenos.",
+     "Para supply chain: o cobre cede 0,5% para 5,45 dólares por libra e o Brent se mantém em 90 dólares; mantenha a cláusula de revisão nos fretes."
     ],
     "bloques": [
      {
       "t": "O que se esperava",
-      "x": "No pré-mercado, os metais cediam após a forte alta de quinta e as moedas da região estavam estáveis."
+      "x": "Na abertura, o Ibovespa caía 0,7%, o TSX subia 0,5% e os metais preciosos caíam mais de 2%."
      },
      {
-      "t": "Como abriu",
-      "x": "Às 8h52 (Cidade do México) o Ibovespa caía 0,67% para 163.920,23 pontos e, às 9h07, o S&P/TSX subia 0,49% para 34.697,72. O dólar subia 0,37% para R$ 5,69 e estava quase estável frente ao peso chileno (1.013,02) e ao colombiano (3.445,54)."
+      "t": "Como está",
+      "x": "Às 11h37 (Cidade do México) o S&P/TSX subia 1,07% para 34.898,99 pontos e, às 11h22, o Ibovespa estava em 164.972,30 (−0,03%). O dólar caía 0,48% para 3.426,91 pesos colombianos, 0,16% para R$ 5,66 e 0,18% para 1.010,90 pesos chilenos (11h36)."
      },
      {
-      "t": "O que importa",
-      "x": "Às 8h57 o ouro caía 2,29%, a prata 2,83% e o cobre 0,86% para 5,43 dólares por libra, com o dólar em alta. O Brent sobe para 90,04 dólares e caminha para ganhar mais de 6% na semana, segundo a Reuters."
+      "t": "O que surpreendeu",
+      "x": "O Ibovespa recuperou quase toda a queda da abertura e as moedas da região se fortaleceram, embora o peso mexicano seguisse acima de 20 por dólar. O ouro caía 1,90% e o cobre 0,53% (11h27)."
      }
     ],
-    "scm": "O cobre cede e o petróleo se mantém perto de 90 dólares: aproveite a queda para cotar cabos e componentes elétricos e mantenha a cláusula de revisão nos fretes."
+    "scm": "O petróleo se mantém perto de 90 dólares: mantenha a cláusula de revisão nos fretes. Os pagamentos em pesos colombianos custam hoje um pouco mais em dólares."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (18 dic 2026, 08:47–09:08 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (18 dic 2026, 11:00–11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
@@ -191,79 +187,79 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-18-apertura-mexico",
+   "id": "2026-12-18-mediodia-mexico",
    "fecha": "2026-12-18",
-   "momento": "apertura",
+   "momento": "mediodia",
    "mercado": "mexico",
-   "hora": "09:12 CDMX",
+   "hora": "11:42 CDMX",
    "es": {
-    "titular": "El dólar sube a 20.04 pesos y el IPC abre casi sin cambio; Banxico confirma el FIX de 19.9257 para el lunes",
+    "titular": "El IPC sube 1.5% con Grupo México y América Móvil, aunque el dólar sigue arriba de 20 pesos",
     "esencial": [
-     "A las 8:47 CDMX el S&P/BMV IPC subía 0.14% a 68,291.51 puntos, con Cemex y América Móvil +0.2% y Grupo México −0.2%.",
-     "A las 9:07 CDMX el dólar subía 0.69% a 20.04 pesos, con el índice dólar al alza (+0.31%); hoy rige el FIX de 19.9660.",
-     "Para supply chain: Banxico confirmó que el FIX del jueves fue de 19.9257 y regirá el lunes 21; si puedes, pospón al lunes los pagos en dólares que no sean urgentes."
+     "A las 11:17 CDMX el S&P/BMV IPC subía 1.49% a 69,215.89 puntos, con Grupo México +2.7%, América Móvil +1.8% y Cemex +1.6%.",
+     "A las 11:37 CDMX el dólar subía 0.84% a 20.07 pesos; hoy rige el FIX de 19.9660 y el lunes 21, el de 19.9257.",
+     "Para supply chain: el dólar supera los 20 pesos; si puedes, pospón al lunes los pagos en dólares que no sean urgentes."
     ],
     "bloques": [
      {
       "t": "Lo que se esperaba",
-      "x": "En el premercado, el peso operaba en 19.94 y se esperaba una apertura cauta por la caída de Micron y del cobre."
+      "x": "En la apertura, el IPC estaba casi sin cambio (+0.1%) y el dólar superaba los 20 pesos (20.04)."
      },
      {
-      "t": "Cómo abrió",
-      "x": "A las 8:47 CDMX el S&P/BMV IPC subía 0.14% a 68,291.51 puntos. Cemex y América Móvil ganaban 0.2%, mientras Grupo México bajaba 0.2% y Walmex estaba casi sin cambio. A las 9:07 CDMX el dólar subía 0.69% a 20.04 pesos."
+      "t": "Cómo va",
+      "x": "A las 11:17 CDMX el S&P/BMV IPC subía 1.49% a 69,215.89 puntos. Grupo México ganaba 2.7%, América Móvil 1.8% y Cemex 1.6%, mientras Walmex estaba casi sin cambio. A las 11:37 CDMX el dólar subía 0.84% a 20.07 pesos."
      },
      {
-      "t": "Lo que importa",
-      "x": "El peso se debilitó por encima de 20 por dólar con el alza del índice dólar (+0.31%), que según El Imparcial va camino de su octava semana de ganancias. Banxico confirmó que el FIX determinado el jueves fue de 19.9257; hoy rige el de 19.9660 y el lunes 21, el de 19.9257."
+      "t": "Lo que sorprendió",
+      "x": "La bolsa mexicana acompañó el rebote de Wall Street aunque el peso siguió debilitándose, con el índice dólar cerca de su nivel más alto desde principios de 2025, según Yahoo Finance. Hoy rige el FIX de 19.9660 y el lunes el de 19.9257, confirmado por Banxico."
      }
     ],
-    "scm": "El dólar supera los 20 pesos, por arriba del FIX de hoy (19.9660) y del de lunes (19.9257): si puedes, pospón al lunes tus pagos en dólares y evita comprar dólares hoy en el mercado."
+    "scm": "El dólar está en 20.07, arriba del FIX de hoy (19.9660) y del de lunes (19.9257): pospón al lunes los pagos en dólares que no sean urgentes y evita comprar dólares hoy en el mercado."
    },
    "en": {
-    "titular": "The dollar rises to 20.04 pesos and the IPC opens almost unchanged; Banxico confirms the 19.9257 FIX for Monday",
+    "titular": "The IPC rises 1.5% on Grupo México and América Móvil, although the dollar stays above 20 pesos",
     "esencial": [
-     "At 8:47 a.m. Mexico City time the S&P/BMV IPC was up 0.14% at 68,291.51 points, with Cemex and América Móvil +0.2% and Grupo México −0.2%.",
-     "At 9:07 a.m. the dollar was up 0.69% at 20.04 pesos, with the dollar index rising (+0.31%); the 19.9660 FIX applies today.",
-     "For supply chain: Banxico confirmed Thursday’s FIX was 19.9257 and it will apply on Monday the 21st; if you can, postpone non-urgent dollar payments to Monday."
+     "At 11:17 a.m. Mexico City time the S&P/BMV IPC was up 1.49% at 69,215.89 points, with Grupo México +2.7%, América Móvil +1.8% and Cemex +1.6%.",
+     "At 11:37 a.m. the dollar was up 0.84% at 20.07 pesos; the 19.9660 FIX applies today and the 19.9257 one on Monday the 21st.",
+     "For supply chain: the dollar is above 20 pesos; if you can, postpone non-urgent dollar payments to Monday."
     ],
     "bloques": [
      {
       "t": "What was expected",
-      "x": "Before the open, the peso traded at 19.94 and a cautious open was expected due to the drop in Micron and copper."
+      "x": "At the open, the IPC was almost unchanged (+0.1%) and the dollar was above 20 pesos (20.04)."
      },
      {
-      "t": "How it opened",
-      "x": "At 8:47 a.m. Mexico City time the S&P/BMV IPC was up 0.14% at 68,291.51 points. Cemex and América Móvil gained 0.2%, while Grupo México fell 0.2% and Walmex was almost unchanged. At 9:07 a.m. the dollar was up 0.69% at 20.04 pesos."
+      "t": "How it is going",
+      "x": "At 11:17 a.m. Mexico City time the S&P/BMV IPC was up 1.49% at 69,215.89 points. Grupo México gained 2.7%, América Móvil 1.8% and Cemex 1.6%, while Walmex was almost unchanged. At 11:37 a.m. the dollar was up 0.84% at 20.07 pesos."
      },
      {
-      "t": "What matters",
-      "x": "The peso weakened past 20 per dollar as the dollar index rose (+0.31%), which according to El Imparcial is on track for its eighth weekly gain. Banxico confirmed that the FIX determined on Thursday was 19.9257; today the 19.9660 one applies and on Monday the 21st, the 19.9257 one."
+      "t": "What surprised",
+      "x": "The Mexican stock market joined Wall Street’s rebound even as the peso kept weakening, with the dollar index near its highest since early 2025, according to Yahoo Finance. Today the 19.9660 FIX applies and on Monday the 19.9257 one, confirmed by Banxico."
      }
     ],
-    "scm": "The dollar tops 20 pesos, above today’s FIX (19.9660) and Monday’s (19.9257): if you can, postpone your dollar payments to Monday and avoid buying dollars in the market today."
+    "scm": "The dollar stands at 20.07, above today’s FIX (19.9660) and Monday’s (19.9257): postpone non-urgent dollar payments to Monday and avoid buying dollars in the market today."
    },
    "pt": {
-    "titular": "O dólar sobe para 20,04 pesos e o IPC abre quase estável; o Banxico confirma o FIX de 19,9257 para segunda",
+    "titular": "O IPC sobe 1,5% com o Grupo México e a América Móvil, embora o dólar siga acima de 20 pesos",
     "esencial": [
-     "Às 8h47 (Cidade do México) o S&P/BMV IPC subia 0,14% para 68.291,51 pontos, com Cemex e América Móvil +0,2% e Grupo México −0,2%.",
-     "Às 9h07 o dólar subia 0,69% para 20,04 pesos, com o índice do dólar em alta (+0,31%); hoje vale o FIX de 19,9660.",
-     "Para supply chain: o Banxico confirmou que o FIX de quinta foi de 19,9257 e valerá na segunda 21; se puder, adie para segunda os pagamentos em dólares que não sejam urgentes."
+     "Às 11h17 (Cidade do México) o S&P/BMV IPC subia 1,49% para 69.215,89 pontos, com Grupo México +2,7%, América Móvil +1,8% e Cemex +1,6%.",
+     "Às 11h37 o dólar subia 0,84% para 20,07 pesos; hoje vale o FIX de 19,9660 e na segunda 21, o de 19,9257.",
+     "Para supply chain: o dólar está acima de 20 pesos; se puder, adie para segunda os pagamentos em dólares que não sejam urgentes."
     ],
     "bloques": [
      {
       "t": "O que se esperava",
-      "x": "No pré-mercado, o peso operava em 19,94 e esperava-se uma abertura cautelosa pela queda da Micron e do cobre."
+      "x": "Na abertura, o IPC estava quase estável (+0,1%) e o dólar passava de 20 pesos (20,04)."
      },
      {
-      "t": "Como abriu",
-      "x": "Às 8h47 (Cidade do México) o S&P/BMV IPC subia 0,14% para 68.291,51 pontos. A Cemex e a América Móvil ganhavam 0,2%, enquanto o Grupo México caía 0,2% e o Walmex estava quase estável. Às 9h07 o dólar subia 0,69% para 20,04 pesos."
+      "t": "Como está",
+      "x": "Às 11h17 (Cidade do México) o S&P/BMV IPC subia 1,49% para 69.215,89 pontos. O Grupo México ganhava 2,7%, a América Móvil 1,8% e a Cemex 1,6%, enquanto o Walmex estava quase estável. Às 11h37 o dólar subia 0,84% para 20,07 pesos."
      },
      {
-      "t": "O que importa",
-      "x": "O peso enfraqueceu acima de 20 por dólar com a alta do índice do dólar (+0,31%), que segundo o El Imparcial caminha para a oitava semana de ganhos. O Banxico confirmou que o FIX determinado na quinta foi de 19,9257; hoje vale o de 19,9660 e na segunda 21, o de 19,9257."
+      "t": "O que surpreendeu",
+      "x": "A bolsa mexicana acompanhou a recuperação de Wall Street embora o peso continuasse enfraquecendo, com o índice do dólar perto do maior nível desde o início de 2025, segundo o Yahoo Finance. Hoje vale o FIX de 19,9660 e na segunda o de 19,9257, confirmado pelo Banxico."
      }
     ],
-    "scm": "O dólar passa de 20 pesos, acima do FIX de hoje (19,9660) e do de segunda (19,9257): se puder, adie para segunda seus pagamentos em dólares e evite comprar dólares no mercado hoje."
+    "scm": "O dólar está em 20,07, acima do FIX de hoje (19,9660) e do de segunda (19,9257): adie para segunda os pagamentos em dólares que não sejam urgentes e evite comprar dólares no mercado hoje."
    },
    "fuentes": [
     {
@@ -275,11 +271,11 @@
      "u": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp"
     },
     {
-     "t": "El Imparcial: así cotiza el tipo de cambio este viernes 18 de diciembre (18 dic 2026)",
-     "u": "https://www.elimparcial.com/dinero/2026/12/18/peso-mexicano-se-impulsa-ante-el-dolar-y-asi-cotiza-el-tipo-de-cambio-este-viernes-18-de-diciembre/"
+     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq suben después del reporte de Micron (18 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (18 dic 2026, 08:47–09:08 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (18 dic 2026, 11:00–11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -287,8 +283,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "Micron cae 10% y arrastra a los chips; el Dow sube 0.6%, el Brent llega a 90 dólares y el dólar supera los 20 pesos",
-   "resumen": "A las 9:07 CDMX el Dow subía 0.58% y el S&P 500 0.28%, mientras los semiconductores bajaban 2.9% por la caída de Micron (−10%), que advirtió sobre factores que afectan su demanda. El Brent subía a 90.04 dólares y va camino de ganar más de 6% en la semana. En México el IPC estaba casi sin cambio y el dólar subía 0.69% a 20.04 pesos; hoy rige el FIX de 19.9660 y el lunes, el de 19.9257, confirmado por Banxico.",
+   "titular": "Wall Street amplía su rebote (+1.6%) pese a Micron; el IPC sube 1.5% y el dólar sigue arriba de 20 pesos",
+   "resumen": "A media sesión el Dow subía 1.64%, el S&P 500 1.55% y el Nasdaq 1.60%, con alzas en todos los sectores, aunque Micron bajaba 7.6%. La confianza del consumidor de la Universidad de Michigan llegó a su nivel más alto en 10 meses. El Brent se mantiene en 90 dólares. En México el IPC subía 1.5% y el dólar estaba en 20.07 pesos; hoy rige el FIX de 19.9660 y el lunes el de 19.9257.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -389,8 +385,8 @@
    ]
   },
   "en": {
-   "titular": "Micron falls 10% and drags chips; the Dow rises 0.6%, Brent reaches $90 and the dollar tops 20 pesos",
-   "resumen": "At 10:07 a.m. ET the Dow was up 0.58% and the S&P 500 0.28%, while semiconductors fell 2.9% on the drop in Micron (−10%), which warned about factors affecting its demand. Brent rose to $90.04 and is on track to gain more than 6% this week. In Mexico the IPC was almost unchanged and the dollar rose 0.69% to 20.04 pesos; the 19.9660 FIX applies today and the 19.9257 one on Monday, confirmed by Banxico.",
+   "titular": "Wall Street extends its rebound (+1.6%) despite Micron; the IPC rises 1.5% and the dollar stays above 20 pesos",
+   "resumen": "By midday the Dow was up 1.64%, the S&P 500 1.55% and the Nasdaq 1.60%, with gains across all sectors, although Micron fell 7.6%. The University of Michigan consumer sentiment index reached a 10-month high. Brent holds at $90. In Mexico the IPC was up 1.5% and the dollar stood at 20.07 pesos; the 19.9660 FIX applies today and the 19.9257 one on Monday.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -491,8 +487,8 @@
    ]
   },
   "pt": {
-   "titular": "A Micron cai 10% e arrasta os chips; o Dow sobe 0,6%, o Brent chega a 90 dólares e o dólar passa de 20 pesos",
-   "resumen": "Às 9h07 (Cidade do México) o Dow subia 0,58% e o S&P 500 0,28%, enquanto os semicondutores caíam 2,9% com a queda da Micron (−10%), que advertiu sobre fatores que afetam sua demanda. O Brent subia para 90,04 dólares e caminha para ganhar mais de 6% na semana. No México o IPC estava quase estável e o dólar subia 0,69% para 20,04 pesos; hoje vale o FIX de 19,9660 e na segunda, o de 19,9257, confirmado pelo Banxico.",
+   "titular": "Wall Street amplia a recuperação (+1,6%) apesar da Micron; o IPC sobe 1,5% e o dólar segue acima de 20 pesos",
+   "resumen": "No meio da sessão o Dow subia 1,64%, o S&P 500 1,55% e o Nasdaq 1,60%, com altas em todos os setores, embora a Micron caísse 7,6%. A confiança do consumidor da Universidade de Michigan chegou ao maior nível em 10 meses. O Brent se mantém em 90 dólares. No México o IPC subia 1,5% e o dólar estava em 20,07 pesos; hoje vale o FIX de 19,9660 e na segunda o de 19,9257.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -598,8 +594,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 68291.51,
-   "cambio": 0.14,
+   "valor": 69215.89,
+   "cambio": 1.49,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -607,8 +603,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7216.63,
-   "cambio": 0.28,
+   "valor": 7307.9,
+   "cambio": 1.55,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -616,8 +612,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 24436.19,
-   "cambio": 0.07,
+   "valor": 24810.68,
+   "cambio": 1.6,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -625,8 +621,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 49258.27,
-   "cambio": 0.58,
+   "valor": 49776.64,
+   "cambio": 1.64,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -634,8 +630,8 @@
    "nombre": "Euro Stoxx 50",
    "name_en": "Euro Stoxx 50",
    "grupo": "bolsa",
-   "valor": 6110.39,
-   "cambio": 0.98,
+   "valor": 6120.59,
+   "cambio": 1.15,
    "unidad": "puntos",
    "name_pt": "Euro Stoxx 50"
   },
@@ -661,8 +657,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 20.036,
-   "cambio": 0.69,
+   "valor": 20.065,
+   "cambio": 0.84,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -670,8 +666,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0677,
-   "cambio": -0.5,
+   "valor": 1.0684,
+   "cambio": -0.44,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -679,8 +675,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 161.72,
-   "cambio": 0.16,
+   "valor": 161.67,
+   "cambio": 0.13,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -688,8 +684,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 80.94,
-   "cambio": 0.04,
+   "valor": 80.95,
+   "cambio": 0.05,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -697,8 +693,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 90.04,
-   "cambio": 0.42,
+   "valor": 90.0,
+   "cambio": 0.38,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -715,8 +711,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3649.1,
-   "cambio": -2.29,
+   "valor": 3663.5,
+   "cambio": -1.9,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -724,8 +720,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.43,
-   "cambio": -0.86,
+   "valor": 5.45,
+   "cambio": -0.53,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -760,8 +756,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 44887.95,
-   "cambio": 0.26,
+   "valor": 45648.03,
+   "cambio": 1.96,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }

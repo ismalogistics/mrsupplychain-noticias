@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-18T15:10:10Z",
+ "actualizado": "2026-12-18T17:39:25Z",
  "fecha": "2026-12-18",
  "titular": {
-  "es": "Viernes: Micron arrastra a los chips, el Brent llega a 90 dólares y el dólar supera los 20 pesos",
-  "en": "Friday: Micron drags chips, Brent reaches $90 and the dollar tops 20 pesos",
-  "pt": "Sexta: a Micron arrasta os chips, o Brent chega a 90 dólares e o dólar passa de 20 pesos"
+  "es": "Mediodía: Wall Street amplía su rebote, el IPC sube 1.5% y el dólar sigue arriba de 20 pesos",
+  "en": "Midday: Wall Street extends its rebound, the IPC rises 1.5% and the dollar stays above 20 pesos",
+  "pt": "Meio-dia: Wall Street amplia a recuperação, o IPC sobe 1,5% e o dólar segue acima de 20 pesos"
  },
  "items": [
   {
    "id": "semis",
-   "dir": "down",
+   "dir": "mixed",
    "calor": 3,
    "mx": false,
    "latam": false,
@@ -17,31 +17,31 @@
    "en": "Semiconductors and electronics",
    "pt": "Semicondutores e eletrônica",
    "titular": {
-    "es": "Micron cae 10% pese a ventas récord: advierte sobre factores que afectan su demanda; SK Hynix baja 6%",
-    "en": "Micron falls 10% despite record sales: it warns of factors affecting demand; SK Hynix falls 6%",
-    "pt": "A Micron cai 10% apesar de vendas recordes: alerta para fatores que afetam a demanda; a SK Hynix cai 6%"
+    "es": "Micron recorta su caída a 7.6% y los chips se recuperan; Nvidia sube 1.4%",
+    "en": "Micron trims its loss to 7.6% and chips recover; Nvidia rises 1.4%",
+    "pt": "A Micron reduz a queda para 7,6% e os chips se recuperam; a Nvidia sobe 1,4%"
    },
    "x": {
-    "es": "A las 9:07 CDMX Micron bajaba 10.0% y el índice de semiconductores 2.9%. Micron reportó ventas de 63,610 millones de dólares, arriba de lo esperado, pero su director, Sanjay Mehrotra, habló de \"ciertos factores que afectan\" la perspectiva de demanda, como los controles de exportación y el financiamiento de centros de datos, con más impacto en NAND que en DRAM, según TIKR. SK Hynix cayó 6%.",
-    "en": "At 10:07 a.m. ET Micron was down 10.0% and the semiconductor index 2.9%. Micron reported sales of $63.61 billion, above expectations, but CEO Sanjay Mehrotra spoke of \"certain factors impacting\" the demand outlook, such as export controls and data-center financing, with a bigger impact on NAND than on DRAM, according to TIKR. SK Hynix fell 6%.",
-    "pt": "Às 9h07 (Cidade do México) a Micron caía 10,0% e o índice de semicondutores 2,9%. A Micron informou vendas de 63,61 bilhões de dólares, acima do esperado, mas o CEO Sanjay Mehrotra falou de \"certos fatores que afetam\" a perspectiva de demanda, como os controles de exportação e o financiamento de data centers, com mais impacto em NAND do que em DRAM, segundo a TIKR. A SK Hynix caiu 6%."
+    "es": "A las 11:37 CDMX Micron bajaba 7.63%, después de caer 10% en la apertura, y el índice de semiconductores estaba casi sin cambio (−0.08%): Nvidia subía 1.4%, AMD 1.1% y Broadcom 0.9%. Micron superó las estimaciones, pero advirtió sobre los controles de exportación, la debilidad en China y regulaciones más estrictas para centros de datos, según Reuters.",
+    "en": "At 12:37 p.m. ET Micron was down 7.63%, after falling 10% at the open, and the semiconductor index was almost unchanged (−0.08%): Nvidia rose 1.4%, AMD 1.1% and Broadcom 0.9%. Micron beat estimates but warned about export controls, weakness in China and stricter data-center regulation, according to Reuters.",
+    "pt": "Às 11h37 (Cidade do México) a Micron caía 7,63%, depois de cair 10% na abertura, e o índice de semicondutores estava quase estável (−0,08%): a Nvidia subia 1,4%, a AMD 1,1% e a Broadcom 0,9%. A Micron superou as estimativas, mas advertiu sobre os controles de exportação, a fraqueza na China e regulações mais rígidas para data centers, segundo a Reuters."
    },
    "scm": {
-    "es": "Si compras memoria, negocia por separado: la NAND podría tener más holgura en el primer trimestre, mientras la DRAM sigue escasa.",
-    "en": "If you buy memory, negotiate separately: NAND could have more slack in the first quarter, while DRAM remains tight.",
-    "pt": "Se você compra memória, negocie separadamente: a NAND pode ter mais folga no primeiro trimestre, enquanto a DRAM segue escassa."
+    "es": "Si compras memoria, negocia NAND y DRAM por separado: la advertencia de Micron apunta a más holgura en NAND.",
+    "en": "If you buy memory, negotiate NAND and DRAM separately: Micron’s warning points to more slack in NAND.",
+    "pt": "Se você compra memória, negocie NAND e DRAM separadamente: o alerta da Micron aponta mais folga em NAND."
    },
    "fuentes": [
+    {
+     "t": "Reuters: Wall Street sube con las grandes tecnológicas y los bancos, que compensan la advertencia de Micron (18 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html"
+    },
     {
      "t": "TIKR: SK Hynix cae 6% después de que Micron advirtió sobre factores que afectan su perspectiva de demanda (18 dic 2026)",
      "u": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-sinks-6-micron-145725803.html"
     },
     {
-     "t": "Investor's Business Daily: el Dow sube antes de una encuesta de inflación; Micron se desploma tras su reporte (18 dic 2026)",
-     "u": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-rises.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (18 dic 2026, 08:47–09:08 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (18 dic 2026, 11:00–11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -49,21 +49,21 @@
   {
    "id": "energia",
    "dir": "up",
-   "calor": 3,
+   "calor": 2,
    "mx": true,
    "latam": true,
    "es": "Energía y combustibles",
    "en": "Energy and fuels",
    "pt": "Energia e combustíveis",
    "titular": {
-    "es": "El Brent llega a 90 dólares y va camino de ganar más de 6% en la semana por los ataques a petroleros",
-    "en": "Brent reaches $90 and is on track to gain more than 6% this week on tanker attacks",
-    "pt": "O Brent chega a 90 dólares e caminha para ganhar mais de 6% na semana pelos ataques a petroleiros"
+    "es": "El Brent se mantiene en 90 dólares y la energía sube 2.4% en el S&P 500",
+    "en": "Brent holds at $90 and energy rises 2.4% in the S&P 500",
+    "pt": "O Brent se mantém em 90 dólares e a energia sobe 2,4% no S&P 500"
    },
    "x": {
-    "es": "A las 8:57 CDMX el Brent de febrero subía 0.42% a 90.04 dólares, el WTI estaba en 80.94 y el diésel en futuros bajaba 0.66% a 3.33 dólares por galón. El Brent va camino de ganar más de 6% en la semana; JPMorgan señaló que las exportaciones de crudo de la región van 10% arriba de su nivel previo a la guerra, y refinadores de China e India retrasan sus contratos de 2027, según Reuters.",
-    "en": "At 9:57 a.m. ET February Brent was up 0.42% at $90.04, WTI stood at $80.94 and diesel futures were down 0.66% at $3.33 a gallon. Brent is on track to gain more than 6% this week; JPMorgan noted that the region’s crude exports are running 10% above pre-war levels, and refiners in China and India are delaying their 2027 contracts, according to Reuters.",
-    "pt": "Às 8h57 (Cidade do México) o Brent de fevereiro subia 0,42% para 90,04 dólares, o WTI estava em 80,94 e o diesel em futuros caía 0,66% para 3,33 dólares por galão. O Brent caminha para ganhar mais de 6% na semana; o JPMorgan apontou que as exportações de petróleo da região estão 10% acima do nível anterior à guerra, e refinarias da China e da Índia atrasam seus contratos de 2027, segundo a Reuters."
+    "es": "A las 11:27 CDMX el Brent de febrero subía 0.38% a 90.00 dólares, el WTI estaba en 80.95 y el diésel en futuros en 3.35 dólares por galón, casi sin cambio. Las acciones de energía del S&P 500 subían 2.4%, según Reuters. El Brent va camino de ganar más de 6% en la semana.",
+    "en": "At 12:27 p.m. ET February Brent was up 0.38% at $90.00, WTI stood at $80.95 and diesel futures at $3.35 a gallon, almost unchanged. S&P 500 energy stocks rose 2.4%, according to Reuters. Brent is on track to gain more than 6% this week.",
+    "pt": "Às 11h27 (Cidade do México) o Brent de fevereiro subia 0,38% para 90,00 dólares, o WTI estava em 80,95 e o diesel em futuros em 3,35 dólares por galão, quase estável. As ações de energia do S&P 500 subiam 2,4%, segundo a Reuters. O Brent caminha para ganhar mais de 6% na semana."
    },
    "scm": {
     "es": "Mantén la cláusula de revisión en el recargo de combustible de enero y revisa las cláusulas de fuerza mayor de tus contratos de flete.",
@@ -76,14 +76,18 @@
      "u": "https://finance.yahoo.com/energy/articles/oil-heads-5-weekly-gain-043244612.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (18 dic 2026, 08:47–09:08 CDMX)",
+     "t": "Reuters: Wall Street sube con las grandes tecnológicas y los bancos, que compensan la advertencia de Micron (18 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (18 dic 2026, 11:00–11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
    "id": "mineria",
-   "dir": "down",
+   "dir": "mixed",
    "calor": 2,
    "mx": true,
    "latam": true,
@@ -91,30 +95,30 @@
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "El oro cae 2.3% y la plata 2.8% con el dólar al alza; el cobre cede 0.9%",
-    "en": "Gold falls 2.3% and silver 2.8% as the dollar rises; copper eases 0.9%",
-    "pt": "O ouro cai 2,3% e a prata 2,8% com o dólar em alta; o cobre cede 0,9%"
+    "es": "El oro baja 1.9% con el dólar fuerte, pero Grupo México sube 2.7%",
+    "en": "Gold falls 1.9% on the strong dollar, but Grupo México rises 2.7%",
+    "pt": "O ouro cai 1,9% com o dólar forte, mas o Grupo México sobe 2,7%"
    },
    "x": {
-    "es": "A las 8:57 CDMX el oro bajaba 2.29% a 3,649.10 dólares, la plata 2.83% a 42.49 y el cobre 0.86% a 5.43 dólares por libra, con el índice dólar al alza (+0.31%). En la BMV, Grupo México bajaba 0.21% (8:47 CDMX).",
-    "en": "At 9:57 a.m. ET gold was down 2.29% at $3,649.10, silver 2.83% at $42.49 and copper 0.86% at $5.43 per pound, with the dollar index rising (+0.31%). On the Mexican exchange, Grupo México was down 0.21% (9:47 a.m. ET).",
-    "pt": "Às 8h57 (Cidade do México) o ouro caía 2,29% para 3.649,10 dólares, a prata 2,83% para 42,49 e o cobre 0,86% para 5,43 dólares por libra, com o índice do dólar em alta (+0,31%). Na bolsa mexicana, o Grupo México caía 0,21% (8h47)."
+    "es": "A las 11:27 CDMX el oro bajaba 1.90% a 3,663.50 dólares, la plata 1.81% y el cobre 0.53% a 5.45 dólares por libra. En la BMV, Grupo México subía 2.69% (11:17 CDMX), con el rebote de la bolsa.",
+    "en": "At 12:27 p.m. ET gold was down 1.90% at $3,663.50, silver 1.81% and copper 0.53% at $5.45 per pound. On the Mexican exchange, Grupo México was up 2.69% (12:17 p.m. ET), with the market rebound.",
+    "pt": "Às 11h27 (Cidade do México) o ouro caía 1,90% para 3.663,50 dólares, a prata 1,81% e o cobre 0,53% para 5,45 dólares por libra. Na bolsa mexicana, o Grupo México subia 2,69% (11h17), com a recuperação da bolsa."
    },
    "scm": {
-    "es": "El cobre cede tras su alza del jueves: aprovecha la baja para cotizar cable y motores del primer trimestre.",
-    "en": "Copper eases after Thursday’s rise: use the dip to get first-quarter quotes for cable and motors.",
-    "pt": "O cobre cede após a alta de quinta: aproveite a queda para cotar cabos e motores do primeiro trimestre."
+    "es": "El cobre cede: aprovecha la baja para cotizar cable y motores del primer trimestre.",
+    "en": "Copper eases: use the dip to get first-quarter quotes for cable and motors.",
+    "pt": "O cobre cede: aproveite a queda para cotar cabos e motores do primeiro trimestre."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (18 dic 2026, 08:47–09:08 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (18 dic 2026, 11:00–11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
    "id": "retail",
-   "dir": "down",
+   "dir": "mixed",
    "calor": 2,
    "mx": false,
    "latam": false,
@@ -122,31 +126,35 @@
    "en": "Retail and last mile",
    "pt": "Varejo e última milha",
    "titular": {
-    "es": "Nike cae 4.7%: sus ventas bajan 11% y China registra su peor caída desde que la reporta por separado",
-    "en": "Nike falls 4.7%: sales drop 11% and China posts its worst decline since it began reporting it separately",
-    "pt": "A Nike cai 4,7%: as vendas caem 11% e a China registra a pior queda desde que é reportada separadamente"
+    "es": "La confianza del consumidor llega a su nivel más alto en 10 meses; Nike baja 4%",
+    "en": "Consumer sentiment hits a 10-month high; Nike falls 4%",
+    "pt": "A confiança do consumidor chega ao maior nível em 10 meses; a Nike cai 4%"
    },
    "x": {
-    "es": "Nike reportó ventas de 11,000 millones de dólares, 11% menos que hace un año y ligeramente por debajo de lo esperado, con caídas en todas las regiones, según Yahoo Finance; en China tuvo su mayor caída desde que reporta la región por separado, según Reuters. A las 9:07 CDMX bajaba 4.65%.",
-    "en": "Nike reported revenue of $11 billion, down 11% from a year earlier and slightly below expectations, with declines in all regions, according to Yahoo Finance; in China it posted its steepest drop since it began breaking out the region, according to Reuters. At 10:07 a.m. ET it was down 4.65%.",
-    "pt": "A Nike informou receita de 11 bilhões de dólares, 11% menos que um ano antes e um pouco abaixo do esperado, com quedas em todas as regiões, segundo o Yahoo Finance; na China teve a maior queda desde que reporta a região separadamente, segundo a Reuters. Às 9h07 (Cidade do México) caía 4,65%."
+    "es": "La confianza del consumidor de la Universidad de Michigan subió en diciembre a su nivel más alto en 10 meses, con un optimismo \"tentativo\", según Yahoo Finance. Amazon subía 2.4% y Tesla 4%, según Reuters, mientras Nike bajaba 3.97% (11:37 CDMX) tras reportar ventas 11% menores.",
+    "en": "The University of Michigan consumer sentiment index rose in December to a 10-month high, with \"tentative\" optimism, according to Yahoo Finance. Amazon rose 2.4% and Tesla 4%, according to Reuters, while Nike fell 3.97% (12:37 p.m. ET) after reporting 11% lower sales.",
+    "pt": "A confiança do consumidor da Universidade de Michigan subiu em dezembro ao maior nível em 10 meses, com otimismo \"tentativo\", segundo o Yahoo Finance. A Amazon subia 2,4% e a Tesla 4%, segundo a Reuters, enquanto a Nike caía 3,97% (11h37) após informar vendas 11% menores."
    },
    "scm": {
-    "es": "Si fabricas o surtes calzado y ropa deportiva, prevé pedidos más bajos y menos descuentos en el primer trimestre: Nike prioriza la calidad de sus ventas sobre el volumen.",
-    "en": "If you make or supply footwear and sportswear, plan for lower orders and fewer discounts in the first quarter: Nike prioritizes quality of revenue over volume.",
-    "pt": "Se você fabrica ou fornece calçados e roupas esportivas, preveja pedidos menores e menos descontos no primeiro trimestre: a Nike prioriza a qualidade da receita sobre o volume."
+    "es": "El consumo de EE. UU. muestra más confianza antes de las fiestas: mantén tus pronósticos de enero, pero revisa por categoría (la ropa deportiva sigue débil).",
+    "en": "US consumers show more confidence ahead of the holidays: keep your January forecasts, but review by category (sportswear remains weak).",
+    "pt": "O consumidor dos EUA mostra mais confiança antes das festas: mantenha suas previsões de janeiro, mas revise por categoria (roupas esportivas seguem fracas)."
    },
    "fuentes": [
+    {
+     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq suben después del reporte de Micron (18 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+    },
+    {
+     "t": "Reuters: Wall Street sube con las grandes tecnológicas y los bancos, que compensan la advertencia de Micron (18 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html"
+    },
     {
      "t": "Yahoo Finance: Nike reporta resultados del segundo trimestre por debajo de lo esperado (18 dic 2026)",
      "u": "https://finance.yahoo.com/markets/stocks/article/nike-posts-weaker-than-expected-q2-earnings-reiterates-outlook-as-stock-sinks-further-214309759.html"
     },
     {
-     "t": "Reuters: los futuros de EE. UU. bajan tras el rally de los chips; Micron y Nike caen después de sus resultados (18 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (18 dic 2026, 08:47–09:08 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (18 dic 2026, 11:00–11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -196,14 +204,14 @@
    "en": "Foreign trade",
    "pt": "Comércio exterior",
    "titular": {
-    "es": "El dólar sube y supera los 20 pesos; Banxico confirma el FIX de 19.9257 para el lunes",
-    "en": "The dollar rises above 20 pesos; Banxico confirms the 19.9257 FIX for Monday",
-    "pt": "O dólar sobe e passa de 20 pesos; o Banxico confirma o FIX de 19,9257 para segunda"
+    "es": "El dólar sube a 20.07 pesos; la Fed de Nueva York apunta a una política más restrictiva",
+    "en": "The dollar rises to 20.07 pesos; the New York Fed points to tighter policy",
+    "pt": "O dólar sobe para 20,07 pesos; o Fed de Nova York aponta uma política mais restritiva"
    },
    "x": {
-    "es": "A las 9:07 CDMX el dólar subía 0.69% a 20.04 pesos, el euro bajaba 0.50% a 1.0677 dólares y el yen se debilitaba 0.16%, con el índice dólar al alza (+0.31%). Banxico confirmó que el FIX determinado el jueves fue de 19.9257, que regirá el lunes 21; hoy rige el de 19.9660. El Banco de Japón subió su tasa a 1.50%.",
-    "en": "At 10:07 a.m. ET the dollar was up 0.69% at 20.04 pesos, the euro was down 0.50% at $1.0677 and the yen weakened 0.16%, with the dollar index rising (+0.31%). Banxico confirmed that the FIX determined on Thursday was 19.9257, which will apply on Monday the 21st; today the 19.9660 one applies. The Bank of Japan raised its rate to 1.50%.",
-    "pt": "Às 9h07 (Cidade do México) o dólar subia 0,69% para 20,04 pesos, o euro caía 0,50% para 1,0677 dólar e o iene enfraquecia 0,16%, com o índice do dólar em alta (+0,31%). O Banxico confirmou que o FIX determinado na quinta foi de 19,9257, que valerá na segunda 21; hoje vale o de 19,9660. O Banco do Japão elevou a taxa para 1,50%."
+    "es": "A las 11:37 CDMX el dólar subía 0.84% a 20.07 pesos y el euro bajaba 0.44% a 1.0684 dólares, con el índice dólar cerca de su nivel más alto desde principios de 2025, según Yahoo Finance. John Williams, presidente de la Fed de Nueva York, dijo que los cambios en la inflación apuntan a la necesidad de una política más restrictiva, según Reuters. Hoy rige el FIX de 19.9660 y el lunes el de 19.9257.",
+    "en": "At 12:37 p.m. ET the dollar was up 0.84% at 20.07 pesos and the euro was down 0.44% at $1.0684, with the dollar index near its highest since early 2025, according to Yahoo Finance. New York Fed President John Williams said changing inflation drivers point to the need for tighter policy, according to Reuters. Today the 19.9660 FIX applies and on Monday the 19.9257 one.",
+    "pt": "Às 11h37 (Cidade do México) o dólar subia 0,84% para 20,07 pesos e o euro caía 0,44% para 1,0684 dólar, com o índice do dólar perto do maior nível desde o início de 2025, segundo o Yahoo Finance. John Williams, presidente do Fed de Nova York, disse que as mudanças na inflação apontam para a necessidade de uma política mais restritiva, segundo a Reuters. Hoje vale o FIX de 19,9660 e na segunda o de 19,9257."
    },
    "scm": {
     "es": "Pospón al lunes los pagos en dólares que no sean urgentes (FIX de 19.9257) y evita comprar dólares hoy en el mercado, arriba de 20.",
@@ -212,15 +220,19 @@
    },
    "fuentes": [
     {
+     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq suben después del reporte de Micron (18 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+    },
+    {
+     "t": "Reuters: Wall Street sube con las grandes tecnológicas y los bancos, que compensan la advertencia de Micron (18 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html"
+    },
+    {
      "t": "Banco de México: tipo de cambio para solventar obligaciones; FIX del 17 dic 2026 en 19.9257",
      "u": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp"
     },
     {
-     "t": "BabyPips: el Banco de Japón sube su tasa a 1.50%; Ueda no da pistas sobre nuevas alzas (18 dic 2026)",
-     "u": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (18 dic 2026, 08:47–09:08 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (18 dic 2026, 11:00–11:37 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
