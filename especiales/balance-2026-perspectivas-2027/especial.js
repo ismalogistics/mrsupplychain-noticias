@@ -107,7 +107,7 @@ const X=[
  p:'De acuerdo con Gartner, el 59% de las organizaciones de cadena de suministro espera recuperar su inversión en IA en menos de un año, el 62% trabaja en casos aislados y apenas el 17% tiene un enfoque de transformación. Además, el 55% prevé contratar menos perfiles de nivel inicial. Con el capital caro, se financia lo inmediato, no lo estructural.',
  s:'El mayor riesgo de 2027 no es rezagarse en IA, sino quedarse sin la cantera de planeadores capaces de supervisarla.'}
 ];
-document.getElementById('cx').innerHTML=X.map((x,i)=>`<article class="cross"><div class="n">${i+1}</div><h3>${x.t}</h3><ul class="chain">${x.c.map(v=>`<li>${v}</li>`).join('')}</ul><div class="viz">${document.getElementById('viz'+(i+1)).innerHTML}</div><p>${x.p}</p><div class="so"><b>Lo que significa para la cadena</b><p>${x.s}</p></div></article>`).join('');
+document.getElementById('cx').innerHTML=X.map((x,i)=>`<article class="cross"><div class="pg">${[0,1,2,3,4,5,6].map(j=>`<i class="${j<i?'d':j==i?'on':''}"></i>`).join('')}</div><div class="ch"><div class="n">${i+1}</div><h3>${x.t}</h3></div><ul class="chain">${x.c.map(v=>`<li>${v}</li>`).join('')}</ul><div class="viz">${document.getElementById('viz'+(i+1)).innerHTML}</div><p>${x.p}</p><div class="so"><b>Lo que significa para la cadena</b><p>${x.s}</p></div></article>`).join('');
 
 const S=[
 ['OMC, Global Trade Outlook and Statistics, actualización de octubre de 2026','https://www.wto.org/english/res_e/publications_e/global-trade-outlook-and-statistics_e.htm'],
