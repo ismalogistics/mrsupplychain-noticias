@@ -1,184 +1,214 @@
 {
- "actualizado": "2026-12-21T17:42:07Z",
- "momento": "mediodia",
+ "actualizado": "2026-12-21T21:18:40Z",
+ "momento": "cierre",
  "briefs": {
   "global": {
-   "id": "2026-12-21-mediodia-global",
+   "id": "2026-12-21-cierre-global",
    "fecha": "2026-12-21",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "global",
-   "hora": "11:42 CDMX",
+   "hora": "15:20 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "Wall Street sube 0.5% con Microsoft y Alphabet, pero los fabricantes de equipo para chips caen hasta 5% por la nueva ley de exportaciones",
+    "titular": "Wall Street sube por cuarto día: el S&P 500 gana 0.7% pese a la caída del equipo para chips; el Brent cierra en 90.61 dólares",
     "esencial": [
-     "A las 11:38 CDMX el S&P 500 subía 0.51%, el Dow 0.40% y el Nasdaq 0.32%; el índice de semiconductores bajaba 1.90%, con KLA −5.4%, Applied Materials −4.8% y Lam Research −4.7%.",
-     "El Senado de EE. UU. aprobó el domingo, por unanimidad, endurecer los controles de exportación de chips avanzados y equipo de fabricación a China; la Cámara de Representantes lo discutirá por vía rápida, según Yahoo Finance.",
-     "Para supply chain: el Treasury a 10 años se mantiene arriba de 5% y el Brent borra su alza de la mañana (89.96 dólares); revisa el costo de financiar inventario en dólares."
+     "El S&P 500 cerró con +0.66% en 7,349.16, el Nasdaq con +0.52% y el Dow con +0.45%, su cuarto día de alzas, según Yahoo Finance.",
+     "Los fabricantes de equipo para chips cerraron a la baja (KLA −3.8%, Applied Materials −3.2%, Lam Research −3.1%) después de que el Senado aprobó endurecer los controles de exportación de chips a China.",
+     "Para supply chain: el Brent cerró en 90.61 dólares (+0.66%) y el Treasury a 10 años quedó en 5%; mantén la cláusula de revisión en los recargos de combustible y revisa el costo de financiar inventario."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, el S&P 500 subía 0.3%, los chips bajaban 2.6% y el Treasury a 10 años superaba 5% por primera vez en dos semanas."
+      "t": "Qué pasó",
+      "x": "El S&P 500 cerró con +0.66% en 7,349.16, el Nasdaq con +0.52% en 25,017.28 y el Dow con +0.45% en 49,799.83. Alphabet ganó 2.7%, Amazon 2.0% y Microsoft 1.5%, mientras KLA perdió 3.8%, Applied Materials 3.2% y Lam Research 3.1%; el índice de semiconductores cerró con −0.67%. El VIX bajó 2.7% a 16.93."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:38 CDMX el S&P 500 subía 0.51% a 7,338.31, el Dow 0.40% a 49,770.81 y el Nasdaq 0.32% a 24,967.57. Microsoft ganaba 2.1%, Alphabet 2.9% y Amazon 1.4%; Nvidia subía 0.4%, mientras AMD bajaba 2.6% y Micron 1.2%. En Europa, el Euro Stoxx 50 cerró con +0.65% y el DAX con +1.26%."
+      "t": "Por qué",
+      "x": "El mercado pasó por alto el impulso a los controles de exportación de chips: el Senado aprobó el paquete el domingo y la Cámara de Representantes lo discutirá por vía rápida, según Yahoo Finance. El Brent cerró en 90.61 dólares (+0.66%) y el WTI de febrero en 81.64 (+0.95 dólares), por los ataques en Medio Oriente, aunque Goldman Sachs y Bank of America prevén un Brent cercano a 80 dólares en 2027, según Reuters. El Treasury a 10 años llegó a 5%."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "La caída se concentró en los fabricantes de equipo para chips (KLA, Applied Materials y Lam Research), los más expuestos a la nueva ley, que limita la venta a China de chips de IA y de maquinaria para fabricarlos, según FX Leaders. China acusó a EE. UU. de \"abusar de los controles de exportación\" y prometió responder, según Yahoo Finance."
+      "t": "Qué se espera",
+      "x": "La sesión nocturna de Nasdaq empieza hoy a las 20:00 CDMX. Mañana martes 22 se publica el índice manufacturero de la Fed de Richmond; el miércoles 23, el PIB final del tercer trimestre y el PCE de noviembre de EE. UU. El jueves 24 Wall Street cierra temprano y el viernes 25 cierran los mercados de EE. UU. y Europa."
      }
     ],
-    "scm": "Si compras electrónica o componentes con contenido chino, pregunta a tus proveedores cómo les afectaría la nueva ley y si tienen fuentes alternas; mantén el colchón de inventario en piezas críticas."
+    "scm": "Con el petróleo cerca de 91 dólares y la semana corta por Navidad, adelanta a mañana y al miércoles los pedidos y embarques, y pide a tus proveedores de electrónica un plan ante la nueva ley de exportaciones."
    },
    "en": {
-    "titular": "Wall Street rises 0.5% on Microsoft and Alphabet, but chip-equipment makers fall up to 5% on the new export bill",
+    "titular": "Wall Street rises for a fourth day: the S&P 500 gains 0.7% despite the drop in chip equipment; Brent settles at $90.61",
     "esencial": [
-     "At 12:38 p.m. ET the S&P 500 was up 0.51%, the Dow 0.40% and the Nasdaq 0.32%; the semiconductor index was down 1.90%, with KLA −5.4%, Applied Materials −4.8% and Lam Research −4.7%.",
-     "The US Senate unanimously approved on Sunday tighter export controls on advanced chips and manufacturing equipment to China; the House will take it up on an expedited basis, according to Yahoo Finance.",
-     "For supply chain: the 10-year Treasury yield stays above 5% and Brent erases its morning gain ($89.96); review the cost of financing inventory in dollars."
+     "The S&P 500 closed +0.66% at 7,349.16, the Nasdaq +0.52% and the Dow +0.45%, their fourth day of gains, according to Yahoo Finance.",
+     "Chip-equipment makers closed lower (KLA −3.8%, Applied Materials −3.2%, Lam Research −3.1%) after the Senate approved tighter export controls on chips to China.",
+     "For supply chain: Brent settled at $90.61 (+0.66%) and the 10-year Treasury yield ended at 5%; keep the review clause in fuel surcharges and review the cost of financing inventory."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, the S&P 500 was up 0.3%, chips were down 2.6% and the 10-year Treasury yield topped 5% for the first time in two weeks."
+      "t": "What happened",
+      "x": "The S&P 500 closed +0.66% at 7,349.16, the Nasdaq +0.52% at 25,017.28 and the Dow +0.45% at 49,799.83. Alphabet gained 2.7%, Amazon 2.0% and Microsoft 1.5%, while KLA lost 3.8%, Applied Materials 3.2% and Lam Research 3.1%; the semiconductor index closed −0.67%. The VIX fell 2.7% to 16.93."
      },
      {
-      "t": "How it is going",
-      "x": "At 12:38 p.m. ET the S&P 500 was up 0.51% at 7,338.31, the Dow 0.40% at 49,770.81 and the Nasdaq 0.32% at 24,967.57. Microsoft gained 2.1%, Alphabet 2.9% and Amazon 1.4%; Nvidia rose 0.4%, while AMD fell 2.6% and Micron 1.2%. In Europe, the Euro Stoxx 50 closed +0.65% and the DAX +1.26%."
+      "t": "Why",
+      "x": "The market shrugged off the push for chip export controls: the Senate approved the package on Sunday and the House will take it up on an expedited basis, according to Yahoo Finance. Brent settled at $90.61 (+0.66%) and February WTI at $81.64 (+$0.95), on the Middle East attacks, although Goldman Sachs and Bank of America expect Brent near $80 in 2027, according to Reuters. The 10-year Treasury yield reached 5%."
      },
      {
-      "t": "What surprised",
-      "x": "The decline was concentrated in chip-equipment makers (KLA, Applied Materials and Lam Research), the most exposed to the new bill, which limits sales to China of AI chips and the machinery to make them, according to FX Leaders. China accused the US of \"abusing export controls\" and promised a response, according to Yahoo Finance."
+      "t": "What to expect",
+      "x": "The Nasdaq overnight session starts tonight at 9:00 p.m. ET. Tomorrow, Tuesday the 22nd, the Richmond Fed manufacturing index is released; on Wednesday the 23rd, final third-quarter GDP and November PCE. On Thursday the 24th Wall Street closes early and on Friday the 25th US and European markets are closed."
      }
     ],
-    "scm": "If you buy electronics or components with Chinese content, ask your suppliers how the new bill would affect them and whether they have alternative sources; keep the inventory buffer on critical parts."
+    "scm": "With oil near $91 and a week shortened by Christmas, bring orders and shipments forward to tomorrow and Wednesday, and ask your electronics suppliers for a plan under the new export bill."
    },
    "pt": {
-    "titular": "Wall Street sobe 0,5% com Microsoft e Alphabet, mas os fabricantes de equipamentos para chips caem até 5% pela nova lei de exportações",
+    "titular": "Wall Street sobe pelo quarto dia: o S&P 500 ganha 0,7% apesar da queda dos equipamentos para chips; o Brent fecha em 90,61 dólares",
     "esencial": [
-     "Às 11h38 (Cidade do México) o S&P 500 subia 0,51%, o Dow 0,40% e o Nasdaq 0,32%; o índice de semicondutores caía 1,90%, com KLA −5,4%, Applied Materials −4,8% e Lam Research −4,7%.",
-     "O Senado dos EUA aprovou no domingo, por unanimidade, endurecer os controles de exportação de chips avançados e equipamentos de fabricação para a China; a Câmara dos Representantes vai discuti-lo por via rápida, segundo o Yahoo Finance.",
-     "Para supply chain: o Treasury de 10 anos se mantém acima de 5% e o Brent apaga a alta da manhã (89,96 dólares); revise o custo de financiar estoque em dólares."
+     "O S&P 500 fechou com +0,66% em 7.349,16, o Nasdaq com +0,52% e o Dow com +0,45%, seu quarto dia de altas, segundo o Yahoo Finance.",
+     "Os fabricantes de equipamentos para chips fecharam em queda (KLA −3,8%, Applied Materials −3,2%, Lam Research −3,1%) depois que o Senado aprovou endurecer os controles de exportação de chips para a China.",
+     "Para supply chain: o Brent fechou em 90,61 dólares (+0,66%) e o Treasury de 10 anos ficou em 5%; mantenha a cláusula de revisão nas sobretaxas de combustível e revise o custo de financiar estoque."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, o S&P 500 subia 0,3%, os chips caíam 2,6% e o Treasury de 10 anos passava de 5% pela primeira vez em duas semanas."
+      "t": "O que aconteceu",
+      "x": "O S&P 500 fechou com +0,66% em 7.349,16, o Nasdaq com +0,52% em 25.017,28 e o Dow com +0,45% em 49.799,83. A Alphabet ganhou 2,7%, a Amazon 2,0% e a Microsoft 1,5%, enquanto a KLA perdeu 3,8%, a Applied Materials 3,2% e a Lam Research 3,1%; o índice de semicondutores fechou com −0,67%. O VIX caiu 2,7% para 16,93."
      },
      {
-      "t": "Como está",
-      "x": "Às 11h38 (Cidade do México) o S&P 500 subia 0,51% para 7.338,31, o Dow 0,40% para 49.770,81 e o Nasdaq 0,32% para 24.967,57. A Microsoft ganhava 2,1%, a Alphabet 2,9% e a Amazon 1,4%; a Nvidia subia 0,4%, enquanto a AMD caía 2,6% e a Micron 1,2%. Na Europa, o Euro Stoxx 50 fechou com +0,65% e o DAX com +1,26%."
+      "t": "Por quê",
+      "x": "O mercado ignorou o avanço dos controles de exportação de chips: o Senado aprovou o pacote no domingo e a Câmara dos Representantes vai discuti-lo por via rápida, segundo o Yahoo Finance. O Brent fechou em 90,61 dólares (+0,66%) e o WTI de fevereiro em 81,64 (+0,95 dólar), pelos ataques no Oriente Médio, embora o Goldman Sachs e o Bank of America prevejam o Brent perto de 80 dólares em 2027, segundo a Reuters. O Treasury de 10 anos chegou a 5%."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "A queda se concentrou nos fabricantes de equipamentos para chips (KLA, Applied Materials e Lam Research), os mais expostos à nova lei, que limita a venda à China de chips de IA e das máquinas para fabricá-los, segundo a FX Leaders. A China acusou os EUA de \"abusar dos controles de exportação\" e prometeu responder, segundo o Yahoo Finance."
+      "t": "O que esperar",
+      "x": "A sessão noturna da Nasdaq começa hoje às 20h (Cidade do México). Amanhã, terça 22, sai o índice industrial do Fed de Richmond; na quarta 23, o PIB final do terceiro trimestre e o PCE de novembro dos EUA. Na quinta 24 Wall Street fecha mais cedo e na sexta 25 os mercados dos EUA e da Europa fecham."
      }
     ],
-    "scm": "Se você compra eletrônicos ou componentes com conteúdo chinês, pergunte aos seus fornecedores como a nova lei os afetaria e se têm fontes alternativas; mantenha o colchão de estoque nas peças críticas."
+    "scm": "Com o petróleo perto de 91 dólares e a semana curta pelo Natal, antecipe para amanhã e quarta os pedidos e embarques, e peça aos seus fornecedores de eletrônicos um plano diante da nova lei de exportações."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq suben al inicio de la semana corta de Navidad (21 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq suben por cuarto día al inicio de la semana corta de Navidad (21 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html"
+    },
+    {
+     "t": "Reuters: el petróleo cierra al alza porque los ataques en Medio Oriente pesan más que el temor a un exceso de oferta (21 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-prices-rise-supply-worries-012520817.html"
+    },
+    {
+     "t": "Associated Press: cierres de futuros de energía en Nymex (21 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200020910.html"
     },
     {
      "t": "FX Leaders: el Senado de EE. UU. aprueba endurecer los controles de exportación de chips a China (21 dic 2026)",
      "u": "https://www.fxleaders.com/news/2026/12/21/nvidia-nvda-amd-tsmc-stock-face-new-china-export-risks-as-us-senate-advances-chip-control/"
     },
     {
-     "t": "Aktiencheck: Wall Street hoy; la ley de chips pesa sobre los fabricantes de equipo (21 dic 2026)",
-     "u": "https://aktiencheck.de/en/artikel/wall-street-heute-21-12-2026"
+     "t": "Newsquawk: la semana del 21 al 24 de diciembre (PCE de EE. UU., cierres por Navidad)",
+     "u": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (21 dic 2026, 11:18–11:40 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 21 dic 2026, 14:51–15:15 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-21-mediodia-latam",
+   "id": "2026-12-21-cierre-latam",
    "fecha": "2026-12-21",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "latam",
-   "hora": "11:42 CDMX",
+   "hora": "15:20 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El Ibovespa sube 1.0% y el peso chileno gana 0.5%; el TSX, casi sin cambio",
+    "titular": "El Ibovespa sube 1.5% y el real gana 0.5%; el TSX cierra con +0.5%",
     "esencial": [
-     "A las 11:25 CDMX el Ibovespa subía 1.02% a 166,741.39 puntos y, a las 11:38 CDMX, el S&P/TSX de Canadá subía 0.21% a 34,851.60.",
-     "A las 11:38 CDMX el dólar bajaba 0.53% a 1,003.75 pesos chilenos, 0.06% a 5.67 reales y 0.05% a 3,425.92 pesos colombianos.",
-     "Para supply chain: el cobre sube 0.4% a 5.47 dólares por libra y el Brent está en 89.96 dólares; mantén la cláusula de revisión en los fletes."
+     "A las 15:00 CDMX el Ibovespa subía 1.50% a 167,534.53 puntos (cifra preliminar) y el S&P/TSX de Canadá cerró con +0.51% en 34,956.56.",
+     "El dólar bajaba 0.51% a 5.65 reales (15:15 CDMX), 0.46% a 1,004.43 pesos chilenos (14:51 CDMX) y estaba casi sin cambio en 3,427.17 pesos colombianos (15:04 CDMX).",
+     "Para supply chain: el cobre sube 0.8% a 5.49 dólares por libra y el Brent cerró en 90.61 dólares; mantén la cláusula de revisión en los fletes."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, el Ibovespa subía 0.6%, el petróleo subía más de 1% y los metales preciosos bajaban."
+      "t": "Qué pasó",
+      "x": "A las 15:00 CDMX el Ibovespa estaba en 167,534.53 (+1.50%, cifra preliminar) y el S&P/TSX cerró en 34,956.56 (+0.51%), después de operar a la baja a media mañana, según MT Newswires."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:25 CDMX el Ibovespa estaba en 166,741.39 (+1.02%) y, a las 11:38 CDMX, el S&P/TSX en 34,851.60 (+0.21%), presionado por las acciones de salud y metales básicos, según MT Newswires. El dólar bajaba 0.53% a 1,003.75 pesos chilenos, 0.06% a 5.67 reales y 0.05% a 3,425.92 pesos colombianos."
+      "t": "Monedas",
+      "x": "El dólar bajaba 0.51% a 5.65 reales (15:15 CDMX), 0.46% a 1,004.43 pesos chilenos (14:51 CDMX) y estaba casi sin cambio (−0.01%) en 3,427.17 pesos colombianos (15:04 CDMX). El peso mexicano ganó 0.9%."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "El Ibovespa amplió su alza de la apertura y el peso chileno se acercó a 1,000 por dólar. El oro bajaba 1.10% y la plata 2.12%, mientras el cobre subía 0.44% (11:28 CDMX)."
+      "t": "Por qué",
+      "x": "El alza de Wall Street, el cobre (+0.81%, 15:04 CDMX) y el petróleo (Brent +0.66%) apoyaron a las bolsas de la región, mientras el oro bajó 1.14% y la plata 2.06% (15:05 CDMX)."
+     },
+     {
+      "t": "Qué se espera",
+      "x": "El jueves 24 la bolsa de Brasil no opera por Nochebuena y el viernes 25 cierran los mercados de la región por Navidad; el miércoles 23 salen el PIB y el PCE de EE. UU."
      }
     ],
-    "scm": "El Brent borró su alza de la mañana, pero sigue cerca de 90 dólares: mantén la cláusula de revisión en los fletes. Los pagos en pesos chilenos cuestan hoy algo más en dólares."
+    "scm": "El petróleo sigue cerca de 91 dólares: mantén la cláusula de revisión en los fletes. Si pagas en reales, el real más fuerte encarece hoy esos pagos en dólares."
    },
    "en": {
-    "titular": "The Ibovespa rises 1.0% and the Chilean peso gains 0.5%; the TSX is almost unchanged",
+    "titular": "The Ibovespa rises 1.5% and the real gains 0.5%; the TSX closes +0.5%",
     "esencial": [
-     "At 12:25 p.m. ET the Ibovespa was up 1.02% at 166,741.39 points and, at 12:38 p.m. ET, Canada’s S&P/TSX was up 0.21% at 34,851.60.",
-     "At 12:38 p.m. ET the dollar was down 0.53% at 1,003.75 Chilean pesos, 0.06% at 5.67 reais and 0.05% at 3,425.92 Colombian pesos.",
-     "For supply chain: copper rises 0.4% to $5.47 per pound and Brent stands at $89.96; keep the review clause in freight rates."
+     "At 4:00 p.m. ET the Ibovespa was up 1.50% at 167,534.53 points (preliminary figure) and Canada’s S&P/TSX closed +0.51% at 34,956.56.",
+     "The dollar was down 0.51% at 5.65 reais (4:15 p.m. ET), 0.46% at 1,004.43 Chilean pesos (3:51 p.m. ET) and almost unchanged at 3,427.17 Colombian pesos (4:04 p.m. ET).",
+     "For supply chain: copper rises 0.8% to $5.49 per pound and Brent settled at $90.61; keep the review clause in freight rates."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, the Ibovespa was up 0.6%, oil was up more than 1% and precious metals were falling."
+      "t": "What happened",
+      "x": "At 4:00 p.m. ET the Ibovespa stood at 167,534.53 (+1.50%, preliminary figure) and the S&P/TSX closed at 34,956.56 (+0.51%), after trading lower in mid-morning, according to MT Newswires."
      },
      {
-      "t": "How it is going",
-      "x": "At 12:25 p.m. ET the Ibovespa stood at 166,741.39 (+1.02%) and, at 12:38 p.m. ET, the S&P/TSX at 34,851.60 (+0.21%), weighed down by healthcare and base-metals shares, according to MT Newswires. The dollar fell 0.53% to 1,003.75 Chilean pesos, 0.06% to 5.67 reais and 0.05% to 3,425.92 Colombian pesos."
+      "t": "Currencies",
+      "x": "The dollar was down 0.51% at 5.65 reais (4:15 p.m. ET), 0.46% at 1,004.43 Chilean pesos (3:51 p.m. ET) and almost unchanged (−0.01%) at 3,427.17 Colombian pesos (4:04 p.m. ET). The Mexican peso gained 0.9%."
      },
      {
-      "t": "What surprised",
-      "x": "The Ibovespa extended its opening gain and the Chilean peso approached 1,000 per dollar. Gold fell 1.10% and silver 2.12%, while copper rose 0.44% (12:28 p.m. ET)."
+      "t": "Why",
+      "x": "The rise on Wall Street, copper (+0.81%, 4:04 p.m. ET) and oil (Brent +0.66%) supported the region’s stock markets, while gold fell 1.14% and silver 2.06% (4:05 p.m. ET)."
+     },
+     {
+      "t": "What to expect",
+      "x": "On Thursday the 24th Brazil’s stock exchange is closed for Christmas Eve and on Friday the 25th the region’s markets close for Christmas; US GDP and PCE are released on Wednesday the 23rd."
      }
     ],
-    "scm": "Brent erased its morning gain but stays near $90: keep the review clause in freight rates. Payments in Chilean pesos cost somewhat more in dollars today."
+    "scm": "Oil stays near $91: keep the review clause in freight rates. If you pay in reais, the stronger real makes those payments more expensive in dollars today."
    },
    "pt": {
-    "titular": "O Ibovespa sobe 1,0% e o peso chileno ganha 0,5%; o TSX, quase estável",
+    "titular": "O Ibovespa sobe 1,5% e o real ganha 0,5%; o TSX fecha com +0,5%",
     "esencial": [
-     "Às 11h25 (Cidade do México) o Ibovespa subia 1,02% para 166.741,39 pontos e, às 11h38, o S&P/TSX do Canadá subia 0,21% para 34.851,60.",
-     "Às 11h38 o dólar caía 0,53% para 1.003,75 pesos chilenos, 0,06% para R$ 5,67 e 0,05% para 3.425,92 pesos colombianos.",
-     "Para supply chain: o cobre sobe 0,4% para 5,47 dólares por libra e o Brent está em 89,96 dólares; mantenha a cláusula de revisão nos fretes."
+     "Às 15h (Cidade do México) o Ibovespa subia 1,50% para 167.534,53 pontos (dado preliminar) e o S&P/TSX do Canadá fechou com +0,51% em 34.956,56.",
+     "O dólar caía 0,51% para R$ 5,65 (15h15), 0,46% para 1.004,43 pesos chilenos (14h51) e estava quase estável em 3.427,17 pesos colombianos (15h04).",
+     "Para supply chain: o cobre sobe 0,8% para 5,49 dólares por libra e o Brent fechou em 90,61 dólares; mantenha a cláusula de revisão nos fretes."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, o Ibovespa subia 0,6%, o petróleo subia mais de 1% e os metais preciosos caíam."
+      "t": "O que aconteceu",
+      "x": "Às 15h (Cidade do México) o Ibovespa estava em 167.534,53 (+1,50%, dado preliminar) e o S&P/TSX fechou em 34.956,56 (+0,51%), depois de operar em queda no meio da manhã, segundo a MT Newswires."
      },
      {
-      "t": "Como está",
-      "x": "Às 11h25 (Cidade do México) o Ibovespa estava em 166.741,39 (+1,02%) e, às 11h38, o S&P/TSX em 34.851,60 (+0,21%), pressionado pelas ações de saúde e metais básicos, segundo a MT Newswires. O dólar caía 0,53% para 1.003,75 pesos chilenos, 0,06% para R$ 5,67 e 0,05% para 3.425,92 pesos colombianos."
+      "t": "Moedas",
+      "x": "O dólar caía 0,51% para R$ 5,65 (15h15), 0,46% para 1.004,43 pesos chilenos (14h51) e estava quase estável (−0,01%) em 3.427,17 pesos colombianos (15h04). O peso mexicano ganhou 0,9%."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O Ibovespa ampliou a alta da abertura e o peso chileno se aproximou de 1.000 por dólar. O ouro caía 1,10% e a prata 2,12%, enquanto o cobre subia 0,44% (11h28)."
+      "t": "Por quê",
+      "x": "A alta de Wall Street, do cobre (+0,81%, 15h04) e do petróleo (Brent +0,66%) apoiou as bolsas da região, enquanto o ouro caiu 1,14% e a prata 2,06% (15h05)."
+     },
+     {
+      "t": "O que esperar",
+      "x": "Na quinta 24 a bolsa do Brasil não opera pela véspera de Natal e na sexta 25 os mercados da região fecham pelo Natal; na quarta 23 saem o PIB e o PCE dos EUA."
      }
     ],
-    "scm": "O Brent apagou a alta da manhã, mas segue perto de 90 dólares: mantenha a cláusula de revisão nos fretes. Os pagamentos em pesos chilenos custam hoje um pouco mais em dólares."
+    "scm": "O petróleo segue perto de 91 dólares: mantenha a cláusula de revisão nos fretes. Se você paga em reais, o real mais forte encarece hoje esses pagamentos em dólares."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (21 dic 2026, 11:18–11:40 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 21 dic 2026, 14:51–15:15 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
      "t": "MT Newswires: el S&P/TSX opera con altibajos a media mañana (21 dic 2026)",
      "u": "https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-lower-154309173.html"
+    },
+    {
+     "t": "Reuters: el petróleo cierra al alza porque los ataques en Medio Oriente pesan más que el temor a un exceso de oferta (21 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-prices-rise-supply-worries-012520817.html"
+    },
+    {
+     "t": "Newsquawk: la semana del 21 al 24 de diciembre (PCE de EE. UU., cierres por Navidad)",
+     "u": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
     },
     {
      "t": "Mr. Supply Chain México: mapa de calor de América",
@@ -187,79 +217,80 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-21-mediodia-mexico",
+   "id": "2026-12-21-cierre-mexico",
    "fecha": "2026-12-21",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "mexico",
-   "hora": "11:42 CDMX",
+   "hora": "15:20 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El IPC baja 1.1% con Banorte y Grupo México, aunque el peso se fortalece a 19.95 por dólar",
+    "titular": "El IPC recorta su caída y cierra con −0.2%; el peso se fortalece a 19.93 por dólar",
     "esencial": [
-     "A las 11:20 CDMX el S&P/BMV IPC bajaba 1.09% a 69,079.35 puntos, con Banorte −2.5%, Grupo México −2.3% y Walmex −1.3%.",
-     "A las 11:40 CDMX el dólar bajaba 0.78% a 19.95 pesos; hoy rige el FIX de 19.9257 y mañana el de 20.0927, ya confirmado por Banxico.",
-     "Para supply chain: el peso está fuerte y el FIX de mañana es más alto; liquida hoy los pagos en dólares de la semana."
+     "El S&P/BMV IPC cerró con −0.23% en 69,678.94 puntos (cifra preliminar), después de bajar más de 1% a media sesión; Grupo México subió 1.2% y Banorte bajó 1.7%.",
+     "A las 15:15 CDMX el dólar bajaba 0.87% a 19.93 pesos; mañana martes rige el FIX de 20.0927, confirmado por Banxico.",
+     "Para supply chain: el peso cerró más fuerte que el FIX de mañana; si te quedan pagos en dólares esta semana, compara el FIX con el tipo de cambio de tu banco."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, el IPC bajaba 0.4% y el dólar caía a 19.96 pesos."
+      "t": "Qué pasó",
+      "x": "El S&P/BMV IPC cerró con −0.23% en 69,678.94 puntos (cifra preliminar). Banorte perdió 1.7%, Walmex 0.7% y América Móvil 0.5%, mientras Grupo México ganó 1.2% y Cemex 0.6%. A las 15:15 CDMX el dólar bajaba 0.87% a 19.93 pesos."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:20 CDMX el S&P/BMV IPC bajaba 1.09% a 69,079.35 puntos. Banorte perdía 2.5%, Grupo México 2.3%, Walmex 1.3% y Cemex 0.4%; América Móvil bajaba 0.4%. A las 11:40 CDMX el dólar bajaba 0.78% a 19.95 pesos."
+      "t": "Por qué",
+      "x": "La bolsa mexicana recuperó buena parte de su caída de la mañana con el alza de Wall Street y del cobre (+0.8%). El peso ganó terreno con el dólar casi sin cambio frente a las principales monedas (índice dólar −0.08%)."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "La bolsa mexicana amplió su caída aunque Wall Street sube y el peso se fortalece, después de ganar 2.4% el viernes. Banxico confirmó el FIX de 20.0927, determinado el viernes, que rige mañana martes; el de hoy es de 19.9257."
+      "t": "Qué se espera",
+      "x": "Mañana martes 22 rige el FIX de 20.0927, confirmado por Banxico; el miércoles 23 rige el FIX que se determinó hoy. El jueves 24 y el viernes 25 los mercados de EE. UU. operan con horario reducido o cierran por Navidad."
      }
     ],
-    "scm": "El dólar está en 19.95, por debajo del FIX de mañana (20.0927): liquida hoy los pagos en dólares de la semana, con el FIX de 19.9257, o compra dólares en el mercado mientras el peso esté fuerte."
+    "scm": "El peso está en 19.93, por debajo del FIX de mañana (20.0927): para los pagos de esta semana, compara el FIX con el tipo de cambio de tu banco y compra dólares en el mercado si te conviene."
    },
    "en": {
-    "titular": "The IPC falls 1.1% on Banorte and Grupo México, although the peso strengthens to 19.95 per dollar",
+    "titular": "The IPC trims its loss and closes −0.2%; the peso strengthens to 19.93 per dollar",
     "esencial": [
-     "At 11:20 a.m. Mexico City time the S&P/BMV IPC was down 1.09% at 69,079.35 points, with Banorte −2.5%, Grupo México −2.3% and Walmex −1.3%.",
-     "At 11:40 a.m. the dollar was down 0.78% at 19.95 pesos; the 19.9257 FIX applies today and the 20.0927 one tomorrow, now confirmed by Banxico.",
-     "For supply chain: the peso is strong and tomorrow’s FIX is higher; settle this week’s dollar payments today."
+     "The S&P/BMV IPC closed −0.23% at 69,678.94 points (preliminary figure), after falling more than 1% by midday; Grupo México rose 1.2% and Banorte fell 1.7%.",
+     "At 3:15 p.m. Mexico City time the dollar was down 0.87% at 19.93 pesos; the 20.0927 FIX, confirmed by Banxico, applies tomorrow, Tuesday.",
+     "For supply chain: the peso closed stronger than tomorrow’s FIX; if you still have dollar payments this week, compare the FIX with your bank’s rate."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, the IPC was down 0.4% and the dollar fell to 19.96 pesos."
+      "t": "What happened",
+      "x": "The S&P/BMV IPC closed −0.23% at 69,678.94 points (preliminary figure). Banorte lost 1.7%, Walmex 0.7% and América Móvil 0.5%, while Grupo México gained 1.2% and Cemex 0.6%. At 3:15 p.m. Mexico City time the dollar was down 0.87% at 19.93 pesos."
      },
      {
-      "t": "How it is going",
-      "x": "At 11:20 a.m. Mexico City time the S&P/BMV IPC was down 1.09% at 69,079.35 points. Banorte lost 2.5%, Grupo México 2.3%, Walmex 1.3% and Cemex 0.4%; América Móvil fell 0.4%. At 11:40 a.m. the dollar was down 0.78% at 19.95 pesos."
+      "t": "Why",
+      "x": "The Mexican stock market recovered much of its morning loss with the rise on Wall Street and in copper (+0.8%). The peso gained ground with the dollar almost unchanged against major currencies (dollar index −0.08%)."
      },
      {
-      "t": "What surprised",
-      "x": "The Mexican stock market extended its decline even as Wall Street rises and the peso strengthens, after gaining 2.4% on Friday. Banxico confirmed the 20.0927 FIX, determined on Friday, which applies tomorrow, Tuesday; today’s is 19.9257."
+      "t": "What to expect",
+      "x": "Tomorrow, Tuesday the 22nd, the 20.0927 FIX confirmed by Banxico applies; on Wednesday the 23rd, the FIX determined today. On Thursday the 24th and Friday the 25th US markets trade a shortened session or close for Christmas."
      }
     ],
-    "scm": "The dollar stands at 19.95, below tomorrow’s FIX (20.0927): settle this week’s dollar payments today, at the 19.9257 FIX, or buy dollars in the market while the peso is strong."
+    "scm": "The peso stands at 19.93, below tomorrow’s FIX (20.0927): for this week’s payments, compare the FIX with your bank’s rate and buy dollars in the market if it suits you."
    },
    "pt": {
-    "titular": "O IPC cai 1,1% com Banorte e Grupo México, embora o peso se fortaleça para 19,95 por dólar",
+    "titular": "O IPC reduz a queda e fecha com −0,2%; o peso se fortalece para 19,93 por dólar",
     "esencial": [
-     "Às 11h20 (Cidade do México) o S&P/BMV IPC caía 1,09% para 69.079,35 pontos, com Banorte −2,5%, Grupo México −2,3% e Walmex −1,3%.",
-     "Às 11h40 o dólar caía 0,78% para 19,95 pesos; hoje vale o FIX de 19,9257 e amanhã o de 20,0927, já confirmado pelo Banxico.",
-     "Para supply chain: o peso está forte e o FIX de amanhã é mais alto; liquide hoje os pagamentos em dólares da semana."
+     "O S&P/BMV IPC fechou com −0,23% em 69.678,94 pontos (dado preliminar), depois de cair mais de 1% no meio da sessão; o Grupo México subiu 1,2% e o Banorte caiu 1,7%.",
+     "Às 15h15 (Cidade do México) o dólar caía 0,87% para 19,93 pesos; amanhã, terça, vale o FIX de 20,0927, confirmado pelo Banxico.",
+     "Para supply chain: o peso fechou mais forte que o FIX de amanhã; se ainda tiver pagamentos em dólares nesta semana, compare o FIX com o câmbio do seu banco."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, o IPC caía 0,4% e o dólar recuava para 19,96 pesos."
+      "t": "O que aconteceu",
+      "x": "O S&P/BMV IPC fechou com −0,23% em 69.678,94 pontos (dado preliminar). O Banorte perdeu 1,7%, o Walmex 0,7% e a América Móvil 0,5%, enquanto o Grupo México ganhou 1,2% e a Cemex 0,6%. Às 15h15 (Cidade do México) o dólar caía 0,87% para 19,93 pesos."
      },
      {
-      "t": "Como está",
-      "x": "Às 11h20 (Cidade do México) o S&P/BMV IPC caía 1,09% para 69.079,35 pontos. O Banorte perdia 2,5%, o Grupo México 2,3%, o Walmex 1,3% e a Cemex 0,4%; a América Móvil caía 0,4%. Às 11h40 o dólar caía 0,78% para 19,95 pesos."
+      "t": "Por quê",
+      "x": "A bolsa mexicana recuperou boa parte da queda da manhã com a alta de Wall Street e do cobre (+0,8%). O peso ganhou terreno com o dólar quase estável frente às principais moedas (índice do dólar −0,08%)."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "A bolsa mexicana ampliou a queda embora Wall Street suba e o peso se fortaleça, depois de ganhar 2,4% na sexta. O Banxico confirmou o FIX de 20,0927, determinado na sexta, que vale amanhã, terça; o de hoje é de 19,9257."
+      "t": "O que esperar",
+      "x": "Amanhã, terça 22, vale o FIX de 20,0927, confirmado pelo Banxico; na quarta 23, o FIX determinado hoje. Na quinta 24 e na sexta 25 os mercados dos EUA operam em horário reduzido ou fecham pelo Natal."
      }
     ],
-    "scm": "O dólar está em 19,95, abaixo do FIX de amanhã (20,0927): liquide hoje os pagamentos em dólares da semana, com o FIX de 19,9257, ou compre dólares no mercado enquanto o peso estiver forte."
+    "scm": "O peso está em 19,93, abaixo do FIX de amanhã (20,0927): para os pagamentos desta semana, compare o FIX com o câmbio do seu banco e compre dólares no mercado se for conveniente."
    },
    "fuentes": [
     {
@@ -275,11 +306,11 @@
      "u": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp"
     },
     {
-     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq suben al inicio de la semana corta de Navidad (21 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq suben por cuarto día al inicio de la semana corta de Navidad (21 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (21 dic 2026, 11:18–11:40 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 21 dic 2026, 14:51–15:15 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -287,8 +318,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "Wall Street sube 0.5%, pero el equipo para chips cae hasta 5% por la ley de exportaciones; el IPC baja 1.1% y el peso se fortalece a 19.95",
-   "resumen": "A media sesión el S&P 500 subía 0.51%, el Dow 0.40% y el Nasdaq 0.32%, con Microsoft y Alphabet al alza, mientras KLA, Applied Materials y Lam Research caían entre 4.7% y 5.4% después de que el Senado aprobó endurecer los controles de exportación de chips a China. El Treasury a 10 años sigue arriba de 5% y el Brent está en 89.96 dólares. En México el IPC bajaba 1.1% y el dólar estaba en 19.95 pesos; Banxico confirmó el FIX de 20.0927 que rige mañana.",
+   "titular": "Wall Street sube por cuarto día pese a la caída del equipo para chips; el Brent cierra en 90.61 dólares y el peso se fortalece a 19.93",
+   "resumen": "El S&P 500 cerró con +0.66%, el Nasdaq con +0.52% y el Dow con +0.45%, su cuarto día de alzas, aunque KLA, Applied Materials y Lam Research bajaron más de 3% por la ley de controles de exportación de chips a China que aprobó el Senado. El Brent cerró en 90.61 dólares y el Treasury a 10 años en 5%. En México el IPC recortó su caída a −0.23% (preliminar) y el peso se fortaleció a 19.93; mañana rige el FIX de 20.0927.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -389,8 +420,8 @@
    ]
   },
   "en": {
-   "titular": "Wall Street rises 0.5%, but chip equipment falls up to 5% on the export bill; the IPC drops 1.1% and the peso strengthens to 19.95",
-   "resumen": "By midday the S&P 500 was up 0.51%, the Dow 0.40% and the Nasdaq 0.32%, with Microsoft and Alphabet higher, while KLA, Applied Materials and Lam Research fell between 4.7% and 5.4% after the Senate approved tighter export controls on chips to China. The 10-year Treasury yield stays above 5% and Brent stands at $89.96. In Mexico the IPC was down 1.1% and the dollar stood at 19.95 pesos; Banxico confirmed the 20.0927 FIX that applies tomorrow.",
+   "titular": "Wall Street rises for a fourth day despite the drop in chip equipment; Brent settles at $90.61 and the peso strengthens to 19.93",
+   "resumen": "The S&P 500 closed +0.66%, the Nasdaq +0.52% and the Dow +0.45%, their fourth day of gains, although KLA, Applied Materials and Lam Research fell more than 3% on the chip export-control bill to China approved by the Senate. Brent settled at $90.61 and the 10-year Treasury yield at 5%. In Mexico the IPC trimmed its loss to −0.23% (preliminary) and the peso strengthened to 19.93; the 20.0927 FIX applies tomorrow.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -491,8 +522,8 @@
    ]
   },
   "pt": {
-   "titular": "Wall Street sobe 0,5%, mas os equipamentos para chips caem até 5% pela lei de exportações; o IPC cai 1,1% e o peso se fortalece para 19,95",
-   "resumen": "No meio da sessão o S&P 500 subia 0,51%, o Dow 0,40% e o Nasdaq 0,32%, com Microsoft e Alphabet em alta, enquanto KLA, Applied Materials e Lam Research caíam entre 4,7% e 5,4% depois que o Senado aprovou endurecer os controles de exportação de chips para a China. O Treasury de 10 anos segue acima de 5% e o Brent está em 89,96 dólares. No México o IPC caía 1,1% e o dólar estava em 19,95 pesos; o Banxico confirmou o FIX de 20,0927 que vale amanhã.",
+   "titular": "Wall Street sobe pelo quarto dia apesar da queda dos equipamentos para chips; o Brent fecha em 90,61 dólares e o peso se fortalece para 19,93",
+   "resumen": "O S&P 500 fechou com +0,66%, o Nasdaq com +0,52% e o Dow com +0,45%, seu quarto dia de altas, embora KLA, Applied Materials e Lam Research tenham caído mais de 3% pela lei de controles de exportação de chips para a China aprovada pelo Senado. O Brent fechou em 90,61 dólares e o Treasury de 10 anos em 5%. No México o IPC reduziu a queda para −0,23% (preliminar) e o peso se fortaleceu para 19,93; amanhã vale o FIX de 20,0927.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -598,8 +629,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 69079.35,
-   "cambio": -1.09,
+   "valor": 69678.94,
+   "cambio": -0.23,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -607,8 +638,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7338.31,
-   "cambio": 0.51,
+   "valor": 7349.16,
+   "cambio": 0.66,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -616,8 +647,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 24967.57,
-   "cambio": 0.32,
+   "valor": 25017.28,
+   "cambio": 0.52,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -625,8 +656,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 49770.81,
-   "cambio": 0.4,
+   "valor": 49799.83,
+   "cambio": 0.45,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -661,8 +692,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.95,
-   "cambio": -0.78,
+   "valor": 19.934,
+   "cambio": -0.87,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -670,8 +701,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0702,
-   "cambio": 0.29,
+   "valor": 1.0699,
+   "cambio": 0.26,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -679,8 +710,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 161.66,
-   "cambio": -0.07,
+   "valor": 161.7,
+   "cambio": -0.05,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -688,8 +719,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 81.15,
-   "cambio": 0.57,
+   "valor": 81.64,
+   "cambio": 1.18,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -697,8 +728,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 89.96,
-   "cambio": -0.07,
+   "valor": 90.61,
+   "cambio": 0.66,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -715,8 +746,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3637.4,
-   "cambio": -1.1,
+   "valor": 3635.9,
+   "cambio": -1.14,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -724,8 +755,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.47,
-   "cambio": 0.44,
+   "valor": 5.49,
+   "cambio": 0.81,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -734,7 +765,7 @@
    "name_en": "10-yr Treasury",
    "grupo": "bono",
    "valor": 5.01,
-   "cambio": 4,
+   "cambio": 3,
    "unidad": "%",
    "name_pt": "Título do Tesouro 10 anos"
   },
@@ -760,19 +791,13 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 45021.43,
-   "cambio": -2.98,
+   "valor": 44870.31,
+   "cambio": -3.31,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
  ],
  "agenda": [
-  {
-   "fecha": "2026-12-21",
-   "es": "Rige para pagos el FIX de 19.9257, determinado el 17 dic",
-   "en": "The 19.9257 FIX, determined on Dec 17, applies to payments",
-   "pt": "Vale para pagamentos o FIX de 19,9257, determinado em 17 dez"
-  },
   {
    "fecha": "2026-12-23",
    "es": "EE. UU. publica el PIB final del tercer trimestre y el PCE de noviembre",
