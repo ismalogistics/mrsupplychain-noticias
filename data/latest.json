@@ -1,94 +1,89 @@
 {
- "actualizado": "2026-12-21T11:09:17Z",
- "momento": "premercado",
+ "actualizado": "2026-12-21T15:09:56Z",
+ "momento": "apertura",
  "briefs": {
   "global": {
-   "id": "2026-12-21-premercado-global",
+   "id": "2026-12-21-apertura-global",
    "fecha": "2026-12-21",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "global",
-   "hora": "05:20 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:12 CDMX",
    "es": {
-    "titular": "Los futuros suben al inicio de la semana de Navidad y los chips se recuperan en Asia; el Senado de EE. UU. endurece los controles de exportación",
+    "titular": "Wall Street abre con alzas moderadas, pero los chips bajan 2.6%; el Treasury a 10 años supera 5% y el petróleo sube 1.2%",
     "esencial": [
-     "A las 4:57 CDMX los futuros del Nasdaq 100 subían 0.55%, los del S&P 500 0.40% y los del Dow 0.15%; Nvidia subía más de 3% antes de la apertura, según Investing.com.",
-     "El domingo el Senado de EE. UU. aprobó endurecer los controles de exportación de chips avanzados a China; el paquete pasa a la Cámara de Representantes, según Yahoo Finance.",
-     "Para supply chain: el Brent se mantiene en 90 dólares y el diésel sube 0.9%; Goldman Sachs prevé que los fletes marítimos sigan altos mientras dure el conflicto en Medio Oriente, según Reuters."
+     "A las 9:07 CDMX el S&P 500 subía 0.32%, el Dow 0.26% y el Nasdaq 0.08%, mientras el índice de semiconductores bajaba 2.58%, con AMD −3.0% y Micron −2.6%.",
+     "El rendimiento del Treasury a 10 años superó 5% por primera vez en dos semanas, según Yahoo Finance; el miércoles salen el PIB y el PCE de EE. UU.",
+     "Para supply chain: el WTI sube 1.2% a 81.64 dólares y Goldman Sachs prevé que los fletes marítimos sigan altos mientras dure el conflicto en Medio Oriente, según Reuters."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "El viernes el S&P 500 cerró con +1.46% y el Nasdaq con +1.92%, y los tres índices terminaron la semana con ganancias. El domingo el Senado de EE. UU. aprobó un paquete para endurecer los controles de exportación de chips avanzados a China, que ahora pasa a la Cámara de Representantes, según Yahoo Finance. El fin de semana siguieron los ataques de Irán contra petroleros y los hutíes de Yemen atacaron instalaciones energéticas de Arabia Saudita, entre ellas la refinería de Jazán, según Reuters."
+      "t": "Lo que se esperaba",
+      "x": "En el premercado, los futuros del Nasdaq subían 0.55% y los chips se recuperaban en Asia, mientras el Senado de EE. UU. aprobaba endurecer los controles de exportación de chips a China."
      },
      {
-      "t": "La noche en EE. UU., Asia, Europa y futuros",
-      "x": "En la sesión nocturna, a las 20:37 CDMX del domingo los futuros del Nasdaq 100 subían 0.15%, según el brief nocturno; a las 4:57 CDMX subían 0.55% a 28,273.75, los del S&P 500 0.40% a 7,401.50 y los del Dow 0.15%. En Asia, el KOSPI cerró con +2.72%, el Nikkei con +1.58% y el Hang Seng con +0.95%, impulsados por los fabricantes de chips. A las 4:52 CDMX el Euro Stoxx 50 subía 0.69% y el DAX 0.95%. El Brent estaba en 90.13 dólares (+0.12%) y el cobre subía 1.12% a 5.51 dólares por libra."
+      "t": "Cómo abrió",
+      "x": "A las 9:07 CDMX el S&P 500 subía 0.32% a 7,324.64, el Dow 0.26% a 49,705.37 y el Nasdaq 0.08% a 24,907.48. El índice de semiconductores bajaba 2.58%: AMD perdía 3.0% y Micron 2.6%, mientras Nvidia estaba casi sin cambio (+0.2%) y Broadcom subía 0.7%. El VIX estaba en 17.56. En Europa, a las 8:52 CDMX el Euro Stoxx 50 subía 0.65% y el DAX 1.15%."
      },
      {
-      "t": "Qué se espera hoy",
-      "x": "Wall Street abre a las 8:30 CDMX en una semana corta: el miércoles 23 salen el PIB final del tercer trimestre y el PCE de noviembre, el jueves 24 la bolsa cierra temprano y el viernes 25 no opera por Navidad, según Newsquawk. Hoy vence el contrato de enero del WTI."
+      "t": "Lo que importa",
+      "x": "El rendimiento del Treasury a 10 años subía a 5.01%, por arriba de 5% por primera vez en dos semanas, según Yahoo Finance. El paquete para endurecer los controles de exportación de chips a China pasa a la Cámara de Representantes, que lo discutiría por la vía rápida. El petróleo sube por los ataques de Irán a petroleros y de los hutíes a instalaciones de Arabia Saudita, según Reuters."
      }
     ],
-    "scm": "Goldman Sachs prevé que los fletes marítimos sigan altos mientras dure el conflicto en Medio Oriente, según Reuters: revisa tus tarifas de enero y adelanta a lunes y martes los embarques críticos de la semana de Navidad."
+    "scm": "El Treasury arriba de 5% encarece el financiamiento en dólares: revisa el costo de tus líneas de crédito para inventario. El petróleo sigue al alza; mantén la cláusula de revisión en los recargos de combustible."
    },
    "en": {
-    "titular": "Futures rise at the start of Christmas week and chips rebound in Asia; the US Senate tightens export controls",
+    "titular": "Wall Street opens with modest gains, but chips fall 2.6%; the 10-year Treasury tops 5% and oil rises 1.2%",
     "esencial": [
-     "At 5:57 a.m. ET Nasdaq 100 futures were up 0.55%, S&P 500 futures 0.40% and Dow futures 0.15%; Nvidia was up more than 3% before the open, according to Investing.com.",
-     "On Sunday the US Senate voted to tighten export controls on advanced chips to China; the package heads to the House, according to Yahoo Finance.",
-     "For supply chain: Brent holds at $90 and diesel rises 0.9%; Goldman Sachs expects ocean freight to stay high while the Middle East conflict lasts, according to Reuters."
+     "At 10:07 a.m. ET the S&P 500 was up 0.32%, the Dow 0.26% and the Nasdaq 0.08%, while the semiconductor index fell 2.58%, with AMD −3.0% and Micron −2.6%.",
+     "The 10-year Treasury yield rose above 5% for the first time in two weeks, according to Yahoo Finance; US GDP and PCE come out on Wednesday.",
+     "For supply chain: WTI rises 1.2% to $81.64 and Goldman Sachs expects ocean freight to stay high while the Middle East conflict lasts, according to Reuters."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "On Friday the S&P 500 closed +1.46% and the Nasdaq +1.92%, and all three indexes ended the week with gains. On Sunday the US Senate approved a package to tighten export controls on advanced chips to China, which now heads to the House, according to Yahoo Finance. Over the weekend Iran’s attacks on tankers continued and Yemen’s Houthis attacked Saudi energy facilities, including the Jazan refinery, according to Reuters."
+      "t": "What was expected",
+      "x": "Before the open, Nasdaq futures were up 0.55% and chips were rebounding in Asia, while the US Senate voted to tighten export controls on chips to China."
      },
      {
-      "t": "The night in the US, Asia, Europe and futures",
-      "x": "In the overnight session, at 9:37 p.m. ET on Sunday Nasdaq 100 futures were up 0.15%, according to the overnight brief; at 5:57 a.m. ET they were up 0.55% at 28,273.75, S&P 500 futures 0.40% at 7,401.50 and Dow futures 0.15%. In Asia, the KOSPI closed +2.72%, the Nikkei +1.58% and the Hang Seng +0.95%, driven by chipmakers. At 5:52 a.m. ET the Euro Stoxx 50 was up 0.69% and the DAX 0.95%. Brent stood at $90.13 (+0.12%) and copper rose 1.12% to $5.51 per pound."
+      "t": "How it opened",
+      "x": "At 10:07 a.m. ET the S&P 500 was up 0.32% at 7,324.64, the Dow 0.26% at 49,705.37 and the Nasdaq 0.08% at 24,907.48. The semiconductor index fell 2.58%: AMD lost 3.0% and Micron 2.6%, while Nvidia was almost unchanged (+0.2%) and Broadcom rose 0.7%. The VIX stood at 17.56. In Europe, at 9:52 a.m. ET the Euro Stoxx 50 was up 0.65% and the DAX 1.15%."
      },
      {
-      "t": "What to expect today",
-      "x": "Wall Street opens at 9:30 a.m. ET in a short week: on Wednesday the 23rd final third-quarter GDP and November PCE come out, on Thursday the 24th the market closes early and on Friday the 25th it is closed for Christmas, according to Newsquawk. The January WTI contract expires today."
+      "t": "What matters",
+      "x": "The 10-year Treasury yield rose to 5.01%, above 5% for the first time in two weeks, according to Yahoo Finance. The package to tighten chip export controls to China heads to the House, which is expected to take it up on an expedited basis. Oil is rising on Iran’s tanker attacks and Houthi attacks on Saudi facilities, according to Reuters."
      }
     ],
-    "scm": "Goldman Sachs expects ocean freight to stay high while the Middle East conflict lasts, according to Reuters: review your January rates and bring critical Christmas-week shipments forward to Monday and Tuesday."
+    "scm": "A Treasury yield above 5% makes dollar financing more expensive: review the cost of your inventory credit lines. Oil keeps rising; keep the review clause in fuel surcharges."
    },
    "pt": {
-    "titular": "Os futuros sobem no início da semana do Natal e os chips se recuperam na Ásia; o Senado dos EUA endurece os controles de exportação",
+    "titular": "Wall Street abre com altas moderadas, mas os chips caem 2,6%; o Treasury de 10 anos passa de 5% e o petróleo sobe 1,2%",
     "esencial": [
-     "Às 4h57 (Cidade do México) os futuros do Nasdaq 100 subiam 0,55%, os do S&P 500 0,40% e os do Dow 0,15%; a Nvidia subia mais de 3% antes da abertura, segundo o Investing.com.",
-     "No domingo o Senado dos EUA aprovou endurecer os controles de exportação de chips avançados para a China; o pacote vai para a Câmara dos Representantes, segundo o Yahoo Finance.",
-     "Para supply chain: o Brent se mantém em 90 dólares e o diesel sobe 0,9%; o Goldman Sachs prevê que os fretes marítimos sigam altos enquanto durar o conflito no Oriente Médio, segundo a Reuters."
+     "Às 9h07 (Cidade do México) o S&P 500 subia 0,32%, o Dow 0,26% e o Nasdaq 0,08%, enquanto o índice de semicondutores caía 2,58%, com AMD −3,0% e Micron −2,6%.",
+     "O rendimento do Treasury de 10 anos passou de 5% pela primeira vez em duas semanas, segundo o Yahoo Finance; na quarta saem o PIB e o PCE dos EUA.",
+     "Para supply chain: o WTI sobe 1,2% para 81,64 dólares e o Goldman Sachs prevê que os fretes marítimos sigam altos enquanto durar o conflito no Oriente Médio, segundo a Reuters."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Na sexta o S&P 500 fechou com +1,46% e o Nasdaq com +1,92%, e os três índices terminaram a semana com ganhos. No domingo o Senado dos EUA aprovou um pacote para endurecer os controles de exportação de chips avançados para a China, que agora vai para a Câmara dos Representantes, segundo o Yahoo Finance. No fim de semana seguiram os ataques do Irã a petroleiros e os houthis do Iêmen atacaram instalações de energia da Arábia Saudita, entre elas a refinaria de Jazan, segundo a Reuters."
+      "t": "O que se esperava",
+      "x": "No pré-mercado, os futuros do Nasdaq subiam 0,55% e os chips se recuperavam na Ásia, enquanto o Senado dos EUA aprovava endurecer os controles de exportação de chips para a China."
      },
      {
-      "t": "A noite nos EUA, Ásia, Europa e futuros",
-      "x": "Na sessão noturna, às 20h37 (Cidade do México) de domingo os futuros do Nasdaq 100 subiam 0,15%, segundo o brief noturno; às 4h57 subiam 0,55% para 28.273,75, os do S&P 500 0,40% para 7.401,50 e os do Dow 0,15%. Na Ásia, o KOSPI fechou com +2,72%, o Nikkei com +1,58% e o Hang Seng com +0,95%, impulsionados pelos fabricantes de chips. Às 4h52 o Euro Stoxx 50 subia 0,69% e o DAX 0,95%. O Brent estava em 90,13 dólares (+0,12%) e o cobre subia 1,12% para 5,51 dólares por libra."
+      "t": "Como abriu",
+      "x": "Às 9h07 (Cidade do México) o S&P 500 subia 0,32% para 7.324,64, o Dow 0,26% para 49.705,37 e o Nasdaq 0,08% para 24.907,48. O índice de semicondutores caía 2,58%: a AMD perdia 3,0% e a Micron 2,6%, enquanto a Nvidia estava quase estável (+0,2%) e a Broadcom subia 0,7%. O VIX estava em 17,56. Na Europa, às 8h52 o Euro Stoxx 50 subia 0,65% e o DAX 1,15%."
      },
      {
-      "t": "O que esperar hoje",
-      "x": "Wall Street abre às 8h30 (Cidade do México) numa semana curta: na quarta 23 saem o PIB final do terceiro trimestre e o PCE de novembro, na quinta 24 a bolsa fecha mais cedo e na sexta 25 não opera pelo Natal, segundo a Newsquawk. Hoje vence o contrato de janeiro do WTI."
+      "t": "O que importa",
+      "x": "O rendimento do Treasury de 10 anos subia para 5,01%, acima de 5% pela primeira vez em duas semanas, segundo o Yahoo Finance. O pacote para endurecer os controles de exportação de chips para a China vai para a Câmara dos Representantes, que deve analisá-lo em regime de urgência. O petróleo sobe pelos ataques do Irã a petroleiros e dos houthis a instalações da Arábia Saudita, segundo a Reuters."
      }
     ],
-    "scm": "O Goldman Sachs prevê que os fretes marítimos sigam altos enquanto durar o conflito no Oriente Médio, segundo a Reuters: revise suas tarifas de janeiro e antecipe para segunda e terça os embarques críticos da semana do Natal."
+    "scm": "O Treasury acima de 5% encarece o financiamento em dólares: revise o custo das suas linhas de crédito para estoque. O petróleo segue em alta; mantenha a cláusula de revisão nas sobretaxas de combustível."
    },
    "fuentes": [
     {
      "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq suben al inicio de la semana corta de Navidad (21 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html"
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
     },
     {
-     "t": "Investing.com: las acciones de chips suben en el mundo tras las ganancias en Asia (21 dic 2026)",
-     "u": "https://finance.yahoo.com/technology/ai/articles/global-chip-stocks-climb-asian-105806785.html"
-    },
-    {
-     "t": "Reuters: el petróleo, estable ante la cautela por Medio Oriente (21 dic 2026)",
+     "t": "Reuters: el petróleo sube porque los ataques en Medio Oriente pesan más que las expectativas de oferta (21 dic 2026)",
      "u": "https://finance.yahoo.com/energy/articles/oil-prices-rise-supply-worries-012520817.html"
     },
     {
@@ -96,98 +91,93 @@
      "u": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
     },
     {
-     "t": "Mr. Supply Chain México: brief nocturno del 20 dic 2026",
-     "u": "https://mrsupplychain.ai/noticias/brief/2026-12-20-nocturno-global/"
-    },
-    {
-     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (21 dic 2026, 04:52–05:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (21 dic 2026, 08:47–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-21-premercado-latam",
+   "id": "2026-12-21-apertura-latam",
    "fecha": "2026-12-21",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "latam",
-   "hora": "05:20 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:12 CDMX",
    "es": {
-    "titular": "El cobre sube 1.1% y las monedas de la región se fortalecen al inicio de la semana de Navidad",
+    "titular": "El Ibovespa sube 0.6% y el peso colombiano gana 1%; el petróleo sube 1.2%",
     "esencial": [
-     "El viernes el S&P/TSX de Canadá cerró con +0.72% en 34,779.31 puntos y el Ibovespa con +0.02% en 165,061.40.",
-     "A las 4:00 CDMX el dólar bajaba 0.46% a 5.65 reales y 0.41% a 3,413.50 pesos colombianos; a las 4:58 CDMX, 0.15% a 1,007.55 pesos chilenos.",
-     "Para supply chain: el jueves 24 Brasil no opera y el viernes 25 cierran EE. UU. y Europa; adelanta pagos y embarques de la región a lunes y martes."
+     "A las 8:52 CDMX el Ibovespa subía 0.60% a 166,045.12 puntos y, a las 9:07 CDMX, el S&P/TSX de Canadá bajaba 0.15%.",
+     "A las 9:07 CDMX el dólar bajaba 0.99% a 3,393.54 pesos colombianos y 0.39% a 1,005.12 pesos chilenos, y estaba sin cambio frente al real (5.68).",
+     "Para supply chain: el jueves 24 Brasil no opera y el viernes 25 cierran EE. UU. y Europa; adelanta a hoy y mañana los pagos y embarques de la región."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "El viernes el S&P/TSX cerró con +0.72% en 34,779.31 puntos y el Ibovespa con +0.02% en 165,061.40. El fin de semana los hutíes de Yemen atacaron instalaciones energéticas de Arabia Saudita y siguieron los ataques de Irán a petroleros, según Reuters."
+      "t": "Lo que se esperaba",
+      "x": "En el premercado, el cobre subía 1.1% y las monedas de la región se fortalecían al inicio de la semana de Navidad."
      },
      {
-      "t": "Contexto",
-      "x": "A las 4:57 CDMX el cobre subía 1.12% a 5.51 dólares por libra y el Brent estaba en 90.13 dólares. El dólar retrocede: a las 4:00 CDMX bajaba 0.46% a 5.65 reales y 0.41% a 3,413.50 pesos colombianos, y a las 4:58 CDMX 0.15% a 1,007.55 pesos chilenos."
+      "t": "Cómo abrió",
+      "x": "A las 8:52 CDMX el Ibovespa subía 0.60% a 166,045.12 puntos y, a las 9:07 CDMX, el S&P/TSX bajaba 0.15% a 34,725.90. El dólar bajaba 0.99% a 3,393.54 pesos colombianos y 0.39% a 1,005.12 pesos chilenos, y estaba sin cambio frente al real (5.68)."
      },
      {
-      "t": "Qué se espera hoy",
-      "x": "Es una semana corta: el miércoles 23 salen el PIB y el PCE de EE. UU., el jueves 24 Brasil no opera y el viernes 25 cierran EE. UU. y Europa por Navidad, según Newsquawk."
+      "t": "Lo que importa",
+      "x": "El WTI subía 1.18% a 81.64 dólares y el Brent 0.87% a 90.80 (8:57 CDMX), lo que apoya al peso colombiano. El cobre subía 0.61% a 5.48 dólares por libra, mientras el oro bajaba 0.91% y la plata 1.93%."
      }
     ],
-    "scm": "El cobre sube y el petróleo se mantiene en 90 dólares: cotiza pronto cable y componentes eléctricos, y adelanta pagos y embarques de la región a lunes y martes."
+    "scm": "El petróleo sube y el peso colombiano se fortalece: los pagos en pesos colombianos cuestan hoy más en dólares. Adelanta pagos y embarques de la región antes del 24."
    },
    "en": {
-    "titular": "Copper rises 1.1% and the region’s currencies strengthen at the start of Christmas week",
+    "titular": "The Ibovespa rises 0.6% and the Colombian peso gains 1%; oil rises 1.2%",
     "esencial": [
-     "On Friday Canada's S&P/TSX closed +0.72% at 34,779.31 points and the Ibovespa +0.02% at 165,061.40.",
-     "At 5:00 a.m. ET the dollar was down 0.46% at 5.65 reais and 0.41% at 3,413.50 Colombian pesos; at 5:58 a.m. ET, 0.15% at 1,007.55 Chilean pesos.",
-     "For supply chain: on Thursday the 24th Brazil does not trade and on Friday the 25th the US and Europe close; bring the region’s payments and shipments forward to Monday and Tuesday."
+     "At 9:52 a.m. ET the Ibovespa was up 0.60% at 166,045.12 points and, at 10:07 a.m. ET, Canada's S&P/TSX was down 0.15%.",
+     "At 10:07 a.m. ET the dollar was down 0.99% at 3,393.54 Colombian pesos and 0.39% at 1,005.12 Chilean pesos, and unchanged against the real (5.68).",
+     "For supply chain: on Thursday the 24th Brazil does not trade and on Friday the 25th the US and Europe close; bring the region’s payments and shipments forward to today and tomorrow."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "On Friday the S&P/TSX closed +0.72% at 34,779.31 points and the Ibovespa +0.02% at 165,061.40. Over the weekend Yemen’s Houthis attacked Saudi energy facilities and Iran’s attacks on tankers continued, according to Reuters."
+      "t": "What was expected",
+      "x": "Before the open, copper was up 1.1% and the region’s currencies were strengthening at the start of Christmas week."
      },
      {
-      "t": "Context",
-      "x": "At 5:57 a.m. ET copper was up 1.12% at $5.51 per pound and Brent stood at $90.13. The dollar is retreating: at 5:00 a.m. ET it was down 0.46% at 5.65 reais and 0.41% at 3,413.50 Colombian pesos, and at 5:58 a.m. ET 0.15% at 1,007.55 Chilean pesos."
+      "t": "How it opened",
+      "x": "At 9:52 a.m. ET the Ibovespa was up 0.60% at 166,045.12 points and, at 10:07 a.m. ET, the S&P/TSX was down 0.15% at 34,725.90. The dollar fell 0.99% to 3,393.54 Colombian pesos and 0.39% to 1,005.12 Chilean pesos, and was unchanged against the real (5.68)."
      },
      {
-      "t": "What to expect today",
-      "x": "It is a short week: on Wednesday the 23rd US GDP and PCE come out, on Thursday the 24th Brazil does not trade and on Friday the 25th the US and Europe close for Christmas, according to Newsquawk."
+      "t": "What matters",
+      "x": "WTI rose 1.18% to $81.64 and Brent 0.87% to $90.80 (9:57 a.m. ET), which supports the Colombian peso. Copper rose 0.61% to $5.48 per pound, while gold fell 0.91% and silver 1.93%."
      }
     ],
-    "scm": "Copper rises and oil holds at $90: get quotes for cable and electrical components soon, and bring the region’s payments and shipments forward to Monday and Tuesday."
+    "scm": "Oil rises and the Colombian peso strengthens: payments in Colombian pesos cost more in dollars today. Bring the region’s payments and shipments forward before the 24th."
    },
    "pt": {
-    "titular": "O cobre sobe 1,1% e as moedas da região se fortalecem no início da semana do Natal",
+    "titular": "O Ibovespa sobe 0,6% e o peso colombiano ganha 1%; o petróleo sobe 1,2%",
     "esencial": [
-     "Na sexta o S&P/TSX do Canadá fechou com +0,72% em 34.779,31 pontos e o Ibovespa com +0,02% em 165.061,40.",
-     "Às 4h00 (Cidade do México) o dólar caía 0,46% para R$ 5,65 e 0,41% para 3.413,50 pesos colombianos; às 4h58, 0,15% para 1.007,55 pesos chilenos.",
-     "Para supply chain: na quinta 24 o Brasil não opera e na sexta 25 fecham os EUA e a Europa; antecipe pagamentos e embarques da região para segunda e terça."
+     "Às 8h52 (Cidade do México) o Ibovespa subia 0,60% para 166.045,12 pontos e, às 9h07, o S&P/TSX do Canadá caía 0,15%.",
+     "Às 9h07 o dólar caía 0,99% para 3.393,54 pesos colombianos e 0,39% para 1.005,12 pesos chilenos, e estava estável frente ao real (R$ 5,68).",
+     "Para supply chain: na quinta 24 o Brasil não opera e na sexta 25 fecham os EUA e a Europa; antecipe para hoje e amanhã os pagamentos e embarques da região."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Na sexta o S&P/TSX fechou com +0,72% em 34.779,31 pontos e o Ibovespa com +0,02% em 165.061,40. No fim de semana os houthis do Iêmen atacaram instalações de energia da Arábia Saudita e seguiram os ataques do Irã a petroleiros, segundo a Reuters."
+      "t": "O que se esperava",
+      "x": "No pré-mercado, o cobre subia 1,1% e as moedas da região se fortaleciam no início da semana do Natal."
      },
      {
-      "t": "Contexto",
-      "x": "Às 4h57 (Cidade do México) o cobre subia 1,12% para 5,51 dólares por libra e o Brent estava em 90,13 dólares. O dólar recua: às 4h00 caía 0,46% para R$ 5,65 e 0,41% para 3.413,50 pesos colombianos, e às 4h58 0,15% para 1.007,55 pesos chilenos."
+      "t": "Como abriu",
+      "x": "Às 8h52 (Cidade do México) o Ibovespa subia 0,60% para 166.045,12 pontos e, às 9h07, o S&P/TSX caía 0,15% para 34.725,90. O dólar caía 0,99% para 3.393,54 pesos colombianos e 0,39% para 1.005,12 pesos chilenos, e estava estável frente ao real (R$ 5,68)."
      },
      {
-      "t": "O que esperar hoje",
-      "x": "É uma semana curta: na quarta 23 saem o PIB e o PCE dos EUA, na quinta 24 o Brasil não opera e na sexta 25 fecham os EUA e a Europa pelo Natal, segundo a Newsquawk."
+      "t": "O que importa",
+      "x": "O WTI subia 1,18% para 81,64 dólares e o Brent 0,87% para 90,80 (8h57), o que apoia o peso colombiano. O cobre subia 0,61% para 5,48 dólares por libra, enquanto o ouro caía 0,91% e a prata 1,93%."
      }
     ],
-    "scm": "O cobre sobe e o petróleo se mantém em 90 dólares: faça logo cotações de cabos e componentes elétricos e antecipe pagamentos e embarques da região para segunda e terça."
+    "scm": "O petróleo sobe e o peso colombiano se fortalece: os pagamentos em pesos colombianos custam hoje mais em dólares. Antecipe pagamentos e embarques da região antes do dia 24."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (21 dic 2026, 04:52–05:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (21 dic 2026, 08:47–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
-     "t": "Reuters: el petróleo, estable ante la cautela por Medio Oriente (21 dic 2026)",
+     "t": "Reuters: el petróleo sube porque los ataques en Medio Oriente pesan más que las expectativas de oferta (21 dic 2026)",
      "u": "https://finance.yahoo.com/energy/articles/oil-prices-rise-supply-worries-012520817.html"
     },
     {
@@ -197,90 +187,89 @@
     {
      "t": "Mr. Supply Chain México: mapa de calor de América",
      "u": "https://mrsupplychain.ai/noticias/"
-    },
-    {
-     "t": "Mr. Supply Chain México: brief nocturno del 20 dic 2026",
-     "u": "https://mrsupplychain.ai/noticias/brief/2026-12-20-nocturno-global/"
     }
    ]
   },
   "mexico": {
-   "id": "2026-12-21-premercado-mexico",
+   "id": "2026-12-21-apertura-mexico",
    "fecha": "2026-12-21",
-   "momento": "premercado",
+   "momento": "apertura",
    "mercado": "mexico",
-   "hora": "05:20 CDMX",
-   "fin_de_semana": false,
+   "hora": "09:12 CDMX",
    "es": {
-    "titular": "El peso se recupera a 20.05 y hoy rige el FIX de 19.9257, el más bajo de la semana; mañana rige el de 20.0927",
+    "titular": "El peso se fortalece a 19.96 y hoy rige el FIX de 19.9257; el IPC baja 0.4% con Grupo México",
     "esencial": [
-     "El viernes el S&P/BMV IPC cerró con +2.40% en 69,837.42 puntos, con Grupo México +5.5% y América Móvil +2.4%.",
-     "A las 5:07 CDMX el dólar bajaba 0.29% a 20.05 pesos, con el índice dólar a la baja (−0.16%); hoy rige el FIX de 19.9257.",
-     "Para supply chain: el FIX de hoy es unos 17 centavos más bajo que el de mañana (20.0927); liquida hoy tus pagos en dólares de la semana de Navidad."
+     "A las 8:47 CDMX el S&P/BMV IPC bajaba 0.37% a 69,578.88 puntos, con Grupo México −1.2% y América Móvil +0.7%.",
+     "A las 9:07 CDMX el dólar bajaba 0.75% a 19.96 pesos, con el índice dólar a la baja (−0.22%); hoy rige el FIX de 19.9257.",
+     "Para supply chain: el peso regresa por debajo de 20; liquida hoy tus pagos en dólares de la semana, porque mañana rige el FIX de 20.0927."
     ],
     "bloques": [
      {
-      "t": "Lo que pasó desde el cierre",
-      "x": "El viernes el S&P/BMV IPC cerró con +2.40% en 69,837.42 puntos; Grupo México ganó 5.5%, América Móvil 2.4% y Cemex 1.4%. El peso cerró la semana en 20.14 por dólar. En la noche se recuperó: a las 5:07 CDMX el dólar bajaba 0.29% a 20.05 pesos."
+      "t": "Lo que se esperaba",
+      "x": "En el premercado, el peso se recuperaba a 20.05 y se anticipaba que el FIX del lunes (19.9257) sería el más bajo de la semana."
      },
      {
-      "t": "Contexto",
-      "x": "Los futuros de Wall Street suben y el cobre gana 1.1%, lo que favorece a Grupo México. El petróleo se mantiene en 90 dólares. El dato de la semana que más puede mover al peso es el PCE de EE. UU. del miércoles 23, que podría reforzar las expectativas de más alzas de tasas de la Fed, según Yahoo Finance."
+      "t": "Cómo abrió",
+      "x": "A las 8:47 CDMX el S&P/BMV IPC bajaba 0.37% a 69,578.88 puntos, después de subir 2.4% el viernes. Grupo México bajaba 1.2% y Walmex 0.2%, mientras América Móvil subía 0.7% y Cemex 0.4%. A las 9:07 CDMX el dólar bajaba 0.75% a 19.96 pesos."
      },
      {
-      "t": "Qué se espera hoy",
-      "x": "Hoy rige para pagos el FIX de 19.9257, confirmado por Banxico, y mañana martes 22, el de 20.0927, determinado el viernes, según Sinaloa en Línea. Es una semana corta por Navidad."
+      "t": "Lo que importa",
+      "x": "El peso amplió su recuperación y volvió a cotizar por debajo de 20 por dólar, con el índice dólar en retroceso. Hoy rige el FIX de 19.9257 y mañana el de 20.0927. El miércoles salen el PIB y el PCE de EE. UU., que pueden mover al peso."
      }
     ],
-    "scm": "Hoy rige el FIX de 19.9257 y mañana el de 20.0927, unos 17 centavos más caro: liquida hoy tus pagos en dólares de la semana de Navidad."
+    "scm": "El dólar baja a 19.96 y hoy rige el FIX de 19.9257, el más bajo de la semana: liquida hoy tus pagos en dólares de la semana de Navidad."
    },
    "en": {
-    "titular": "The peso recovers to 20.05 and the 19.9257 FIX applies today, the lowest of the week; tomorrow the 20.0927 one applies",
+    "titular": "The peso strengthens to 19.96 and the 19.9257 FIX applies today; the IPC falls 0.4% on Grupo México",
     "esencial": [
-     "On Friday the S&P/BMV IPC closed +2.40% at 69,837.42 points, with Grupo México +5.5% and América Móvil +2.4%.",
-     "At 5:07 a.m. Mexico City time the dollar was down 0.29% at 20.05 pesos, with the dollar index lower (−0.16%); the 19.9257 FIX applies today.",
-     "For supply chain: today’s FIX is about 17 centavos below tomorrow’s (20.0927); settle your Christmas-week dollar payments today."
+     "At 8:47 a.m. Mexico City time the S&P/BMV IPC was down 0.37% at 69,578.88 points, with Grupo México −1.2% and América Móvil +0.7%.",
+     "At 9:07 a.m. the dollar was down 0.75% at 19.96 pesos, with the dollar index lower (−0.22%); the 19.9257 FIX applies today.",
+     "For supply chain: the peso returns below 20; settle this week’s dollar payments today, because tomorrow the 20.0927 FIX applies."
     ],
     "bloques": [
      {
-      "t": "What happened since the close",
-      "x": "On Friday the S&P/BMV IPC closed +2.40% at 69,837.42 points; Grupo México gained 5.5%, América Móvil 2.4% and Cemex 1.4%. The peso ended the week at 20.14 per dollar. Overnight it recovered: at 5:07 a.m. Mexico City time the dollar was down 0.29% at 20.05 pesos."
+      "t": "What was expected",
+      "x": "Before the open, the peso was recovering to 20.05 and Monday’s FIX (19.9257) was expected to be the lowest of the week."
      },
      {
-      "t": "Context",
-      "x": "Wall Street futures are rising and copper gains 1.1%, which favors Grupo México. Oil holds at $90. The data point most likely to move the peso this week is the US PCE on Wednesday the 23rd, which could reinforce expectations of more Fed hikes, according to Yahoo Finance."
+      "t": "How it opened",
+      "x": "At 8:47 a.m. Mexico City time the S&P/BMV IPC was down 0.37% at 69,578.88 points, after rising 2.4% on Friday. Grupo México fell 1.2% and Walmex 0.2%, while América Móvil rose 0.7% and Cemex 0.4%. At 9:07 a.m. the dollar was down 0.75% at 19.96 pesos."
      },
      {
-      "t": "What to expect today",
-      "x": "Today the 19.9257 FIX applies to payments, confirmed by Banxico, and tomorrow, Tuesday the 22nd, the 20.0927 one, determined on Friday, according to Sinaloa en Línea. It is a short week because of Christmas."
+      "t": "What matters",
+      "x": "The peso extended its recovery and traded below 20 per dollar again, with the dollar index retreating. Today the 19.9257 FIX applies and tomorrow the 20.0927 one. On Wednesday US GDP and PCE come out, which could move the peso."
      }
     ],
-    "scm": "Today the 19.9257 FIX applies and tomorrow the 20.0927 one, about 17 centavos more expensive: settle your Christmas-week dollar payments today."
+    "scm": "The dollar falls to 19.96 and today the 19.9257 FIX applies, the lowest of the week: settle your Christmas-week dollar payments today."
    },
    "pt": {
-    "titular": "O peso se recupera para 20,05 e hoje vale o FIX de 19,9257, o mais baixo da semana; amanhã vale o de 20,0927",
+    "titular": "O peso se fortalece para 19,96 e hoje vale o FIX de 19,9257; o IPC cai 0,4% com o Grupo México",
     "esencial": [
-     "Na sexta o S&P/BMV IPC fechou com +2,40% em 69.837,42 pontos, com Grupo México +5,5% e América Móvil +2,4%.",
-     "Às 5h07 (Cidade do México) o dólar caía 0,29% para 20,05 pesos, com o índice do dólar em queda (−0,16%); hoje vale o FIX de 19,9257.",
-     "Para supply chain: o FIX de hoje é cerca de 17 centavos mais baixo que o de amanhã (20,0927); liquide hoje seus pagamentos em dólares da semana do Natal."
+     "Às 8h47 (Cidade do México) o S&P/BMV IPC caía 0,37% para 69.578,88 pontos, com Grupo México −1,2% e América Móvil +0,7%.",
+     "Às 9h07 o dólar caía 0,75% para 19,96 pesos, com o índice do dólar em queda (−0,22%); hoje vale o FIX de 19,9257.",
+     "Para supply chain: o peso volta para baixo de 20; liquide hoje os pagamentos em dólares da semana, porque amanhã vale o FIX de 20,0927."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu desde o fechamento",
-      "x": "Na sexta o S&P/BMV IPC fechou com +2,40% em 69.837,42 pontos; o Grupo México ganhou 5,5%, a América Móvil 2,4% e a Cemex 1,4%. O peso fechou a semana em 20,14 por dólar. À noite se recuperou: às 5h07 (Cidade do México) o dólar caía 0,29% para 20,05 pesos."
+      "t": "O que se esperava",
+      "x": "No pré-mercado, o peso se recuperava para 20,05 e esperava-se que o FIX de segunda (19,9257) fosse o mais baixo da semana."
      },
      {
-      "t": "Contexto",
-      "x": "Os futuros de Wall Street sobem e o cobre ganha 1,1%, o que favorece o Grupo México. O petróleo se mantém em 90 dólares. O dado da semana que mais pode mexer com o peso é o PCE dos EUA da quarta 23, que pode reforçar as expectativas de mais altas de juros do Fed, segundo o Yahoo Finance."
+      "t": "Como abriu",
+      "x": "Às 8h47 (Cidade do México) o S&P/BMV IPC caía 0,37% para 69.578,88 pontos, depois de subir 2,4% na sexta. O Grupo México caía 1,2% e o Walmex 0,2%, enquanto a América Móvil subia 0,7% e a Cemex 0,4%. Às 9h07 o dólar caía 0,75% para 19,96 pesos."
      },
      {
-      "t": "O que esperar hoje",
-      "x": "Hoje vale para pagamentos o FIX de 19,9257, confirmado pelo Banxico, e amanhã, terça 22, o de 20,0927, determinado na sexta, segundo o Sinaloa en Línea. É uma semana curta pelo Natal."
+      "t": "O que importa",
+      "x": "O peso ampliou a recuperação e voltou a cotar abaixo de 20 por dólar, com o índice do dólar em queda. Hoje vale o FIX de 19,9257 e amanhã o de 20,0927. Na quarta saem o PIB e o PCE dos EUA, que podem mexer com o peso."
      }
     ],
-    "scm": "Hoje vale o FIX de 19,9257 e amanhã o de 20,0927, cerca de 17 centavos mais caro: liquide hoje seus pagamentos em dólares da semana do Natal."
+    "scm": "O dólar cai para 19,96 e hoje vale o FIX de 19,9257, o mais baixo da semana: liquide hoje seus pagamentos em dólares da semana do Natal."
    },
    "fuentes": [
+    {
+     "t": "Yahoo Finance: IPC México (^MXX), 21 dic 2026",
+     "u": "https://finance.yahoo.com/quote/%5EMXX/"
+    },
     {
      "t": "Banco de México: tipo de cambio para solventar obligaciones; FIX del 17 dic 2026 en 19.9257",
      "u": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp"
@@ -290,28 +279,20 @@
      "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-18-diciembre/"
     },
     {
-     "t": "Yahoo Finance: IPC México (^MXX), cierre del 18 dic 2026",
-     "u": "https://finance.yahoo.com/quote/%5EMXX/"
-    },
-    {
      "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq suben al inicio de la semana corta de Navidad (21 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html"
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
     },
     {
-     "t": "Yahoo Finance: futuros, índices, divisas y materias primas (21 dic 2026, 04:52–05:07 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (21 dic 2026, 08:47–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
-    },
-    {
-     "t": "Mr. Supply Chain México: brief nocturno del 20 dic 2026",
-     "u": "https://mrsupplychain.ai/noticias/brief/2026-12-20-nocturno-global/"
     }
    ]
   }
  },
  "lectura": {
   "es": {
-   "titular": "Wall Street cierra la semana con un tercer día de alzas; el IPC sube 2.4%, pero el peso cierra en 20.14 y el FIX sube a 20.0927",
-   "resumen": "El S&P 500 cerró con +1.46% y el Nasdaq con +1.92%, con alzas en todos los sectores pese a la caída de Micron (−6.2%). El Brent cerró en 90.01 dólares y ganó más de 6% en la semana por los ataques de Irán a petroleros. En México el IPC subió 2.4% con Grupo México, pero el peso cerró en 20.14, su nivel más débil de la semana; el lunes rige el FIX de 19.9257 y el martes el de 20.0927. La próxima semana es corta por Navidad.",
+   "titular": "Wall Street abre con alzas moderadas, pero los chips bajan 2.6%; el Treasury supera 5%, el petróleo sube 1.2% y el peso se fortalece a 19.96",
+   "resumen": "A las 9:07 CDMX el S&P 500 subía 0.32% y el Dow 0.26%, mientras los semiconductores bajaban 2.58% por las dudas sobre los controles de exportación a China. El Treasury a 10 años superó 5% por primera vez en dos semanas. El WTI sube 1.2% por los ataques en Medio Oriente. En México el IPC bajaba 0.4% y el peso se fortalecía a 19.96; hoy rige el FIX de 19.9257 y mañana el de 20.0927.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -412,8 +393,8 @@
    ]
   },
   "en": {
-   "titular": "Wall Street ends the week with a third day of gains; the IPC rises 2.4%, but the peso closes at 20.14 and the FIX rises to 20.0927",
-   "resumen": "The S&P 500 closed +1.46% and the Nasdaq +1.92%, with gains in every sector despite Micron’s drop (−6.2%). Brent settled at $90.01 and gained more than 6% on the week on Iran’s tanker attacks. In Mexico the IPC rose 2.4% on Grupo México, but the peso closed at 20.14, its weakest of the week; on Monday the 19.9257 FIX applies and on Tuesday the 20.0927 one. Next week is short because of Christmas.",
+   "titular": "Wall Street opens with modest gains, but chips fall 2.6%; the Treasury tops 5%, oil rises 1.2% and the peso strengthens to 19.96",
+   "resumen": "At 10:07 a.m. ET the S&P 500 was up 0.32% and the Dow 0.26%, while semiconductors fell 2.58% amid doubts over export controls to China. The 10-year Treasury yield topped 5% for the first time in two weeks. WTI rises 1.2% on Middle East attacks. In Mexico the IPC was down 0.4% and the peso strengthened to 19.96; the 19.9257 FIX applies today and the 20.0927 one tomorrow.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -514,8 +495,8 @@
    ]
   },
   "pt": {
-   "titular": "Wall Street fecha a semana com o terceiro dia de altas; o IPC sobe 2,4%, mas o peso fecha em 20,14 e o FIX sobe para 20,0927",
-   "resumen": "O S&P 500 fechou com +1,46% e o Nasdaq com +1,92%, com altas em todos os setores apesar da queda da Micron (−6,2%). O Brent fechou em 90,01 dólares e ganhou mais de 6% na semana pelos ataques do Irã a petroleiros. No México o IPC subiu 2,4% com o Grupo México, mas o peso fechou em 20,14, o mais fraco da semana; na segunda vale o FIX de 19,9257 e na terça o de 20,0927. A próxima semana é curta pelo Natal.",
+   "titular": "Wall Street abre com altas moderadas, mas os chips caem 2,6%; o Treasury passa de 5%, o petróleo sobe 1,2% e o peso se fortalece para 19,96",
+   "resumen": "Às 9h07 (Cidade do México) o S&P 500 subia 0,32% e o Dow 0,26%, enquanto os semicondutores caíam 2,58% em meio às dúvidas sobre os controles de exportação para a China. O Treasury de 10 anos passou de 5% pela primeira vez em duas semanas. O WTI sobe 1,2% pelos ataques no Oriente Médio. No México o IPC caía 0,4% e o peso se fortalecia para 19,96; hoje vale o FIX de 19,9257 e amanhã o de 20,0927.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -621,8 +602,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 69837.42,
-   "cambio": 2.4,
+   "valor": 69578.88,
+   "cambio": -0.37,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -630,8 +611,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7301.33,
-   "cambio": 1.46,
+   "valor": 7324.64,
+   "cambio": 0.32,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -639,8 +620,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 24888.18,
-   "cambio": 1.92,
+   "valor": 24907.48,
+   "cambio": 0.08,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -648,8 +629,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 49574.63,
-   "cambio": 1.23,
+   "valor": 49705.37,
+   "cambio": 0.26,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -657,8 +638,8 @@
    "nombre": "Euro Stoxx 50",
    "name_en": "Euro Stoxx 50",
    "grupo": "bolsa",
-   "valor": 6162.81,
-   "cambio": 0.69,
+   "valor": 6160.59,
+   "cambio": 0.65,
    "unidad": "puntos",
    "name_pt": "Euro Stoxx 50"
   },
@@ -684,8 +665,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 20.05,
-   "cambio": -0.29,
+   "valor": 19.957,
+   "cambio": -0.75,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -693,8 +674,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0708,
-   "cambio": 0.35,
+   "valor": 1.0712,
+   "cambio": 0.38,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -702,8 +683,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 161.47,
-   "cambio": -0.19,
+   "valor": 161.71,
+   "cambio": -0.04,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -711,8 +692,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 80.87,
-   "cambio": 0.22,
+   "valor": 81.64,
+   "cambio": 1.18,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -720,8 +701,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 90.13,
-   "cambio": 0.12,
+   "valor": 90.8,
+   "cambio": 0.87,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -738,8 +719,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3661.1,
-   "cambio": -0.46,
+   "valor": 3644.3,
+   "cambio": -0.91,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -747,8 +728,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.51,
-   "cambio": 1.12,
+   "valor": 5.48,
+   "cambio": 0.61,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -756,8 +737,8 @@
    "nombre": "Treasury 10 años",
    "name_en": "10-yr Treasury",
    "grupo": "bono",
-   "valor": 4.98,
-   "cambio": 1,
+   "valor": 5.01,
+   "cambio": 3,
    "unidad": "%",
    "name_pt": "Título do Tesouro 10 anos"
   },
@@ -783,8 +764,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 45120.63,
-   "cambio": -2.77,
+   "valor": 45034.67,
+   "cambio": -2.95,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
@@ -795,6 +776,24 @@
    "es": "Rige para pagos el FIX de 19.9257, determinado el 17 dic",
    "en": "The 19.9257 FIX, determined on Dec 17, applies to payments",
    "pt": "Vale para pagamentos o FIX de 19,9257, determinado em 17 dez"
+  },
+  {
+   "fecha": "2026-12-23",
+   "es": "EE. UU. publica el PIB final del tercer trimestre y el PCE de noviembre",
+   "en": "The US releases final third-quarter GDP and November PCE",
+   "pt": "Os EUA divulgam o PIB final do terceiro trimestre e o PCE de novembro"
+  },
+  {
+   "fecha": "2026-12-24",
+   "es": "Wall Street cierra temprano y Brasil no opera",
+   "en": "Wall Street closes early and Brazil does not trade",
+   "pt": "Wall Street fecha mais cedo e o Brasil não opera"
+  },
+  {
+   "fecha": "2026-12-25",
+   "es": "Los mercados de EE. UU. y Europa cierran por Navidad",
+   "en": "US and European markets close for Christmas",
+   "pt": "Os mercados dos EUA e da Europa fecham pelo Natal"
   }
  ]
 }

@@ -1,43 +1,43 @@
 {
- "actualizado": "2026-12-18T21:18:32Z",
- "fecha": "2026-12-18",
+ "actualizado": "2026-12-21T15:09:56Z",
+ "fecha": "2026-12-21",
  "titular": {
-  "es": "Cierre semanal: Wall Street sube por tercer día, el Brent gana 6% en la semana y el peso cierra en 20.14",
-  "en": "Weekly close: Wall Street rises for a third day, Brent gains 6% on the week and the peso closes at 20.14",
-  "pt": "Fechamento semanal: Wall Street sobe pelo terceiro dia, o Brent ganha 6% na semana e o peso fecha em 20,14"
+  "es": "Lunes: los chips bajan, el Treasury supera 5% y el peso se fortalece a 19.96",
+  "en": "Monday: chips fall, the Treasury tops 5% and the peso strengthens to 19.96",
+  "pt": "Segunda: os chips caem, o Treasury passa de 5% e o peso se fortalece para 19,96"
  },
  "items": [
   {
    "id": "semis",
-   "dir": "mixed",
-   "calor": 2,
+   "dir": "down",
+   "calor": 3,
    "mx": false,
    "latam": false,
    "es": "Semiconductores y electrónica",
    "en": "Semiconductors and electronics",
    "pt": "Semicondutores e eletrônica",
    "titular": {
-    "es": "Micron cierra con −6.2% tras su advertencia; Nvidia sube 2.5% y los chips terminan casi sin cambio",
-    "en": "Micron closes −6.2% after its warning; Nvidia rises 2.5% and chips end almost unchanged",
-    "pt": "A Micron fecha com −6,2% após o alerta; a Nvidia sobe 2,5% e os chips terminam quase estáveis"
+    "es": "Los chips bajan 2.6% mientras el endurecimiento de los controles de exportación pasa a la Cámara de Representantes",
+    "en": "Chips fall 2.6% as tighter export controls head to the House",
+    "pt": "Os chips caem 2,6% enquanto o endurecimento dos controles de exportação vai para a Câmara"
    },
    "x": {
-    "es": "Micron cerró con −6.2% después de advertir sobre los controles de exportación, la debilidad en China y las regulaciones a centros de datos, según Reuters; el índice de semiconductores cerró con +0.14%, con Nvidia +2.5%, AMD +1.1% y Broadcom +0.5%.",
-    "en": "Micron closed −6.2% after warning about export controls, weakness in China and data-center regulation, according to Reuters; the semiconductor index closed +0.14%, with Nvidia +2.5%, AMD +1.1% and Broadcom +0.5%.",
-    "pt": "A Micron fechou com −6,2% após alertar sobre os controles de exportação, a fraqueza na China e a regulação de data centers, segundo a Reuters; o índice de semicondutores fechou com +0,14%, com Nvidia +2,5%, AMD +1,1% e Broadcom +0,5%."
+    "es": "A las 9:07 CDMX el índice de semiconductores bajaba 2.58%: AMD −3.0% y Micron −2.6%, mientras Nvidia estaba casi sin cambio (+0.2%) y Broadcom subía 0.7%. El domingo el Senado de EE. UU. aprobó endurecer los controles de exportación de chips avanzados a China; la Cámara de Representantes lo discutiría por la vía rápida, según Yahoo Finance.",
+    "en": "At 10:07 a.m. ET the semiconductor index was down 2.58%: AMD −3.0% and Micron −2.6%, while Nvidia was almost unchanged (+0.2%) and Broadcom rose 0.7%. On Sunday the US Senate voted to tighten export controls on advanced chips to China; the House is expected to take it up on an expedited basis, according to Yahoo Finance.",
+    "pt": "Às 9h07 (Cidade do México) o índice de semicondutores caía 2,58%: AMD −3,0% e Micron −2,6%, enquanto a Nvidia estava quase estável (+0,2%) e a Broadcom subia 0,7%. No domingo o Senado dos EUA aprovou endurecer os controles de exportação de chips avançados para a China; a Câmara deve analisá-lo em regime de urgência, segundo o Yahoo Finance."
    },
    "scm": {
-    "es": "Si compras memoria, negocia NAND y DRAM por separado para el primer trimestre: la NAND muestra más holgura.",
-    "en": "If you buy memory, negotiate NAND and DRAM separately for the first quarter: NAND shows more slack.",
-    "pt": "Se você compra memória, negocie NAND e DRAM separadamente para o primeiro trimestre: a NAND mostra mais folga."
+    "es": "Si tienes proveedores o clientes de componentes ligados a China, revisa qué productos podrían quedar sujetos a licencia de exportación.",
+    "en": "If you have component suppliers or customers linked to China, review which products could require an export license.",
+    "pt": "Se você tem fornecedores ou clientes de componentes ligados à China, revise quais produtos podem ficar sujeitos a licença de exportação."
    },
    "fuentes": [
     {
-     "t": "Reuters: Wall Street sube con las grandes tecnológicas y los bancos, que compensan la advertencia de Micron (18 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html"
+     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq suben al inicio de la semana corta de Navidad (21 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 18 dic 2026, 14:07–15:15 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (21 dic 2026, 08:47–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -52,62 +52,89 @@
    "en": "Energy and fuels",
    "pt": "Energia e combustíveis",
    "titular": {
-    "es": "El Brent cierra en 90.01 dólares y gana más de 6% en la semana; el WTI, más de 5%",
-    "en": "Brent settles at $90.01 and gains more than 6% on the week; WTI more than 5%",
-    "pt": "O Brent fecha em 90,01 dólares e ganha mais de 6% na semana; o WTI, mais de 5%"
+    "es": "El WTI sube 1.2% y el Brent llega a 90.80 dólares por los ataques de Irán y de los hutíes",
+    "en": "WTI rises 1.2% and Brent reaches $90.80 on Iranian and Houthi attacks",
+    "pt": "O WTI sobe 1,2% e o Brent chega a 90,80 dólares pelos ataques do Irã e dos houthis"
    },
    "x": {
-    "es": "El Brent de febrero cerró en 90.01 dólares (+0.4%) y el WTI en 81.25 (−0.32%); en la semana, el Brent ganó más de 6% y el WTI más de 5%, por los ataques de Irán a petroleros, según Reuters. El diésel en futuros cerró en 3.33 dólares por galón (−1.27 centavos), según Associated Press. JPMorgan señaló que las exportaciones de crudo de la región van 10% arriba de su nivel previo a la guerra.",
-    "en": "February Brent settled at $90.01 (+0.4%) and WTI at $81.25 (−0.32%); on the week, Brent gained more than 6% and WTI more than 5%, on Iran’s tanker attacks, according to Reuters. Diesel futures settled at $3.33 a gallon (−1.27 cents), according to the Associated Press. JPMorgan noted the region’s crude exports are running 10% above pre-war levels.",
-    "pt": "O Brent de fevereiro fechou em 90,01 dólares (+0,4%) e o WTI em 81,25 (−0,32%); na semana, o Brent ganhou mais de 6% e o WTI mais de 5%, pelos ataques do Irã a petroleiros, segundo a Reuters. O diesel em futuros fechou em 3,33 dólares por galão (−1,27 centavo), segundo a Associated Press. O JPMorgan apontou que as exportações de petróleo da região estão 10% acima do nível anterior à guerra."
+    "es": "A las 8:57 CDMX el WTI subía 1.18% a 81.64 dólares, el Brent de febrero 0.87% a 90.80 y el diésel en futuros 0.58% a 3.35 dólares por galón. Los ataques de Irán a petroleros y de los hutíes de Yemen a instalaciones de Arabia Saudita, como la refinería de Jazán, pesan más que las expectativas de exceso de oferta en 2027, según Reuters. En el año, el Brent sube 49%.",
+    "en": "At 9:57 a.m. ET WTI was up 1.18% at $81.64, February Brent 0.87% at $90.80 and diesel futures 0.58% at $3.35 a gallon. Iran’s tanker attacks and Yemen’s Houthi attacks on Saudi facilities such as the Jazan refinery outweigh expectations of a 2027 supply surplus, according to Reuters. Brent is up 49% this year.",
+    "pt": "Às 8h57 (Cidade do México) o WTI subia 1,18% para 81,64 dólares, o Brent de fevereiro 0,87% para 90,80 e o diesel em futuros 0,58% para 3,35 dólares por galão. Os ataques do Irã a petroleiros e dos houthis do Iêmen a instalações da Arábia Saudita, como a refinaria de Jazan, pesam mais que as expectativas de excesso de oferta em 2027, segundo a Reuters. No ano, o Brent sobe 49%."
    },
    "scm": {
-    "es": "Mantén la cláusula de revisión en el recargo de combustible de enero; el petróleo terminó la semana 6% más caro.",
-    "en": "Keep the review clause in January’s fuel surcharge; oil ended the week 6% more expensive.",
-    "pt": "Mantenha a cláusula de revisão na sobretaxa de combustível de janeiro; o petróleo terminou a semana 6% mais caro."
+    "es": "Mantén la cláusula de revisión en el recargo de combustible de enero.",
+    "en": "Keep the review clause in January’s fuel surcharge.",
+    "pt": "Mantenha a cláusula de revisão na sobretaxa de combustível de janeiro."
    },
    "fuentes": [
     {
-     "t": "Reuters: el petróleo cierra la semana con ganancias por los ataques de Irán a petroleros (18 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-heads-5-weekly-gain-043244612.html"
+     "t": "Reuters: el petróleo sube porque los ataques en Medio Oriente pesan más que las expectativas de oferta (21 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-prices-rise-supply-worries-012520817.html"
     },
     {
-     "t": "Associated Press: cierres de futuros de energía en Nymex (18 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200018139.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 18 dic 2026, 14:07–15:15 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (21 dic 2026, 08:47–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
-   "id": "mineria",
+   "id": "maritimo",
    "dir": "up",
-   "calor": 3,
+   "calor": 2,
+   "mx": true,
+   "latam": true,
+   "es": "Marítimo y puertos",
+   "en": "Shipping and ports",
+   "pt": "Marítimo e portos",
+   "titular": {
+    "es": "Goldman Sachs prevé que los fletes marítimos sigan altos mientras dure el conflicto en Medio Oriente",
+    "en": "Goldman Sachs expects ocean freight to stay high while the Middle East conflict lasts",
+    "pt": "O Goldman Sachs prevê que os fretes marítimos sigam altos enquanto durar o conflito no Oriente Médio"
+   },
+   "x": {
+    "es": "Goldman Sachs dijo que los costos de transporte marítimo seguirán elevados hasta que se resuelva el conflicto, por los trasbordos entre buques, el bloqueo a la flota de petroleros de Irán y los riesgos para los barcos que cruzan el estrecho de Ormuz, según Reuters. Los hutíes avanzan hacia el estrecho de Bab el-Mandeb, una ruta clave del mar Rojo.",
+    "en": "Goldman Sachs said shipping costs will stay elevated until the conflict is resolved, citing ship-to-ship transfers, a blockade of Iran’s tanker fleet and risks to vessels crossing the Strait of Hormuz, according to Reuters. The Houthis are advancing toward the Bab el-Mandeb Strait, a key Red Sea route.",
+    "pt": "O Goldman Sachs disse que os custos de transporte marítimo seguirão elevados até que o conflito seja resolvido, pelos transbordos entre navios, o bloqueio à frota de petroleiros do Irã e os riscos para os navios que cruzam o estreito de Ormuz, segundo a Reuters. Os houthis avançam rumo ao estreito de Bab el-Mandeb, uma rota-chave do mar Vermelho."
+   },
+   "scm": {
+    "es": "Si importas de Asia o Europa por el mar Rojo, presupuesta fletes altos para el primer trimestre y confirma con tu naviera las rutas alternas.",
+    "en": "If you import from Asia or Europe via the Red Sea, budget high freight for the first quarter and confirm alternative routes with your carrier.",
+    "pt": "Se você importa da Ásia ou Europa pelo mar Vermelho, orce fretes altos para o primeiro trimestre e confirme rotas alternativas com sua companhia de navegação."
+   },
+   "fuentes": [
+    {
+     "t": "Reuters: el petróleo sube porque los ataques en Medio Oriente pesan más que las expectativas de oferta (21 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-prices-rise-supply-worries-012520817.html"
+    }
+   ]
+  },
+  {
+   "id": "mineria",
+   "dir": "mixed",
+   "calor": 2,
    "mx": true,
    "latam": true,
    "es": "Minería y metales",
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "Grupo México sube 5.5% y lleva al IPC a +2.4%; el oro baja 1.7%",
-    "en": "Grupo México rises 5.5% and lifts the IPC to +2.4%; gold falls 1.7%",
-    "pt": "O Grupo México sobe 5,5% e leva o IPC a +2,4%; o ouro cai 1,7%"
+    "es": "La plata baja 1.9% y el oro 0.9%; el cobre sube 0.6% y Grupo México retrocede 1.2%",
+    "en": "Silver falls 1.9% and gold 0.9%; copper rises 0.6% and Grupo México retreats 1.2%",
+    "pt": "A prata cai 1,9% e o ouro 0,9%; o cobre sobe 0,6% e o Grupo México recua 1,2%"
    },
    "x": {
-    "es": "En la BMV, Grupo México cerró con +5.5%. A las 15:05 CDMX el oro bajaba 1.73% a 3,670.10 dólares, la plata 1.78% y el cobre 0.47% a 5.46 dólares por libra, con el dólar al alza.",
-    "en": "On the Mexican exchange, Grupo México closed +5.5%. At 4:05 p.m. ET gold was down 1.73% at $3,670.10, silver 1.78% and copper 0.47% at $5.46 per pound, with the dollar rising.",
-    "pt": "Na bolsa mexicana, o Grupo México fechou com +5,5%. Às 15h05 (Cidade do México) o ouro caía 1,73% para 3.670,10 dólares, a prata 1,78% e o cobre 0,47% para 5,46 dólares por libra, com o dólar em alta."
+    "es": "A las 8:57 CDMX la plata bajaba 1.93% a 42.31 dólares, el oro 0.91% a 3,644.30 y el cobre subía 0.61% a 5.48 dólares por libra. En la BMV, Grupo México bajaba 1.19% (8:47 CDMX), después de subir 5.5% el viernes.",
+    "en": "At 9:57 a.m. ET silver was down 1.93% at $42.31, gold 0.91% at $3,644.30 and copper up 0.61% at $5.48 per pound. On the Mexican exchange, Grupo México was down 1.19% (9:47 a.m. ET), after rising 5.5% on Friday.",
+    "pt": "Às 8h57 (Cidade do México) a prata caía 1,93% para 42,31 dólares, o ouro 0,91% para 3.644,30 e o cobre subia 0,61% para 5,48 dólares por libra. Na bolsa mexicana, o Grupo México caía 1,19% (8h47), depois de subir 5,5% na sexta."
    },
    "scm": {
-    "es": "El cobre se mantiene cerca de 5.46 dólares: cotiza cable y motores del primer trimestre antes de las fiestas.",
-    "en": "Copper holds near $5.46: get first-quarter quotes for cable and motors before the holidays.",
-    "pt": "O cobre se mantém perto de 5,46 dólares: cote cabos e motores do primeiro trimestre antes das festas."
+    "es": "El cobre se mantiene cerca de 5.48 dólares: cotiza cable y motores del primer trimestre antes de Navidad.",
+    "en": "Copper holds near $5.48: get first-quarter quotes for cable and motors before Christmas.",
+    "pt": "O cobre se mantém perto de 5,48 dólares: cote cabos e motores do primeiro trimestre antes do Natal."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 18 dic 2026, 14:07–15:15 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (21 dic 2026, 08:47–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -122,77 +149,34 @@
    "en": "Retail and last mile",
    "pt": "Varejo e última milha",
    "titular": {
-    "es": "Nike cierra con −6.7% y Carnival sube 6.5%; la confianza del consumidor llega a su nivel más alto en 10 meses",
-    "en": "Nike closes −6.7% and Carnival rises 6.5%; consumer sentiment hits a 10-month high",
-    "pt": "A Nike fecha com −6,7% e a Carnival sobe 6,5%; a confiança do consumidor chega ao maior nível em 10 meses"
+    "es": "Semana corta de Navidad: el PCE del miércoles puede reforzar las expectativas de más alzas de la Fed",
+    "en": "Short Christmas week: Wednesday’s PCE could reinforce expectations of more Fed hikes",
+    "pt": "Semana curta de Natal: o PCE de quarta pode reforçar as expectativas de mais altas do Fed"
    },
    "x": {
-    "es": "Nike cerró con −6.7% tras reportar ventas 11% menores, con su peor caída en China desde que reporta la región por separado, según Reuters. Carnival subió 6.5% por su guía de utilidad para 2027, según GuruFocus. La confianza del consumidor de la Universidad de Michigan llegó a su nivel más alto en 10 meses, según Yahoo Finance.",
-    "en": "Nike closed −6.7% after reporting 11% lower sales, with its steepest drop in China since it began breaking out the region, according to Reuters. Carnival rose 6.5% on its 2027 earnings guidance, according to GuruFocus. The University of Michigan consumer sentiment index reached a 10-month high, according to Yahoo Finance.",
-    "pt": "A Nike fechou com −6,7% após informar vendas 11% menores, com a pior queda na China desde que reporta a região separadamente, segundo a Reuters. A Carnival subiu 6,5% pela projeção de lucro para 2027, segundo a GuruFocus. A confiança do consumidor da Universidade de Michigan chegou ao maior nível em 10 meses, segundo o Yahoo Finance."
+    "es": "El miércoles salen el PIB final del tercer trimestre y el PCE de noviembre, el indicador de inflación preferido de la Fed, que podrían reforzar las expectativas de al menos dos alzas de tasas más el próximo año, según Yahoo Finance. Wall Street busca señales de un \"rally de Santa Claus\" tras subir la semana pasada.",
+    "en": "On Wednesday final third-quarter GDP and November PCE, the Fed’s preferred inflation gauge, come out and could cement expectations for at least two more rate hikes next year, according to Yahoo Finance. Wall Street is looking for signs of a \"Santa Claus rally\" after last week’s gains.",
+    "pt": "Na quarta saem o PIB final do terceiro trimestre e o PCE de novembro, o indicador de inflação preferido do Fed, que podem reforçar as expectativas de pelo menos mais duas altas de juros no próximo ano, segundo o Yahoo Finance. Wall Street busca sinais de um \"rali de Papai Noel\" após subir na semana passada."
    },
    "scm": {
-    "es": "El consumo de EE. UU. gana confianza, pero con diferencias por categoría: mantén tus pronósticos de enero y revisa la ropa deportiva a la baja.",
-    "en": "US consumers gain confidence, but with differences by category: keep your January forecasts and revise sportswear downward.",
-    "pt": "O consumidor dos EUA ganha confiança, mas com diferenças por categoria: mantenha suas previsões de janeiro e revise roupas esportivas para baixo."
+    "es": "Con tasas más altas en EE. UU., revisa el costo de financiar inventario de temporada y ajusta tus compras de enero a la demanda real.",
+    "en": "With higher US rates, review the cost of financing seasonal inventory and match January purchases to real demand.",
+    "pt": "Com juros mais altos nos EUA, revise o custo de financiar o estoque de temporada e ajuste as compras de janeiro à demanda real."
    },
    "fuentes": [
     {
-     "t": "Reuters: Wall Street sube con las grandes tecnológicas y los bancos, que compensan la advertencia de Micron (18 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html"
+     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq suben al inicio de la semana corta de Navidad (21 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
     },
     {
-     "t": "GuruFocus: Carnival sube por su guía para 2027 (18 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/carnival-stocks-climb-4-55-181625593.html"
-    },
-    {
-     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq suben después del reporte de Micron (18 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 18 dic 2026, 14:07–15:15 CDMX)",
-     "u": "https://finance.yahoo.com/markets/"
-    }
-   ]
-  },
-  {
-   "id": "ultima_milla",
-   "dir": "mixed",
-   "calor": 2,
-   "mx": false,
-   "latam": false,
-   "es": "Última milla y paquetería",
-   "en": "Last mile and parcel",
-   "pt": "Última milha e encomendas",
-   "titular": {
-    "es": "Nueva York aprueba una ley que regula el reparto de paquetes; Amazon dijo que sacaría su operación de la ciudad",
-    "en": "New York approves a law regulating parcel delivery; Amazon said it would move operations out of the city",
-    "pt": "Nova York aprova uma lei que regula a entrega de encomendas; a Amazon disse que tiraria sua operação da cidade"
-   },
-   "x": {
-    "es": "El Concejo de Nueva York aprobó por 41 votos contra 8 la Delivery Protection Act, que obliga a los operadores de centros de reparto con contratistas independientes a obtener una licencia y fija reglas para esa relación, según FreightWaves. Amazon había dicho que sacaría su operación física de la ciudad si se aprobaba. A las 9:07 CDMX Amazon subía 1.0% y FedEx 0.2%.",
-    "en": "The New York City Council approved the Delivery Protection Act 41–8; it requires operators of delivery facilities using independent contractors to obtain a license and sets rules for that relationship, according to FreightWaves. Amazon had said it would move its physical operations out of the city if it passed. At 10:07 a.m. ET Amazon was up 1.0% and FedEx 0.2%.",
-    "pt": "A Câmara de Nova York aprovou por 41 votos a 8 a Delivery Protection Act, que obriga os operadores de centros de entrega com contratados independentes a obter licença e fixa regras para essa relação, segundo a FreightWaves. A Amazon havia dito que tiraria sua operação física da cidade se fosse aprovada. Às 9h07 (Cidade do México) a Amazon subia 1,0% e a FedEx 0,2%."
-   },
-   "scm": {
-    "es": "Si operas última milla con contratistas en grandes ciudades, revisa tus contratos: la regulación local del reparto puede extenderse a otras ciudades.",
-    "en": "If you run last-mile delivery with contractors in large cities, review your contracts: local delivery regulation could spread to other cities.",
-    "pt": "Se você opera última milha com contratados em grandes cidades, revise seus contratos: a regulação local da entrega pode se estender a outras cidades."
-   },
-   "fuentes": [
-    {
-     "t": "FreightWaves: Nueva York aprueba la Delivery Protection Act dirigida a Amazon (17 dic 2026)",
-     "u": "https://finance.yahoo.com/small-business/articles/amazon-directed-delivery-act-ok-021931195.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (18 dic 2026, 08:47–09:08 CDMX)",
-     "u": "https://finance.yahoo.com/markets/"
+     "t": "Newsquawk: la semana del 21 al 24 de diciembre (PCE de EE. UU., cierres por Navidad)",
+     "u": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
     }
    ]
   },
   {
    "id": "comercio",
-   "dir": "down",
+   "dir": "mixed",
    "calor": 3,
    "mx": true,
    "latam": true,
@@ -200,35 +184,35 @@
    "en": "Foreign trade",
    "pt": "Comércio exterior",
    "titular": {
-    "es": "El peso cierra en 20.14, su nivel más débil de la semana; el FIX sube a 20.0927",
-    "en": "The peso closes at 20.14, its weakest of the week; the FIX rises to 20.0927",
-    "pt": "O peso fecha em 20,14, o mais fraco da semana; o FIX sobe para 20,0927"
+    "es": "El peso se fortalece a 19.96 y el Treasury supera 5%; hoy rige el FIX de 19.9257",
+    "en": "The peso strengthens to 19.96 and the Treasury tops 5%; the 19.9257 FIX applies today",
+    "pt": "O peso se fortalece para 19,96 e o Treasury passa de 5%; hoje vale o FIX de 19,9257"
    },
    "x": {
-    "es": "El dólar cerró en 20.14 pesos (+1.05%), según Dow Jones citado por Infobae, por el alza global del dólar y las decisiones de bancos centrales de la semana, según Excélsior. El FIX de hoy quedó en 20.0927, según Sinaloa en Línea, y regirá el martes 22; el lunes rige el de 19.9257. El euro bajó 0.55% a 1.0672 dólares.",
-    "en": "The dollar closed at 20.14 pesos (+1.05%), according to Dow Jones cited by Infobae, on the global dollar rise and the week’s central bank decisions, according to Excélsior. Today’s FIX was 20.0927, according to Sinaloa en Línea, and will apply on Tuesday the 22nd; on Monday the 19.9257 one applies. The euro fell 0.55% to $1.0672.",
-    "pt": "O dólar fechou em 20,14 pesos (+1,05%), segundo a Dow Jones citada pelo Infobae, pela alta global do dólar e pelas decisões dos bancos centrais da semana, segundo o Excélsior. O FIX de hoje ficou em 20,0927, segundo o Sinaloa en Línea, e valerá na terça 22; na segunda vale o de 19,9257. O euro caiu 0,55% para 1,0672 dólar."
+    "es": "A las 9:07 CDMX el dólar bajaba 0.75% a 19.96 pesos, el euro subía 0.38% a 1.0712 dólares y el won se fortalecía 0.7%, con el índice dólar a la baja (−0.22%). El Treasury a 10 años subía a 5.01%, según Yahoo Finance. Hoy rige el FIX de 19.9257 y mañana el de 20.0927.",
+    "en": "At 10:07 a.m. ET the dollar was down 0.75% at 19.96 pesos, the euro up 0.38% at $1.0712 and the won strengthened 0.7%, with the dollar index lower (−0.22%). The 10-year Treasury yield rose to 5.01%, according to Yahoo Finance. Today the 19.9257 FIX applies and tomorrow the 20.0927 one.",
+    "pt": "Às 9h07 (Cidade do México) o dólar caía 0,75% para 19,96 pesos, o euro subia 0,38% para 1,0712 dólar e o won se fortalecia 0,7%, com o índice do dólar em queda (−0,22%). O Treasury de 10 anos subia para 5,01%, segundo o Yahoo Finance. Hoje vale o FIX de 19,9257 e amanhã o de 20,0927."
    },
    "scm": {
-    "es": "Liquida el lunes tus pagos en dólares de la semana de Navidad (FIX de 19.9257) y revisa tus coberturas de enero.",
-    "en": "Settle your Christmas-week dollar payments on Monday (19.9257 FIX) and review your January hedges.",
-    "pt": "Liquide na segunda seus pagamentos em dólares da semana do Natal (FIX de 19,9257) e revise suas proteções de janeiro."
+    "es": "Liquida hoy tus pagos en dólares de la semana (FIX de 19.9257); mañana rige el de 20.0927.",
+    "en": "Settle this week’s dollar payments today (19.9257 FIX); tomorrow the 20.0927 one applies.",
+    "pt": "Liquide hoje os pagamentos em dólares da semana (FIX de 19,9257); amanhã vale o de 20,0927."
    },
    "fuentes": [
     {
-     "t": "Infobae: cotización de cierre del dólar en México del 18 de diciembre (18 dic 2026)",
-     "u": "https://www.infobae.com/mexico/2026/12/18/precio-del-dolar-hoy-en-mexico-cotizacion-de-cierre-del-18-de-diciembre/"
+     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq suben al inicio de la semana corta de Navidad (21 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
     },
     {
-     "t": "Excélsior: el peso cae y toca las 20 unidades (18 dic 2026)",
-     "u": "https://www.excelsior.com.mx/finanzas/precio-dolar-hoy-tipo-cambio-bancos-mexico-18-diciembre-2026"
+     "t": "Banco de México: tipo de cambio para solventar obligaciones; FIX del 17 dic 2026 en 19.9257",
+     "u": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp"
     },
     {
      "t": "Sinaloa en Línea: el FIX sube a 20.0927 el 18 de diciembre (18 dic 2026)",
      "u": "https://sinaloaenlinea.com/precio-del-dolar-hoy-18-diciembre/"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 18 dic 2026, 14:07–15:15 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (21 dic 2026, 08:47–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
