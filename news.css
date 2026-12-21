@@ -511,8 +511,6 @@ details.nx-sec summary h4 { margin: 0; color: var(--accent); font-size: 12.5px; 
 /* Especial y newsletter: misma tarjeta promocional del portal */
 .nx-promo, .nx-nl { display: grid; grid-template-columns: 120px minmax(0, 1fr) auto; gap: 18px 22px; align-items: center; padding: 16px 20px 16px 16px; border-radius: 16px; background: linear-gradient(135deg, #163e86, #0b1f47); color: #fff; text-decoration: none; box-shadow: 0 12px 30px -20px rgba(8,22,49,.8); transition: transform .2s, box-shadow .2s; }
 .nx-promo:hover { transform: translateY(-2px); box-shadow: 0 18px 34px -20px rgba(8,22,49,.9); }
-#especial-elecciones { margin-top: 32px; margin-bottom: -16px; }
-#especial-paro-aereo { margin-top: 22px; margin-bottom: 4px; }
 #especial-g20 { margin-top: 18px; }
 .nx-promo.live { background: linear-gradient(135deg, #a83246, #5c1424); box-shadow: 0 14px 34px -18px rgba(92,20,36,.9); }
 .nx-promo.live .nx-promo-k { background: #fff; color: #a83246; display: inline-flex; align-items: center; gap: 7px; }
@@ -573,3 +571,12 @@ details.nx-sec summary h4 { margin: 0; color: var(--accent); font-size: 12.5px; 
 .nx-share a[href*="wa.me"] { --shc: #1f8a5b; --shi: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z'/%3E%3Cpath d='M8.5 10.5h7M8.5 14h4.5'/%3E%3C/svg%3E"); }
 .nx-share a[href*="t.me"] { --shc: #5b3fb8; --shi: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 3L3 10.5l6.5 2.5 2.5 7L21 3zM9.5 13L21 3'/%3E%3C/svg%3E"); }
 .nx-share button { --shc: #b87514; --shi: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 14a4.5 4.5 0 0 0 6.4 0l3-3A4.5 4.5 0 0 0 13 4.6l-1.2 1.2M14 10a4.5 4.5 0 0 0-6.4 0l-3 3A4.5 4.5 0 0 0 11 19.4l1.2-1.2'/%3E%3C/svg%3E"); }
+
+/* Especiales agrupados por tema */
+.nx-wrap.nx-esphead { margin-top: 44px; }
+.nx-esphead .nx-kick { margin: 0; }
+.nx-wrap.nx-espgrp { margin-top: 30px; }
+.nx-esphead + .nx-wrap.nx-espgrp { margin-top: 6px; }
+.nx-espgrp + .nx-wrap[id^="especial-"] { margin-top: 14px; }
+.nx-wrap[id^="especial-"] + .nx-wrap[id^="especial-"] { margin-top: 18px; }
+.nx-espgrp-h { margin: 0; font-family: var(--serif); font-size: 1.15rem; font-weight: 600; color: var(--ink); border-bottom: 1px solid var(--line); padding-bottom: 6px; }
