@@ -37,9 +37,9 @@ const T=[
 ['17 dic','fin','Banxico mantiene su tasa en 6.25%; el índice de Drewry sube a 4,609 dólares, e Irán ataca al menos ocho buques petroleros en 24 horas.']
 ];
 const K=[
-['Brent, máximo del año (futuros)','~126 USD','▲ 30 de abril: el doble que antes de la guerra','up'],
+['Brent, máximo del año (futuros)','~126 USD','▲ por barril, 30 de abril: el doble que antes de la guerra','up'],
 ['Crudo por Ormuz, abr–jun','4.9 mbd','▼ −77% vs. oct–dic 2025','up'],
-['Flete de contenedores','4,609 USD','▲ ×2.2 vs. 2025','up'],
+['Flete de contenedores','4,609 USD','▲ 40 pies, índice Drewry: ×2.2 en un año','up'],
 ['Comercio de mercancías','+3.9%','▲ pronóstico duplicado','dn'],
 ['IED en México, ene–sep','43,090 mdd','▲ récord del periodo','dn'],
 ['Tasa de la Fed','4.00–4.25%','▲ +50 pb en el año','up'],
@@ -86,7 +86,7 @@ document.getElementById('tl').innerHTML=T.map(([d,k,t])=>`<li data-k="${k}" styl
 
 const X=[
 {t:'De Ormuz al almacén mexicano',c:['Guerra en el golfo Pérsico','Petróleo a 96 dólares en promedio','Inflación mundial de 4.7%','La Fed sube tasas','Peso a 20 por dólar','Inventario más caro'],
- p:'El choque energético no se quedó en las gasolineras. Al avivar la inflación, empujó a la Fed a subir las tasas en un año en que el mercado esperaba recortes. El diferencial con Banxico se redujo a un mínimo de 200 puntos base y el peso pasó de 18 a cerca de 20 unidades por dólar. Para una empresa instalada en México, eso se traduce en insumos importados más caros y en un inventario de seguridad que ahora se financia a una tasa más alta.',
+ p:'El choque energético no se quedó en las gasolineras. Al avivar la inflación, empujó a la Fed a subir las tasas en un año en que el mercado esperaba recortes. El diferencial con Banxico se redujo a un mínimo de 200 puntos base y el peso mexicano pasó de 18 a cerca de 20 unidades por dólar. Para una empresa instalada en México, eso se traduce en insumos importados más caros y en un inventario de seguridad que ahora se financia a una tasa más alta.',
  s:'El inventario de seguridad dejó de ser solo una decisión de nivel de servicio: hoy también es una decisión financiera.'},
 {t:'Un comercio sostenido por un solo pilar',c:['Auge de inversión en IA','47% del crecimiento del comercio','70% de la memoria para la IA','Autos y celulares sin memoria','Salida de Huang'],
  p:'Las cifras que salvaron el año tienen un origen muy concentrado: semiconductores y servidores. El mismo auge que sostuvo el comercio dejó sin memoria al resto de la industria. La renuncia del fundador de Nvidia, sumada a dos meses de ventas en las acciones de IA, mostró hasta qué punto todo descansa en una sola apuesta.',
