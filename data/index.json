@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-21-nocturno-global",
+   "fecha": "2026-12-21",
+   "momento": "nocturno",
+   "mercado": "global",
+   "titular_es": "Noche tranquila en Wall Street; el KOSPI cae 1.8% y el petróleo se mantiene cerca de 90 dólares",
+   "titular_en": "A quiet night on Wall Street; the KOSPI falls 1.8% and oil holds near $90",
+   "titular_pt": "Noite tranquila em Wall Street; o KOSPI cai 1,8% e o petróleo se mantém perto de US$ 90"
+  },
+  {
+   "id": "2026-12-21-nocturno-latam",
+   "fecha": "2026-12-21",
+   "momento": "nocturno",
+   "mercado": "latam",
+   "titular_es": "El real y el peso chileno cierran fuertes; el petróleo sostiene al peso colombiano",
+   "titular_en": "The real and the Chilean peso close strong; oil supports the Colombian peso",
+   "titular_pt": "O real e o peso chileno fecham fortes; o petróleo sustenta o peso colombiano"
+  },
+  {
+   "id": "2026-12-21-nocturno-mexico",
+   "fecha": "2026-12-21",
+   "momento": "nocturno",
+   "mercado": "mexico",
+   "titular_es": "El peso en 19.96 en la noche, después de ganar 0.9% el lunes",
+   "titular_en": "The peso at 19.96 overnight, after gaining 0.9% on Monday",
+   "titular_pt": "O peso em 19,96 à noite, após ganhar 0,9% na segunda"
+  },
+  {
    "id": "2026-12-21-cierre-global",
    "fecha": "2026-12-21",
    "momento": "cierre",
@@ -782,33 +809,6 @@
    "titular_es": "El peso se debilita a 19.94 en la madrugada con el dólar más fuerte; hoy rige el FIX de 19.8703 y Banxico decide el jueves",
    "titular_en": "The peso weakens to 19.94 overnight on a stronger dollar; the 19.8703 FIX applies today and Banxico decides Thursday",
    "titular_pt": "O peso enfraquece para 19,94 na madrugada com o dólar mais forte; hoje vale o FIX de 19,8703 e o Banxico decide na quinta"
-  },
-  {
-   "id": "2026-12-13-nocturno-global",
-   "fecha": "2026-12-13",
-   "momento": "nocturno",
-   "mercado": "global",
-   "titular_es": "Arranque de semana: los futuros suben 0.6% y Asia rebota; Oracle y Banxico marcan la semana",
-   "titular_en": "Start of the week: futures rise 0.6% and Asia rebounds; Oracle and Banxico set the week's tone",
-   "titular_pt": "Início da semana: futuros sobem 0,6% e a Ásia se recupera; Oracle e Banxico marcam a semana"
-  },
-  {
-   "id": "2026-12-13-nocturno-latam",
-   "fecha": "2026-12-13",
-   "momento": "nocturno",
-   "mercado": "latam",
-   "titular_es": "Monedas de la región estables al arrancar la semana; el cobre sube 1.4%",
-   "titular_en": "Regional currencies steady at the start of the week; copper rises 1.4%",
-   "titular_pt": "Moedas da região estáveis no início da semana; o cobre sobe 1,4%"
-  },
-  {
-   "id": "2026-12-13-nocturno-mexico",
-   "fecha": "2026-12-13",
-   "momento": "nocturno",
-   "mercado": "mexico",
-   "titular_es": "El peso arranca la semana en 19.86; Banxico decide el jueves 17",
-   "titular_en": "The peso starts the week at 19.86; Banxico decides on Thursday the 17th",
-   "titular_pt": "O peso começa a semana em 19,86; o Banxico decide na quinta, dia 17"
   }
  ]
 }
