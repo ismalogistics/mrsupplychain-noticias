@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-22-cierre-global",
+   "fecha": "2026-12-22",
+   "momento": "cierre",
+   "mercado": "global",
+   "titular_es": "Wall Street corta cuatro días de alzas por la caída de los chips; el Brent cierra en 93.90 dólares, su nivel más alto en casi tres semanas",
+   "titular_en": "Wall Street snaps four days of gains on the drop in chips; Brent settles at $93.90, its highest in almost three weeks",
+   "titular_pt": "Wall Street interrompe quatro dias de altas pela queda dos chips; o Brent fecha em 93,90 dólares, o nível mais alto em quase três semanas"
+  },
+  {
+   "id": "2026-12-22-cierre-latam",
+   "fecha": "2026-12-22",
+   "momento": "cierre",
+   "mercado": "latam",
+   "titular_es": "El Ibovespa baja 1.0% y el peso chileno pierde 1.2%; el TSX sube 0.5% con el petróleo",
+   "titular_en": "The Ibovespa falls 1.0% and the Chilean peso loses 1.2%; the TSX rises 0.5% with oil",
+   "titular_pt": "O Ibovespa cai 1,0% e o peso chileno perde 1,2%; o TSX sobe 0,5% com o petróleo"
+  },
+  {
+   "id": "2026-12-22-cierre-mexico",
+   "fecha": "2026-12-22",
+   "momento": "cierre",
+   "mercado": "mexico",
+   "titular_es": "El IPC sube 1.2% y cierra arriba de 70,000 puntos; el peso, estable en 19.95, y mañana rige el FIX de 19.9452",
+   "titular_en": "The IPC rises 1.2% and closes above 70,000 points; the peso holds at 19.95, and the 19.9452 FIX applies tomorrow",
+   "titular_pt": "O IPC sobe 1,2% e fecha acima de 70.000 pontos; o peso fica estável em 19,95, e amanhã vale o FIX de 19,9452"
+  },
+  {
    "id": "2026-12-22-mediodia-global",
    "fecha": "2026-12-22",
    "momento": "mediodia",
@@ -782,33 +809,6 @@
    "titular_es": "El peso se mantiene en 19.81 en la noche; mañana hay subasta de Cetes y reunión Trump–Xi",
    "titular_en": "The peso holds at 19.81 overnight; tomorrow brings a Cetes auction and the Trump–Xi meeting",
    "titular_pt": "O peso se mantém em 19,81 à noite; amanhã há leilão de Cetes e reunião Trump–Xi"
-  },
-  {
-   "id": "2026-12-14-cierre-global",
-   "fecha": "2026-12-14",
-   "momento": "cierre",
-   "mercado": "global",
-   "titular_es": "Wall Street cae 1.2% con los fabricantes de chips y el S&P 500 cierra debajo de 7,000; Oracle supera estimaciones y sube después del cierre",
-   "titular_en": "Wall Street falls 1.2% on chipmakers and the S&P 500 closes below 7,000; Oracle beats estimates and rises after the close",
-   "titular_pt": "Wall Street cai 1,2% com os fabricantes de chips e o S&P 500 fecha abaixo de 7.000; a Oracle supera estimativas e sobe após o fechamento"
-  },
-  {
-   "id": "2026-12-14-cierre-latam",
-   "fecha": "2026-12-14",
-   "momento": "cierre",
-   "mercado": "latam",
-   "titular_es": "Las monedas de la región se debilitan cerca de 1% frente al dólar; el Ibovespa y el TSX caen alrededor de 0.9%",
-   "titular_en": "Regional currencies weaken about 1% against the dollar; the Ibovespa and the TSX fall about 0.9%",
-   "titular_pt": "As moedas da região enfraquecem cerca de 1% frente ao dólar; o Ibovespa e o TSX caem cerca de 0,9%"
-  },
-  {
-   "id": "2026-12-14-cierre-mexico",
-   "fecha": "2026-12-14",
-   "momento": "cierre",
-   "mercado": "mexico",
-   "titular_es": "El IPC cae 1.1% con Cemex y Grupo México, pero el peso cierra en 19.82; Banxico fija el FIX en 19.8735",
-   "titular_en": "The IPC falls 1.1% on Cemex and Grupo México, but the peso closes at 19.82; Banxico sets the FIX at 19.8735",
-   "titular_pt": "O IPC cai 1,1% com Cemex e Grupo México, mas o peso fecha em 19,82; o Banxico fixa o FIX em 19,8735"
   }
  ]
 }
