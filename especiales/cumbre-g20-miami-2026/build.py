@@ -17,7 +17,7 @@ E = html.escape
 F = FUENTES
 LANGS = ('es', 'en', 'pt')
 PUBLICADO = '2026-12-16T07:30:00-06:00'
-ACTUALIZADO = '2026-12-18T09:10:00-06:00'
+ACTUALIZADO = '2026-12-22T09:10:00-06:00'
 
 MES = {'es': ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'],
        'en': ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
