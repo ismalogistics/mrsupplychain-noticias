@@ -11,7 +11,7 @@ const T=[
 ['24 feb','geo','La guerra entre Rusia y Ucrania entra en su quinto año, con las negociaciones de paz abiertas pero sin acuerdo.'],
 ['28 feb','geo','Estados Unidos e Israel atacan Irán; se anuncia el cierre del estrecho de Ormuz.'],
 ['8 mar','fin','El Brent supera los cien dólares por primera vez en cuatro años; el 30 de abril rozará los 126.'],
-['Marzo','tec','La DRAM para servidores de IA duplica su costo en el trimestre.'],
+['Marzo','tec','La memoria DRAM casi duplica su precio de contrato en el trimestre (TrendForce).'],
 ['8 abr','geo','Se pacta un cese al fuego que no frena los ataques contra buques; el 18 de abril, Irán vuelve a cerrar el estrecho.'],
 ['11 abr','geo','Rusia y Ucrania observan una tregua de 32 horas por la Pascua ortodoxa; Kiev denuncia cientos de violaciones.'],
 ['20 abr','com','La aduana estadounidense abre el sistema CAPE para reembolsar los aranceles de la IEEPA.'],
@@ -38,15 +38,15 @@ const T=[
 ];
 const K=[
 ['Brent, máximo del año (futuros)','~126 USD','▲ por barril, 30 de abril: el doble que antes de la guerra','up'],
-['Crudo por Ormuz, abr–jun','4.9 mbd','▼ −77% vs. oct–dic 2025','up'],
-['Flete de contenedores','4,609 USD','▲ 40 pies, índice Drewry: ×2.2 en un año','up'],
+['Petróleo que cruza Ormuz, abr–jun','4.9 mbd','▼ −77% vs. oct–dic 2025','up'],
+['Flete de contenedores','4,609 USD','▲ 40 pies, índice Drewry: ×2.1 en un año','up'],
 ['Comercio de mercancías','+3.9%','▲ pronóstico duplicado','dn'],
 ['IED en México, ene–sep','43,090 mdd','▲ récord del periodo','dn'],
 ['Tasa de la Fed','4.00–4.25%','▲ +50 pb en el año','up'],
 ['Tasa de Banxico','6.25%','▼ −75 pb en el año','dn'],
 ['Peso por dólar','~20.0','▲ desde 18.0 al cierre de 2025','up'],
 ['Inflación mundial','4.7%','▲ desde 4.1% en 2025','up'],
-['DRAM para servidores de IA','×2','▲ solo en el primer trimestre','up']];
+['Memoria DRAM, precio de contrato','×2','▲ solo en el primer trimestre','up']];
 document.getElementById('tiles').innerHTML=K.map(([l,v,d,c])=>`<div class="tile"><div class="l">${l}</div><b>${v}</b><div class="d ${c}">${d}</div></div>`).join('');
 const W=[['10 sep',4476],['22 oct',4585],['29 oct',4429],['5 nov',4389],['12 nov',4305],['19 nov',4176],['26 nov',4032],['3 dic',4308],['10 dic',4358],['17 dic',4609]];
 const svg=document.getElementById('wci');
@@ -59,7 +59,7 @@ const draw=()=>{const w=svg.clientWidth||600,h=260,l=46,r=14,t=16,b=34,mn=3900,m
  g+=`<text x="${x(W.length-1)-8}" y="${y(4609)-12}" text-anchor="end" font-size="13" font-weight="700" fill="var(--acc)">4,609</text><text x="${x(6)}" y="${y(4032)+22}" text-anchor="middle" font-size="12" fill="var(--mute)">mínimo: 4,032</text>`;
  svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.innerHTML=g};
 const ro=new ResizeObserver(draw);ro.observe(svg);draw();
-const STL=[["red", "Ormuz", "−77%", "crudo: de 21.6 a 4.9 mbd entre oct–dic de 2025 y abr–jun de 2026"], ["amber", "Bab el-Mandeb", "1,380", "travesías en noviembre, máximo desde diciembre de 2023"], ["amber", "Suez", "11%", "de su tráfico de 2023, en promedio de 2024 a mediados de 2026"], ["green", "Panamá", "18 meses", "de transición tras recuperar los puertos de CK Hutchison"], ["amber", "Cabo de Buena Esperanza", "Plan B", "ruta de desvío mientras el mar Rojo siguió cerrado"]];const SC={"red": "#c8364a", "amber": "#d98a1c", "green": "#0f8a62"};
+const STL=[["red", "Ormuz", "−77%", "petróleo: de 21.6 a 4.9 mbd entre oct–dic de 2025 y abr–jun de 2026"], ["amber", "Bab el-Mandeb", "1,380", "travesías en noviembre, máximo desde diciembre de 2023"], ["amber", "Suez", "11%", "de su tráfico de 2023, en promedio de 2024 a mediados de 2026"], ["green", "Panamá", "18 meses", "de transición tras recuperar los puertos de CK Hutchison"], ["amber", "Cabo de Buena Esperanza", "Plan B", "ruta de desvío mientras el mar Rojo siguió cerrado"]];const SC={"red": "#c8364a", "amber": "#d98a1c", "green": "#0f8a62"};
 document.getElementById('stlist').innerHTML=STL.map(([c,h,b,l],i)=>`<li><b style="background:${SC[c]}">${i+1}</b><span><strong>${h} · ${b}</strong>${l}</span></li>`).join('');
 const BR=[['ene',66.60],['feb',70.89],['mar',103.13],['abr',117.29],['may',107.14],['jun',85.40],['jul',83.76],['ago',91.08],['sep',114.16],['oct',123.93],['nov',96],['dic',95]];
 const AN={2:'Cierre de Ormuz',3:'Pico de abril',5:'Cese al fuego',9:'Máximo del año',10:'Repunte de exportaciones'};
