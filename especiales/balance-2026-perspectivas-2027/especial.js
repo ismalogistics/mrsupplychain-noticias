@@ -82,7 +82,7 @@ document.getElementById('cepal').innerHTML=CE.map(([n,a,b])=>`<div class="gb"><s
 const MK=[['Exportaciones ene–oct','713,203 mdd','▲ +30.3% anual','dn'],['Balanza comercial ene–oct','+9,552 mdd','▲ de déficit a superávit','dn'],['PIB, jul–sep','+3.3%','▲ mejor tasa en tres años','dn'],['IED ene–sep','43,090 mdd','▼ inversión nueva −42%','up'],['Inflación de noviembre','3.88%','▲ cuatro meses al alza','up'],['Tasa de Banxico','6.25%','▼ −75 pb en el año','dn'],['Peso por dólar','~20.0','▲ desde 18.0','up'],['Crecimiento 2026 · 2027','1.9% · 2.3%','CEPAL','ne']];
 document.getElementById('mxk').innerHTML=MK.map(([l,v,d,c])=>`<div class="tile"><div class="l">${l}</div><b>${v}</b><div class="d ${c}">${d}</div></div>`).join('');
 
-document.getElementById('tl').innerHTML=T.map(([d,k,t])=>`<li style="--c:${C[k]}"><time>${d}</time><div><span>${N[k]}</span><p>${t}</p></div></li>`).join('');
+document.getElementById('tl').innerHTML=T.map(([d,k,t])=>`<li data-k="${k}" style="--c:${C[k]}"><time>${d}</time><div><span>${N[k]}</span><p>${t}</p></div></li>`).join('');
 
 const X=[
 {t:'De Ormuz al almacén mexicano',c:['Guerra en el golfo Pérsico','Petróleo a 96 dólares en promedio','Inflación mundial de 4.7%','La Fed sube tasas','Peso a 20 por dólar','Inventario más caro'],
@@ -170,4 +170,29 @@ const S=[
 ['OilPrice, HSBC eleva su pronóstico del Brent','https://oilprice.com/Latest-Energy-News/World-News/HSBC-Raises-2026-Brent-Forecast-to-90-as-Hormuz-Crisis-Drags-On.amp.html']
 ];
 document.getElementById('src').innerHTML=S.map(([t,u])=>`<li><a href="${u}">${t.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</a></li>`).join('');
+
+/* Edición web: filtros de la cronología */
+(function(){var f=document.getElementById('tlf'),ol=document.getElementById('tl'),n=document.getElementById('tln');if(!f||!ol)return;
+var cur='all',ks=['all'].concat(Object.keys(N));
+f.innerHTML=ks.map(function(k){return '<button type="button" data-k="'+k+'" aria-pressed="'+(k==='all')+'" style="--c:'+(k==='all'?'#17201c':C[k])+'">'+(k==='all'?'Todo el año':N[k])+'</button>'}).join('');
+function ap(){var c=0;[].forEach.call(ol.children,function(li){var s=cur==='all'||li.getAttribute('data-k')===cur;li.hidden=!s;if(s)c++});
+[].forEach.call(f.children,function(b){b.setAttribute('aria-pressed',b.getAttribute('data-k')===cur)});
+n.textContent=cur==='all'?c+' hitos del año':c+' hitos de '+N[cur].toLowerCase()}
+f.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;cur=b.getAttribute('data-k');ap()});ap()})();
+/* Edición web: calculadora de costo financiero del inventario */
+(function(){var g=function(i){return document.getElementById(i)};if(!g('calc'))return;
+var REF={usd:[3.75,4.25,'la Reserva Federal'],mxn:[7.00,6.25,'el Banco de México']},FX0=18;
+var mx=function(v){return v.toLocaleString('es-MX',{style:'currency',currency:'MXN',maximumFractionDigits:0})};
+var pc=function(v){return v.toFixed(2).replace(/0$/,'')+'%'};
+function run(){var inv=Math.max(0,parseFloat(g('c_inv').value)||0),sp=Math.max(0,parseFloat(g('c_sp').value)||0),fx=Math.max(0,parseFloat(g('c_fx').value)||0),cur=g('c_cur').value,r=REF[cur];
+var a=inv*FX0*(r[0]+sp)/100,b=inv*fx*(r[1]+sp)/100,d=b-a,p=a>0?d/a*100:0,dv=FX0>0?(fx/FX0-1)*100:0;
+g('c_a').textContent=mx(a);g('c_a2').textContent='Tasa de '+pc(r[0]+sp)+' · '+FX0.toFixed(2)+' pesos por dólar';
+g('c_b').textContent=mx(b);g('c_b2').textContent='Tasa de '+pc(r[1]+sp)+' · '+fx.toFixed(2)+' pesos por dólar';
+g('c_d').textContent=(d>=0?'+':'−')+mx(Math.abs(d))+' al año';
+var t=(d>=0?'Un aumento de ':'Una baja de ')+Math.abs(p).toFixed(1)+'%. ';
+if(cur==='usd')t+='Sube la tasa en dólares y sube el dólar: los dos factores empujan en el mismo sentido.';
+else t+=(d>=0?'Aunque '+r[2]+' bajó su tasa, el mismo inventario vale '+dv.toFixed(1)+'% más en pesos, y eso pesa más.':'La baja de la tasa de '+r[2]+' compensa el movimiento del tipo de cambio.');
+g('c_d2').textContent=t}
+['c_inv','c_sp','c_fx','c_cur'].forEach(function(i){g(i).addEventListener('input',run);g(i).addEventListener('change',run)});
+g('calc').addEventListener('submit',function(e){e.preventDefault()});run()})();
 }
