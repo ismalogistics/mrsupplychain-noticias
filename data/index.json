@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-22-apertura-global",
+   "fecha": "2026-12-22",
+   "momento": "apertura",
+   "mercado": "global",
+   "titular_es": "Los chips caen 6% en la apertura por la ley de exportaciones y el Nasdaq baja 1.4%; el Brent sube a 93 dólares por ataques a Arabia Saudita",
+   "titular_en": "Chips fall 6% at the open on the export bill and the Nasdaq drops 1.4%; Brent rises to $93 on attacks on Saudi Arabia",
+   "titular_pt": "Os chips caem 6% na abertura pela lei de exportações e o Nasdaq recua 1,4%; o Brent sobe para 93 dólares por ataques à Arábia Saudita"
+  },
+  {
+   "id": "2026-12-22-apertura-latam",
+   "fecha": "2026-12-22",
+   "momento": "apertura",
+   "mercado": "latam",
+   "titular_es": "El Ibovespa baja 1.1% y el peso colombiano pierde 0.9%; el petróleo sube casi 3%",
+   "titular_en": "The Ibovespa falls 1.1% and the Colombian peso loses 0.9%; oil rises almost 3%",
+   "titular_pt": "O Ibovespa cai 1,1% e o peso colombiano perde 0,9%; o petróleo sobe quase 3%"
+  },
+  {
+   "id": "2026-12-22-apertura-mexico",
+   "fecha": "2026-12-22",
+   "momento": "apertura",
+   "mercado": "mexico",
+   "titular_es": "El IPC sube 0.5% con Banorte y Walmex; el peso, estable en 19.95, y mañana rige un FIX más bajo",
+   "titular_en": "The IPC rises 0.5% on Banorte and Walmex; the peso holds at 19.95, and a lower FIX applies tomorrow",
+   "titular_pt": "O IPC sobe 0,5% com Banorte e Walmex; o peso fica estável em 19,95, e amanhã vale um FIX mais baixo"
+  },
+  {
    "id": "2026-12-22-premercado-global",
    "fecha": "2026-12-22",
    "momento": "premercado",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC baja 0.4% y el peso cede a 19.87 con el dólar más fuerte; Cemex cae 1.6%",
    "titular_en": "The IPC falls 0.4% and the peso eases to 19.87 on a stronger dollar; Cemex falls 1.6%",
    "titular_pt": "O IPC cai 0,4% e o peso recua para 19,87 com o dólar mais forte; a Cemex cai 1,6%"
-  },
-  {
-   "id": "2026-12-14-apertura-global",
-   "fecha": "2026-12-14",
-   "momento": "apertura",
-   "mercado": "global",
-   "titular_es": "Wall Street abre al alza con los chips de memoria y Oracle antes de su reporte; el petróleo sube 1.2% por los ataques en el Golfo",
-   "titular_en": "Wall Street opens higher on memory chips and Oracle ahead of its report; oil rises 1.2% on attacks in the Gulf",
-   "titular_pt": "Wall Street abre em alta com os chips de memória e a Oracle antes do resultado; o petróleo sobe 1,2% com os ataques no Golfo"
-  },
-  {
-   "id": "2026-12-14-apertura-latam",
-   "fecha": "2026-12-14",
-   "momento": "apertura",
-   "mercado": "latam",
-   "titular_es": "El Ibovespa abre con una baja de 0.4% y las monedas de la región se debilitan frente a un dólar más fuerte; el cobre cae 1.7%",
-   "titular_en": "The Ibovespa opens 0.4% lower and regional currencies weaken against a stronger dollar; copper falls 1.7%",
-   "titular_pt": "O Ibovespa abre em queda de 0,4% e as moedas da região enfraquecem diante de um dólar mais forte; o cobre cai 1,7%"
-  },
-  {
-   "id": "2026-12-14-apertura-mexico",
-   "fecha": "2026-12-14",
-   "momento": "apertura",
-   "mercado": "mexico",
-   "titular_es": "El IPC abre con una baja de 0.2% por Grupo México y el cobre; el peso se recupera a 19.86 y hoy rige el FIX de 19.8703",
-   "titular_en": "The IPC opens 0.2% lower on Grupo México and copper; the peso recovers to 19.86 and the 19.8703 FIX applies today",
-   "titular_pt": "O IPC abre em queda de 0,2% com o Grupo México e o cobre; o peso se recupera para 19,86 e hoje vale o FIX de 19,8703"
   }
  ]
 }
