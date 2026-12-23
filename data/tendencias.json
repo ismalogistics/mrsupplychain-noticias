@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-23T17:39:54Z",
+ "actualizado": "2026-12-23T21:17:56Z",
  "fecha": "2026-12-23",
  "titular": {
-  "es": "Mediodía: la inflación subyacente de EE. UU. llega a 3.4%, el petróleo baja 3.5% y el peso se fortalece a 19.85",
-  "en": "Midday: US core inflation reaches 3.4%, oil falls 3.5% and the peso strengthens to 19.85",
-  "pt": "Meio-dia: a inflação subjacente dos EUA chega a 3,4%, o petróleo cai 3,5% e o peso se fortalece para 19,85"
+  "es": "Cierre: Wall Street sube con Nvidia, China evalúa restringir las tierras raras y el WTI cierra en 81.29 dólares",
+  "en": "Close: Wall Street rises with Nvidia, China weighs rare-earth curbs and WTI settles at $81.29",
+  "pt": "Fechamento: Wall Street sobe com a Nvidia, a China avalia restringir as terras raras e o WTI fecha em 81,29 dólares"
  },
  "items": [
   {
@@ -17,14 +17,14 @@
    "en": "Energy and fuels",
    "pt": "Energia e combustíveis",
    "titular": {
-    "es": "El petróleo baja 3.5% y el diésel 3.6% tras los dichos de Trump sobre Irán",
-    "en": "Oil falls 3.5% and diesel 3.6% after Trump’s remarks on Iran",
-    "pt": "O petróleo cai 3,5% e o diesel 3,6% após as declarações de Trump sobre o Irã"
+    "es": "El WTI cierra en 81.29 dólares (−3.05) y el diésel baja 3.7%",
+    "en": "WTI settles at $81.29 (−$3.05) and diesel falls 3.7%",
+    "pt": "O WTI fecha em 81,29 dólares (−3,05) e o diesel cai 3,7%"
    },
    "x": {
-    "es": "A las 11:27 CDMX el WTI bajaba 3.53% a 81.36 dólares, el Brent de febrero 3.11% a 90.98 y el diésel en futuros 3.56% a 3.31 dólares por galón, después de que Trump dijo que no hay planes inmediatos de nuevos ataques contra Irán, según International Business Times. Exxon Mobil subía 0.45%.",
-    "en": "At 12:27 p.m. ET WTI was down 3.53% at $81.36, February Brent 3.11% at $90.98 and diesel futures 3.56% at $3.31 a gallon, after Trump said there are no immediate plans for new strikes on Iran, according to International Business Times. Exxon Mobil was up 0.45%.",
-    "pt": "Às 11h27 (Cidade do México) o WTI caía 3,53% para 81,36 dólares, o Brent de fevereiro 3,11% para 90,98 e o diesel em futuros 3,56% para 3,31 dólares por galão, depois que Trump disse que não há planos imediatos de novos ataques contra o Irã, segundo o International Business Times. A Exxon Mobil subia 0,45%."
+    "es": "El WTI de febrero cerró en 81.29 dólares, 3.05 dólares menos, según AP, y el Brent estaba en 90.70 (−3.41%) a las 15:00 CDMX, después de que Trump dijo que no planea atacar de inmediato a Irán. El diésel en futuros bajaba 3.65% a 3.30 dólares por galón (15:05 CDMX). La baja del petróleo moderó la inflación de noviembre en EE. UU., según Reuters.",
+    "en": "February WTI settled at $81.29, down $3.05, according to AP, and Brent stood at $90.70 (−3.41%) at 4:00 p.m. ET, after Trump said he does not plan to attack Iran immediately. Diesel futures were down 3.65% at $3.30 a gallon (4:05 p.m. ET). Lower oil prices moderated US inflation in November, according to Reuters.",
+    "pt": "O WTI de fevereiro fechou em 81,29 dólares, 3,05 dólares a menos, segundo a AP, e o Brent estava em 90,70 (−3,41%) às 15h (Cidade do México), depois que Trump disse que não planeja atacar o Irã de imediato. O diesel em futuros caía 3,65% para 3,30 dólares por galão (15h05). A queda do petróleo moderou a inflação de novembro nos EUA, segundo a Reuters."
    },
    "scm": {
     "es": "Pide a tus transportistas que el recargo de combustible de enero refleje la baja del diésel de esta semana.",
@@ -33,11 +33,15 @@
    },
    "fuentes": [
     {
-     "t": "International Business Times: Trump dijo que no hay \"planes inmediatos\" de atacar a Irán y el petróleo baja (23 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/trump-said-no-immediate-plans-125249419.html"
+     "t": "Associated Press: cierres de futuros de energía en Nymex (23 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200017194.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (23 dic 2026, 11:00–11:37 CDMX)",
+     "t": "Reuters: Wall Street cierra al alza impulsada por Nvidia, con cautela por la inflación (23 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 23 dic 2026, 14:55–15:15 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -79,66 +83,70 @@
   },
   {
    "id": "semis",
-   "dir": "mixed",
-   "calor": 2,
+   "dir": "up",
+   "calor": 3,
    "mx": false,
    "latam": false,
    "es": "Semiconductores y electrónica",
    "en": "Semiconductors and electronics",
    "pt": "Semicondutores e eletrônica",
    "titular": {
-    "es": "Nvidia sube 1.5% y los fabricantes de equipo para chips bajan cerca de 1.7%",
-    "en": "Nvidia rises 1.5% and chip-equipment makers fall about 1.7%",
-    "pt": "A Nvidia sobe 1,5% e os fabricantes de equipamentos para chips caem cerca de 1,7%"
+    "es": "Nvidia sube 4.2% y los chips 1.8%; China evalúa restringir las tierras raras",
+    "en": "Nvidia rises 4.2% and chips 1.8%; China weighs rare-earth curbs",
+    "pt": "A Nvidia sobe 4,2% e os chips 1,8%; a China avalia restringir as terras raras"
    },
    "x": {
-    "es": "A las 11:37 CDMX el índice de semiconductores estaba casi sin cambio (−0.07%): Nvidia ganaba 1.45%, mientras Applied Materials perdía 1.68%, Lam Research 1.65% y Micron 1.20%. Trump dijo que estudia la ley de controles de exportación de chips y que teme una \"guerra comercial a gran escala\" con China, según Investopedia.",
-    "en": "At 12:37 p.m. ET the semiconductor index was almost unchanged (−0.07%): Nvidia gained 1.45%, while Applied Materials lost 1.68%, Lam Research 1.65% and Micron 1.20%. Trump said he is studying the chip export-control bill and fears a \"large-scale trade war\" with China, according to Investopedia.",
-    "pt": "Às 11h37 (Cidade do México) o índice de semicondutores estava quase estável (−0,07%): a Nvidia ganhava 1,45%, enquanto a Applied Materials perdia 1,68%, a Lam Research 1,65% e a Micron 1,20%. Trump disse que estuda a lei de controles de exportação de chips e teme uma \"guerra comercial em grande escala\" com a China, segundo a Investopedia."
+    "es": "Nvidia cerró con +4.2% y Broadcom con +2.9%, y el índice de semiconductores subió 1.75%, tras la venta del martes. Trump dijo al Wall Street Journal que solo deberían limitarse las ventas a China de los chips Blackwell de Nvidia y los más avanzados que vengan. China evalúa nuevas restricciones a la exportación de tierras raras en respuesta a la ley de chips, según Reuters.",
+    "en": "Nvidia closed +4.2% and Broadcom +2.9%, and the semiconductor index rose 1.75%, after Tuesday’s selloff. Trump told the Wall Street Journal that only sales to China of Nvidia’s Blackwell and future top chips should be curbed. China is weighing new rare-earth export restrictions in response to the chip bill, according to Reuters.",
+    "pt": "A Nvidia fechou com +4,2% e a Broadcom com +2,9%, e o índice de semicondutores subiu 1,75%, após a venda de terça. Trump disse ao Wall Street Journal que só deveriam ser limitadas as vendas à China dos chips Blackwell da Nvidia e dos mais avançados que vierem. A China avalia novas restrições à exportação de terras raras em resposta à lei de chips, segundo a Reuters."
    },
    "scm": {
-    "es": "Mientras Trump decide, pide a tus proveedores de electrónica dos escenarios de entrega para el primer trimestre: con ley y sin ley.",
-    "en": "While Trump decides, ask your electronics suppliers for two first-quarter delivery scenarios: with and without the law.",
-    "pt": "Enquanto Trump decide, peça aos seus fornecedores de eletrônicos dois cenários de entrega para o primeiro trimestre: com e sem a lei."
+    "es": "Identifica qué piezas de tu cadena usan tierras raras chinas (imanes de motores, sensores, baterías) y pide a tus proveedores su inventario y fuentes alternas.",
+    "en": "Identify which parts in your chain use Chinese rare earths (motor magnets, sensors, batteries) and ask your suppliers about their inventory and alternative sources.",
+    "pt": "Identifique quais peças da sua cadeia usam terras raras chinesas (ímãs de motores, sensores, baterias) e peça aos seus fornecedores o estoque e as fontes alternativas."
    },
    "fuentes": [
     {
-     "t": "Investopedia: cinco cosas que hay que saber de los mercados del miércoles (23 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/articles/5-things-investors-know-wednesday-133927812.html"
+     "t": "Reuters: Wall Street cierra al alza impulsada por Nvidia, con cautela por la inflación (23 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (23 dic 2026, 11:00–11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 23 dic 2026, 14:55–15:15 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
    "id": "mineria",
-   "dir": "mixed",
-   "calor": 2,
+   "dir": "up",
+   "calor": 3,
    "mx": true,
    "latam": true,
    "es": "Minería y metales",
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "Grupo México baja 1.1%; el cobre sube 0.2% y la plata 1.1%",
-    "en": "Grupo México falls 1.1%; copper rises 0.2% and silver 1.1%",
-    "pt": "O Grupo México cai 1,1%; o cobre sobe 0,2% e a prata 1,1%"
+    "es": "El cobre sube 0.8% y la plata 2.1%; China evalúa restringir las tierras raras",
+    "en": "Copper rises 0.8% and silver 2.1%; China weighs rare-earth curbs",
+    "pt": "O cobre sobe 0,8% e a prata 2,1%; a China avalia restringir as terras raras"
    },
    "x": {
-    "es": "En la BMV, Grupo México bajaba 1.09% (11:17 CDMX), después de subir en la apertura. A las 11:27 CDMX el cobre subía 0.18% a 5.46 dólares por libra, la plata 1.14% y el oro 0.28% a 3,617.30 dólares.",
-    "en": "On the Mexican exchange, Grupo México was down 1.09% (12:17 p.m. ET), after rising at the open. At 12:27 p.m. ET copper was up 0.18% at $5.46 per pound, silver 1.14% and gold 0.28% at $3,617.30.",
-    "pt": "Na bolsa mexicana, o Grupo México caía 1,09% (11h17), depois de subir na abertura. Às 11h27 (Cidade do México) o cobre subia 0,18% para 5,46 dólares por libra, a prata 1,14% e o ouro 0,28% para 3.617,30 dólares."
+    "es": "A las 15:05 CDMX el cobre subía 0.75% a 5.50 dólares por libra, la plata 2.12% y el oro 0.90% a 3,639.70 dólares. En la BMV, Grupo México cerró con +0.3% (cifra preliminar). La noticia de que China evalúa restringir la exportación de tierras raras impulsó a MP Materials y Critical Metals, según Reuters.",
+    "en": "At 4:05 p.m. ET copper was up 0.75% at $5.50 per pound, silver 2.12% and gold 0.90% at $3,639.70. On the Mexican exchange, Grupo México closed +0.3% (preliminary figure). News that China is weighing rare-earth export curbs lifted MP Materials and Critical Metals, according to Reuters.",
+    "pt": "Às 15h05 (Cidade do México) o cobre subia 0,75% para 5,50 dólares por libra, a prata 2,12% e o ouro 0,90% para 3.639,70 dólares. Na bolsa mexicana, o Grupo México fechou com +0,3% (dado preliminar). A notícia de que a China avalia restringir a exportação de terras raras impulsionou a MP Materials e a Critical Metals, segundo a Reuters."
    },
    "scm": {
-    "es": "El cobre se mantiene cerca de 5.45 dólares: aprovecha para cotizar cable y motores del primer trimestre.",
-    "en": "Copper holds near $5.45: use it to get first-quarter quotes for cable and motors.",
-    "pt": "O cobre se mantém perto de 5,45 dólares: aproveite para cotar cabos e motores do primeiro trimestre."
+    "es": "Si compras imanes o componentes con tierras raras, pide a tu proveedor el origen del material y asegura inventario para el primer trimestre.",
+    "en": "If you buy magnets or components with rare earths, ask your supplier for the material’s origin and secure first-quarter inventory.",
+    "pt": "Se você compra ímãs ou componentes com terras raras, peça ao seu fornecedor a origem do material e garanta estoque para o primeiro trimestre."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (23 dic 2026, 11:00–11:37 CDMX)",
+     "t": "Reuters: Wall Street cierra al alza impulsada por Nvidia, con cautela por la inflación (23 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 23 dic 2026, 14:55–15:15 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -153,31 +161,31 @@
    "en": "Retail and last mile",
    "pt": "Varejo e última milha",
    "titular": {
-    "es": "La inflación subyacente del PCE llega a 3.4%, su nivel más alto en tres años; Walmex sube 0.7%",
-    "en": "Core PCE inflation reaches 3.4%, its highest in three years; Walmex rises 0.7%",
-    "pt": "A inflação subjacente do PCE chega a 3,4%, o nível mais alto em três anos; o Walmex sobe 0,7%"
+    "es": "La inflación subyacente del PCE llega a 3.4%; Walmex cierra con +0.7%",
+    "en": "Core PCE inflation reaches 3.4%; Walmex closes +0.7%",
+    "pt": "A inflação subjacente do PCE chega a 3,4%; o Walmex fecha com +0,7%"
    },
    "x": {
-    "es": "El PCE subyacente subió 3.4% anual en noviembre, en línea con lo esperado y su nivel más alto desde 2023, según NAHB; el PCE general subió 0.1% mensual tras 0.3% en octubre, según Unusual Whales. A las 11:37 CDMX Amazon bajaba 0.47% y, en la BMV, Walmex subía 0.67% (11:17 CDMX).",
-    "en": "Core PCE rose 3.4% year on year in November, in line with expectations and its highest since 2023, according to NAHB; headline PCE rose 0.1% month on month after 0.3% in October, according to Unusual Whales. At 12:37 p.m. ET Amazon was down 0.47% and, on the Mexican exchange, Walmex was up 0.67% (12:17 p.m. ET).",
-    "pt": "O PCE subjacente subiu 3,4% em 12 meses em novembro, em linha com o esperado e o nível mais alto desde 2023, segundo a NAHB; o PCE geral subiu 0,1% no mês depois de 0,3% em outubro, segundo a Unusual Whales. Às 11h37 (Cidade do México) a Amazon caía 0,47% e, na bolsa mexicana, o Walmex subia 0,67% (11h17)."
+    "es": "El PCE subyacente subió 3.4% anual en noviembre, su nivel más alto desde 2023, y el general 0.1% mensual por la baja de la energía, según Reuters y NAHB. Amazon cerró con +0.15% y, en la BMV, Walmex con +0.7% (cifra preliminar).",
+    "en": "Core PCE rose 3.4% year on year in November, its highest since 2023, and headline 0.1% month on month on lower energy, according to Reuters and NAHB. Amazon closed +0.15% and, on the Mexican exchange, Walmex +0.7% (preliminary figure).",
+    "pt": "O PCE subjacente subiu 3,4% em 12 meses em novembro, o nível mais alto desde 2023, e o geral 0,1% no mês pela queda da energia, segundo a Reuters e a NAHB. A Amazon fechou com +0,15% e, na bolsa mexicana, o Walmex com +0,7% (dado preliminar)."
    },
    "scm": {
-    "es": "Asegura hoy el surtido de la última semana del año: mañana Wall Street cierra temprano y el viernes no opera.",
-    "en": "Secure stock for the last week of the year today: Wall Street closes early tomorrow and is closed on Friday.",
-    "pt": "Garanta hoje o sortimento da última semana do ano: amanhã Wall Street fecha mais cedo e na sexta não opera."
+    "es": "Mañana Wall Street cierra temprano y el viernes no opera: confirma con tus transportistas las entregas del 24 y 26 de diciembre.",
+    "en": "Wall Street closes early tomorrow and is closed on Friday: confirm December 24 and 26 deliveries with your carriers.",
+    "pt": "Amanhã Wall Street fecha mais cedo e na sexta não opera: confirme com suas transportadoras as entregas de 24 e 26 de dezembro."
    },
    "fuentes": [
+    {
+     "t": "Reuters: Wall Street cierra al alza impulsada por Nvidia, con cautela por la inflación (23 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html"
+    },
     {
      "t": "NAHB Eye on Housing: la inflación subyacente del PCE sube a su nivel más alto en tres años (23 dic 2026)",
      "u": "https://eyeonhousing.org/2026/12/core-pce-inflation-accelerates-to-three-year-high/"
     },
     {
-     "t": "Unusual Whales: el PCE de noviembre sube 0.1% mensual y el subyacente 3.4% anual (23 dic 2026)",
-     "u": "https://unusualwhales.com/news/november-pce-prices-slow-core-annual-rate-rises-2026-12-23"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (23 dic 2026, 11:00–11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 23 dic 2026, 14:55–15:15 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -192,31 +200,31 @@
    "en": "Foreign trade",
    "pt": "Comércio exterior",
    "titular": {
-    "es": "El peso se fortalece a 19.85, por debajo del FIX de hoy (19.9452)",
-    "en": "The peso strengthens to 19.85, below today’s FIX (19.9452)",
-    "pt": "O peso se fortalece para 19,85, abaixo do FIX de hoje (19,9452)"
+    "es": "El peso cierra en 19.89; mañana rige el FIX de 19.9640",
+    "en": "The peso closes at 19.89; the 19.9640 FIX applies tomorrow",
+    "pt": "O peso fecha em 19,89; amanhã vale o FIX de 19,9640"
    },
    "x": {
-    "es": "A las 11:37 CDMX el dólar bajaba 0.45% a 19.85 pesos y 1.70% frente al peso colombiano, aunque el índice dólar subía 0.25%. Hoy rige el FIX de 19.9452, confirmado por Banxico, y mañana el de 19.9640, según El Comercio.",
-    "en": "At 12:37 p.m. ET the dollar was down 0.45% at 19.85 pesos and 1.70% against the Colombian peso, even as the dollar index rose 0.25%. The 19.9452 FIX confirmed by Banxico applies today and the 19.9640 one tomorrow, according to El Comercio.",
-    "pt": "Às 11h37 (Cidade do México) o dólar caía 0,45% para 19,85 pesos e 1,70% frente ao peso colombiano, embora o índice do dólar subisse 0,25%. Hoje vale o FIX de 19,9452, confirmado pelo Banxico, e amanhã o de 19,9640, segundo o El Comercio."
+    "es": "A las 15:15 CDMX el dólar bajaba 0.25% a 19.89 pesos y 1.68% frente al peso colombiano. Mañana jueves rige el FIX de 19.9640, según El Comercio (aún sin confirmar en la página de Banxico). China evalúa restringir la exportación de tierras raras en respuesta a la ley de chips de EE. UU., según Reuters.",
+    "en": "At 4:15 p.m. ET the dollar was down 0.25% at 19.89 pesos and 1.68% against the Colombian peso. Tomorrow, Thursday, the 19.9640 FIX applies, according to El Comercio (not yet confirmed on Banxico’s page). China is weighing rare-earth export curbs in response to the US chip bill, according to Reuters.",
+    "pt": "Às 15h15 (Cidade do México) o dólar caía 0,25% para 19,89 pesos e 1,68% frente ao peso colombiano. Amanhã, quinta, vale o FIX de 19,9640, segundo o El Comercio (ainda sem confirmação na página do Banxico). A China avalia restringir a exportação de terras raras em resposta à lei de chips dos EUA, segundo a Reuters."
    },
    "scm": {
-    "es": "Compara hoy el tipo de cambio de tu banco con el FIX: con el dólar en 19.85, comprar en el mercado puede costar menos.",
-    "en": "Compare your bank’s rate with the FIX today: with the dollar at 19.85, buying in the market may cost less.",
-    "pt": "Compare hoje o câmbio do seu banco com o FIX: com o dólar em 19,85, comprar no mercado pode custar menos."
+    "es": "Para los pagos de esta semana, compara el FIX de mañana (19.9640) con el tipo de cambio de tu banco: hoy el mercado está más abajo.",
+    "en": "For this week’s payments, compare tomorrow’s FIX (19.9640) with your bank’s rate: the market is lower today.",
+    "pt": "Para os pagamentos desta semana, compare o FIX de amanhã (19,9640) com o câmbio do seu banco: hoje o mercado está mais baixo."
    },
    "fuentes": [
-    {
-     "t": "Banco de México: tipo de cambio FIX (19.9452, determinado el 21 dic 2026)",
-     "u": "https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html?fecha=17-12-2026"
-    },
     {
      "t": "El Comercio: el FIX de Banxico del 22 de diciembre es de 19.9640 (23 dic 2026)",
      "u": "https://elcomercio.pe/mag/respuestas/mx/precio-del-dolar-en-mexico-hoy-miercoles-23-de-diciembre-de-2026-tipo-de-cambio-usd-a-mxn-cuanto-vale-y-cotizacion-de-banxico-fix-nnda-nnrt-noticia/"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (23 dic 2026, 11:00–11:37 CDMX)",
+     "t": "Reuters: Wall Street cierra al alza impulsada por Nvidia, con cautela por la inflación (23 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 23 dic 2026, 14:55–15:15 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]

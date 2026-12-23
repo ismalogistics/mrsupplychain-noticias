@@ -1,86 +1,91 @@
 {
- "actualizado": "2026-12-23T17:39:54Z",
- "momento": "mediodia",
+ "actualizado": "2026-12-23T21:17:56Z",
+ "momento": "cierre",
  "briefs": {
   "global": {
-   "id": "2026-12-23-mediodia-global",
+   "id": "2026-12-23-cierre-global",
    "fecha": "2026-12-23",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "global",
-   "hora": "11:42 CDMX",
+   "hora": "15:20 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "Wall Street sube 0.3% aunque la inflación subyacente llega a su nivel más alto en tres años; el petróleo baja 3.5%",
+    "titular": "Wall Street sube 0.8% con Nvidia; China evalúa restringir las exportaciones de tierras raras en respuesta a la ley de chips",
     "esencial": [
-     "A las 11:37 CDMX el S&P 500 subía 0.31%, el Nasdaq 0.49% y el Dow 0.24%; Nvidia ganaba 1.5%, mientras Applied Materials y Lam Research perdían cerca de 1.7%.",
-     "El PCE subyacente, que excluye alimentos y energía, subió 3.4% anual en noviembre, su nivel más alto en tres años y en línea con lo esperado; el PCE general subió 0.1% mensual, menos que el 0.3% de octubre.",
-     "Para supply chain: el WTI baja 3.53% a 81.36 dólares y el diésel 3.56% a 3.31 dólares por galón; con la Fed apuntando a subir tasas en enero, el costo de financiar inventario seguirá alto."
+     "El S&P 500 cerró con +0.81% en 7,377.22, el Nasdaq con +1.15% y el Dow con +0.63%, con Nvidia (+4.2%) y Broadcom (+2.9%) al frente, según cifras preliminares de Reuters.",
+     "China evalúa nuevas restricciones a la exportación de tierras raras en respuesta a la ley de controles de chips de EE. UU., según Reuters; Trump dijo que solo deberían limitarse las ventas a China de los chips Blackwell de Nvidia y los más avanzados que vengan.",
+     "Para supply chain: el WTI de febrero cerró en 81.29 dólares (−3.05 dólares) y el diésel bajó 3.7%; revisa qué componentes de tu cadena dependen de tierras raras chinas, como imanes de motores y electrónica."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, Wall Street subía levemente pese a un PCE más alto de lo esperado y el petróleo caía casi 4% por los dichos de Trump sobre Irán."
+      "t": "Qué pasó",
+      "x": "El S&P 500 cerró con +0.81% en 7,377.22, el Nasdaq con +1.15% en 25,029.79 y el Dow con +0.63% en 50,095.79, según cifras preliminares de Reuters. Nvidia ganó 4.2% y Broadcom 2.9%, y el índice de semiconductores subió 1.75%; también subieron salud, industriales y bancos. El VIX bajó 9.1% a 15.77."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:37 CDMX el S&P 500 subía 0.31% a 7,341.07, el Nasdaq 0.49% a 24,867.27 y el Dow 0.24% a 49,900.53. Nvidia ganaba 1.5%, mientras Applied Materials perdía 1.7%, Lam Research 1.7% y Micron 1.2%; el índice de semiconductores estaba casi sin cambio. El VIX bajaba 5.9% a 16.32. En Europa, el Euro Stoxx 50 cerró con +1.11% y el DAX con +1.41%."
+      "t": "Por qué",
+      "x": "Las acciones de tecnología se recuperaron de la venta del martes. El PCE de noviembre subió 0.1% mensual por la baja de la energía, pero el subyacente llegó a 3.4% anual, lo que reforzó las apuestas de un alza de tasas de la Fed en 2027, según Reuters. China evalúa restringir la exportación de tierras raras en respuesta a la ley de chips, lo que impulsó a MP Materials. El WTI de febrero cerró en 81.29 dólares (−3.05), según AP, después de que Trump dijo que no planea atacar de inmediato a Irán."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "El PCE subyacente subió 3.4% anual en noviembre, su nivel más alto desde 2023, según NAHB y Unusual Whales; el PCE general subió 0.1% mensual tras 0.3% en octubre. El mercado no reaccionó con ventas pese a que la herramienta FedWatch de CME asigna 85% de probabilidad a un alza de tasas en enero, según Investopedia. Hoy es la última sesión completa antes de Navidad."
+      "t": "Qué se espera",
+      "x": "La sesión nocturna de Nasdaq empieza hoy a las 20:00 CDMX. Mañana jueves 24 Wall Street cierra temprano (a las 12:00 CDMX) y Brasil no opera; el viernes 25 cierran los mercados de EE. UU., Europa y América Latina por Navidad."
      }
     ],
-    "scm": "Con la inflación subyacente de EE. UU. en 3.4% y un alza de tasas probable en enero, revisa el costo de financiar inventario en 2027; y aprovecha la baja del diésel para negociar el recargo de combustible de enero."
+    "scm": "Si tu cadena usa motores, imanes, baterías o electrónica con tierras raras de China, pregunta hoy a tus proveedores qué inventario tienen y si hay fuentes alternas; y aprovecha la baja del diésel para negociar el recargo de enero."
    },
    "en": {
-    "titular": "Wall Street rises 0.3% even as core inflation hits a three-year high; oil falls 3.5%",
+    "titular": "Wall Street rises 0.8% with Nvidia; China weighs rare-earth export curbs in response to the chip bill",
     "esencial": [
-     "At 12:37 p.m. ET the S&P 500 was up 0.31%, the Nasdaq 0.49% and the Dow 0.24%; Nvidia gained 1.5%, while Applied Materials and Lam Research lost about 1.7%.",
-     "Core PCE, which excludes food and energy, rose 3.4% year on year in November, its highest in three years and in line with expectations; headline PCE rose 0.1% month on month, less than October’s 0.3%.",
-     "For supply chain: WTI falls 3.53% to $81.36 and diesel 3.56% to $3.31 a gallon; with the Fed set to hike in January, the cost of financing inventory will stay high."
+     "The S&P 500 closed +0.81% at 7,377.22, the Nasdaq +1.15% and the Dow +0.63%, led by Nvidia (+4.2%) and Broadcom (+2.9%), according to preliminary Reuters figures.",
+     "China is weighing new rare-earth export restrictions in response to the US chip-control bill, according to Reuters; Trump said only sales to China of Nvidia’s Blackwell and future top chips should be curbed.",
+     "For supply chain: February WTI settled at $81.29 (−$3.05) and diesel fell 3.7%; review which components in your chain depend on Chinese rare earths, such as motor magnets and electronics."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, Wall Street was edging up despite a hotter-than-expected PCE and oil was falling almost 4% on Trump’s remarks about Iran."
+      "t": "What happened",
+      "x": "The S&P 500 closed +0.81% at 7,377.22, the Nasdaq +1.15% at 25,029.79 and the Dow +0.63% at 50,095.79, according to preliminary Reuters figures. Nvidia gained 4.2% and Broadcom 2.9%, and the semiconductor index rose 1.75%; healthcare, industrials and banks also rose. The VIX fell 9.1% to 15.77."
      },
      {
-      "t": "How it is going",
-      "x": "At 12:37 p.m. ET the S&P 500 was up 0.31% at 7,341.07, the Nasdaq 0.49% at 24,867.27 and the Dow 0.24% at 49,900.53. Nvidia gained 1.5%, while Applied Materials lost 1.7%, Lam Research 1.7% and Micron 1.2%; the semiconductor index was almost unchanged. The VIX fell 5.9% to 16.32. In Europe, the Euro Stoxx 50 closed +1.11% and the DAX +1.41%."
+      "t": "Why",
+      "x": "Tech stocks recovered from Tuesday’s selloff. November PCE rose 0.1% month on month on lower energy costs, but core reached 3.4% year on year, reinforcing bets on a Fed rate hike in 2027, according to Reuters. China is weighing rare-earth export restrictions in response to the chip bill, which lifted MP Materials. February WTI settled at $81.29 (−$3.05), according to AP, after Trump said he does not plan to attack Iran immediately."
      },
      {
-      "t": "What surprised",
-      "x": "Core PCE rose 3.4% year on year in November, its highest since 2023, according to NAHB and Unusual Whales; headline PCE rose 0.1% month on month after 0.3% in October. The market did not sell off even though CME’s FedWatch tool assigns an 85% probability to a January rate hike, according to Investopedia. Today is the last full session before Christmas."
+      "t": "What to expect",
+      "x": "The Nasdaq overnight session starts tonight at 9:00 p.m. ET. Tomorrow, Thursday the 24th, Wall Street closes early (1:00 p.m. ET) and Brazil does not trade; on Friday the 25th US, European and Latin American markets close for Christmas."
      }
     ],
-    "scm": "With US core inflation at 3.4% and a rate hike likely in January, review the cost of financing inventory in 2027; and use the drop in diesel to negotiate January’s fuel surcharge."
+    "scm": "If your chain uses motors, magnets, batteries or electronics with Chinese rare earths, ask your suppliers today about their inventory and alternative sources; and use the drop in diesel to negotiate January’s surcharge."
    },
    "pt": {
-    "titular": "Wall Street sobe 0,3% embora a inflação subjacente chegue ao nível mais alto em três anos; o petróleo cai 3,5%",
+    "titular": "Wall Street sobe 0,8% com a Nvidia; a China avalia restringir as exportações de terras raras em resposta à lei de chips",
     "esencial": [
-     "Às 11h37 (Cidade do México) o S&P 500 subia 0,31%, o Nasdaq 0,49% e o Dow 0,24%; a Nvidia ganhava 1,5%, enquanto a Applied Materials e a Lam Research perdiam cerca de 1,7%.",
-     "O PCE subjacente, que exclui alimentos e energia, subiu 3,4% em 12 meses em novembro, o nível mais alto em três anos e em linha com o esperado; o PCE geral subiu 0,1% no mês, menos que os 0,3% de outubro.",
-     "Para supply chain: o WTI cai 3,53% para 81,36 dólares e o diesel 3,56% para 3,31 dólares por galão; com o Fed a caminho de subir os juros em janeiro, o custo de financiar estoque seguirá alto."
+     "O S&P 500 fechou com +0,81% em 7.377,22, o Nasdaq com +1,15% e o Dow com +0,63%, com Nvidia (+4,2%) e Broadcom (+2,9%) à frente, segundo dados preliminares da Reuters.",
+     "A China avalia novas restrições à exportação de terras raras em resposta à lei de controles de chips dos EUA, segundo a Reuters; Trump disse que só deveriam ser limitadas as vendas à China dos chips Blackwell da Nvidia e dos mais avançados que vierem.",
+     "Para supply chain: o WTI de fevereiro fechou em 81,29 dólares (−3,05 dólares) e o diesel caiu 3,7%; revise quais componentes da sua cadeia dependem de terras raras chinesas, como ímãs de motores e eletrônicos."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, Wall Street subia levemente apesar de um PCE acima do esperado e o petróleo caía quase 4% pelas declarações de Trump sobre o Irã."
+      "t": "O que aconteceu",
+      "x": "O S&P 500 fechou com +0,81% em 7.377,22, o Nasdaq com +1,15% em 25.029,79 e o Dow com +0,63% em 50.095,79, segundo dados preliminares da Reuters. A Nvidia ganhou 4,2% e a Broadcom 2,9%, e o índice de semicondutores subiu 1,75%; saúde, indústria e bancos também subiram. O VIX caiu 9,1% para 15,77."
      },
      {
-      "t": "Como está",
-      "x": "Às 11h37 (Cidade do México) o S&P 500 subia 0,31% para 7.341,07, o Nasdaq 0,49% para 24.867,27 e o Dow 0,24% para 49.900,53. A Nvidia ganhava 1,5%, enquanto a Applied Materials perdia 1,7%, a Lam Research 1,7% e a Micron 1,2%; o índice de semicondutores estava quase estável. O VIX caía 5,9% para 16,32. Na Europa, o Euro Stoxx 50 fechou com +1,11% e o DAX com +1,41%."
+      "t": "Por quê",
+      "x": "As ações de tecnologia se recuperaram da venda de terça. O PCE de novembro subiu 0,1% no mês pela queda da energia, mas o subjacente chegou a 3,4% em 12 meses, o que reforçou as apostas de uma alta de juros do Fed em 2027, segundo a Reuters. A China avalia restringir a exportação de terras raras em resposta à lei de chips, o que impulsionou a MP Materials. O WTI de fevereiro fechou em 81,29 dólares (−3,05), segundo a AP, depois que Trump disse que não planeja atacar o Irã de imediato."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O PCE subjacente subiu 3,4% em 12 meses em novembro, o nível mais alto desde 2023, segundo a NAHB e a Unusual Whales; o PCE geral subiu 0,1% no mês, depois de 0,3% em outubro. O mercado não reagiu com vendas embora a ferramenta FedWatch da CME atribua 85% de probabilidade a uma alta de juros em janeiro, segundo a Investopedia. Hoje é a última sessão completa antes do Natal."
+      "t": "O que esperar",
+      "x": "A sessão noturna da Nasdaq começa hoje às 20h (Cidade do México). Amanhã, quinta 24, Wall Street fecha mais cedo (às 12h, Cidade do México) e o Brasil não opera; na sexta 25 fecham os mercados dos EUA, da Europa e da América Latina pelo Natal."
      }
     ],
-    "scm": "Com a inflação subjacente dos EUA em 3,4% e uma alta de juros provável em janeiro, revise o custo de financiar estoque em 2027; e aproveite a queda do diesel para negociar a sobretaxa de combustível de janeiro."
+    "scm": "Se sua cadeia usa motores, ímãs, baterias ou eletrônicos com terras raras da China, pergunte hoje aos seus fornecedores sobre o estoque e as fontes alternativas; e aproveite a queda do diesel para negociar a sobretaxa de janeiro."
    },
    "fuentes": [
     {
-     "t": "Investopedia: cinco cosas que hay que saber de los mercados del miércoles (23 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/articles/5-things-investors-know-wednesday-133927812.html"
+     "t": "Reuters: Wall Street cierra al alza impulsada por Nvidia, con cautela por la inflación (23 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html"
+    },
+    {
+     "t": "Associated Press: cierres de futuros de energía en Nymex (23 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200017194.html"
     },
     {
      "t": "NAHB Eye on Housing: la inflación subyacente del PCE sube a su nivel más alto en tres años (23 dic 2026)",
@@ -95,102 +100,115 @@
      "u": "https://stockanalysis.com/news/us-gdp-third-estimate-q3-2026"
     },
     {
-     "t": "International Business Times: Trump dijo que no hay \"planes inmediatos\" de atacar a Irán y el petróleo baja (23 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/trump-said-no-immediate-plans-125249419.html"
+     "t": "Newsquawk: la semana del 21 al 24 de diciembre (PCE de EE. UU., cierres por Navidad)",
+     "u": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (23 dic 2026, 11:00–11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 23 dic 2026, 14:55–15:15 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-23-mediodia-latam",
+   "id": "2026-12-23-cierre-latam",
    "fecha": "2026-12-23",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "latam",
-   "hora": "11:42 CDMX",
+   "hora": "15:20 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El peso colombiano gana 1.7% y el Ibovespa sube 0.6%; el TSX avanza 0.7%",
+    "titular": "El peso colombiano gana 1.7% y el TSX sube 0.9%; el Ibovespa avanza 0.5% antes del feriado",
     "esencial": [
-     "A las 11:22 CDMX el Ibovespa subía 0.63% a 166,985.55 puntos y, a las 11:37 CDMX, el S&P/TSX de Canadá subía 0.67% a 35,187.55.",
-     "A las 11:37 CDMX el dólar bajaba 1.70% a 3,411.43 pesos colombianos y 0.23% a 1,014.28 pesos chilenos, y estaba casi sin cambio en 5.65 reales.",
-     "Para supply chain: mañana jueves 24 Brasil no opera y el viernes 25 cierra la región; cierra hoy los pagos y embarques de la semana."
+     "A las 15:00 CDMX el Ibovespa subía 0.53% a 166,816.10 puntos (cifra preliminar) y el S&P/TSX de Canadá cerró con +0.92% en 35,274.84.",
+     "A las 15:15 CDMX el dólar bajaba 1.68% a 3,411.87 pesos colombianos y estaba casi sin cambio en 5.65 reales; a las 14:00 CDMX bajaba 0.30% a 1,013.60 pesos chilenos.",
+     "Para supply chain: el cobre sube 0.8% y China evalúa restringir las tierras raras; mañana Brasil no opera y el viernes cierra la región."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, el Ibovespa estaba sin cambio, el TSX subía 0.7% y el peso colombiano ganaba 0.5%."
+      "t": "Qué pasó",
+      "x": "A las 15:00 CDMX el Ibovespa estaba en 166,816.10 (+0.53%, cifra preliminar) y el S&P/TSX cerró en 35,274.84 (+0.92%), con alzas en servicios públicos y metales básicos."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:22 CDMX el Ibovespa estaba en 166,985.55 (+0.63%) y, a las 11:37 CDMX, el S&P/TSX en 35,187.55 (+0.67%), con alzas en servicios públicos y metales básicos, según MT Newswires. El dólar bajaba 1.70% a 3,411.43 pesos colombianos y 0.23% a 1,014.28 pesos chilenos, y estaba casi sin cambio (+0.07%) en 5.65 reales."
+      "t": "Monedas",
+      "x": "El dólar bajaba 1.68% a 3,411.87 pesos colombianos (15:15 CDMX), 0.30% a 1,013.60 pesos chilenos (14:00 CDMX) y estaba casi sin cambio (+0.06%) en 5.65 reales (15:15 CDMX). El peso mexicano ganó 0.25%."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "El peso colombiano amplió su avance a 1.7% pese a la caída del petróleo (WTI −3.53%). La plata subía 1.14% y el cobre 0.18% a 5.46 dólares por libra (11:27 CDMX)."
+      "t": "Por qué",
+      "x": "El alza de Wall Street y de los metales impulsó a la región: el cobre subió 0.75% a 5.50 dólares por libra, la plata 2.12% y el oro 0.90% (15:05 CDMX). La posibilidad de que China restrinja las tierras raras favoreció a las mineras de otros países, según Reuters. El WTI cayó 3.05 dólares."
+     },
+     {
+      "t": "Qué se espera",
+      "x": "Mañana jueves 24 la bolsa de Brasil no opera por Nochebuena y el viernes 25 cierran los mercados de la región por Navidad."
      }
     ],
-    "scm": "Los pagos en pesos colombianos cuestan hoy casi 2% más en dólares que ayer: si tienes pagos a proveedores en Colombia, considera liquidarlos hoy antes del cierre por Navidad."
+    "scm": "Los pagos en pesos colombianos cuestan hoy casi 2% más en dólares que ayer. Si compras componentes con tierras raras, revisa si tu proveedor puede abastecerse fuera de China."
    },
    "en": {
-    "titular": "The Colombian peso gains 1.7% and the Ibovespa rises 0.6%; the TSX advances 0.7%",
+    "titular": "The Colombian peso gains 1.7% and the TSX rises 0.9%; the Ibovespa advances 0.5% ahead of the holiday",
     "esencial": [
-     "At 12:22 p.m. ET the Ibovespa was up 0.63% at 166,985.55 points and, at 12:37 p.m. ET, Canada’s S&P/TSX was up 0.67% at 35,187.55.",
-     "At 12:37 p.m. ET the dollar was down 1.70% at 3,411.43 Colombian pesos and 0.23% at 1,014.28 Chilean pesos, and almost unchanged at 5.65 reais.",
-     "For supply chain: tomorrow, Thursday the 24th, Brazil does not trade and on Friday the 25th the region closes; close the week’s payments and shipments today."
+     "At 4:00 p.m. ET the Ibovespa was up 0.53% at 166,816.10 points (preliminary figure) and Canada’s S&P/TSX closed +0.92% at 35,274.84.",
+     "At 4:15 p.m. ET the dollar was down 1.68% at 3,411.87 Colombian pesos and almost unchanged at 5.65 reais; at 3:00 p.m. ET it was down 0.30% at 1,013.60 Chilean pesos.",
+     "For supply chain: copper rises 0.8% and China weighs rare-earth curbs; Brazil does not trade tomorrow and the region closes on Friday."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, the Ibovespa was flat, the TSX was up 0.7% and the Colombian peso was gaining 0.5%."
+      "t": "What happened",
+      "x": "At 4:00 p.m. ET the Ibovespa stood at 166,816.10 (+0.53%, preliminary figure) and the S&P/TSX closed at 35,274.84 (+0.92%), with gains in utilities and base metals."
      },
      {
-      "t": "How it is going",
-      "x": "At 12:22 p.m. ET the Ibovespa stood at 166,985.55 (+0.63%) and, at 12:37 p.m. ET, the S&P/TSX at 35,187.55 (+0.67%), with gains in utilities and base metals, according to MT Newswires. The dollar fell 1.70% to 3,411.43 Colombian pesos and 0.23% to 1,014.28 Chilean pesos, and was almost unchanged (+0.07%) at 5.65 reais."
+      "t": "Currencies",
+      "x": "The dollar fell 1.68% to 3,411.87 Colombian pesos (4:15 p.m. ET), 0.30% to 1,013.60 Chilean pesos (3:00 p.m. ET) and was almost unchanged (+0.06%) at 5.65 reais (4:15 p.m. ET). The Mexican peso gained 0.25%."
      },
      {
-      "t": "What surprised",
-      "x": "The Colombian peso extended its gain to 1.7% despite the drop in oil (WTI −3.53%). Silver was up 1.14% and copper 0.18% at $5.46 per pound (12:27 p.m. ET)."
+      "t": "Why",
+      "x": "The rise on Wall Street and in metals lifted the region: copper rose 0.75% to $5.50 per pound, silver 2.12% and gold 0.90% (4:05 p.m. ET). The possibility that China restricts rare earths favored miners in other countries, according to Reuters. WTI fell $3.05."
+     },
+     {
+      "t": "What to expect",
+      "x": "Tomorrow, Thursday the 24th, Brazil’s stock exchange is closed for Christmas Eve and on Friday the 25th the region’s markets close for Christmas."
      }
     ],
-    "scm": "Payments in Colombian pesos cost almost 2% more in dollars today than yesterday: if you have supplier payments in Colombia, consider settling them today before the Christmas closure."
+    "scm": "Payments in Colombian pesos cost almost 2% more in dollars today than yesterday. If you buy components with rare earths, check whether your supplier can source outside China."
    },
    "pt": {
-    "titular": "O peso colombiano ganha 1,7% e o Ibovespa sobe 0,6%; o TSX avança 0,7%",
+    "titular": "O peso colombiano ganha 1,7% e o TSX sobe 0,9%; o Ibovespa avança 0,5% antes do feriado",
     "esencial": [
-     "Às 11h22 (Cidade do México) o Ibovespa subia 0,63% para 166.985,55 pontos e, às 11h37, o S&P/TSX do Canadá subia 0,67% para 35.187,55.",
-     "Às 11h37 o dólar caía 1,70% para 3.411,43 pesos colombianos e 0,23% para 1.014,28 pesos chilenos, e estava quase estável em R$ 5,65.",
-     "Para supply chain: amanhã, quinta 24, o Brasil não opera e na sexta 25 a região fecha; feche hoje os pagamentos e embarques da semana."
+     "Às 15h (Cidade do México) o Ibovespa subia 0,53% para 166.816,10 pontos (dado preliminar) e o S&P/TSX do Canadá fechou com +0,92% em 35.274,84.",
+     "Às 15h15 o dólar caía 1,68% para 3.411,87 pesos colombianos e estava quase estável em R$ 5,65; às 14h caía 0,30% para 1.013,60 pesos chilenos.",
+     "Para supply chain: o cobre sobe 0,8% e a China avalia restringir as terras raras; amanhã o Brasil não opera e na sexta a região fecha."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, o Ibovespa estava estável, o TSX subia 0,7% e o peso colombiano ganhava 0,5%."
+      "t": "O que aconteceu",
+      "x": "Às 15h (Cidade do México) o Ibovespa estava em 166.816,10 (+0,53%, dado preliminar) e o S&P/TSX fechou em 35.274,84 (+0,92%), com altas em serviços públicos e metais básicos."
      },
      {
-      "t": "Como está",
-      "x": "Às 11h22 (Cidade do México) o Ibovespa estava em 166.985,55 (+0,63%) e, às 11h37, o S&P/TSX em 35.187,55 (+0,67%), com altas em serviços públicos e metais básicos, segundo a MT Newswires. O dólar caía 1,70% para 3.411,43 pesos colombianos e 0,23% para 1.014,28 pesos chilenos, e estava quase estável (+0,07%) em R$ 5,65."
+      "t": "Moedas",
+      "x": "O dólar caía 1,68% para 3.411,87 pesos colombianos (15h15), 0,30% para 1.013,60 pesos chilenos (14h) e estava quase estável (+0,06%) em R$ 5,65 (15h15). O peso mexicano ganhou 0,25%."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O peso colombiano ampliou o avanço para 1,7% apesar da queda do petróleo (WTI −3,53%). A prata subia 1,14% e o cobre 0,18% para 5,46 dólares por libra (11h27)."
+      "t": "Por quê",
+      "x": "A alta de Wall Street e dos metais impulsionou a região: o cobre subiu 0,75% para 5,50 dólares por libra, a prata 2,12% e o ouro 0,90% (15h05). A possibilidade de a China restringir as terras raras favoreceu as mineradoras de outros países, segundo a Reuters. O WTI caiu 3,05 dólares."
+     },
+     {
+      "t": "O que esperar",
+      "x": "Amanhã, quinta 24, a bolsa do Brasil não opera pela véspera de Natal e na sexta 25 os mercados da região fecham pelo Natal."
      }
     ],
-    "scm": "Os pagamentos em pesos colombianos custam hoje quase 2% mais em dólares que ontem: se você tem pagamentos a fornecedores na Colômbia, considere liquidá-los hoje antes do fechamento de Natal."
+    "scm": "Os pagamentos em pesos colombianos custam hoje quase 2% mais em dólares que ontem. Se você compra componentes com terras raras, verifique se o seu fornecedor pode se abastecer fora da China."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (23 dic 2026, 11:00–11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 23 dic 2026, 14:55–15:15 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
+    },
+    {
+     "t": "Reuters: Wall Street cierra al alza impulsada por Nvidia, con cautela por la inflación (23 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html"
     },
     {
      "t": "MT Newswires: el S&P/TSX sube a media mañana con servicios públicos y metales básicos (23 dic 2026)",
      "u": "https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-advances-154555140.html"
-    },
-    {
-     "t": "International Business Times: Trump dijo que no hay \"planes inmediatos\" de atacar a Irán y el petróleo baja (23 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/trump-said-no-immediate-plans-125249419.html"
     },
     {
      "t": "Mr. Supply Chain México: mapa de calor de América",
@@ -199,79 +217,80 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-23-mediodia-mexico",
+   "id": "2026-12-23-cierre-mexico",
    "fecha": "2026-12-23",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "mexico",
-   "hora": "11:42 CDMX",
+   "hora": "15:20 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El peso se fortalece a 19.85 por dólar; el IPC, casi sin cambio, y hoy rige el FIX más bajo de la semana",
+    "titular": "El IPC cierra con +0.2% y el peso se fortalece a 19.89; mañana rige el FIX de 19.9640",
     "esencial": [
-     "A las 11:37 CDMX el dólar bajaba 0.45% a 19.85 pesos, su nivel más bajo de la semana, aunque el índice dólar subía 0.25%.",
-     "A las 11:17 CDMX el S&P/BMV IPC subía 0.06% a 70,711.55 puntos: Walmex ganaba 0.7% y América Móvil 0.7%, mientras Grupo México perdía 1.1%.",
-     "Para supply chain: con el dólar en 19.85, comprar dólares en el mercado hoy cuesta menos que el FIX de 19.9452; compara con tu banco antes de liquidar."
+     "El S&P/BMV IPC cerró con +0.18% en 70,798.89 puntos (cifra preliminar), con Walmex +0.7%, América Móvil +0.4% y Grupo México +0.3%.",
+     "A las 15:15 CDMX el dólar bajaba 0.25% a 19.89 pesos; mañana jueves rige el FIX de 19.9640, según El Comercio (aún sin confirmar en la página de Banxico).",
+     "Para supply chain: el dólar en el mercado está por debajo del FIX de mañana; para los pagos de esta semana, compara el tipo de cambio de tu banco con el FIX."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, el IPC subía 0.4% y el dólar estaba en 19.97 pesos."
+      "t": "Qué pasó",
+      "x": "El S&P/BMV IPC cerró con +0.18% en 70,798.89 puntos (cifra preliminar). Walmex ganó 0.7%, América Móvil 0.4% y Grupo México 0.3%, mientras Cemex bajó 0.4% y Banorte 0.2%. A las 15:15 CDMX el dólar bajaba 0.25% a 19.89 pesos, después de tocar 19.85 a media sesión."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:17 CDMX el S&P/BMV IPC subía 0.06% a 70,711.55 puntos. Walmex ganaba 0.7%, América Móvil 0.7% y Cemex 0.2%, mientras Grupo México perdía 1.1%. A las 11:37 CDMX el dólar bajaba 0.45% a 19.85 pesos."
+      "t": "Por qué",
+      "x": "La bolsa mexicana subió poco, mientras Wall Street ganaba 0.8% por la recuperación de la tecnología, que tiene poco peso en el IPC. El peso se fortaleció aunque el índice dólar subió 0.21%."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "El peso se fortaleció de 19.97 a 19.85 en dos horas, aunque el dólar ganaba frente al euro, y la bolsa mexicana perdió casi todo su avance de la mañana. Hoy rige el FIX de 19.9452 y mañana jueves el de 19.9640, según El Comercio (aún sin confirmar en la página de Banxico)."
+      "t": "Qué se espera",
+      "x": "Mañana jueves 24 rige el FIX de 19.9640, determinado el martes, según El Comercio. Wall Street cierra temprano el jueves y el viernes 25 no opera por Navidad."
      }
     ],
-    "scm": "El dólar en el mercado (19.85) está por debajo del FIX de hoy (19.9452): para los pagos de la semana, compara el tipo de cambio de tu banco con el FIX y elige el más bajo."
+    "scm": "El dólar en el mercado (19.89) está por debajo del FIX de mañana (19.9640): si tienes pagos pendientes esta semana, compara el tipo de cambio de tu banco con el FIX y elige el más bajo."
    },
    "en": {
-    "titular": "The peso strengthens to 19.85 per dollar; the IPC is almost unchanged, and the week’s lowest FIX applies today",
+    "titular": "The IPC closes +0.2% and the peso strengthens to 19.89; the 19.9640 FIX applies tomorrow",
     "esencial": [
-     "At 11:37 a.m. Mexico City time the dollar was down 0.45% at 19.85 pesos, its lowest of the week, even as the dollar index rose 0.25%.",
-     "At 11:17 a.m. the S&P/BMV IPC was up 0.06% at 70,711.55 points: Walmex gained 0.7% and América Móvil 0.7%, while Grupo México lost 1.1%.",
-     "For supply chain: with the dollar at 19.85, buying dollars in the market today costs less than the 19.9452 FIX; compare with your bank before settling."
+     "The S&P/BMV IPC closed +0.18% at 70,798.89 points (preliminary figure), with Walmex +0.7%, América Móvil +0.4% and Grupo México +0.3%.",
+     "At 3:15 p.m. Mexico City time the dollar was down 0.25% at 19.89 pesos; the 19.9640 FIX applies tomorrow, Thursday, according to El Comercio (not yet confirmed on Banxico’s page).",
+     "For supply chain: the market dollar is below tomorrow’s FIX; for this week’s payments, compare your bank’s rate with the FIX."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, the IPC was up 0.4% and the dollar stood at 19.97 pesos."
+      "t": "What happened",
+      "x": "The S&P/BMV IPC closed +0.18% at 70,798.89 points (preliminary figure). Walmex gained 0.7%, América Móvil 0.4% and Grupo México 0.3%, while Cemex fell 0.4% and Banorte 0.2%. At 3:15 p.m. Mexico City time the dollar was down 0.25% at 19.89 pesos, after touching 19.85 at midday."
      },
      {
-      "t": "How it is going",
-      "x": "At 11:17 a.m. Mexico City time the S&P/BMV IPC was up 0.06% at 70,711.55 points. Walmex gained 0.7%, América Móvil 0.7% and Cemex 0.2%, while Grupo México lost 1.1%. At 11:37 a.m. the dollar was down 0.45% at 19.85 pesos."
+      "t": "Why",
+      "x": "The Mexican stock market rose slightly, while Wall Street gained 0.8% on the recovery in tech, which has little weight in the IPC. The peso strengthened even as the dollar index rose 0.21%."
      },
      {
-      "t": "What surprised",
-      "x": "The peso strengthened from 19.97 to 19.85 in two hours, even as the dollar gained against the euro, and the Mexican stock market gave up almost all of its morning gain. The 19.9452 FIX applies today and the 19.9640 one tomorrow, Thursday, according to El Comercio (not yet confirmed on Banxico’s page)."
+      "t": "What to expect",
+      "x": "Tomorrow, Thursday the 24th, the 19.9640 FIX determined on Tuesday applies, according to El Comercio. Wall Street closes early on Thursday and does not trade on Friday the 25th for Christmas."
      }
     ],
-    "scm": "The market dollar (19.85) is below today’s FIX (19.9452): for this week’s payments, compare your bank’s rate with the FIX and choose the lower one."
+    "scm": "The market dollar (19.89) is below tomorrow’s FIX (19.9640): if you have payments pending this week, compare your bank’s rate with the FIX and choose the lower one."
    },
    "pt": {
-    "titular": "O peso se fortalece para 19,85 por dólar; o IPC fica quase estável, e hoje vale o FIX mais baixo da semana",
+    "titular": "O IPC fecha com +0,2% e o peso se fortalece para 19,89; amanhã vale o FIX de 19,9640",
     "esencial": [
-     "Às 11h37 (Cidade do México) o dólar caía 0,45% para 19,85 pesos, o nível mais baixo da semana, embora o índice do dólar subisse 0,25%.",
-     "Às 11h17 o S&P/BMV IPC subia 0,06% para 70.711,55 pontos: o Walmex ganhava 0,7% e a América Móvil 0,7%, enquanto o Grupo México perdia 1,1%.",
-     "Para supply chain: com o dólar em 19,85, comprar dólares no mercado hoje custa menos que o FIX de 19,9452; compare com o seu banco antes de liquidar."
+     "O S&P/BMV IPC fechou com +0,18% em 70.798,89 pontos (dado preliminar), com Walmex +0,7%, América Móvil +0,4% e Grupo México +0,3%.",
+     "Às 15h15 (Cidade do México) o dólar caía 0,25% para 19,89 pesos; amanhã, quinta, vale o FIX de 19,9640, segundo o El Comercio (ainda sem confirmação na página do Banxico).",
+     "Para supply chain: o dólar no mercado está abaixo do FIX de amanhã; para os pagamentos desta semana, compare o câmbio do seu banco com o FIX."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, o IPC subia 0,4% e o dólar estava em 19,97 pesos."
+      "t": "O que aconteceu",
+      "x": "O S&P/BMV IPC fechou com +0,18% em 70.798,89 pontos (dado preliminar). O Walmex ganhou 0,7%, a América Móvil 0,4% e o Grupo México 0,3%, enquanto a Cemex caiu 0,4% e o Banorte 0,2%. Às 15h15 (Cidade do México) o dólar caía 0,25% para 19,89 pesos, depois de tocar 19,85 no meio da sessão."
      },
      {
-      "t": "Como está",
-      "x": "Às 11h17 (Cidade do México) o S&P/BMV IPC subia 0,06% para 70.711,55 pontos. O Walmex ganhava 0,7%, a América Móvil 0,7% e a Cemex 0,2%, enquanto o Grupo México perdia 1,1%. Às 11h37 o dólar caía 0,45% para 19,85 pesos."
+      "t": "Por quê",
+      "x": "A bolsa mexicana subiu pouco, enquanto Wall Street ganhava 0,8% pela recuperação da tecnologia, que tem pouco peso no IPC. O peso se fortaleceu embora o índice do dólar tenha subido 0,21%."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O peso se fortaleceu de 19,97 para 19,85 em duas horas, embora o dólar ganhasse frente ao euro, e a bolsa mexicana perdeu quase todo o avanço da manhã. Hoje vale o FIX de 19,9452 e amanhã, quinta, o de 19,9640, segundo o El Comercio (ainda sem confirmação na página do Banxico)."
+      "t": "O que esperar",
+      "x": "Amanhã, quinta 24, vale o FIX de 19,9640, determinado na terça, segundo o El Comercio. Wall Street fecha mais cedo na quinta e não opera na sexta 25 pelo Natal."
      }
     ],
-    "scm": "O dólar no mercado (19,85) está abaixo do FIX de hoje (19,9452): para os pagamentos da semana, compare o câmbio do seu banco com o FIX e escolha o mais baixo."
+    "scm": "O dólar no mercado (19,89) está abaixo do FIX de amanhã (19,9640): se você tem pagamentos pendentes nesta semana, compare o câmbio do seu banco com o FIX e escolha o mais baixo."
    },
    "fuentes": [
     {
@@ -279,19 +298,19 @@
      "u": "https://finance.yahoo.com/quote/%5EMXX/"
     },
     {
-     "t": "Banco de México: tipo de cambio FIX (19.9452, determinado el 21 dic 2026)",
-     "u": "https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html?fecha=17-12-2026"
-    },
-    {
      "t": "El Comercio: el FIX de Banxico del 22 de diciembre es de 19.9640 (23 dic 2026)",
      "u": "https://elcomercio.pe/mag/respuestas/mx/precio-del-dolar-en-mexico-hoy-miercoles-23-de-diciembre-de-2026-tipo-de-cambio-usd-a-mxn-cuanto-vale-y-cotizacion-de-banxico-fix-nnda-nnrt-noticia/"
     },
     {
-     "t": "Publimetro: el dólar cerró el martes en 19.94 pesos, según Banxico (22 dic 2026)",
-     "u": "https://www.publimetro.com.mx/noticias/2026/12/23/dolar-hoy-19-pesos-con-94-centavos-peso-pierde-un-centavo/"
+     "t": "Banco de México: tipo de cambio FIX (19.9452, determinado el 21 dic 2026)",
+     "u": "https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html?fecha=17-12-2026"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (23 dic 2026, 11:00–11:37 CDMX)",
+     "t": "Reuters: Wall Street cierra al alza impulsada por Nvidia, con cautela por la inflación (23 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 23 dic 2026, 14:55–15:15 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -299,8 +318,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "Wall Street sube 0.3% aunque la inflación subyacente llega a 3.4%; el petróleo baja 3.5% y el peso se fortalece a 19.85",
-   "resumen": "A media sesión el S&P 500 subía 0.31% y el Nasdaq 0.49%, con Nvidia al alza. El PCE subyacente de EE. UU. subió 3.4% anual en noviembre, su nivel más alto en tres años, y el mercado ve 85% de probabilidad de un alza de la Fed en enero. El WTI baja 3.53% a 81.36 dólares y el diésel 3.56%. En México el IPC estaba casi sin cambio y el dólar bajaba a 19.85, por debajo del FIX de hoy (19.9452).",
+   "titular": "Wall Street sube 0.8% con Nvidia; China evalúa restringir las tierras raras, el WTI cierra en 81.29 dólares y el peso termina en 19.89",
+   "resumen": "El S&P 500 cerró con +0.81% y el Nasdaq con +1.15%, con Nvidia (+4.2%) y Broadcom al frente, aunque el PCE subyacente de 3.4% reforzó las apuestas de un alza de la Fed. China evalúa restringir la exportación de tierras raras en respuesta a la ley de chips de EE. UU., según Reuters. El WTI de febrero cerró en 81.29 dólares (−3.05). En México el IPC subió 0.18% (preliminar) y el dólar terminó en 19.89; mañana rige el FIX de 19.9640.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -401,8 +420,8 @@
    ]
   },
   "en": {
-   "titular": "Wall Street rises 0.3% even as core inflation reaches 3.4%; oil falls 3.5% and the peso strengthens to 19.85",
-   "resumen": "By midday the S&P 500 was up 0.31% and the Nasdaq 0.49%, with Nvidia higher. US core PCE rose 3.4% year on year in November, its highest in three years, and the market sees an 85% chance of a Fed hike in January. WTI falls 3.53% to $81.36 and diesel 3.56%. In Mexico the IPC was almost unchanged and the dollar fell to 19.85, below today’s FIX (19.9452).",
+   "titular": "Wall Street rises 0.8% with Nvidia; China weighs rare-earth curbs, WTI settles at $81.29 and the peso ends at 19.89",
+   "resumen": "The S&P 500 closed +0.81% and the Nasdaq +1.15%, led by Nvidia (+4.2%) and Broadcom, even though 3.4% core PCE reinforced bets on a Fed hike. China is weighing rare-earth export restrictions in response to the US chip bill, according to Reuters. February WTI settled at $81.29 (−$3.05). In Mexico the IPC rose 0.18% (preliminary) and the dollar ended at 19.89; the 19.9640 FIX applies tomorrow.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -503,8 +522,8 @@
    ]
   },
   "pt": {
-   "titular": "Wall Street sobe 0,3% embora a inflação subjacente chegue a 3,4%; o petróleo cai 3,5% e o peso se fortalece para 19,85",
-   "resumen": "No meio da sessão o S&P 500 subia 0,31% e o Nasdaq 0,49%, com a Nvidia em alta. O PCE subjacente dos EUA subiu 3,4% em 12 meses em novembro, o nível mais alto em três anos, e o mercado vê 85% de probabilidade de uma alta do Fed em janeiro. O WTI cai 3,53% para 81,36 dólares e o diesel 3,56%. No México o IPC estava quase estável e o dólar caía para 19,85, abaixo do FIX de hoje (19,9452).",
+   "titular": "Wall Street sobe 0,8% com a Nvidia; a China avalia restringir as terras raras, o WTI fecha em 81,29 dólares e o peso termina em 19,89",
+   "resumen": "O S&P 500 fechou com +0,81% e o Nasdaq com +1,15%, com Nvidia (+4,2%) e Broadcom à frente, embora o PCE subjacente de 3,4% tenha reforçado as apostas de uma alta do Fed. A China avalia restringir a exportação de terras raras em resposta à lei de chips dos EUA, segundo a Reuters. O WTI de fevereiro fechou em 81,29 dólares (−3,05). No México o IPC subiu 0,18% (preliminar) e o dólar terminou em 19,89; amanhã vale o FIX de 19,9640.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -610,8 +629,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 70711.55,
-   "cambio": 0.06,
+   "valor": 70798.89,
+   "cambio": 0.18,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -619,8 +638,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7341.07,
-   "cambio": 0.31,
+   "valor": 7377.22,
+   "cambio": 0.81,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -628,8 +647,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 24867.27,
-   "cambio": 0.49,
+   "valor": 25029.79,
+   "cambio": 1.15,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -637,8 +656,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 49900.53,
-   "cambio": 0.24,
+   "valor": 50095.79,
+   "cambio": 0.63,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -673,8 +692,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.846,
-   "cambio": -0.45,
+   "valor": 19.886,
+   "cambio": -0.25,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -682,8 +701,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0678,
-   "cambio": -0.25,
+   "valor": 1.0679,
+   "cambio": -0.24,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -691,8 +710,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 161.68,
-   "cambio": 0.05,
+   "valor": 161.81,
+   "cambio": 0.14,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -700,8 +719,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 81.36,
-   "cambio": -3.53,
+   "valor": 81.29,
+   "cambio": -3.62,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -709,8 +728,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 90.98,
-   "cambio": -3.11,
+   "valor": 90.7,
+   "cambio": -3.41,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -727,8 +746,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3617.3,
-   "cambio": 0.28,
+   "valor": 3639.7,
+   "cambio": 0.9,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -736,8 +755,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.46,
-   "cambio": 0.18,
+   "valor": 5.5,
+   "cambio": 0.75,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -772,19 +791,13 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 46846.09,
-   "cambio": -2.35,
+   "valor": 46865.94,
+   "cambio": -2.31,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
  ],
  "agenda": [
-  {
-   "fecha": "2026-12-23",
-   "es": "EE. UU. publica el PIB final del tercer trimestre y el PCE de noviembre (7:30 CDMX)",
-   "en": "The US releases final third-quarter GDP and November PCE (8:30 a.m. ET)",
-   "pt": "Os EUA divulgam o PIB final do terceiro trimestre e o PCE de novembro (7h30, Cidade do México)"
-  },
   {
    "fecha": "2026-12-24",
    "es": "Wall Street cierra temprano y Brasil no opera",
