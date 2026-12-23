@@ -1,320 +1,272 @@
 {
- "actualizado": "2026-12-22T21:17:59Z",
- "momento": "cierre",
+ "actualizado": "2026-12-22T20:55:00-06:00",
+ "momento": "nocturno",
  "briefs": {
   "global": {
-   "id": "2026-12-22-cierre-global",
+   "id": "2026-12-22-nocturno-global",
    "fecha": "2026-12-22",
-   "momento": "cierre",
+   "momento": "nocturno",
    "mercado": "global",
-   "hora": "15:20 CDMX",
+   "hora": "20:50 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "Wall Street corta cuatro días de alzas por la caída de los chips; el Brent cierra en 93.90 dólares, su nivel más alto en casi tres semanas",
+    "titular": "Los futuros del Nasdaq bajan 0.6% en la noche; el petróleo cede tras decir Trump que no planea atacar a Irán",
     "esencial": [
-     "El S&P 500 cerró con −0.42% en 7,318.07, el Nasdaq con −1.08% y el Dow con −0.04%; el índice de semiconductores bajó 4.57%, con AMD −5.8%, KLA −5.9% y Nvidia −4.6%.",
-     "La ley que endurece los controles de exportación de chips a China va a firma del presidente, y S&P Global Ratings bajó la calificación crediticia de largo plazo de Nvidia a AA− desde AA, según Yahoo Finance.",
-     "Para supply chain: el Brent cerró en 93.90 dólares (+3.6%) y el WTI en 84.34 por los ataques a Arabia Saudita y a petroleros en Ormuz; revisa los recargos de combustible y los fletes de enero."
+     "A las 20:37 CDMX los futuros del Nasdaq 100 bajaban 0.62% y los del S&P 500 0.31%, después de la caída de los fabricantes de chips por la ley de controles de exportación a China.",
+     "El Brent bajaba 0.77% a 93.18 dólares, luego de que Donald Trump dijo que no hay planes de una nueva acción contra Irán; el martes había subido más de 3%.",
+     "Para supply chain: el petróleo sigue cerca de su nivel más alto en casi tres semanas; mañana salen los inventarios de crudo de EE. UU. y el PCE, dos datos que pueden mover combustible y tipo de cambio."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "El S&P 500 cerró con −0.42% en 7,318.07, el Nasdaq con −1.08% en 24,745.98 y el Dow con −0.04% en 49,781.23, y cortaron una racha de cuatro días de alzas. El índice de semiconductores bajó 4.57%: KLA perdió 5.9%, AMD 5.8%, Lam Research 5.8%, Applied Materials 5.6% y Nvidia 4.6%, mientras Amazon ganó 1.2%. La confianza del consumidor de The Conference Board cayó a 92.2 desde 102.4, su mayor baja mensual desde abril de 2020."
+      "t": "Del cierre a la noche",
+      "x": "El S&P 500 cerró con −0.42% y el Nasdaq con −1.08%, arrastrados por los fabricantes de chips. En la sesión extendida, hasta las 18:59 CDMX, Micron subió levemente a 781.33 dólares desde 773.92 al cierre, AMD estaba en 479.80 (cierre: 475.64) y Nvidia en 135.88 (cierre: 134.93); el QQQ estaba en 670.34 (cierre: 669.19)."
      },
      {
-      "t": "Por qué",
-      "x": "Los chips cayeron por la ley de controles de exportación a China, que China rechazó, y Nvidia también por la rebaja de su calificación crediticia, según Yahoo Finance. El Brent cerró en 93.90 dólares (+3.29 dólares) y el WTI en 84.34 (+2.67), su nivel más alto en casi tres semanas, después de que los hutíes dijeron que atacaron instalaciones de Saudi Aramco y de que la Guardia Revolucionaria de Irán dijo que cuatro petroleros ardían en Ormuz; al menos cuatro petroleros fueron atacados esta semana frente a Irak y Emiratos Árabes Unidos, según Reuters."
+      "t": "Primera hora de la noche",
+      "x": "A las 20:37 CDMX los futuros del Nasdaq 100 bajaban 0.62% a 27,641, los del S&P 500 0.31% a 7,360.50 y los del Dow 0.09% (20:36 CDMX). El Brent bajaba 0.77% a 93.18 dólares (20:36 CDMX) y el WTI 0.37% a 84.03; el oro subía 0.48% y el cobre 0.50% a 5.48 dólares por libra. El bitcoin bajaba 1.79% a 47,117 dólares (20:47 CDMX)."
      },
      {
-      "t": "Qué se espera",
-      "x": "La sesión nocturna de Nasdaq empieza hoy a las 20:00 CDMX. Mañana miércoles 23, a las 7:30 CDMX, salen el PIB final del tercer trimestre (consenso: 4.3%), el ingreso y el gasto personal, el PCE de noviembre y los pedidos de bienes duraderos; a las 9:30 CDMX, los inventarios de petróleo de la EIA. El jueves 24 Wall Street cierra temprano y el viernes 25 no opera."
+      "t": "Asia abre",
+      "x": "A las 20:30 CDMX el Nikkei 225 bajaba 1.10% a 60,341.97 puntos, en línea con la caída de los chips en Wall Street, y el KOSPI subía 0.29% a 5,188.29 (20:27 CDMX)."
+     },
+     {
+      "t": "Qué vigilar antes del premercado",
+      "x": "Según Reuters, el petróleo bajó en la noche después de que Trump dijo que no hay planes de una nueva acción contra Irán. Mañana miércoles 23, a las 7:30 CDMX, salen el PIB final del tercer trimestre, el PCE de noviembre y los pedidos de bienes duraderos de EE. UU.; a las 9:30 CDMX, los inventarios de petróleo de la EIA. La sesión nocturna de Nasdaq termina a las 2:55 CDMX y el premercado del portal sale a las 5:07."
      }
     ],
-    "scm": "Con el Brent cerca de 94 dólares y ataques diarios a petroleros, revisa hoy con tus transportistas el recargo de combustible de enero; y si dependes de chips o memorias, pide a tus proveedores un plan ante la nueva ley."
+    "scm": "Para mañana: 1) si compras combustible o tienes fletes con recargo, revisa precios después del reporte de inventarios de la EIA (9:30 CDMX); 2) si dependes de chips o equipo electrónico con origen o destino en China, revisa con tus proveedores el efecto de la nueva ley de controles de exportación."
    },
    "en": {
-    "titular": "Wall Street snaps four days of gains on the drop in chips; Brent settles at $93.90, its highest in almost three weeks",
+    "titular": "Nasdaq futures fall 0.6% overnight; oil eases after Trump says he has no plan to attack Iran",
     "esencial": [
-     "The S&P 500 closed −0.42% at 7,318.07, the Nasdaq −1.08% and the Dow −0.04%; the semiconductor index fell 4.57%, with AMD −5.8%, KLA −5.9% and Nvidia −4.6%.",
-     "The bill tightening export controls on chips to China goes to the president for signature, and S&P Global Ratings cut Nvidia’s long-term credit rating to AA− from AA, according to Yahoo Finance.",
-     "For supply chain: Brent settled at $93.90 (+3.6%) and WTI at $84.34 on the attacks on Saudi Arabia and on tankers in Hormuz; review January fuel surcharges and freight rates."
+     "At 8:37 p.m. Mexico City time Nasdaq 100 futures were down 0.62% and S&P 500 futures 0.31%, after chipmakers fell on the bill imposing export controls on China.",
+     "Brent fell 0.77% to $93.18 after Donald Trump said there are no plans for new action against Iran; on Tuesday it had risen more than 3%.",
+     "For supply chain: oil remains near its highest level in almost three weeks; tomorrow US crude inventories and PCE come out, two data points that can move fuel and the exchange rate."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "The S&P 500 closed −0.42% at 7,318.07, the Nasdaq −1.08% at 24,745.98 and the Dow −0.04% at 49,781.23, snapping a four-day winning streak. The semiconductor index fell 4.57%: KLA lost 5.9%, AMD 5.8%, Lam Research 5.8%, Applied Materials 5.6% and Nvidia 4.6%, while Amazon gained 1.2%. The Conference Board consumer confidence index fell to 92.2 from 102.4, its largest monthly drop since April 2020."
+      "t": "From the close into the night",
+      "x": "The S&P 500 closed down 0.42% and the Nasdaq 1.08%, dragged down by chipmakers. In the extended session, through 6:59 p.m. Mexico City time, Micron edged up to $781.33 from $773.92 at the close, AMD stood at $479.80 (close: $475.64) and Nvidia at $135.88 (close: $134.93); QQQ was at $670.34 (close: $669.19)."
      },
      {
-      "t": "Why",
-      "x": "Chips fell on the China export-control bill, which China rejected, and Nvidia also on the cut to its credit rating, according to Yahoo Finance. Brent settled at $93.90 (+$3.29) and WTI at $84.34 (+$2.67), their highest in almost three weeks, after the Houthis said they attacked Saudi Aramco facilities and Iran’s Revolutionary Guard said four tankers were on fire in Hormuz; at least four tankers were attacked this week off Iraq and the United Arab Emirates, according to Reuters."
+      "t": "First hour of the night",
+      "x": "At 8:37 p.m. Mexico City time Nasdaq 100 futures were down 0.62% at 27,641, S&P 500 futures 0.31% at 7,360.50 and Dow futures 0.09% (8:36 p.m.). Brent fell 0.77% to $93.18 (8:36 p.m.) and WTI 0.37% to $84.03; gold rose 0.48% and copper 0.50% to $5.48 a pound. Bitcoin fell 1.79% to $47,117 (8:47 p.m.)."
      },
      {
-      "t": "What to expect",
-      "x": "The Nasdaq overnight session starts tonight at 9:00 p.m. ET. Tomorrow, Wednesday the 23rd, at 8:30 a.m. ET, final third-quarter GDP (consensus: 4.3%), personal income and spending, November PCE and durable goods orders are released; at 10:30 a.m. ET, EIA oil inventories. On Thursday the 24th Wall Street closes early and on Friday the 25th it is closed."
+      "t": "Asia opens",
+      "x": "At 8:30 p.m. Mexico City time the Nikkei 225 was down 1.10% at 60,341.97, in line with the chip slide on Wall Street, and the KOSPI was up 0.29% at 5,188.29 (8:27 p.m.)."
+     },
+     {
+      "t": "What to watch before pre-market",
+      "x": "According to Reuters, oil fell overnight after Trump said there are no plans for new action against Iran. On Wednesday the 23rd, at 8:30 a.m. ET, the US releases final third-quarter GDP, November PCE and durable goods orders; at 10:30 a.m. ET, EIA oil inventories. Nasdaq's overnight session ends at 3:55 a.m. ET and the portal's pre-market brief comes out at 5:07 a.m. Mexico City time."
      }
     ],
-    "scm": "With Brent near $94 and daily attacks on tankers, review January’s fuel surcharge with your carriers today; and if you depend on chips or memory, ask your suppliers for a plan under the new law."
+    "scm": "For tomorrow: 1) if you buy fuel or have freight with surcharges, review prices after the EIA inventory report (10:30 a.m. ET); 2) if you depend on chips or electronic equipment coming from or going to China, review with your suppliers the impact of the new export control law."
    },
    "pt": {
-    "titular": "Wall Street interrompe quatro dias de altas pela queda dos chips; o Brent fecha em 93,90 dólares, o nível mais alto em quase três semanas",
+    "titular": "Os futuros do Nasdaq caem 0,6% à noite; o petróleo cede após Trump dizer que não planeja atacar o Irã",
     "esencial": [
-     "O S&P 500 fechou com −0,42% em 7.318,07, o Nasdaq com −1,08% e o Dow com −0,04%; o índice de semicondutores caiu 4,57%, com AMD −5,8%, KLA −5,9% e Nvidia −4,6%.",
-     "A lei que endurece os controles de exportação de chips para a China vai à sanção do presidente, e a S&P Global Ratings rebaixou a nota de crédito de longo prazo da Nvidia para AA−, de AA, segundo o Yahoo Finance.",
-     "Para supply chain: o Brent fechou em 93,90 dólares (+3,6%) e o WTI em 84,34 pelos ataques à Arábia Saudita e a petroleiros em Ormuz; revise as sobretaxas de combustível e os fretes de janeiro."
+     "Às 20h37 da Cidade do México os futuros do Nasdaq 100 caíam 0,62% e os do S&P 500 0,31%, após a queda dos fabricantes de chips pela lei de controles de exportação à China.",
+     "O Brent caía 0,77% a US$ 93,18, depois que Donald Trump disse que não há planos de nova ação contra o Irã; na terça havia subido mais de 3%.",
+     "Para supply chain: o petróleo segue perto do nível mais alto em quase três semanas; amanhã saem os estoques de petróleo dos EUA e o PCE, dois dados que podem mover combustível e câmbio."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "O S&P 500 fechou com −0,42% em 7.318,07, o Nasdaq com −1,08% em 24.745,98 e o Dow com −0,04% em 49.781,23, interrompendo uma sequência de quatro dias de altas. O índice de semicondutores caiu 4,57%: a KLA perdeu 5,9%, a AMD 5,8%, a Lam Research 5,8%, a Applied Materials 5,6% e a Nvidia 4,6%, enquanto a Amazon ganhou 1,2%. A confiança do consumidor do The Conference Board caiu para 92,2, de 102,4, sua maior queda mensal desde abril de 2020."
+      "t": "Do fechamento à noite",
+      "x": "O S&P 500 fechou com −0,42% e o Nasdaq com −1,08%, puxados pelos fabricantes de chips. Na sessão estendida, até as 18h59 da Cidade do México, a Micron subiu levemente a US$ 781,33 desde US$ 773,92 no fechamento, a AMD estava em US$ 479,80 (fechamento: US$ 475,64) e a Nvidia em US$ 135,88 (fechamento: US$ 134,93); o QQQ estava em US$ 670,34 (fechamento: US$ 669,19)."
      },
      {
-      "t": "Por quê",
-      "x": "Os chips caíram pela lei de controles de exportação para a China, que a China rejeitou, e a Nvidia também pelo rebaixamento de sua nota de crédito, segundo o Yahoo Finance. O Brent fechou em 93,90 dólares (+3,29 dólares) e o WTI em 84,34 (+2,67), o nível mais alto em quase três semanas, depois que os houthis disseram ter atacado instalações da Saudi Aramco e a Guarda Revolucionária do Irã disse que quatro petroleiros ardiam em Ormuz; pelo menos quatro petroleiros foram atacados nesta semana perto do Iraque e dos Emirados Árabes Unidos, segundo a Reuters."
+      "t": "Primeira hora da noite",
+      "x": "Às 20h37 da Cidade do México os futuros do Nasdaq 100 caíam 0,62% a 27.641, os do S&P 500 0,31% a 7.360,50 e os do Dow 0,09% (20h36). O Brent caía 0,77% a US$ 93,18 (20h36) e o WTI 0,37% a US$ 84,03; o ouro subia 0,48% e o cobre 0,50% a US$ 5,48 por libra. O bitcoin caía 1,79% a US$ 47.117 (20h47)."
      },
      {
-      "t": "O que esperar",
-      "x": "A sessão noturna da Nasdaq começa hoje às 20h (Cidade do México). Amanhã, quarta 23, às 7h30, saem o PIB final do terceiro trimestre (consenso: 4,3%), a renda e o gasto pessoal, o PCE de novembro e as encomendas de bens duráveis; às 9h30, os estoques de petróleo da EIA. Na quinta 24 Wall Street fecha mais cedo e na sexta 25 não opera."
+      "t": "A Ásia abre",
+      "x": "Às 20h30 da Cidade do México o Nikkei 225 caía 1,10% a 60.341,97 pontos, em linha com a queda dos chips em Wall Street, e o KOSPI subia 0,29% a 5.188,29 (20h27)."
+     },
+     {
+      "t": "O que vigiar antes do pré-mercado",
+      "x": "Segundo a Reuters, o petróleo caiu à noite depois que Trump disse que não há planos de nova ação contra o Irã. Na quarta, dia 23, às 7h30 da Cidade do México, saem o PIB final do terceiro trimestre, o PCE de novembro e as encomendas de bens duráveis dos EUA; às 9h30, os estoques de petróleo da EIA. A sessão noturna da Nasdaq termina às 2h55 e o pré-mercado do portal sai às 5h07 da Cidade do México."
      }
     ],
-    "scm": "Com o Brent perto de 94 dólares e ataques diários a petroleiros, revise hoje com suas transportadoras a sobretaxa de combustível de janeiro; e se depende de chips ou memórias, peça aos seus fornecedores um plano diante da nova lei."
+    "scm": "Para amanhã: 1) se compra combustível ou tem fretes com sobretaxa, revise os preços após o relatório de estoques da EIA (9h30, Cidade do México); 2) se depende de chips ou equipamentos eletrônicos com origem ou destino na China, revise com seus fornecedores o efeito da nova lei de controles de exportação."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq cortan cuatro días de alzas por la caída de los chips (22 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
-    },
-    {
-     "t": "Yahoo Finance: Nvidia encabeza la caída de los chips mientras la ley de exportaciones llega a la Casa Blanca (22 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html"
-    },
-    {
-     "t": "The Conference Board: la confianza del consumidor de EE. UU. retrocede en diciembre (22 dic 2026)",
-     "u": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
-    },
-    {
-     "t": "Reuters: el petróleo sube más de 3% por la escalada de ataques en Medio Oriente (22 dic 2026)",
-     "u": "https://finance.yahoo.com/news/oil-holds-steady-middle-east-012746428.html"
-    },
-    {
-     "t": "Associated Press: cierres de futuros de energía en Nymex (22 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200017199.html"
-    },
-    {
-     "t": "Newsquawk: la semana del 21 al 24 de diciembre (PCE de EE. UU., cierres por Navidad)",
-     "u": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 22 dic 2026, 14:55–15:16 CDMX)",
+     "t": "Yahoo Finance: futuros, divisas, materias primas, Asia y sesión extendida (22 dic 2026, 16:00–20:47 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
+    },
+    {
+     "t": "Reuters vía Yahoo Finance: el petróleo baja un poco después de que Trump dijo que no planea atacar a Irán (23 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-prices-fall-slightly-trump-015746713.html"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-22-cierre-latam",
+   "id": "2026-12-22-nocturno-latam",
    "fecha": "2026-12-22",
-   "momento": "cierre",
+   "momento": "nocturno",
    "mercado": "latam",
-   "hora": "15:20 CDMX",
+   "hora": "20:50 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "El Ibovespa baja 1.0% y el peso chileno pierde 1.2%; el TSX sube 0.5% con el petróleo",
+    "titular": "El peso colombiano y el chileno se debilitan; el petróleo cerca de 93 dólares",
     "esencial": [
-     "A las 15:00 CDMX el Ibovespa bajaba 0.99% a 165,731.38 puntos (cifra preliminar) y el S&P/TSX de Canadá cerró con +0.50% en 34,952.24.",
-     "El dólar subía 1.21% a 1,016.60 pesos chilenos (13:45 CDMX), 0.90% a 3,464.11 pesos colombianos (15:11 CDMX) y 0.29% a 5.66 reales (15:15 CDMX).",
-     "Para supply chain: el Brent cerró en 93.90 dólares; el jueves 24 Brasil no opera y el viernes 25 cierra la región, así que adelanta a mañana los pagos y embarques pendientes."
+     "A las 20:34 CDMX el dólar estaba en 3,470.32 pesos colombianos; el real estaba en 5.66 (20:02 CDMX) y el peso chileno cerró en 1,016.60.",
+     "El Brent baja 0.77% a 93.18 dólares en la noche, tras subir más de 3% el martes por los ataques en Arabia Saudita y Ormuz.",
+     "Para supply chain: Brasil no opera el jueves 24 y la región cierra el viernes 25; mañana es el último día completo para pagos y embarques con Brasil."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "A las 15:00 CDMX el Ibovespa estaba en 165,731.38 (−0.99%, cifra preliminar), después de bajar 1.6% a media sesión; el S&P/TSX cerró en 34,952.24 (+0.50%), impulsado por las acciones de energía."
+      "t": "Monedas en la noche",
+      "x": "A las 20:34 CDMX el dólar estaba en 3,470.32 pesos colombianos y a las 20:02 CDMX en 5.66 reales. El peso chileno no tenía cotización nueva desde las 16:00 CDMX, cuando el dólar estaba en 1,016.60. El peso mexicano estaba en 19.95 a las 20:47 CDMX."
      },
      {
-      "t": "Monedas",
-      "x": "El dólar subía 1.21% a 1,016.60 pesos chilenos (13:45 CDMX), 0.90% a 3,464.11 pesos colombianos (15:11 CDMX) y 0.29% a 5.66 reales (15:15 CDMX). El peso mexicano estuvo casi sin cambio."
+      "t": "Contexto",
+      "x": "El martes el Ibovespa bajó cerca de 1% con cifras preliminares, por el alejamiento del riesgo tras la caída de los chips, mientras el TSX de Canadá subió 0.50% con las energéticas. En la noche el Brent baja a 93.18 dólares (20:36 CDMX), después de que Trump dijo que no planea una nueva acción contra Irán, según Reuters."
      },
      {
-      "t": "Por qué",
-      "x": "Los inversionistas se alejaron del riesgo tras la caída de los chips y de la confianza del consumidor de EE. UU.; el alza del petróleo (Brent +3.6%) favoreció a la bolsa de Canadá. El cobre terminó casi sin cambio (−0.07%) y la plata bajó 1.62% (15:05 CDMX)."
-     },
-     {
-      "t": "Qué se espera",
-      "x": "Mañana miércoles 23 salen el PIB y el PCE de EE. UU. El jueves 24 la bolsa de Brasil no opera por Nochebuena y el viernes 25 cierran los mercados de la región por Navidad."
+      "t": "Qué se espera mañana",
+      "x": "Mañana miércoles 23 salen el PIB y el PCE de EE. UU. (7:30 CDMX). El jueves 24 Brasil no opera y el viernes 25 cierran los mercados de la región por Navidad."
      }
     ],
-    "scm": "Con el petróleo cerca de 94 dólares, mantén la cláusula de revisión en los fletes de la región; los pagos en pesos chilenos y colombianos cuestan hoy menos en dólares."
+    "scm": "Para mañana: 1) cierra los pagos y embarques con Brasil, porque el jueves no opera; 2) con el petróleo cerca de 93 dólares, prevé ajustes en los recargos de combustible de los fletes regionales en enero."
    },
    "en": {
-    "titular": "The Ibovespa falls 1.0% and the Chilean peso loses 1.2%; the TSX rises 0.5% with oil",
+    "titular": "The Colombian and Chilean pesos weaken; oil near $93",
     "esencial": [
-     "At 4:00 p.m. ET the Ibovespa was down 0.99% at 165,731.38 points (preliminary figure) and Canada’s S&P/TSX closed +0.50% at 34,952.24.",
-     "The dollar was up 1.21% at 1,016.60 Chilean pesos (2:45 p.m. ET), 0.90% at 3,464.11 Colombian pesos (4:11 p.m. ET) and 0.29% at 5.66 reais (4:15 p.m. ET).",
-     "For supply chain: Brent settled at $93.90; Brazil does not trade on Thursday the 24th and the region closes on Friday the 25th, so bring pending payments and shipments forward to tomorrow."
+     "At 8:34 p.m. Mexico City time the dollar stood at 3,470.32 Colombian pesos; the real was at 5.66 (8:02 p.m.) and the Chilean peso closed at 1,016.60.",
+     "Brent is down 0.77% at $93.18 overnight, after rising more than 3% on Tuesday on the attacks in Saudi Arabia and Hormuz.",
+     "For supply chain: Brazil does not trade on Thursday the 24th and the region closes on Friday the 25th; tomorrow is the last full day for payments and shipments with Brazil."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "At 4:00 p.m. ET the Ibovespa stood at 165,731.38 (−0.99%, preliminary figure), after falling 1.6% by midday; the S&P/TSX closed at 34,952.24 (+0.50%), lifted by energy shares."
+      "t": "Currencies overnight",
+      "x": "At 8:34 p.m. Mexico City time the dollar stood at 3,470.32 Colombian pesos and at 8:02 p.m. at 5.66 reais. The Chilean peso had no new quote since 4:00 p.m., when the dollar stood at 1,016.60. The Mexican peso was at 19.95 at 8:47 p.m."
      },
      {
-      "t": "Currencies",
-      "x": "The dollar was up 1.21% at 1,016.60 Chilean pesos (2:45 p.m. ET), 0.90% at 3,464.11 Colombian pesos (4:11 p.m. ET) and 0.29% at 5.66 reais (4:15 p.m. ET). The Mexican peso was almost unchanged."
+      "t": "Context",
+      "x": "On Tuesday the Ibovespa fell about 1% in preliminary figures, as investors pulled back from risk after the chip slide, while Canada's TSX rose 0.50% on energy stocks. Overnight Brent is down to $93.18 (8:36 p.m.), after Trump said he has no plan for new action against Iran, according to Reuters."
      },
      {
-      "t": "Why",
-      "x": "Investors pulled back from risk after the drop in chips and in US consumer confidence; the rise in oil (Brent +3.6%) favored Canada’s stock market. Copper ended almost unchanged (−0.07%) and silver fell 1.62% (4:05 p.m. ET)."
-     },
-     {
-      "t": "What to expect",
-      "x": "Tomorrow, Wednesday the 23rd, US GDP and PCE are released. On Thursday the 24th Brazil’s stock exchange is closed for Christmas Eve and on Friday the 25th the region’s markets close for Christmas."
+      "t": "What to expect tomorrow",
+      "x": "On Wednesday the 23rd US GDP and PCE come out (8:30 a.m. ET). On Thursday the 24th Brazil does not trade and on Friday the 25th the region's markets close for Christmas."
      }
     ],
-    "scm": "With oil near $94, keep the review clause in the region’s freight rates; payments in Chilean and Colombian pesos cost less in dollars today."
+    "scm": "For tomorrow: 1) close payments and shipments with Brazil, which does not trade on Thursday; 2) with oil near $93, expect fuel-surcharge adjustments on regional freight in January."
    },
    "pt": {
-    "titular": "O Ibovespa cai 1,0% e o peso chileno perde 1,2%; o TSX sobe 0,5% com o petróleo",
+    "titular": "O peso colombiano e o chileno se enfraquecem; o petróleo perto de US$ 93",
     "esencial": [
-     "Às 15h (Cidade do México) o Ibovespa caía 0,99% para 165.731,38 pontos (dado preliminar) e o S&P/TSX do Canadá fechou com +0,50% em 34.952,24.",
-     "O dólar subia 1,21% para 1.016,60 pesos chilenos (13h45), 0,90% para 3.464,11 pesos colombianos (15h11) e 0,29% para R$ 5,66 (15h15).",
-     "Para supply chain: o Brent fechou em 93,90 dólares; na quinta 24 o Brasil não opera e na sexta 25 a região fecha, então antecipe para amanhã os pagamentos e embarques pendentes."
+     "Às 20h34 da Cidade do México o dólar estava em 3.470,32 pesos colombianos; o real estava em 5,66 (20h02) e o peso chileno fechou em 1.016,60.",
+     "O Brent cai 0,77% a US$ 93,18 à noite, após subir mais de 3% na terça pelos ataques na Arábia Saudita e em Ormuz.",
+     "Para supply chain: o Brasil não opera na quinta, dia 24, e a região fecha na sexta, dia 25; amanhã é o último dia completo para pagamentos e embarques com o Brasil."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "Às 15h (Cidade do México) o Ibovespa estava em 165.731,38 (−0,99%, dado preliminar), depois de cair 1,6% no meio da sessão; o S&P/TSX fechou em 34.952,24 (+0,50%), impulsionado pelas ações de energia."
+      "t": "Moedas durante a noite",
+      "x": "Às 20h34 da Cidade do México o dólar estava em 3.470,32 pesos colombianos e às 20h02 em 5,66 reais. O peso chileno não tinha cotação nova desde as 16h00, quando o dólar estava em 1.016,60. O peso mexicano estava em 19,95 às 20h47."
      },
      {
-      "t": "Moedas",
-      "x": "O dólar subia 1,21% para 1.016,60 pesos chilenos (13h45), 0,90% para 3.464,11 pesos colombianos (15h11) e 0,29% para R$ 5,66 (15h15). O peso mexicano ficou quase estável."
+      "t": "Contexto",
+      "x": "Na terça o Ibovespa caiu cerca de 1% em números preliminares, pela fuga do risco após a queda dos chips, enquanto o TSX do Canadá subiu 0,50% com as empresas de energia. À noite o Brent cai a US$ 93,18 (20h36), depois que Trump disse que não planeja nova ação contra o Irã, segundo a Reuters."
      },
      {
-      "t": "Por quê",
-      "x": "Os investidores se afastaram do risco após a queda dos chips e da confiança do consumidor dos EUA; a alta do petróleo (Brent +3,6%) favoreceu a bolsa do Canadá. O cobre terminou quase estável (−0,07%) e a prata caiu 1,62% (15h05)."
-     },
-     {
-      "t": "O que esperar",
-      "x": "Amanhã, quarta 23, saem o PIB e o PCE dos EUA. Na quinta 24 a bolsa do Brasil não opera pela véspera de Natal e na sexta 25 os mercados da região fecham pelo Natal."
+      "t": "O que se espera amanhã",
+      "x": "Na quarta, dia 23, saem o PIB e o PCE dos EUA (7h30, Cidade do México). Na quinta, dia 24, o Brasil não opera e na sexta, dia 25, os mercados da região fecham pelo Natal."
      }
     ],
-    "scm": "Com o petróleo perto de 94 dólares, mantenha a cláusula de revisão nos fretes da região; os pagamentos em pesos chilenos e colombianos custam hoje menos em dólares."
+    "scm": "Para amanhã: 1) feche os pagamentos e embarques com o Brasil, que não opera na quinta; 2) com o petróleo perto de US$ 93, preveja reajustes nas sobretaxas de combustível dos fretes regionais em janeiro."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 22 dic 2026, 14:55–15:16 CDMX)",
+     "t": "Yahoo Finance: futuros, divisas, materias primas, Asia y sesión extendida (22 dic 2026, 16:00–20:47 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
-     "t": "Reuters: el petróleo sube más de 3% por la escalada de ataques en Medio Oriente (22 dic 2026)",
-     "u": "https://finance.yahoo.com/news/oil-holds-steady-middle-east-012746428.html"
-    },
-    {
-     "t": "Newsquawk: la semana del 21 al 24 de diciembre (PCE de EE. UU., cierres por Navidad)",
-     "u": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
-    },
-    {
-     "t": "Mr. Supply Chain México: mapa de calor de América",
-     "u": "https://mrsupplychain.ai/noticias/"
+     "t": "Reuters vía Yahoo Finance: el petróleo baja un poco después de que Trump dijo que no planea atacar a Irán (23 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-prices-fall-slightly-trump-015746713.html"
     }
    ]
   },
   "mexico": {
-   "id": "2026-12-22-cierre-mexico",
+   "id": "2026-12-22-nocturno-mexico",
    "fecha": "2026-12-22",
-   "momento": "cierre",
+   "momento": "nocturno",
    "mercado": "mexico",
-   "hora": "15:20 CDMX",
+   "hora": "20:50 CDMX",
    "fin_de_semana": false,
    "es": {
-    "titular": "El IPC sube 1.2% y cierra arriba de 70,000 puntos; el peso, estable en 19.95, y mañana rige el FIX de 19.9452",
+    "titular": "El peso en 19.95 antes del PCE de EE. UU., el dato de la semana",
     "esencial": [
-     "El S&P/BMV IPC cerró con +1.19% en 70,666.74 puntos (cifra preliminar), con Banorte +2.8%, América Móvil +1.8% y Grupo México +1.5%.",
-     "A las 15:15 CDMX el dólar estaba en 19.95 pesos (+0.07%); mañana miércoles rige el FIX de 19.9452, unos 15 centavos más bajo que el de hoy.",
-     "Para supply chain: si tu contrato lo permite, programa para mañana los pagos en dólares que se liquidan al FIX."
+     "A las 20:47 CDMX el dólar estaba en 19.95 pesos (+0.05%), prácticamente igual que en la tarde.",
+     "Los futuros de Wall Street bajan por los chips, pero la bolsa mexicana, con poco peso en tecnología, subió 1.19% el martes.",
+     "Para supply chain: mañana rige el FIX de 19.9452; el PCE de las 7:30 CDMX puede mover al peso, así que conviene esperar a ese dato antes de cubrir compras grandes en dólares."
     ],
     "bloques": [
      {
-      "t": "Qué pasó",
-      "x": "El S&P/BMV IPC cerró con +1.19% en 70,666.74 puntos (cifra preliminar). Banorte ganó 2.8%, América Móvil 1.8%, Grupo México 1.5%, Walmex 0.9% y Cemex 0.9%. A las 15:15 CDMX el dólar estaba en 19.95 pesos (+0.07%)."
+      "t": "Peso en la noche",
+      "x": "A las 20:47 CDMX el dólar estaba en 19.95 pesos (+0.05%), con el índice dólar (DXY) en 106.19 (+0.07%, 20:37 CDMX). En la tarde el peso estuvo casi sin cambio, pese a la caída de la confianza del consumidor de EE. UU. y al alza del petróleo."
      },
      {
-      "t": "Por qué",
-      "x": "La bolsa mexicana subió aunque Wall Street bajó, porque tiene poco peso en tecnología, el sector más castigado por la ley de exportaciones de chips. El peso resistió la caída de la confianza del consumidor de EE. UU. y el alza del petróleo."
+      "t": "Qué pega mañana al peso y al IPC",
+      "x": "Los futuros del S&P 500 bajan 0.31% (20:37 CDMX). El IPC, que cerró en 70,666.74 (+1.19%), resistió el martes la caída de los chips porque tiene poco peso en tecnología. El petróleo cerca de 93 dólares el barril (Brent) y el cobre al alza (+0.50%) favorecen a Grupo México. El PCE de EE. UU. de las 7:30 CDMX es el dato que más puede mover al peso."
      },
      {
-      "t": "Qué se espera",
-      "x": "Mañana miércoles 23 rige el FIX de 19.9452, determinado el lunes, según N+ y El Comercio. A las 7:30 CDMX sale el PCE de EE. UU., el dato de la semana que más puede mover al peso. El jueves 24 y el viernes 25 los mercados de EE. UU. operan con horario reducido o cierran por Navidad."
+      "t": "Agenda local",
+      "x": "Mañana miércoles 23 rige para pagos el FIX de 19.9452. El jueves 24 Wall Street cierra temprano y el viernes 25 no opera."
      }
     ],
-    "scm": "Mañana rige un FIX unos 15 centavos más bajo (19.9452): si tu contrato lo permite, programa para el miércoles los pagos en dólares que se liquidan al FIX."
+    "scm": "Para mañana: 1) usa el FIX de 19.9452 en tus pagos en dólares y espera al PCE (7:30 CDMX) antes de cubrir compras grandes; 2) confirma con tus proveedores de EE. UU. los embarques antes del cierre por Navidad."
    },
    "en": {
-    "titular": "The IPC rises 1.2% and closes above 70,000 points; the peso holds at 19.95, and the 19.9452 FIX applies tomorrow",
+    "titular": "The peso at 19.95 ahead of the US PCE, the data point of the week",
     "esencial": [
-     "The S&P/BMV IPC closed +1.19% at 70,666.74 points (preliminary figure), with Banorte +2.8%, América Móvil +1.8% and Grupo México +1.5%.",
-     "At 3:15 p.m. Mexico City time the dollar stood at 19.95 pesos (+0.07%); the 19.9452 FIX, about 15 centavos below today’s, applies tomorrow, Wednesday.",
-     "For supply chain: if your contract allows it, schedule for tomorrow the dollar payments settled at the FIX."
+     "At 8:47 p.m. Mexico City time the dollar stood at 19.95 pesos (+0.05%), practically unchanged from the afternoon.",
+     "Wall Street futures are falling on chips, but the Mexican stock market, with little weight in technology, rose 1.19% on Tuesday.",
+     "For supply chain: tomorrow the 19.9452 FIX applies; the PCE at 8:30 a.m. ET can move the peso, so wait for that data before hedging large dollar purchases."
     ],
     "bloques": [
      {
-      "t": "What happened",
-      "x": "The S&P/BMV IPC closed +1.19% at 70,666.74 points (preliminary figure). Banorte gained 2.8%, América Móvil 1.8%, Grupo México 1.5%, Walmex 0.9% and Cemex 0.9%. At 3:15 p.m. Mexico City time the dollar stood at 19.95 pesos (+0.07%)."
+      "t": "Peso overnight",
+      "x": "At 8:47 p.m. Mexico City time the dollar stood at 19.95 pesos (+0.05%), with the dollar index (DXY) at 106.19 (+0.07%, 8:37 p.m.). In the afternoon the peso was almost unchanged, despite the drop in US consumer confidence and the rise in oil."
      },
      {
-      "t": "Why",
-      "x": "The Mexican stock market rose even as Wall Street fell, because it has little weight in technology, the sector hit hardest by the chip export law. The peso withstood the drop in US consumer confidence and the rise in oil."
+      "t": "What hits the peso and the IPC tomorrow",
+      "x": "S&P 500 futures are down 0.31% (8:37 p.m.). The IPC, which closed at 70,666.74 (+1.19%), withstood Tuesday's chip slide because it has little weight in technology. Oil near $93 a barrel (Brent) and rising copper (+0.50%) favor Grupo México. The US PCE at 8:30 a.m. ET is the data point most likely to move the peso."
      },
      {
-      "t": "What to expect",
-      "x": "Tomorrow, Wednesday the 23rd, the 19.9452 FIX determined on Monday applies, according to N+ and El Comercio. At 8:30 a.m. ET the US PCE is released, the data point most likely to move the peso this week. On Thursday the 24th and Friday the 25th US markets trade a shortened session or close for Christmas."
+      "t": "Local calendar",
+      "x": "On Wednesday the 23rd the 19.9452 FIX applies to payments. On Thursday the 24th Wall Street closes early and on Friday the 25th it does not trade."
      }
     ],
-    "scm": "A FIX about 15 centavos lower (19.9452) applies tomorrow: if your contract allows it, schedule for Wednesday the dollar payments settled at the FIX."
+    "scm": "For tomorrow: 1) use the 19.9452 FIX for your dollar payments and wait for the PCE (8:30 a.m. ET) before hedging large purchases; 2) confirm shipments with your US suppliers before the Christmas closure."
    },
    "pt": {
-    "titular": "O IPC sobe 1,2% e fecha acima de 70.000 pontos; o peso fica estável em 19,95, e amanhã vale o FIX de 19,9452",
+    "titular": "O peso em 19,95 antes do PCE dos EUA, o dado da semana",
     "esencial": [
-     "O S&P/BMV IPC fechou com +1,19% em 70.666,74 pontos (dado preliminar), com Banorte +2,8%, América Móvil +1,8% e Grupo México +1,5%.",
-     "Às 15h15 (Cidade do México) o dólar estava em 19,95 pesos (+0,07%); amanhã, quarta, vale o FIX de 19,9452, cerca de 15 centavos abaixo do de hoje.",
-     "Para supply chain: se o seu contrato permitir, programe para amanhã os pagamentos em dólares liquidados pelo FIX."
+     "Às 20h47 da Cidade do México o dólar estava em 19,95 pesos (+0,05%), praticamente igual à tarde.",
+     "Os futuros de Wall Street caem pelos chips, mas a bolsa mexicana, com pouco peso em tecnologia, subiu 1,19% na terça.",
+     "Para supply chain: amanhã vale o FIX de 19,9452; o PCE das 7h30 pode mover o peso, então convém esperar esse dado antes de cobrir compras grandes em dólares."
     ],
     "bloques": [
      {
-      "t": "O que aconteceu",
-      "x": "O S&P/BMV IPC fechou com +1,19% em 70.666,74 pontos (dado preliminar). O Banorte ganhou 2,8%, a América Móvil 1,8%, o Grupo México 1,5%, o Walmex 0,9% e a Cemex 0,9%. Às 15h15 (Cidade do México) o dólar estava em 19,95 pesos (+0,07%)."
+      "t": "Peso durante a noite",
+      "x": "Às 20h47 da Cidade do México o dólar estava em 19,95 pesos (+0,05%), com o índice dólar (DXY) em 106,19 (+0,07%, 20h37). À tarde o peso ficou quase estável, apesar da queda da confiança do consumidor dos EUA e da alta do petróleo."
      },
      {
-      "t": "Por quê",
-      "x": "A bolsa mexicana subiu embora Wall Street tenha caído, porque tem pouco peso em tecnologia, o setor mais castigado pela lei de exportações de chips. O peso resistiu à queda da confiança do consumidor dos EUA e à alta do petróleo."
+      "t": "O que afeta o peso e o IPC amanhã",
+      "x": "Os futuros do S&P 500 caem 0,31% (20h37). O IPC, que fechou em 70.666,74 (+1,19%), resistiu na terça à queda dos chips porque tem pouco peso em tecnologia. O petróleo perto de US$ 93 o barril (Brent) e o cobre em alta (+0,50%) favorecem o Grupo México. O PCE dos EUA das 7h30 é o dado que mais pode mover o peso."
      },
      {
-      "t": "O que esperar",
-      "x": "Amanhã, quarta 23, vale o FIX de 19,9452, determinado na segunda, segundo a N+ e o El Comercio. Às 7h30 sai o PCE dos EUA, o dado da semana que mais pode mover o peso. Na quinta 24 e na sexta 25 os mercados dos EUA operam em horário reduzido ou fecham pelo Natal."
+      "t": "Agenda local",
+      "x": "Na quarta, dia 23, vale para pagamentos o FIX de 19,9452. Na quinta, dia 24, Wall Street fecha mais cedo e na sexta, dia 25, não opera."
      }
     ],
-    "scm": "Amanhã vale um FIX cerca de 15 centavos mais baixo (19,9452): se o seu contrato permitir, programe para quarta os pagamentos em dólares liquidados pelo FIX."
+    "scm": "Para amanhã: 1) use o FIX de 19,9452 nos pagamentos em dólares e espere o PCE (7h30) antes de cobrir compras grandes; 2) confirme com seus fornecedores dos EUA os embarques antes do fechamento de Natal."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: IPC México (^MXX), 22 dic 2026",
-     "u": "https://finance.yahoo.com/quote/%5EMXX/"
-    },
-    {
-     "t": "N+: el FIX publicado en el DOF es de 19.9452 y el peso cerró el lunes en 19.9350 (22 dic 2026)",
-     "u": "https://www.nmas.com.mx/economia/dolar/jornada-de-ganancias-para-el-peso-asi-cotiza-el-dolar-estadounidense-este-martes-22-diciembre-2026/"
-    },
-    {
-     "t": "El Comercio: el FIX de Banxico del 21 de diciembre es de 19.9452 (22 dic 2026)",
-     "u": "https://elcomercio.pe/mag/respuestas/mx/precio-del-dolar-en-mexico-hoy-martes-22-de-diciembre-de-2026-tipo-de-cambio-usd-a-mxn-cuanto-vale-y-cotizacion-de-banxico-fix-nnda-nnrt-noticia/"
-    },
-    {
-     "t": "Banco de México: tipo de cambio FIX (20.0927, determinado el 18 dic 2026)",
-     "u": "https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html"
-    },
-    {
-     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq cortan cuatro días de alzas por la caída de los chips (22 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 22 dic 2026, 14:55–15:16 CDMX)",
+     "t": "Yahoo Finance: futuros, divisas, materias primas, Asia y sesión extendida (22 dic 2026, 16:00–20:47 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -678,8 +630,8 @@
    "nombre": "Nikkei 225",
    "name_en": "Nikkei 225",
    "grupo": "bolsa",
-   "valor": 61013.6,
-   "cambio": -0.69,
+   "valor": 60341.97,
+   "cambio": -1.1,
    "unidad": "puntos",
    "name_pt": "Nikkei 225"
   },
@@ -687,8 +639,8 @@
    "nombre": "KOSPI",
    "name_en": "KOSPI",
    "grupo": "bolsa",
-   "valor": 5173.41,
-   "cambio": -2.21,
+   "valor": 5188.29,
+   "cambio": 0.29,
    "unidad": "puntos",
    "name_pt": "KOSPI"
   },
@@ -696,8 +648,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.95,
-   "cambio": 0.07,
+   "valor": 19.947,
+   "cambio": 0.05,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -723,8 +675,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 84.34,
-   "cambio": 3.27,
+   "valor": 84.03,
+   "cambio": -0.37,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -732,8 +684,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 93.9,
-   "cambio": 3.63,
+   "valor": 93.18,
+   "cambio": -0.77,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -750,8 +702,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3615.7,
-   "cambio": -0.56,
+   "valor": 3624.6,
+   "cambio": 0.48,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -759,8 +711,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.48,
-   "cambio": -0.07,
+   "valor": 5.481,
+   "cambio": 0.5,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -795,19 +747,13 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 47327.62,
-   "cambio": 5.21,
+   "valor": 47116.97,
+   "cambio": -1.79,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
  ],
  "agenda": [
-  {
-   "fecha": "2026-12-23",
-   "es": "EE. UU. publica el PIB final del tercer trimestre y el PCE de noviembre",
-   "en": "The US releases final third-quarter GDP and November PCE",
-   "pt": "Os EUA divulgam o PIB final do terceiro trimestre e o PCE de novembro"
-  },
   {
    "fecha": "2026-12-23",
    "es": "EE. UU. publica el PIB final del tercer trimestre y el PCE de noviembre (7:30 CDMX)",

@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-22-nocturno-global",
+   "fecha": "2026-12-22",
+   "momento": "nocturno",
+   "mercado": "global",
+   "titular_es": "Los futuros del Nasdaq bajan 0.6% en la noche; el petróleo cede tras decir Trump que no planea atacar a Irán",
+   "titular_en": "Nasdaq futures fall 0.6% overnight; oil eases after Trump says he has no plan to attack Iran",
+   "titular_pt": "Os futuros do Nasdaq caem 0,6% à noite; o petróleo cede após Trump dizer que não planeja atacar o Irã"
+  },
+  {
+   "id": "2026-12-22-nocturno-latam",
+   "fecha": "2026-12-22",
+   "momento": "nocturno",
+   "mercado": "latam",
+   "titular_es": "El peso colombiano y el chileno se debilitan; el petróleo cerca de 93 dólares",
+   "titular_en": "The Colombian and Chilean pesos weaken; oil near $93",
+   "titular_pt": "O peso colombiano e o chileno se enfraquecem; o petróleo perto de US$ 93"
+  },
+  {
+   "id": "2026-12-22-nocturno-mexico",
+   "fecha": "2026-12-22",
+   "momento": "nocturno",
+   "mercado": "mexico",
+   "titular_es": "El peso en 19.95 antes del PCE de EE. UU., el dato de la semana",
+   "titular_en": "The peso at 19.95 ahead of the US PCE, the data point of the week",
+   "titular_pt": "O peso em 19,95 antes do PCE dos EUA, o dado da semana"
+  },
+  {
    "id": "2026-12-22-cierre-global",
    "fecha": "2026-12-22",
    "momento": "cierre",
@@ -782,33 +809,6 @@
    "titular_es": "El peso amanece estable en 19.79; hoy rige el FIX de 19.9222, el miércoles el de 19.8735, y hay subasta de Cetes",
    "titular_en": "The peso opens steady at 19.79; the 19.9222 FIX applies today, the 19.8735 one on Wednesday, and there is a Cetes auction",
    "titular_pt": "O peso amanhece estável em 19,79; hoje vale o FIX de 19,9222, na quarta o de 19,8735, e há leilão de Cetes"
-  },
-  {
-   "id": "2026-12-14-nocturno-global",
-   "fecha": "2026-12-14",
-   "momento": "nocturno",
-   "mercado": "global",
-   "titular_es": "Oracle da un respiro y los futuros suben 0.4% en la noche, pero el KOSPI cae 3%",
-   "titular_en": "Oracle offers a breather and futures rise 0.4% overnight, but the KOSPI falls 3%",
-   "titular_pt": "A Oracle dá um alívio e os futuros sobem 0,4% à noite, mas o KOSPI cai 3%"
-  },
-  {
-   "id": "2026-12-14-nocturno-latam",
-   "fecha": "2026-12-14",
-   "momento": "nocturno",
-   "mercado": "latam",
-   "titular_es": "Monedas de la región sin cambios en la noche; el cobre sigue en 5.29 tras caer casi 3%",
-   "titular_en": "Regional currencies unchanged overnight; copper holds at $5.29 after falling almost 3%",
-   "titular_pt": "Moedas da região sem mudanças à noite; o cobre segue em US$ 5,29 após cair quase 3%"
-  },
-  {
-   "id": "2026-12-14-nocturno-mexico",
-   "fecha": "2026-12-14",
-   "momento": "nocturno",
-   "mercado": "mexico",
-   "titular_es": "El peso se mantiene en 19.81 en la noche; mañana hay subasta de Cetes y reunión Trump–Xi",
-   "titular_en": "The peso holds at 19.81 overnight; tomorrow brings a Cetes auction and the Trump–Xi meeting",
-   "titular_pt": "O peso se mantém em 19,81 à noite; amanhã há leilão de Cetes e reunião Trump–Xi"
   }
  ]
 }
