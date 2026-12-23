@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-23-premercado-global",
+   "fecha": "2026-12-23",
+   "momento": "premercado",
+   "mercado": "global",
+   "titular_es": "El Brent baja 3.3% a 90.76 dólares después de que Trump dijo que no planea atacar a Irán; los futuros suben antes del PIB y el PCE",
+   "titular_en": "Brent falls 3.3% to $90.76 after Trump says he does not plan to attack Iran; futures rise ahead of GDP and PCE",
+   "titular_pt": "O Brent cai 3,3% para 90,76 dólares depois que Trump disse que não planeja atacar o Irã; os futuros sobem antes do PIB e do PCE"
+  },
+  {
+   "id": "2026-12-23-premercado-latam",
+   "fecha": "2026-12-23",
+   "momento": "premercado",
+   "mercado": "latam",
+   "titular_es": "El Ibovespa cerró con −0.9% el martes; hoy el petróleo baja 3% y el real se debilita 0.3%",
+   "titular_en": "The Ibovespa closed −0.9% on Tuesday; today oil falls 3% and the real weakens 0.3%",
+   "titular_pt": "O Ibovespa fechou com −0,9% na terça; hoje o petróleo cai 3% e o real se enfraquece 0,3%"
+  },
+  {
+   "id": "2026-12-23-premercado-mexico",
+   "fecha": "2026-12-23",
+   "momento": "premercado",
+   "mercado": "mexico",
+   "titular_es": "El peso amanece en 19.99 tras cerrar en 19.94; hoy rige el FIX de 19.9452 y el IPC cerró arriba de 70,000 puntos",
+   "titular_en": "The peso starts the day at 19.99 after closing at 19.94; the 19.9452 FIX applies today and the IPC closed above 70,000 points",
+   "titular_pt": "O peso amanhece em 19,99 depois de fechar em 19,94; hoje vale o FIX de 19,9452 e o IPC fechou acima de 70.000 pontos"
+  },
+  {
    "id": "2026-12-22-nocturno-global",
    "fecha": "2026-12-22",
    "momento": "nocturno",
@@ -41,9 +68,9 @@
    "fecha": "2026-12-22",
    "momento": "cierre",
    "mercado": "latam",
-   "titular_es": "El Ibovespa baja 1.0% y el peso chileno pierde 1.2%; el TSX sube 0.5% con el petróleo",
-   "titular_en": "The Ibovespa falls 1.0% and the Chilean peso loses 1.2%; the TSX rises 0.5% with oil",
-   "titular_pt": "O Ibovespa cai 1,0% e o peso chileno perde 1,2%; o TSX sobe 0,5% com o petróleo"
+   "titular_es": "El Ibovespa baja 0.9% y el peso chileno pierde 1.2%; el TSX sube 0.5% con el petróleo",
+   "titular_en": "The Ibovespa falls 0.9% and the Chilean peso loses 1.2%; the TSX rises 0.5% with oil",
+   "titular_pt": "O Ibovespa cai 0,9% e o peso chileno perde 1,2%; o TSX sobe 0,5% com o petróleo"
   },
   {
    "id": "2026-12-22-cierre-mexico",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC abre con una baja de 0.2% por América Móvil; el peso se ubica en 19.83 y hoy rige el FIX de 19.9222",
    "titular_en": "The IPC opens 0.2% lower on América Móvil; the peso stands at 19.83 and the 19.9222 FIX applies today",
    "titular_pt": "O IPC abre em queda de 0,2% com a América Móvil; o peso fica em 19,83 e hoje vale o FIX de 19,9222"
-  },
-  {
-   "id": "2026-12-15-premercado-global",
-   "fecha": "2026-12-15",
-   "momento": "premercado",
-   "mercado": "global",
-   "titular_es": "Los futuros suben 0.45% tras el reporte de Oracle, mientras Europa y Corea caen; hoy salen los precios al productor y Trump recibe a Xi",
-   "titular_en": "Futures rise 0.45% after Oracle’s report, while Europe and Korea fall; producer prices come out today and Trump hosts Xi",
-   "titular_pt": "Os futuros sobem 0,45% após o resultado da Oracle, enquanto Europa e Coreia caem; hoje saem os preços ao produtor e Trump recebe Xi"
-  },
-  {
-   "id": "2026-12-15-premercado-latam",
-   "fecha": "2026-12-15",
-   "momento": "premercado",
-   "mercado": "latam",
-   "titular_es": "Las monedas de la región, estables en la madrugada tras caer cerca de 1% el lunes; el petróleo baja 0.9%",
-   "titular_en": "Regional currencies steady overnight after falling about 1% on Monday; oil falls 0.9%",
-   "titular_pt": "As moedas da região, estáveis na madrugada após caírem cerca de 1% na segunda; o petróleo cai 0,9%"
-  },
-  {
-   "id": "2026-12-15-premercado-mexico",
-   "fecha": "2026-12-15",
-   "momento": "premercado",
-   "mercado": "mexico",
-   "titular_es": "El peso amanece estable en 19.79; hoy rige el FIX de 19.9222, el miércoles el de 19.8735, y hay subasta de Cetes",
-   "titular_en": "The peso opens steady at 19.79; the 19.9222 FIX applies today, the 19.8735 one on Wednesday, and there is a Cetes auction",
-   "titular_pt": "O peso amanhece estável em 19,79; hoje vale o FIX de 19,9222, na quarta o de 19,8735, e há leilão de Cetes"
   }
  ]
 }
