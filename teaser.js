@@ -64,7 +64,7 @@
       var C = b[l] || b.es;
       var c = el('a', 'msn-card ' + k); c.href = BASE + 'brief/' + b.id + '/';
       var cv = el('span', 'msn-cv'); cv.setAttribute('aria-hidden', 'true');
-      if (window.NXArt) cv.innerHTML = window.NXArt.hero(b.momento, k);
+      if (window.NXArt) cv.innerHTML = window.NXArt.hero(b.momento, k, '(min-width: 861px) 420px, 100vw');
       var bd = el('span', 'msn-cvb'); bd.appendChild(el('span', null, L.mom[b.momento])); bd.appendChild(el('span', null, L.mkt[k])); bd.appendChild(el('span', 'h', b.hora || '')); cv.appendChild(bd);
       c.appendChild(cv);
       c.appendChild(el('span', 'msn-m', L.mom[b.momento] + ' · ' + L.mkt[k]));
@@ -88,7 +88,7 @@
       anchor.parentNode.insertBefore(box, anchor.nextSibling);
     }
     var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = BASE + 'teaser.css?v=4'; document.head.appendChild(css);
-    if (!window.NXArt) { var ar = document.createElement('script'); ar.src = BASE + 'art.js?v=2'; ar.onload = function () { cur = null; render(); }; document.head.appendChild(ar); }
+    if (!window.NXArt) { var ar = document.createElement('script'); ar.src = BASE + 'art.js?v=3'; ar.onload = function () { cur = null; render(); }; document.head.appendChild(ar); }
     initEsp();
     fetch(BASE + 'data/latest.json?v=' + Math.floor(Date.now() / 300000)).then(function (r) { return r.json(); }).then(function (j) { data = j; render(); }).catch(function () { box.remove(); });
     setInterval(function () { render(); renderEsp(); }, 800);

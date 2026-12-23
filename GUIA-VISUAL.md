@@ -35,7 +35,7 @@ Reglas para que cada publicación (briefs, tendencias, especiales) se vea igual 
 | Barra fija al bajar + botón "Arriba" | `ui.js` (se carga en portada, briefs, archivo y especiales) |
 | Tarjeta promocional (especial, newsletter) | clases `.nx-promo` / `.nx-nl` en `news.css` |
 
-- Fotos: sólo ilustraciones propias (`art.js`) o la foto que el propio medio publica en su feed. Nunca fotos de personas públicas ni imágenes de bancos sin licencia.
+- Fotos: sólo ilustraciones propias (`art.js`; las 15 portadas de los briefs están en `img/portadas/<momento>-<mercado>.webp`, hechas con Gemini Nano Banana 3 el 23 dic 2026) o la foto que el propio medio publica en su feed. Nunca fotos de personas públicas ni imágenes de bancos sin licencia.
 - Colores: azul `#1e4f9c` (acento), navy `#0b1f47`, Global `#1e5fa8`, LATAM `#1f8a5b`, México `#a83246`.
 - Letra: títulos en serif; todo el texto de lectura en sans (`var(--sans)`), interlineado 1.6–1.75.
 - Si cambias `news.css`, `news.js`, `art.js` o `ui.js`, sube su `?v=` en `index.html`, `scripts/build_static.py` y en el `build.py` de cada especial.

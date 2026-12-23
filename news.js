@@ -226,7 +226,7 @@
     box.hidden = false;
     var L = pick(b);
     box.appendChild(el('h3', 'nx-boxh', MKT[state.lang][other]));
-    if (window.NXArt) box.appendChild(artBox('nx-othart', NXArt.hero(b.momento, b.mercado)));
+    if (window.NXArt) box.appendChild(artBox('nx-othart', NXArt.hero(b.momento, b.mercado, '380px')));
     var tt = el('p', 't', L.titular); box.appendChild(tt);
     if (L.scm) box.appendChild(el('p', null, L.scm));
     box.onclick = function () { var btn = document.querySelector('.nx-tabs [data-tab="' + other + '"]'); if (btn) btn.click(); window.scrollTo({ top: document.getElementById('portada').offsetTop - 10, behavior: 'smooth' }); };

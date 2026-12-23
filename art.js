@@ -1,5 +1,5 @@
-/* Mr. Supply Chain® México · Noticias — ilustraciones propias (SVG), sin fotos de terceros.
-   NXArt.hero(momento, mercado) → portada del brief; NXArt.tile(clave) → tarjetas.
+/* Mr. Supply Chain® México · Noticias — ilustraciones propias, sin fotos de terceros.
+   NXArt.hero(momento, mercado, sizes) → portada del brief: img/portadas/<momento>-<mercado>.webp (si falla, dibujo SVG); NXArt.tile(clave) → tarjetas.
    NXArt.key(texto) adivina la clave a partir de un tema o titular. */
 (function () {
   var uid = 0;
@@ -47,7 +47,16 @@
     return s;
   }
 
-  function hero(momento, mercado) {
+  /* Portadas ilustradas: 5 momentos × 3 regiones, en 1493 px y 746 px (-m) */
+  var DIR = (function () { var c = document.currentScript, u = c && c.src; return (u ? u.replace(/art\.js.*$/, '') : '/noticias/') + 'img/portadas/'; })();
+  var REG = { global: 1, latam: 1, mexico: 1 }, IMGV = '?v=1';
+  function hero(momento, mercado, sizes) {
+    if (!SKY[momento] || !REG[mercado]) return heroSvg(momento, mercado);
+    var f = DIR + momento + '-' + mercado;
+    return '<img alt="" width="1493" height="640" decoding="async" src="' + f + '-m.webp' + IMGV + '" srcset="' + f + '-m.webp' + IMGV + ' 746w, ' + f + '.webp' + IMGV + ' 1493w" sizes="' + (sizes || '(min-width: 961px) 760px, 100vw') + '" style="display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 35%" onerror="this.outerHTML=NXArt.heroSvg(\'' + momento + '\',\'' + mercado + '\')">';
+  }
+
+  function heroSvg(momento, mercado) {
     var k = SKY[momento] || SKY.apertura, id = 'nxh' + (++uid);
     var sunY = { dawn: 200, morning: 120, noon: 62, dusk: 196, night: 58 }[k[3]], sunX = { dawn: 140, morning: 210, noon: 400, dusk: 640, night: 600 }[k[3]];
     var sunC = { dawn: '#ffc18a', morning: '#fff4c7', noon: '#fffbe6', dusk: '#ffb36b', night: '#e6ecff' }[k[3]];
@@ -125,5 +134,5 @@
   /* Las claves de tendencias.json ya son de industria */
   var IND = { semis: 'semis', electricidad: 'electricidad', laboral: 'laboral', puertos: 'puertos', energia: 'energia', software: 'software', retail: 'retail' };
 
-  window.NXArt = { hero: hero, tile: tile, key: key, theme: function (title, rest) { var k = key(title); return k !== 'red' ? k : key(rest); }, ind: function (id, fallbackText) { return IND[id] || key(fallbackText || id); } };
+  window.NXArt = { hero: hero, heroSvg: heroSvg, tile: tile, key: key, theme: function (title, rest) { var k = key(title); return k !== 'red' ? k : key(rest); }, ind: function (id, fallbackText) { return IND[id] || key(fallbackText || id); } };
 })();
