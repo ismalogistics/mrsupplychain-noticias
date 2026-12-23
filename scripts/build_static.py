@@ -21,7 +21,7 @@ DATA = os.path.join(ROOT, 'data')
 SITE = 'https://mrsupplychain.ai/noticias/'
 MARCA = 'Mr. Supply Chain® México'
 # Páginas especiales (carpeta, fecha de última modificación ISO)
-ESPECIALES = [('cumbre-g20-miami-2026', '2026-12-22T09:10:00-06:00'), ('alerta-cifrado-ia-2026', '2026-12-22T08:45:00-06:00'), ('ciberataque-sap-2026', '2026-12-21T08:30:00-06:00'), ('paro-aereo-eeuu-2026', '2026-12-12T09:10:00-06:00'), ('caidas-digitales-nsa-2026', '2026-11-24T17:45:00-06:00'), ('elecciones-eeuu-2026', '2026-11-05T16:00:00-06:00')]
+ESPECIALES = [('cumbre-g20-miami-2026', '2026-12-23T09:10:00-06:00'), ('alerta-cifrado-ia-2026', '2026-12-22T08:45:00-06:00'), ('ciberataque-sap-2026', '2026-12-21T08:30:00-06:00'), ('paro-aereo-eeuu-2026', '2026-12-12T09:10:00-06:00'), ('caidas-digitales-nsa-2026', '2026-11-24T17:45:00-06:00'), ('elecciones-eeuu-2026', '2026-11-05T16:00:00-06:00')]
 MOM = {'es': {'premercado': 'Premercado', 'apertura': 'Apertura', 'mediodia': 'Mediodía', 'cierre': 'Cierre', 'nocturno': 'Noche'},
        'en': {'premercado': 'Pre-market', 'apertura': 'Open', 'mediodia': 'Midday', 'cierre': 'Close', 'nocturno': 'Overnight'},
        'pt': {'premercado': 'Pré-mercado', 'apertura': 'Abertura', 'mediodia': 'Meio-dia', 'cierre': 'Fechamento', 'nocturno': 'Noturno'}}
