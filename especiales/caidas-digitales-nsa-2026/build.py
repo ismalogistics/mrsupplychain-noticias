@@ -380,7 +380,7 @@ def pagina():
     t_es = TITULO['es']
     ld = {'@context': 'https://schema.org', '@type': 'NewsArticle', 'headline': t_es[:110], 'alternativeHeadline': TITULO['en'][:110],
           'description': DESC, 'inLanguage': ['es-MX', 'en-US', 'pt-BR'], 'datePublished': PUBLICADO, 'dateModified': ACTUALIZADO,
-          'url': URL, 'mainEntityOfPage': URL, 'image': [URL + 'og.png?v=2'], 'articleSection': 'Especial',
+          'url': URL, 'mainEntityOfPage': URL, 'image': [URL + 'og.png?v=3'], 'articleSection': 'Especial',
           'author': {'@type': 'Organization', 'name': f'Mesa de mercados {MARCA}', 'url': SITE},
           'publisher': {'@type': 'Organization', 'name': MARCA, 'url': 'https://mrsupplychain.ai/'}}
     toc = [('al-momento', L('Al momento', 'Live', 'Ao vivo')), ('recuento', L('Recuento', 'Recap', 'Recapitulação')),
@@ -405,7 +405,7 @@ def pagina():
   <meta property="og:title" content="{E(t_es)}">
   <meta property="og:description" content="{E(DESC)}">
   <meta property="og:url" content="{URL}">
-  <meta property="og:image" content="{URL}og.png?v=2">
+  <meta property="og:image" content="{URL}og.png?v=3">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="es_MX">
@@ -417,7 +417,7 @@ def pagina():
   <meta name="twitter:site" content="@MrSupplyChainX">
   <meta name="twitter:title" content="{E(t_es)}">
   <meta name="twitter:description" content="{E(DESC)}">
-  <meta name="twitter:image" content="{URL}og.png?v=2">
+  <meta name="twitter:image" content="{URL}og.png?v=3">
   <link rel="manifest" href="/manifest.webmanifest">
   <meta name="theme-color" content="#163e86">
   <link rel="apple-touch-icon" href="/noticias/app/apple-touch-icon.png">
@@ -435,7 +435,7 @@ def pagina():
   <main class="nx-wrap nx-article">
     <article>
       <div class="ex-hero{' has-img' if has_img else ''}">
-        {'<figure class="ex-himg"><img src="hero.jpg?v=1" width="1232" height="941" alt="" fetchpriority="high"></figure>' if has_img else ''}
+        {'<figure class="ex-himg"><img src="hero.jpg?v=2" width="1152" height="864" alt="" fetchpriority="high"></figure>' if has_img else ''}
         <p class="ex-tagline">{sp(L("Especial · Caídas tecnológicas", "Special · Tech outages", "Especial · Quedas tecnológicas"))}</p>
         <h1 class="nx-hl">{sp(TITULO)}</h1>
         <p class="nx-dek">{sp(DEK)}</p>
@@ -534,7 +534,7 @@ def og():
     d.text((60, y + 16), 'Recuento · Highlights · Impactos', font=font('DejaVuSans', 22), fill='#9fc0ff')
     d.text((60, y + 46), 'Lecciones · Recomendaciones para SCM', font=font('DejaVuSans', 22), fill='#9fc0ff')
     d.text((60, 566), 'Mr. Supply Chain® México · Noticias', font=font('DejaVuSans-Bold', 20), fill='#ffffff')
-    im.save(os.path.join(AQUI, 'og.png'), optimize=True)
+    im.quantize(256, dither=Image.Dither.FLOYDSTEINBERG).save(os.path.join(AQUI, 'og.png'), optimize=True)
 
 
 if __name__ == '__main__':

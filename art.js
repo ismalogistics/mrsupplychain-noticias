@@ -1,5 +1,5 @@
 /* Mr. Supply Chain® México · Noticias — ilustraciones propias, sin fotos de terceros.
-   NXArt.hero(momento, mercado, sizes) → portada del brief: img/portadas/<momento>-<mercado>.webp (si falla, dibujo SVG); NXArt.tile(clave) → tarjetas.
+   NXArt.hero(momento, mercado, sizes) → portada del brief: img/portadas/<momento>-<mercado>.webp (si falla, dibujo SVG); NXArt.tile(clave, sizes) → tarjetas: img/temas/<clave>.webp (si falla, dibujo SVG).
    NXArt.key(texto) adivina la clave a partir de un tema o titular. */
 (function () {
   var uid = 0;
@@ -101,7 +101,14 @@
     red: '<circle cx="200" cy="100" r="14"/><circle cx="290" cy="56" r="11"/><circle cx="300" cy="146" r="11"/><circle cx="370" cy="96" r="9"/><circle cx="110" cy="66" r="9"/><circle cx="120" cy="150" r="9"/><path d="M214 94 L280 60 M213 106 L290 140 M301 66 L364 92 M310 140 L363 102 M186 94 L118 70 M188 108 L128 144 M290 67 L299 135"/>'
   };
 
-  function tile(key) {
+  var TEMAS = DIR.replace('portadas/', 'temas/');
+  function tile(key, sizes) {
+    key = ICON[key] ? key : 'red';
+    var f = TEMAS + key;
+    return '<img alt="" width="1120" height="630" loading="lazy" decoding="async" src="' + f + '-m.webp' + IMGV + '" srcset="' + f + '-m.webp' + IMGV + ' 560w, ' + f + '.webp' + IMGV + ' 1120w" sizes="' + (sizes || '(min-width: 961px) 400px, 100vw') + '" style="display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 55%" onerror="this.outerHTML=NXArt.tileSvg(\'' + key + '\')">';
+  }
+
+  function tileSvg(key) {
     key = ICON[key] ? key : 'red';
     var t = TINT[key] || TINT.red, id = 'nxt' + (++uid);
     /* fondo que llena cualquier proporción + dibujo que se ajusta sin recortarse */
@@ -134,5 +141,5 @@
   /* Las claves de tendencias.json ya son de industria */
   var IND = { semis: 'semis', electricidad: 'electricidad', laboral: 'laboral', puertos: 'puertos', energia: 'energia', software: 'software', retail: 'retail' };
 
-  window.NXArt = { hero: hero, heroSvg: heroSvg, tile: tile, key: key, theme: function (title, rest) { var k = key(title); return k !== 'red' ? k : key(rest); }, ind: function (id, fallbackText) { return IND[id] || key(fallbackText || id); } };
+  window.NXArt = { hero: hero, heroSvg: heroSvg, tile: tile, tileSvg: tileSvg, key: key, theme: function (title, rest) { var k = key(title); return k !== 'red' ? k : key(rest); }, ind: function (id, fallbackText) { return IND[id] || key(fallbackText || id); } };
 })();

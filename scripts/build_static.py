@@ -89,6 +89,15 @@ def og_png(b, path):
         return False
     W, H = 1200, 630
     img = Image.new('RGB', (W, H), '#faf9f6')
+    TOP = 0
+    try:  # portada ilustrada del horario y la región, arriba
+        cv = Image.open(os.path.join(ROOT, 'img', 'portadas', f"{b['momento']}-{b['mercado']}.webp")).convert('RGB')
+        cv = cv.resize((W, round(cv.size[1] * W / cv.size[0])), Image.LANCZOS)
+        TOP = 262
+        off = round((cv.size[1] - TOP) * .42)
+        img.paste(cv.crop((0, off, W, off + TOP)), (0, 0))
+    except Exception as exc:
+        print('og sin portada', exc, file=sys.stderr)
     d = ImageDraw.Draw(img)
     fdir = '/usr/share/fonts/truetype/dejavu/'
 
@@ -99,19 +108,20 @@ def og_png(b, path):
             return ImageFont.load_default()
 
     accent = {'global': '#1e4f9c', 'latam': '#1f8a5b', 'mexico': '#a83246'}.get(b['mercado'], '#1e4f9c')
-    d.rectangle([0, 0, W, 14], fill=accent)
-    d.text((64, 52), 'Mr. Supply Chain® México', font=font('DejaVuSerif-Bold.ttf', 34), fill='#15171b')
+    d.rectangle([0, TOP, W, TOP + 10], fill=accent)
+    if not TOP:
+        d.text((64, 52), 'Mr. Supply Chain® México', font=font('DejaVuSerif-Bold.ttf', 34), fill='#15171b')
     tag = ' NOTICIAS '
     tf = font('DejaVuSans-Bold.ttf', 22)
     tw = d.textlength(tag, font=tf)
-    d.rectangle([W - 64 - tw - 8, 54, W - 64, 90], fill=accent)
-    d.text((W - 64 - tw - 4, 58), tag, font=tf, fill='#ffffff')
+    d.rectangle([W - 64 - tw - 8, TOP + (30 if TOP else 54), W - 64, TOP + (66 if TOP else 90)], fill=accent)
+    d.text((W - 64 - tw - 4, TOP + (34 if TOP else 58)), tag, font=tf, fill='#ffffff')
     kicker = f"{MOM['es'][b['momento']].upper()} · {MKT['es'][b['mercado']].upper()} · {fecha_es(b['fecha'])}"
-    d.text((64, 140), kicker, font=font('DejaVuSans-Bold.ttf', 24), fill=accent)
+    d.text((64, TOP + 34 if TOP else 140), kicker, font=font('DejaVuSans-Bold.ttf', 24), fill=accent)
     # Titular con ajuste de línea
     t = b['es']['titular']
-    size = 58
-    while size > 34:
+    size = 50 if TOP else 58
+    while size > 30:
         f = font('DejaVuSerif-Bold.ttf', size)
         lines, line = [], ''
         for w in t.split():
@@ -122,18 +132,18 @@ def og_png(b, path):
                 lines.append(line)
                 line = w
         lines.append(line)
-        if len(lines) * size * 1.18 <= 300:
+        if len(lines) * size * 1.18 <= (186 if TOP else 300):
             break
         size -= 4
-    y = 190
+    y = TOP + 80 if TOP else 190
     for ln in lines:
         d.text((64, y), ln, font=f, fill='#15171b')
         y += int(size * 1.18)
     d.line([64, H - 92, W - 64, H - 92], fill='#e3e0d8', width=2)
-    d.text((64, H - 70), 'Mercados leídos para supply chain', font=font('DejaVuSans.ttf', 24), fill='#6a6f77')
+    d.text((64, H - 70), 'Mr. Supply Chain® México' if TOP else 'Mercados leídos para supply chain', font=font('DejaVuSans.ttf', 24), fill='#6a6f77')
     d.text((W - 64 - d.textlength('mrsupplychain.ai/noticias', font=font('DejaVuSans-Bold.ttf', 24)), H - 70),
            'mrsupplychain.ai/noticias', font=font('DejaVuSans-Bold.ttf', 24), fill=accent)
-    img.save(path, 'PNG', optimize=True)
+    img.quantize(256, dither=Image.Dither.FLOYDSTEINBERG).save(path, 'PNG', optimize=True)
     return True
 
 
@@ -264,7 +274,7 @@ def pagina_brief(b, prev_b, next_b):
   <meta name="apple-mobile-web-app-title" content="MSC México">
   <link rel="stylesheet" href="../../news.css?v=28">
   <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
-  <script src="../../art.js?v=3" defer></script>
+  <script src="../../art.js?v=4" defer></script>
   <script src="../../static.js?v=4" defer></script>
   <script src="../../ui.js?v=3" defer></script>
 </head>
