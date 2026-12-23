@@ -1,58 +1,15 @@
 {
- "actualizado": "2026-12-22T21:17:59Z",
- "fecha": "2026-12-22",
+ "actualizado": "2026-12-23T15:10:00Z",
+ "fecha": "2026-12-23",
  "titular": {
-  "es": "Cierre: los chips cortan la racha de Wall Street, el Brent cierra en 93.90 dólares y el IPC supera 70,000 puntos",
-  "en": "Close: chips snap Wall Street’s streak, Brent settles at $93.90 and the IPC tops 70,000 points",
-  "pt": "Fechamento: os chips interrompem a sequência de Wall Street, o Brent fecha em 93,90 dólares e o IPC passa de 70.000 pontos"
+  "es": "Miércoles: el PCE sube más de lo esperado, el petróleo cae casi 4% y hoy rige el FIX más bajo de la semana",
+  "en": "Wednesday: PCE rises more than expected, oil falls almost 4% and the week’s lowest FIX applies today",
+  "pt": "Quarta: o PCE sobe mais que o esperado, o petróleo cai quase 4% e hoje vale o FIX mais baixo da semana"
  },
  "items": [
   {
-   "id": "semis",
-   "dir": "down",
-   "calor": 3,
-   "mx": false,
-   "latam": false,
-   "es": "Semiconductores y electrónica",
-   "en": "Semiconductors and electronics",
-   "pt": "Semicondutores e eletrônica",
-   "titular": {
-    "es": "Los chips cierran con −4.6% por la ley de exportaciones; S&P rebaja la calificación de Nvidia",
-    "en": "Chips close −4.6% on the export bill; S&P cuts Nvidia’s rating",
-    "pt": "Os chips fecham com −4,6% pela lei de exportações; a S&P rebaixa a nota da Nvidia"
-   },
-   "x": {
-    "es": "El índice de semiconductores cerró con −4.57%: KLA perdió 5.9%, AMD 5.8%, Lam Research 5.8%, Applied Materials 5.6%, Nvidia 4.6%, Micron 3.3% y Broadcom 2.7%. La ley que endurece los controles de exportación de chips a China va a firma del presidente, y S&P Global Ratings bajó la calificación crediticia de largo plazo de Nvidia a AA− desde AA, según Yahoo Finance.",
-    "en": "The semiconductor index closed −4.57%: KLA lost 5.9%, AMD 5.8%, Lam Research 5.8%, Applied Materials 5.6%, Nvidia 4.6%, Micron 3.3% and Broadcom 2.7%. The bill tightening export controls on chips to China goes to the president for signature, and S&P Global Ratings cut Nvidia’s long-term credit rating to AA− from AA, according to Yahoo Finance.",
-    "pt": "O índice de semicondutores fechou com −4,57%: a KLA perdeu 5,9%, a AMD 5,8%, a Lam Research 5,8%, a Applied Materials 5,6%, a Nvidia 4,6%, a Micron 3,3% e a Broadcom 2,7%. A lei que endurece os controles de exportação de chips para a China vai à sanção do presidente, e a S&P Global Ratings rebaixou a nota de crédito de longo prazo da Nvidia para AA−, de AA, segundo o Yahoo Finance."
-   },
-   "scm": {
-    "es": "Si compras electrónica, memorias o tarjetas, confirma con tus proveedores sus tiempos de entrega para el primer trimestre y si tienen fuentes alternas.",
-    "en": "If you buy electronics, memory or boards, confirm first-quarter lead times with your suppliers and whether they have alternative sources.",
-    "pt": "Se você compra eletrônicos, memórias ou placas, confirme com seus fornecedores os prazos de entrega do primeiro trimestre e se têm fontes alternativas."
-   },
-   "fuentes": [
-    {
-     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq cortan cuatro días de alzas por la caída de los chips (22 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
-    },
-    {
-     "t": "Yahoo Finance: Nvidia encabeza la caída de los chips mientras la ley de exportaciones llega a la Casa Blanca (22 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html"
-    },
-    {
-     "t": "Investing.com: los futuros tecnológicos bajan por los nuevos controles de EE. UU. a la exportación de chips (22 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-003856886.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 22 dic 2026, 14:55–15:16 CDMX)",
-     "u": "https://finance.yahoo.com/markets/"
-    }
-   ]
-  },
-  {
    "id": "energia",
-   "dir": "up",
+   "dir": "down",
    "calor": 3,
    "mx": true,
    "latam": true,
@@ -60,63 +17,106 @@
    "en": "Energy and fuels",
    "pt": "Energia e combustíveis",
    "titular": {
-    "es": "El Brent cierra en 93.90 dólares (+3.6%), su nivel más alto en casi tres semanas",
-    "en": "Brent settles at $93.90 (+3.6%), its highest in almost three weeks",
-    "pt": "O Brent fecha em 93,90 dólares (+3,6%), o nível mais alto em quase três semanas"
+    "es": "El petróleo cae casi 4% y el diésel 4.3% después de que Trump dijo que no planea atacar a Irán",
+    "en": "Oil falls almost 4% and diesel 4.3% after Trump says he does not plan to attack Iran",
+    "pt": "O petróleo cai quase 4% e o diesel 4,3% depois que Trump disse que não planeja atacar o Irã"
    },
    "x": {
-    "es": "El Brent cerró en 93.90 dólares (+3.29 dólares) y el WTI de febrero en 84.34 (+2.67), su nivel más alto en casi tres semanas, según Reuters, después de que los hutíes dijeron que atacaron instalaciones de Saudi Aramco y de que la Guardia Revolucionaria de Irán dijo que cuatro petroleros ardían en Ormuz. El diésel en futuros subía 2.9% a 3.43 dólares por galón (15:04 CDMX). Mañana a las 9:30 CDMX salen los inventarios de la EIA; los analistas esperan una baja de unos 800,000 barriles de crudo.",
-    "en": "Brent settled at $93.90 (+$3.29) and February WTI at $84.34 (+$2.67), their highest in almost three weeks, according to Reuters, after the Houthis said they attacked Saudi Aramco facilities and Iran’s Revolutionary Guard said four tankers were on fire in Hormuz. Diesel futures were up 2.9% at $3.43 a gallon (4:04 p.m. ET). EIA inventories are released tomorrow at 10:30 a.m. ET; analysts expect a crude draw of about 800,000 barrels.",
-    "pt": "O Brent fechou em 93,90 dólares (+3,29 dólares) e o WTI de fevereiro em 84,34 (+2,67), o nível mais alto em quase três semanas, segundo a Reuters, depois que os houthis disseram ter atacado instalações da Saudi Aramco e a Guarda Revolucionária do Irã disse que quatro petroleiros ardiam em Ormuz. O diesel em futuros subia 2,9% para 3,43 dólares por galão (15h04). Amanhã às 9h30 saem os estoques da EIA; os analistas esperam uma queda de cerca de 800.000 barris de petróleo."
+    "es": "A las 8:57 CDMX el WTI bajaba 3.88% a 81.07 dólares, el Brent de febrero 3.43% a 90.68 y el diésel en futuros 4.26% a 3.28 dólares por galón. Trump dijo, después de reunirse con el primer ministro de Israel, que no hay planes inmediatos de nuevos ataques contra Irán, según International Business Times; las acciones de Exxon Mobil y Chevron bajaban cerca de 1%, según Investopedia.",
+    "en": "At 9:57 a.m. ET WTI was down 3.88% at $81.07, February Brent 3.43% at $90.68 and diesel futures 4.26% at $3.28 a gallon. Trump said, after meeting Israel’s prime minister, that there are no immediate plans for new strikes on Iran, according to International Business Times; Exxon Mobil and Chevron shares were down about 1%, according to Investopedia.",
+    "pt": "Às 8h57 (Cidade do México) o WTI caía 3,88% para 81,07 dólares, o Brent de fevereiro 3,43% para 90,68 e o diesel em futuros 4,26% para 3,28 dólares por galão. Trump disse, depois de se reunir com o primeiro-ministro de Israel, que não há planos imediatos de novos ataques contra o Irã, segundo o International Business Times; as ações da Exxon Mobil e da Chevron caíam cerca de 1%, segundo a Investopedia."
    },
    "scm": {
-    "es": "Revisa hoy el recargo de combustible de enero con tus transportistas: el diésel sube más de 3% en un día.",
-    "en": "Review January’s fuel surcharge with your carriers today: diesel rises more than 3% in a day.",
-    "pt": "Revise hoje a sobretaxa de combustível de janeiro com suas transportadoras: o diesel sobe mais de 3% em um dia."
+    "es": "Pide a tus transportistas que el recargo de combustible de enero refleje la baja del diésel de esta semana.",
+    "en": "Ask your carriers for January’s fuel surcharge to reflect this week’s drop in diesel.",
+    "pt": "Peça às suas transportadoras que a sobretaxa de combustível de janeiro reflita a queda do diesel desta semana."
    },
    "fuentes": [
     {
-     "t": "Reuters: el petróleo sube más de 3% por la escalada de ataques en Medio Oriente (22 dic 2026)",
-     "u": "https://finance.yahoo.com/news/oil-holds-steady-middle-east-012746428.html"
+     "t": "International Business Times: Trump dijo que no hay \"planes inmediatos\" de atacar a Irán y el petróleo baja (23 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/trump-said-no-immediate-plans-125249419.html"
     },
     {
-     "t": "Associated Press: cierres de futuros de energía en Nymex (22 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200017199.html"
+     "t": "Investopedia: cinco cosas que hay que saber de los mercados del miércoles (23 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/articles/5-things-investors-know-wednesday-133927812.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 22 dic 2026, 14:55–15:16 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (23 dic 2026, 08:47–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
    "id": "maritimo",
-   "dir": "up",
-   "calor": 3,
+   "dir": "mixed",
+   "calor": 2,
    "mx": true,
    "latam": true,
    "es": "Marítimo y puertos",
    "en": "Shipping and ports",
    "pt": "Marítimo e portos",
    "titular": {
-    "es": "Ataques a petroleros en Ormuz, Basora y Jazán elevan el riesgo para el transporte marítimo",
-    "en": "Attacks on tankers in Hormuz, Basra and Jazan raise the risk for shipping",
-    "pt": "Ataques a petroleiros em Ormuz, Basra e Jazan elevam o risco para o transporte marítimo"
+    "es": "El riesgo en Ormuz sigue: Irán informa de otro petrolero dañado por una mina",
+    "en": "The risk in Hormuz remains: Iran reports another tanker damaged by a mine",
+    "pt": "O risco em Ormuz continua: o Irã informa outro petroleiro danificado por uma mina"
    },
    "x": {
-    "es": "Un petrolero con bandera de Panamá fue alcanzado por un proyectil en el puerto iraquí de Basora; el domingo otro proyectil impactó a un petrolero en la terminal saudí de Jazán, y la Guardia Revolucionaria de Irán dijo que cuatro petroleros ardían en el estrecho de Ormuz, según Reuters.",
-    "en": "A Panama-flagged tanker was hit by a projectile in the Iraqi port of Basra; on Sunday another projectile struck a tanker at the Saudi terminal of Jazan, and Iran’s Revolutionary Guard said four tankers were on fire in the Strait of Hormuz, according to Reuters.",
-    "pt": "Um petroleiro com bandeira do Panamá foi atingido por um projétil no porto iraquiano de Basra; no domingo outro projétil atingiu um petroleiro no terminal saudita de Jazan, e a Guarda Revolucionária do Irã disse que quatro petroleiros ardiam no estreito de Ormuz, segundo a Reuters."
+    "es": "La marina de Irán informó que otro petrolero chocó con una mina en el estrecho de Ormuz, según Stocktwits, aunque Trump dijo que no planea atacar de inmediato a Irán. El conflicto ha dificultado el transporte de petróleo, según Investopedia.",
+    "en": "Iran’s navy reported that another tanker struck a mine in the Strait of Hormuz, according to Stocktwits, although Trump said he does not plan to attack Iran immediately. The conflict has made shipping oil difficult, according to Investopedia.",
+    "pt": "A marinha do Irã informou que outro petroleiro bateu em uma mina no estreito de Ormuz, segundo a Stocktwits, embora Trump tenha dito que não planeja atacar o Irã de imediato. O conflito tem dificultado o transporte de petróleo, segundo a Investopedia."
    },
    "scm": {
-    "es": "Si importas de Asia o Medio Oriente, pregunta a tu naviera por recargos de riesgo de guerra y confirma las rutas de enero.",
-    "en": "If you import from Asia or the Middle East, ask your carrier about war-risk surcharges and confirm January routes.",
-    "pt": "Se você importa da Ásia ou do Oriente Médio, pergunte à sua companhia de navegação sobre sobretaxas de risco de guerra e confirme as rotas de janeiro."
+    "es": "Si importas por rutas de Medio Oriente, confirma con tu naviera los recargos de riesgo de guerra de enero.",
+    "en": "If you import via Middle East routes, confirm January war-risk surcharges with your carrier.",
+    "pt": "Se você importa por rotas do Oriente Médio, confirme com sua companhia de navegação as sobretaxas de risco de guerra de janeiro."
    },
    "fuentes": [
     {
-     "t": "Reuters: el petróleo salta 3% por la escalada de ataques en Medio Oriente (22 dic 2026)",
-     "u": "https://finance.yahoo.com/news/oil-holds-steady-middle-east-012746428.html"
+     "t": "Stocktwits: el Brent baja después de que Trump dijo que no tiene planes inmediatos de atacar a Irán (23 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/brent-declines-trump-says-no-061042444.html"
+    },
+    {
+     "t": "Investopedia: cinco cosas que hay que saber de los mercados del miércoles (23 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/articles/5-things-investors-know-wednesday-133927812.html"
+    }
+   ]
+  },
+  {
+   "id": "semis",
+   "dir": "mixed",
+   "calor": 3,
+   "mx": false,
+   "latam": false,
+   "es": "Semiconductores y electrónica",
+   "en": "Semiconductors and electronics",
+   "pt": "Semicondutores e eletrônica",
+   "titular": {
+    "es": "Los chips se estabilizan; Trump dice que teme una \"guerra comercial a gran escala\" por la ley de exportaciones",
+    "en": "Chips stabilize; Trump says he fears a \"large-scale trade war\" over the export bill",
+    "pt": "Os chips se estabilizam; Trump diz temer uma \"guerra comercial em grande escala\" pela lei de exportações"
+   },
+   "x": {
+    "es": "A las 9:07 CDMX el índice de semiconductores bajaba 0.13%: Nvidia subía 0.8% y AMD 0.3%, mientras Applied Materials perdía 1.9%, Lam Research 1.5% y KLA 1.1%. Trump dijo al Wall Street Journal que estudia la ley que prohíbe exportar chips avanzados a China y que firmarla podría hundir el mercado de chips o provocar una \"guerra comercial a gran escala\"; China dijo que podría responder, según Investopedia.",
+    "en": "At 10:07 a.m. ET the semiconductor index was down 0.13%: Nvidia was up 0.8% and AMD 0.3%, while Applied Materials lost 1.9%, Lam Research 1.5% and KLA 1.1%. Trump told the Wall Street Journal he is studying the bill that bans exports of advanced chips to China and that signing it could sink the chip market or cause a \"large-scale trade war\"; China said it may respond, according to Investopedia.",
+    "pt": "Às 9h07 (Cidade do México) o índice de semicondutores caía 0,13%: a Nvidia subia 0,8% e a AMD 0,3%, enquanto a Applied Materials perdia 1,9%, a Lam Research 1,5% e a KLA 1,1%. Trump disse ao Wall Street Journal que estuda a lei que proíbe exportar chips avançados para a China e que sancioná-la pode derrubar o mercado de chips ou provocar uma \"guerra comercial em grande escala\"; a China disse que pode responder, segundo a Investopedia."
+   },
+   "scm": {
+    "es": "Mientras Trump decide, pide a tus proveedores de electrónica dos escenarios de entrega para el primer trimestre: con ley y sin ley.",
+    "en": "While Trump decides, ask your electronics suppliers for two first-quarter delivery scenarios: with and without the law.",
+    "pt": "Enquanto Trump decide, peça aos seus fornecedores de eletrônicos dois cenários de entrega para o primeiro trimestre: com e sem a lei."
+   },
+   "fuentes": [
+    {
+     "t": "Investopedia: cinco cosas que hay que saber de los mercados del miércoles (23 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/articles/5-things-investors-know-wednesday-133927812.html"
+    },
+    {
+     "t": "Investing.com: Trump habla de los controles a la exportación de chips; se acerca el PCE (23 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/trump-chip-export-controls-pce-092823125.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (23 dic 2026, 08:47–09:07 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
@@ -130,62 +130,62 @@
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "Grupo México cierra con +1.7% y el cobre termina casi sin cambio",
-    "en": "Grupo México closes +1.7% and copper ends almost unchanged",
-    "pt": "O Grupo México fecha com +1,7% e o cobre termina quase estável"
+    "es": "Grupo México sube 0.8% aunque el cobre baja 0.3%",
+    "en": "Grupo México rises 0.8% even as copper falls 0.3%",
+    "pt": "O Grupo México sobe 0,8% embora o cobre caia 0,3%"
    },
    "x": {
-    "es": "En la BMV, Grupo México cerró con +1.7%. A las 15:05 CDMX el cobre bajaba 0.07% a 5.48 dólares por libra, el oro 0.56% a 3,615.70 dólares y la plata 1.62%.",
-    "en": "On the Mexican exchange, Grupo México closed +1.7%. At 4:05 p.m. ET copper was down 0.07% at $5.48 per pound, gold 0.56% at $3,615.70 and silver 1.62%.",
-    "pt": "Na bolsa mexicana, o Grupo México fechou com +1,7%. Às 15h05 (Cidade do México) o cobre caía 0,07% para 5,48 dólares por libra, o ouro 0,56% para 3.615,70 dólares e a prata 1,62%."
+    "es": "A las 8:57 CDMX el cobre bajaba 0.31% a 5.44 dólares por libra, el oro 0.31% a 3,596.20 dólares y la plata 0.41%. En la BMV, Grupo México subía 0.77% (8:47 CDMX).",
+    "en": "At 9:57 a.m. ET copper was down 0.31% at $5.44 per pound, gold 0.31% at $3,596.20 and silver 0.41%. On the Mexican exchange, Grupo México was up 0.77% (9:47 a.m. ET).",
+    "pt": "Às 8h57 (Cidade do México) o cobre caía 0,31% para 5,44 dólares por libra, o ouro 0,31% para 3.596,20 dólares e a prata 0,41%. Na bolsa mexicana, o Grupo México subia 0,77% (8h47)."
    },
    "scm": {
-    "es": "El cobre cede un poco: aprovecha para cotizar cable y motores del primer trimestre.",
-    "en": "Copper eases slightly: use it to get first-quarter quotes for cable and motors.",
-    "pt": "O cobre cede um pouco: aproveite para cotar cabos e motores do primeiro trimestre."
+    "es": "El cobre sigue cerca de 5.45 dólares: aprovecha para cotizar cable y motores del primer trimestre.",
+    "en": "Copper stays near $5.45: use it to get first-quarter quotes for cable and motors.",
+    "pt": "O cobre segue perto de 5,45 dólares: aproveite para cotar cabos e motores do primeiro trimestre."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 22 dic 2026, 14:55–15:16 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (23 dic 2026, 08:47–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
    "id": "retail",
-   "dir": "down",
-   "calor": 3,
+   "dir": "mixed",
+   "calor": 2,
    "mx": true,
    "latam": false,
    "es": "Retail y última milla",
    "en": "Retail and last mile",
    "pt": "Varejo e última milha",
    "titular": {
-    "es": "La confianza del consumidor de EE. UU. cae a 92.2; Amazon cierra con +1.2%",
-    "en": "US consumer confidence falls to 92.2; Amazon closes +1.2%",
-    "pt": "A confiança do consumidor dos EUA cai para 92,2; a Amazon fecha com +1,2%"
+    "es": "La inflación del PCE sube 0.1% en noviembre; Amazon y Walmex, casi sin cambio",
+    "en": "PCE inflation rises 0.1% in November; Amazon and Walmex almost unchanged",
+    "pt": "A inflação do PCE sobe 0,1% em novembro; Amazon e Walmex quase estáveis"
    },
    "x": {
-    "es": "La confianza del consumidor de The Conference Board bajó a 92.2 puntos en diciembre desde 102.4, su mayor caída mensual desde abril de 2020, por peores expectativas de ingreso, negocios y empleo, según Yahoo Finance. Amazon cerró con +1.2% y, en la BMV, Walmex con +1.0%.",
-    "en": "The Conference Board consumer confidence index fell to 92.2 points in December from 102.4, its largest monthly drop since April 2020, on weaker expectations for income, business and jobs, according to Yahoo Finance. Amazon closed +1.2% and, on the Mexican exchange, Walmex +1.0%.",
-    "pt": "A confiança do consumidor do The Conference Board caiu para 92,2 pontos em dezembro, de 102,4, sua maior queda mensal desde abril de 2020, por piores expectativas de renda, negócios e emprego, segundo o Yahoo Finance. A Amazon fechou com +1,2% e, na bolsa mexicana, o Walmex com +1,0%."
+    "es": "El PCE de noviembre subió 0.1% mensual, cuando se esperaba 0%, y 3.8% en 12 meses, según Investopedia; el PIB del tercer trimestre se confirmó en 4.3% anualizado, según Stock Analysis. A las 9:07 CDMX Amazon bajaba 0.32% y, en la BMV, Walmex 0.08% (8:47 CDMX).",
+    "en": "November PCE rose 0.1% month on month, against an expected 0%, and 3.8% over 12 months, according to Investopedia; third-quarter GDP was confirmed at a 4.3% annualized rate, according to Stock Analysis. At 10:07 a.m. ET Amazon was down 0.32% and, on the Mexican exchange, Walmex 0.08% (9:47 a.m. ET).",
+    "pt": "O PCE de novembro subiu 0,1% no mês, quando se esperava 0%, e 3,8% em 12 meses, segundo a Investopedia; o PIB do terceiro trimestre foi confirmado em 4,3% anualizado, segundo a Stock Analysis. Às 9h07 (Cidade do México) a Amazon caía 0,32% e, na bolsa mexicana, o Walmex 0,08% (8h47)."
    },
    "scm": {
-    "es": "Si exportas a EE. UU. bienes de consumo, revisa con tus clientes sus pedidos del primer trimestre antes de fijar producción.",
-    "en": "If you export consumer goods to the US, review first-quarter orders with your customers before locking in production.",
-    "pt": "Se você exporta bens de consumo para os EUA, revise com seus clientes os pedidos do primeiro trimestre antes de fixar a produção."
+    "es": "Asegura hoy el surtido de la última semana del año: mañana Wall Street cierra temprano y el viernes no opera.",
+    "en": "Secure stock for the last week of the year today: Wall Street closes early tomorrow and is closed on Friday.",
+    "pt": "Garanta hoje o sortimento da última semana do ano: amanhã Wall Street fecha mais cedo e na sexta não opera."
    },
    "fuentes": [
     {
-     "t": "The Conference Board: la confianza del consumidor de EE. UU. retrocede en diciembre (22 dic 2026)",
-     "u": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+     "t": "Investopedia: cinco cosas que hay que saber de los mercados del miércoles (23 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/articles/5-things-investors-know-wednesday-133927812.html"
     },
     {
-     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq cortan cuatro días de alzas por la caída de los chips (22 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+     "t": "Stock Analysis: el PIB de EE. UU. del tercer trimestre se mantiene en 4.3% en su tercera estimación (23 dic 2026)",
+     "u": "https://stockanalysis.com/news/us-gdp-third-estimate-q3-2026"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 22 dic 2026, 14:55–15:16 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (23 dic 2026, 08:47–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -200,35 +200,35 @@
    "en": "Foreign trade",
    "pt": "Comércio exterior",
    "titular": {
-    "es": "El dólar cierra en 19.95; mañana rige el FIX de 19.9452",
-    "en": "The dollar closes at 19.95; the 19.9452 FIX applies tomorrow",
-    "pt": "O dólar fecha em 19,95; amanhã vale o FIX de 19,9452"
+    "es": "Hoy rige el FIX de 19.9452, el más bajo de la semana; mañana sube a 19.9640",
+    "en": "The 19.9452 FIX, the week’s lowest, applies today; tomorrow it rises to 19.9640",
+    "pt": "Hoje vale o FIX de 19,9452, o mais baixo da semana; amanhã sobe para 19,9640"
    },
    "x": {
-    "es": "A las 15:15 CDMX el dólar estaba en 19.95 pesos (+0.07%). Mañana miércoles rige el FIX de 19.9452, unos 15 centavos más bajo que el de hoy (20.0927), según N+ y El Comercio. China rechazó la ley de controles de exportación de chips, en medio de negociaciones comerciales con EE. UU., según Yahoo Finance.",
-    "en": "At 4:15 p.m. ET the dollar stood at 19.95 pesos (+0.07%). Tomorrow, Wednesday, the 19.9452 FIX applies, about 15 centavos below today’s (20.0927), according to N+ and El Comercio. China rejected the chip export-control law, amid trade negotiations with the US, according to Yahoo Finance.",
-    "pt": "Às 15h15 (Cidade do México) o dólar estava em 19,95 pesos (+0,07%). Amanhã, quarta, vale o FIX de 19,9452, cerca de 15 centavos abaixo do de hoje (20,0927), segundo a N+ e o El Comercio. A China rejeitou a lei de controles de exportação de chips, em meio a negociações comerciais com os EUA, segundo o Yahoo Finance."
+    "es": "Hoy rige el FIX de 19.9452, confirmado por Banxico, y mañana jueves el de 19.9640, determinado el martes, según El Comercio. A las 9:07 CDMX el dólar estaba en 19.97 pesos. Trump dijo que teme que la ley de chips provoque una \"guerra comercial a gran escala\" con China, según Investopedia.",
+    "en": "The 19.9452 FIX confirmed by Banxico applies today and the 19.9640 one, determined on Tuesday, tomorrow, Thursday, according to El Comercio. At 10:07 a.m. ET the dollar stood at 19.97 pesos. Trump said he fears the chip bill could trigger a \"large-scale trade war\" with China, according to Investopedia.",
+    "pt": "Hoje vale o FIX de 19,9452, confirmado pelo Banxico, e amanhã, quinta, o de 19,9640, determinado na terça, segundo o El Comercio. Às 9h07 (Cidade do México) o dólar estava em 19,97 pesos. Trump disse temer que a lei de chips provoque uma \"guerra comercial em grande escala\" com a China, segundo a Investopedia."
    },
    "scm": {
-    "es": "Si tu contrato lo permite, programa para el miércoles los pagos en dólares que se liquidan al FIX.",
-    "en": "If your contract allows it, schedule for Wednesday the dollar payments settled at the FIX.",
-    "pt": "Se o seu contrato permitir, programe para quarta os pagamentos em dólares liquidados pelo FIX."
+    "es": "Si tu contrato lo permite, liquida hoy los pagos en dólares que se liquidan al FIX.",
+    "en": "If your contract allows it, settle today the dollar payments settled at the FIX.",
+    "pt": "Se o seu contrato permitir, liquide hoje os pagamentos em dólares liquidados pelo FIX."
    },
    "fuentes": [
     {
-     "t": "N+: el FIX publicado en el DOF es de 19.9452 y el peso cerró el lunes en 19.9350 (22 dic 2026)",
-     "u": "https://www.nmas.com.mx/economia/dolar/jornada-de-ganancias-para-el-peso-asi-cotiza-el-dolar-estadounidense-este-martes-22-diciembre-2026/"
+     "t": "Banco de México: tipo de cambio FIX (19.9452, determinado el 21 dic 2026)",
+     "u": "https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html?fecha=17-12-2026"
     },
     {
-     "t": "El Comercio: el FIX de Banxico del 21 de diciembre es de 19.9452 (22 dic 2026)",
-     "u": "https://elcomercio.pe/mag/respuestas/mx/precio-del-dolar-en-mexico-hoy-martes-22-de-diciembre-de-2026-tipo-de-cambio-usd-a-mxn-cuanto-vale-y-cotizacion-de-banxico-fix-nnda-nnrt-noticia/"
+     "t": "El Comercio: el FIX de Banxico del 22 de diciembre es de 19.9640 (23 dic 2026)",
+     "u": "https://elcomercio.pe/mag/respuestas/mx/precio-del-dolar-en-mexico-hoy-miercoles-23-de-diciembre-de-2026-tipo-de-cambio-usd-a-mxn-cuanto-vale-y-cotizacion-de-banxico-fix-nnda-nnrt-noticia/"
     },
     {
-     "t": "Yahoo Finance: el Dow, el S&P 500 y el Nasdaq cortan cuatro días de alzas por la caída de los chips (22 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+     "t": "Investopedia: cinco cosas que hay que saber de los mercados del miércoles (23 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/articles/5-things-investors-know-wednesday-133927812.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 22 dic 2026, 14:55–15:16 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (23 dic 2026, 08:47–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
