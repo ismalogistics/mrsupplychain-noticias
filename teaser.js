@@ -10,7 +10,7 @@
   };
   var data = null, cur = null, box = null;
   // Especial destacado arriba del hero (se oculta solo después de HASTA).
-  var ESP = { url: BASE + 'especiales/cumbre-g20-miami-2026/?utm_source=home&utm_medium=banner&utm_campaign=g20miami2026', hasta: '2026-12-23T23:59:00-06:00',
+  var ESP = { url: BASE + 'especiales/cumbre-g20-miami-2026/?utm_source=home&utm_medium=banner&utm_campaign=g20miami2026', hasta: '2026-12-23T09:50:00-06:00',
     es: { k: 'Especial · G20 Miami', h: 'Lo que deja la cumbre del G20', s: 'La simbología y los acuerdos de Doral, y lo que significan para supply chain en México y Latinoamérica.', b: 'Ver el especial' },
     en: { k: 'Special · G20 Miami', h: 'What the G20 summit leaves behind', s: 'The symbolism and agreements of Doral, and what they mean for supply chains in Mexico and Latin America.', b: 'See the special' },
     pt: { k: 'Especial · G20 Miami', h: 'O que a cúpula do G20 deixa', s: 'O simbolismo e os acordos de Doral, e o que significam para supply chain no México e na América Latina.', b: 'Ver o especial' } };

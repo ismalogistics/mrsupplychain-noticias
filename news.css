@@ -511,7 +511,6 @@ details.nx-sec summary h4 { margin: 0; color: var(--accent); font-size: 12.5px; 
 /* Especial y newsletter: misma tarjeta promocional del portal */
 .nx-promo, .nx-nl { display: grid; grid-template-columns: 120px minmax(0, 1fr) auto; gap: 18px 22px; align-items: center; padding: 16px 20px 16px 16px; border-radius: 16px; background: linear-gradient(135deg, #163e86, #0b1f47); color: #fff; text-decoration: none; box-shadow: 0 12px 30px -20px rgba(8,22,49,.8); transition: transform .2s, box-shadow .2s; }
 .nx-promo:hover { transform: translateY(-2px); box-shadow: 0 18px 34px -20px rgba(8,22,49,.9); }
-#especial-g20 { margin-top: 18px; }
 .nx-promo.live { background: linear-gradient(135deg, #a83246, #5c1424); box-shadow: 0 14px 34px -18px rgba(92,20,36,.9); }
 .nx-promo.live .nx-promo-k { background: #fff; color: #a83246; display: inline-flex; align-items: center; gap: 7px; }
 .nx-promo.live .nx-promo-k::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #a83246; animation: nxlive 1.6s infinite; }
