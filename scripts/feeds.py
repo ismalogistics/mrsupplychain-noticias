@@ -1,6 +1,6 @@
 """Genera data/redes.json: lo más reciente de comunidades y medios de supply chain (RSS públicos).
 
-Lo corre la GitHub Action .github/workflows/heatmaps.yml cada hora. Sólo guarda título, fuente,
+Lo corre la GitHub Action .github/workflows/heatmaps.yml varias veces al día. Sólo guarda título, fuente,
 fecha, un extracto corto, el enlace al original y, si el feed la trae, la URL de su imagen de portada
 (se muestra enlazada desde el medio; no se copia aquí).
 """

@@ -113,10 +113,15 @@
   }
 
   /* ---------- Nota principal ---------- */
+  /* Bolsas del mapa que no operaron en la sesión más reciente (feriado local o aún sin abrir): su dato es de un día anterior. */
+  function sesionPrevia(m) {
+    var ult = ((state.heat && state.heat.mapa) || []).reduce(function (a, x) { return x.fecha && x.fecha > a ? x.fecha : a; }, '');
+    return m.fecha && m.fecha < ult ? m.fecha : null;
+  }
   function latamRows() {
     var out = [];
     (state.latest.mercados || []).forEach(function (r) { if (r.nombre === 'IPC BMV' && r.cambio != null) out.push({ nombre: r.nombre, name_en: r.name_en, name_pt: r.name_pt, cambio: r.cambio, grupo: 'bolsa' }); });
-    ((state.heat && state.heat.mapa) || []).forEach(function (m) { if (m.cambio != null) out.push({ nombre: m.nombre, name_en: m.name_en, name_pt: m.name_pt, cambio: m.cambio, grupo: 'bolsa' }); });
+    ((state.heat && state.heat.mapa) || []).forEach(function (m) { if (m.cambio != null && !sesionPrevia(m)) out.push({ nombre: m.nombre, name_en: m.name_en, name_pt: m.name_pt, cambio: m.cambio, grupo: 'bolsa' }); });
     return out;
   }
   function barsFigure(mercado) {
@@ -270,7 +275,7 @@
     var all = (state.latest.mercados || []).filter(function (r) { return CITY[r.nombre] && r.cambio != null; }).map(function (r) {
       var c = CITY[r.nombre]; return { key: r.nombre, nombre: r.nombre, name_en: r.name_en, name_pt: r.name_pt, cambio: r.cambio, grupo: r.grupo, lon: c[0], lat: c[1], ciudad: c[2], ciudad_en: CITY_EN[c[2]], side: c[3], dy: c[4], am: c[0] < -30 };
     });
-    ((state.heat && state.heat.mapa) || []).forEach(function (m) { if (m.cambio != null) all.push({ key: m.id, nombre: m.nombre, name_en: m.name_en, name_pt: m.name_pt, cambio: m.cambio, grupo: 'bolsa', lon: m.lon, lat: m.lat, ciudad: m.ciudad, ciudad_en: m.ciudad_en, ciudad_pt: m.ciudad_pt, am: true, latam: true }); });
+    ((state.heat && state.heat.mapa) || []).forEach(function (m) { if (m.cambio != null) all.push({ key: m.id, nombre: m.nombre, name_en: m.name_en, name_pt: m.name_pt, cambio: m.cambio, grupo: 'bolsa', lon: m.lon, lat: m.lat, ciudad: m.ciudad, ciudad_en: m.ciudad_en, ciudad_pt: m.ciudad_pt, am: true, latam: true, previa: sesionPrevia(m) }); });
     var rows = view === 'americas' ? all.filter(function (r) { return r.am; }) : all;
     var W = 1000, H = view === 'americas' ? 640 : 470;
     var svg = sv('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': tx('Mapa de bolsas del día', 'Map of today’s stock markets', 'Mapa das bolsas do dia') });
@@ -282,11 +287,11 @@
     var g = sv('g');
     land.features.forEach(function (f) { if (f.id === '010') return; g.appendChild(sv('path', { d: path(f), 'class': 'land' + (HL[f.id] ? ' hl' : '') })); });
     svg.appendChild(g);
-    var max = Math.max.apply(null, rows.map(function (r) { return Math.abs(r.cambio); }).concat([0.5]));
+    var max = Math.max.apply(null, rows.map(function (r) { return r.previa ? 0 : Math.abs(r.cambio); }).concat([0.5]));
     rows.forEach(function (r) {
-      var p = proj([r.lon, r.lat]); var cls = r.cambio >= 0 ? 'up' : 'down';
-      var rad = (view === 'americas' ? 8 : 7) + Math.abs(r.cambio) / max * (view === 'americas' ? 18 : 16);
-      svg.appendChild(sv('circle', { cx: p[0], cy: p[1], r: rad, 'class': 'ring ' + cls }));
+      var p = proj([r.lon, r.lat]); var cls = r.previa ? 'prev' : r.cambio >= 0 ? 'up' : 'down';
+      var rad = (view === 'americas' ? 8 : 7) + (r.previa ? 0 : Math.abs(r.cambio) / max * (view === 'americas' ? 18 : 16));
+      if (!r.previa) svg.appendChild(sv('circle', { cx: p[0], cy: p[1], r: rad, 'class': 'ring ' + cls }));
       svg.appendChild(sv('circle', { cx: p[0], cy: p[1], r: rad * 0.62, 'class': 'bub ' + cls }));
       if (view === 'mundo' && r.latam && ['bovespa', 'tsx'].indexOf(r.key) < 0) return;
       var side, dy;
@@ -294,9 +299,10 @@
       else { side = r.side || (p[0] < W * 0.8 ? 'right' : 'left'); dy = r.dy || 0; if (view === 'mundo' && r.key === 'tsx') dy = -16; if (view === 'mundo' && r.key === 'S&P 500') dy = 10; }
       var right = side !== 'left'; var x = p[0] + (right ? rad + 6 : -rad - 6); var anchor = right ? 'start' : 'end';
       svg.appendChild(sv('text', { x: x, y: p[1] - 3 + dy, 'text-anchor': anchor, 'class': 'lbl' }, mname(r) + ' · ' + city(r)));
-      svg.appendChild(sv('text', { x: x, y: p[1] + 13 + dy, 'text-anchor': anchor, 'class': 'lbl2 ' + cls }, fmtChg(r)));
+      svg.appendChild(sv('text', { x: x, y: p[1] + 13 + dy, 'text-anchor': anchor, 'class': 'lbl2 ' + cls }, r.previa ? tx('Cierre del ', 'Close of ', 'Fechamento de ') + fmtDate(r.previa) : fmtChg(r)));
     });
     box.appendChild(svg);
+    rows = rows.filter(function (r) { return !r.previa; }); // el resumen sólo cuenta las bolsas con sesión del día
     if (rows.length) {
       var nm = mname;
       var srt = rows.slice().sort(function (a, b) { return b.cambio - a.cambio; }), ups = rows.filter(function (r) { return r.cambio > 0; }).length;
@@ -766,7 +772,7 @@
     var ul = document.getElementById('nx-rf'), tabs = document.getElementById('nx-rf-tabs'), note = document.getElementById('nx-rf-note'); if (!ul) return;
     var R = state.redes;
     ul.replaceChildren(); if (tabs) tabs.replaceChildren();
-    if (!R || !R.items || !R.items.length) { ul.appendChild(el('li', 'nx-empty', tx('El feed se está preparando; se actualiza cada hora.', 'The feed is being prepared; it refreshes every hour.', 'O feed está sendo preparado; é atualizado a cada hora.'))); return; }
+    if (!R || !R.items || !R.items.length) { ul.appendChild(el('li', 'nx-empty', tx('El feed se está preparando; se actualiza varias veces al día.', 'The feed is being prepared; it refreshes several times a day.', 'O feed está sendo preparado; é atualizado várias vezes ao dia.'))); return; }
     var G = [['todo', tx('Todo', 'All', 'Tudo')], ['comunidad', tx('Comunidades', 'Communities', 'Comunidades')], ['medios', tx('Medios', 'Trade media', 'Mídia')], ['mexico', 'México']];
     var cur = state.rf || 'todo';
     G.forEach(function (g) {
@@ -774,7 +780,7 @@
       var b = el('button', null, g[1]); b.type = 'button'; b.setAttribute('aria-selected', String(g[0] === cur));
       b.addEventListener('click', function () { state.rf = g[0]; renderRedes(); }); tabs.appendChild(b);
     });
-    if (note) note.textContent = tx('Lo más reciente de comunidades y medios especializados, actualizado cada hora · ', 'Latest from supply chain communities and trade media, updated hourly · ', 'O mais recente de comunidades e mídia especializada, atualizado a cada hora · ') + ago(R.actualizado);
+    if (note) note.textContent = tx('Lo más reciente de comunidades y medios especializados, actualizado varias veces al día · ', 'Latest from supply chain communities and trade media, updated several times a day · ', 'O mais recente de comunidades e mídia especializada, atualizado várias vezes ao dia · ') + ago(R.actualizado);
     var all = R.items.filter(function (x) { return cur === 'todo' || x.grupo === cur; }).slice(0, 24), lim = state.rfMore ? 24 : 9;
     all.slice(0, lim).forEach(function (x) {
       var li = el('li', 'nx-rfi ' + x.red);

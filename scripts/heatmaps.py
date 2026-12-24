@@ -131,6 +131,7 @@ SESIONES = {
     'kospi': ('Asia/Seoul', (9, 0), (15, 30)),
 }
 GRACIA = timedelta(minutes=60)
+MAX_FX = 3.0  # % diario a partir del cual una divisa necesita confirmación
 
 # Bolsas del continente americano para el mapa del día (sólo el índice, sin emisoras).
 MAPA = [
@@ -161,6 +162,37 @@ DIVISAS = [
 ]
 
 
+def cotizar_divisa(tk):
+    """Último precio y cierre previo de una divisa: (precio, cierre_previo, hora).
+
+    OJO: no uses las velas diarias (interval='1d') de Yahoo para divisas: las de monedas como PEN, COP o CLP
+    traen cierres erróneos y daban variaciones falsas (sol peruano +3.8% en un día sin movimiento, dic 2026).
+    El cierre previo correcto viene en los metadatos de la sesión del día (range=1d), igual que en tools/quotes.py.
+    """
+    t = yf.Ticker(tk)
+    t.history(period='1d', interval='5m', auto_adjust=False)
+    m = t.history_metadata or {}
+    precio, previo = m.get('regularMarketPrice'), m.get('chartPreviousClose') or m.get('previousClose')
+    if not precio or not previo or not m.get('regularMarketTime'):
+        raise ValueError('sin precio, cierre previo u hora')
+    hora = m['regularMarketTime']
+    if not isinstance(hora, datetime):
+        hora = datetime.fromtimestamp(int(hora), timezone.utc)
+    return float(precio), float(previo), hora
+
+
+def variacion_creible(tk, precio, cambio):
+    """Un movimiento diario mayor a 3% sólo se publica si las velas por hora lo confirman."""
+    if abs(cambio) <= MAX_FX:
+        return True
+    c = yf.Ticker(tk).history(period='5d', interval='1h', auto_adjust=False)['Close'].dropna()
+    antes = c[c.index <= c.index[-1] - timedelta(hours=20)]
+    if len(antes) < 3:
+        return False
+    ref = float(antes.iloc[-6:].median())
+    return abs((precio / ref - 1) * 100 - cambio) <= MAX_FX / 2
+
+
 def actualizar_divisas(prev_doc, now, force):
     loc = now.astimezone(ZoneInfo('America/New_York'))
     activa = loc.weekday() < 5 and 8 <= loc.hour < 18
@@ -170,15 +202,17 @@ def actualizar_divisas(prev_doc, now, force):
     out, cambios = [], 0
     for par, tk, es, en in DIVISAS:
         try:
-            c = yf.Ticker(tk).history(period='10d', interval='1d', auto_adjust=False)['Close'].dropna()
-            last, before = float(c.iloc[-1]), float(c.iloc[-2])
-            out.append({'par': par, 'es': es, 'en': en, 'valor': round(last, 4), 'cambio': round((last / before - 1) * 100, 2),
-                        'fecha': c.index[-1].strftime('%Y-%m-%d'), 'actualizado': iso(now)})
+            last, before, hora = cotizar_divisa(tk)
+            cambio = round((last / before - 1) * 100, 2)
+            if not variacion_creible(tk, last, cambio):
+                raise ValueError(f'variación sin confirmar: {cambio}%')
+            out.append({'par': par, 'es': es, 'en': en, 'valor': round(last, 4), 'cambio': cambio,
+                        'fecha': hora.astimezone(ZoneInfo('America/New_York')).strftime('%Y-%m-%d'), 'actualizado': iso(now)})
             cambios += 1
-        except Exception:
+        except Exception as e:
             if par in prev:
                 out.append(prev[par])
-            print('divisa sin datos', par, file=sys.stderr)
+            print('divisa sin datos', par, e, file=sys.stderr)
     return out, cambios
 
 

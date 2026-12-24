@@ -2,10 +2,10 @@ name: Mapa de calor y redes
 
 on:
   schedule:
-    # Cada hora en días hábiles; el script sólo actualiza las bolsas abiertas (y la hora siguiente a su cierre).
-    - cron: '50 * * * 1-5'
-    # Fines de semana sólo se refresca el feed de redes y medios.
-    - cron: '20 */3 * * 0,6'
+    # GitHub se salta muchas corridas programadas (en dic 2026 sólo salían de 2 a 6 de 24 al día). Por eso se pide
+    # cada 15 minutos y el paso "Revisar" termina en segundos si los datos aún son recientes
+    # (menos de 40 min entre semana; menos de 170 min en fin de semana, cuando sólo cambia el feed de redes).
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -30,19 +30,41 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      - name: Revisar
+        id: revisar
+        run: |
+          python3 - "${{ github.event_name }}" >> "$GITHUB_OUTPUT" <<'PY'
+          import json, sys
+          from datetime import datetime, timezone
+          correr = True
+          if sys.argv[1] == 'schedule':
+              try:
+                  now = datetime.now(timezone.utc)
+                  t = datetime.fromisoformat(json.load(open('data/redes.json'))['actualizado'].replace('Z', '+00:00'))
+                  correr = (now - t).total_seconds() / 60 >= (40 if now.weekday() < 5 else 170)
+              except Exception:
+                  pass
+          print('correr=' + ('si' if correr else 'no'))
+          PY
       - uses: actions/setup-python@v5
+        if: steps.revisar.outputs.correr == 'si'
         with:
           python-version: '3.12'
       - run: pip install --quiet yfinance feedparser pillow
+        if: steps.revisar.outputs.correr == 'si'
       - run: python scripts/feeds.py
+        if: steps.revisar.outputs.correr == 'si'
         continue-on-error: true
       - run: python scripts/heatmaps.py
+        if: steps.revisar.outputs.correr == 'si'
         continue-on-error: true
         env:
           FORZAR: ${{ github.event_name != 'schedule' && '1' || '0' }}
       - run: python scripts/build_static.py
+        if: steps.revisar.outputs.correr == 'si'
         continue-on-error: true
       - name: Commit
+        if: steps.revisar.outputs.correr == 'si'
         run: |
           for f in data/heatmaps.json data/redes.json; do if [ -f "$f" ]; then python -c "import json,sys; json.load(open(sys.argv[1]))" "$f"; fi; done
           git config user.name "Mr. Supply Chain bot"
