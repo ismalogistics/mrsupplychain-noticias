@@ -44,7 +44,11 @@ Reglas para que cada publicación (briefs, tendencias, especiales) se vea igual 
 
 `fiestas.js` viste el encabezado, la franja de saludo y el pie según la festividad del día (hora de la Ciudad de México) y lo quita solo al terminar. No hay que activarlo ni desactivarlo a mano.
 
-- Calendario: Navidad (13–28 dic), Año Nuevo (29 dic–2 ene), Reyes (5–6 ene), Amor y Amistad (13–14 feb), Semana Santa (domingo de Ramos a domingo de Resurrección), Día del Trabajo (1 may), Día de las Madres (9–10 may), Independencia (13–16 sep), Día de Muertos (31 oct–2 nov), Revolución (tercer lunes de noviembre y 20 nov), Acción de Gracias (cuarto jueves de noviembre) y Virgen de Guadalupe (12 dic).
+- Calendario: Navidad (13–28 dic), Año Nuevo (29 dic–2 ene), Reyes (5–6 ene), Amor y Amistad (14 feb, versión sutil a petición de Isma: sin guirnalda ni fondo de color), Semana Santa (domingo de Ramos a domingo de Resurrección), Día del Trabajo (1 may), Día de las Madres (9–10 may), Independencia (13–16 sep), Día de Muertos (31 oct–2 nov), Revolución (tercer lunes de noviembre y 20 nov), Acción de Gracias (cuarto jueves de noviembre) y Virgen de Guadalupe (12 dic).
+- Otras religiones y regiones (Isma, 24 dic 2026): Navidad ortodoxa (7 ene), Año Nuevo Lunar, Eid al-Fitr, Nowruz (20 mar), Holi, Eid al-Adha, Vesak, Rosh Hashaná, Diwali y Janucá (enciende una vela más cada noche); Kwanzaa se menciona en la franja. Las fechas móviles están en la tabla `MOVIL` de `fiestas.js`, cargadas **hasta 2030**: hay que ampliarla antes de 2031.
+- Si coinciden dos fiestas, el diseño es de la que está en su día principal y la otra se menciona en la franja ("También celebramos…").
+- Estas fiestas se tratan con respeto: símbolos correctos, sin chistes ni juegos de palabras.
+- Efemérides (Isma, 24 dic 2026): 32 fechas de comercio, transporte, tecnología y trabajo en la tabla `EFEM` de `fiestas.js` (clave MMDD; textos es/en/pt). En días normales salen en una franja azul claro con el barco en los colores de la marca; si coinciden con una fiesta, se suman a su franja. Vista previa: `?efemeride=0426`. Antes de agregar una, verifica la fecha en una fuente confiable.
 - Vista previa: `?fiesta=muertos` (o el id de otro tema). Diseño normal: `?fiesta=no`.
 - Para apagarlo (luto, tragedia o noticia grave): `APAGADO = true` en `fiestas.js` y subir su `?v=`.
 - Toda página nueva carga `fiestas.js` en el `<head>`, después de `news.css` y **sin** `defer`.
