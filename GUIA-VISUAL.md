@@ -38,7 +38,17 @@ Reglas para que cada publicación (briefs, tendencias, especiales) se vea igual 
 - Fotos: sólo ilustraciones propias (`art.js`; las 15 portadas de los briefs están en `img/portadas/<momento>-<mercado>.webp`, hechas con Gemini Nano Banana 3 el 23 dic 2026; las 13 de temas, en `img/temas/<clave>.webp`) o la foto que el propio medio publica en su feed. Nunca fotos de personas públicas ni imágenes de bancos sin licencia.
 - Colores: azul `#1e4f9c` (acento), navy `#0b1f47`, Global `#1e5fa8`, LATAM `#1f8a5b`, México `#a83246`.
 - Letra: títulos en serif; todo el texto de lectura en sans (`var(--sans)`), interlineado 1.6–1.75.
-- Si cambias `news.css`, `news.js`, `art.js` o `ui.js`, sube su `?v=` en `index.html`, `scripts/build_static.py` y en el `build.py` de cada especial.
+- Si cambias `fiestas.js`, `news.css`, `news.js`, `art.js` o `ui.js`, sube su `?v=` en `index.html`, `scripts/build_static.py` y en el `build.py` de cada especial.
+
+### Diseño de temporada (Isma, 24 dic 2026)
+
+`fiestas.js` viste el encabezado, la franja de saludo y el pie según la festividad del día (hora de la Ciudad de México) y lo quita solo al terminar. No hay que activarlo ni desactivarlo a mano.
+
+- Calendario: Navidad (13–28 dic), Año Nuevo (29 dic–2 ene), Reyes (5–6 ene), Amor y Amistad (13–14 feb), Semana Santa (domingo de Ramos a domingo de Resurrección), Día del Trabajo (1 may), Día de las Madres (9–10 may), Independencia (13–16 sep), Día de Muertos (31 oct–2 nov), Revolución (tercer lunes de noviembre y 20 nov), Acción de Gracias (cuarto jueves de noviembre) y Virgen de Guadalupe (12 dic).
+- Vista previa: `?fiesta=muertos` (o el id de otro tema). Diseño normal: `?fiesta=no`.
+- Para apagarlo (luto, tragedia o noticia grave): `APAGADO = true` en `fiestas.js` y subir su `?v=`.
+- Toda página nueva carga `fiestas.js` en el `<head>`, después de `news.css` y **sin** `defer`.
+- Los temas nunca cambian el verde y el rojo de los datos (sube/baja) ni el azul del contenido.
 
 ## 4. Especiales (`especiales/<slug>/`)
 
