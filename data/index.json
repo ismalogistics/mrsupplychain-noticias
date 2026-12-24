@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-24-premercado-global",
+   "fecha": "2026-12-24",
+   "momento": "premercado",
+   "mercado": "global",
+   "titular_es": "EE. UU. y China extienden su tregua comercial hasta el 10 de julio; los futuros suben en una sesión corta por Nochebuena",
+   "titular_en": "The US and China extend their trade truce to July 10; futures rise in a session shortened by Christmas Eve",
+   "titular_pt": "EUA e China estendem a trégua comercial até 10 de julho; os futuros sobem em uma sessão curta pela véspera de Natal"
+  },
+  {
+   "id": "2026-12-24-premercado-latam",
+   "fecha": "2026-12-24",
+   "momento": "premercado",
+   "mercado": "latam",
+   "titular_es": "Brasil no opera hoy por Nochebuena; el Ibovespa cerró el miércoles con +0.6% y el cobre sube 0.9%",
+   "titular_en": "Brazil is closed today for Christmas Eve; the Ibovespa closed Wednesday +0.6% and copper rises 0.9%",
+   "titular_pt": "O Brasil não opera hoje pela véspera de Natal; o Ibovespa fechou a quarta com +0,6% e o cobre sobe 0,9%"
+  },
+  {
+   "id": "2026-12-24-premercado-mexico",
+   "fecha": "2026-12-24",
+   "momento": "premercado",
+   "mercado": "mexico",
+   "titular_es": "El peso cerró el miércoles en 19.88 y amanece en 19.97; hoy rige el FIX de 19.9640",
+   "titular_en": "The peso closed Wednesday at 19.88 and starts the day at 19.97; the 19.9640 FIX applies today",
+   "titular_pt": "O peso fechou a quarta em 19,88 e amanhece em 19,97; hoje vale o FIX de 19,9640"
+  },
+  {
    "id": "2026-12-23-nocturno-global",
    "fecha": "2026-12-23",
    "momento": "nocturno",
@@ -41,18 +68,18 @@
    "fecha": "2026-12-23",
    "momento": "cierre",
    "mercado": "latam",
-   "titular_es": "El peso colombiano gana 1.7% y el TSX sube 0.9%; el Ibovespa avanza 0.5% antes del feriado",
-   "titular_en": "The Colombian peso gains 1.7% and the TSX rises 0.9%; the Ibovespa advances 0.5% ahead of the holiday",
-   "titular_pt": "O peso colombiano ganha 1,7% e o TSX sobe 0,9%; o Ibovespa avança 0,5% antes do feriado"
+   "titular_es": "El peso colombiano gana 1.7% y el TSX sube 0.9%; el Ibovespa avanza 0.6% antes del feriado",
+   "titular_en": "The Colombian peso gains 1.7% and the TSX rises 0.9%; the Ibovespa advances 0.6% ahead of the holiday",
+   "titular_pt": "O peso colombiano ganha 1,7% e o TSX sobe 0,9%; o Ibovespa avança 0,6% antes do feriado"
   },
   {
    "id": "2026-12-23-cierre-mexico",
    "fecha": "2026-12-23",
    "momento": "cierre",
    "mercado": "mexico",
-   "titular_es": "El IPC cierra con +0.2% y el peso se fortalece a 19.89; mañana rige el FIX de 19.9640",
-   "titular_en": "The IPC closes +0.2% and the peso strengthens to 19.89; the 19.9640 FIX applies tomorrow",
-   "titular_pt": "O IPC fecha com +0,2% e o peso se fortalece para 19,89; amanhã vale o FIX de 19,9640"
+   "titular_es": "El IPC cierra con +0.1% y el peso se fortalece a 19.89; mañana rige el FIX de 19.9640",
+   "titular_en": "The IPC closes +0.1% and the peso strengthens to 19.89; the 19.9640 FIX applies tomorrow",
+   "titular_pt": "O IPC fecha com +0,1% e o peso se fortalece para 19,89; amanhã vale o FIX de 19,9640"
   },
   {
    "id": "2026-12-23-mediodia-global",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC cae 1% y el peso se debilita a 19.96 con el dólar en su máximo de 21 meses; hoy rige el FIX de 19.8735",
    "titular_en": "The IPC falls 1% and the peso weakens to 19.96 with the dollar at a 21-month high; the 19.8735 FIX applies today",
    "titular_pt": "O IPC cai 1% e o peso enfraquece para 19,96 com o dólar na máxima de 21 meses; hoje vale o FIX de 19,8735"
-  },
-  {
-   "id": "2026-12-16-premercado-global",
-   "fecha": "2026-12-16",
-   "momento": "premercado",
-   "mercado": "global",
-   "titular_es": "Los futuros del Nasdaq suben 0.9% tras la cena de Trump y Xi, pero el dólar se fortalece y los metales caen; hoy salen las ventas minoristas",
-   "titular_en": "Nasdaq futures rise 0.9% after the Trump–Xi dinner, but the dollar strengthens and metals fall; retail sales come out today",
-   "titular_pt": "Os futuros do Nasdaq sobem 0,9% após o jantar de Trump e Xi, mas o dólar se fortalece e os metais caem; hoje saem as vendas no varejo"
-  },
-  {
-   "id": "2026-12-16-premercado-latam",
-   "fecha": "2026-12-16",
-   "momento": "premercado",
-   "mercado": "latam",
-   "titular_es": "Las monedas de la región se debilitan en la madrugada frente a un dólar más fuerte; la plata cae 2.9%",
-   "titular_en": "Regional currencies weaken overnight against a stronger dollar; silver falls 2.9%",
-   "titular_pt": "As moedas da região enfraquecem na madrugada diante de um dólar mais forte; a prata cai 2,9%"
-  },
-  {
-   "id": "2026-12-16-premercado-mexico",
-   "fecha": "2026-12-16",
-   "momento": "premercado",
-   "mercado": "mexico",
-   "titular_es": "El peso amanece en 19.91 con el dólar fuerte; hoy rige el FIX de 19.8735 y mañana decide Banxico",
-   "titular_en": "The peso opens at 19.91 on a strong dollar; the 19.8735 FIX applies today and Banxico decides tomorrow",
-   "titular_pt": "O peso amanhece em 19,91 com o dólar forte; hoje vale o FIX de 19,8735 e amanhã decide o Banxico"
   }
  ]
 }
