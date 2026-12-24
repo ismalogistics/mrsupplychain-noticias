@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-24-apertura-global",
+   "fecha": "2026-12-24",
+   "momento": "apertura",
+   "mercado": "global",
+   "titular_es": "Wall Street abre con alzas de 0.7% en su sesión corta de Nochebuena, impulsada por la tregua con China; el petróleo baja por segundo día",
+   "titular_en": "Wall Street opens 0.7% higher in its short Christmas Eve session, lifted by the China truce; oil falls for a second day",
+   "titular_pt": "Wall Street abre com alta de 0,7% em sua sessão curta de véspera de Natal, impulsionada pela trégua com a China; o petróleo cai pelo segundo dia"
+  },
+  {
+   "id": "2026-12-24-apertura-latam",
+   "fecha": "2026-12-24",
+   "momento": "apertura",
+   "mercado": "latam",
+   "titular_es": "Brasil no opera; el TSX sube 0.6% y el peso colombiano gana 0.7% en Nochebuena",
+   "titular_en": "Brazil is closed; the TSX rises 0.6% and the Colombian peso gains 0.7% on Christmas Eve",
+   "titular_pt": "O Brasil não opera; o TSX sobe 0,6% e o peso colombiano ganha 0,7% na véspera de Natal"
+  },
+  {
+   "id": "2026-12-24-apertura-mexico",
+   "fecha": "2026-12-24",
+   "momento": "apertura",
+   "mercado": "mexico",
+   "titular_es": "El IPC sube 0.3% con Banorte y Grupo México; el dólar, en 19.88, y hoy rige el FIX de 19.9640",
+   "titular_en": "The IPC rises 0.3% on Banorte and Grupo México; the dollar stands at 19.88, and the 19.9640 FIX applies today",
+   "titular_pt": "O IPC sobe 0,3% com Banorte e Grupo México; o dólar está em 19,88, e hoje vale o FIX de 19,9640"
+  },
+  {
    "id": "2026-12-24-premercado-global",
    "fecha": "2026-12-24",
    "momento": "premercado",
@@ -782,33 +809,6 @@
    "titular_es": "El dólar sube a 19.99 pesos y el IPC baja 0.8%; Cemex y Grupo México retroceden",
    "titular_en": "The dollar rises to 19.99 pesos and the IPC falls 0.8%; Cemex and Grupo México retreat",
    "titular_pt": "O dólar sobe para 19,99 pesos e o IPC cai 0,8%; Cemex e Grupo México recuam"
-  },
-  {
-   "id": "2026-12-16-apertura-global",
-   "fecha": "2026-12-16",
-   "momento": "apertura",
-   "mercado": "global",
-   "titular_es": "Los chips suben 4.7% con Micron y Nvidia, pero el Dow baja; las ventas minoristas de EE. UU. no cambian y el dólar toca su máximo en 21 meses",
-   "titular_en": "Chips rise 4.7% on Micron and Nvidia, but the Dow falls; US retail sales are flat and the dollar hits a 21-month high",
-   "titular_pt": "Os chips sobem 4,7% com Micron e Nvidia, mas o Dow cai; as vendas no varejo dos EUA ficam estáveis e o dólar toca a máxima em 21 meses"
-  },
-  {
-   "id": "2026-12-16-apertura-latam",
-   "fecha": "2026-12-16",
-   "momento": "apertura",
-   "mercado": "latam",
-   "titular_es": "El peso chileno cede 1% y el TSX baja 0.7% con el dólar fuerte; el Ibovespa sube un poco",
-   "titular_en": "The Chilean peso slips 1% and the TSX falls 0.7% on a strong dollar; the Ibovespa edges up",
-   "titular_pt": "O peso chileno recua 1% e o TSX cai 0,7% com o dólar forte; o Ibovespa sobe pouco"
-  },
-  {
-   "id": "2026-12-16-apertura-mexico",
-   "fecha": "2026-12-16",
-   "momento": "apertura",
-   "mercado": "mexico",
-   "titular_es": "El IPC cae 1% y el peso se debilita a 19.96 con el dólar en su máximo de 21 meses; hoy rige el FIX de 19.8735",
-   "titular_en": "The IPC falls 1% and the peso weakens to 19.96 with the dollar at a 21-month high; the 19.8735 FIX applies today",
-   "titular_pt": "O IPC cai 1% e o peso enfraquece para 19,96 com o dólar na máxima de 21 meses; hoje vale o FIX de 19,8735"
   }
  ]
 }
