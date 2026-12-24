@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-24-mediodia-global",
+   "fecha": "2026-12-24",
+   "momento": "mediodia",
+   "mercado": "global",
+   "titular_es": "El Dow sube 0.8% a 50,522 puntos a media hora del cierre de Nochebuena; el diésel baja 3.2%",
+   "titular_en": "The Dow rises 0.8% to 50,522 points half an hour before the Christmas Eve close; diesel falls 3.2%",
+   "titular_pt": "O Dow sobe 0,8% para 50.522 pontos a meia hora do fechamento da véspera de Natal; o diesel cai 3,2%"
+  },
+  {
+   "id": "2026-12-24-mediodia-latam",
+   "fecha": "2026-12-24",
+   "momento": "mediodia",
+   "mercado": "latam",
+   "titular_es": "El TSX sube 0.7% y el peso colombiano gana 0.6%; Brasil no opera por Nochebuena",
+   "titular_en": "The TSX rises 0.7% and the Colombian peso gains 0.6%; Brazil is closed for Christmas Eve",
+   "titular_pt": "O TSX sobe 0,7% e o peso colombiano ganha 0,6%; o Brasil não opera pela véspera de Natal"
+  },
+  {
+   "id": "2026-12-24-mediodia-mexico",
+   "fecha": "2026-12-24",
+   "momento": "mediodia",
+   "mercado": "mexico",
+   "titular_es": "El IPC, casi sin cambio en Nochebuena; el peso se fortalece a 19.85 por dólar",
+   "titular_en": "The IPC is almost unchanged on Christmas Eve; the peso strengthens to 19.85 per dollar",
+   "titular_pt": "O IPC fica quase estável na véspera de Natal; o peso se fortalece para 19,85 por dólar"
+  },
+  {
    "id": "2026-12-24-apertura-global",
    "fecha": "2026-12-24",
    "momento": "apertura",
@@ -782,33 +809,6 @@
    "titular_es": "El peso cierra en 19.99 y el IPC cae 1.4%; Banxico fija el FIX en 19.9660 un día antes de su decisión",
    "titular_en": "The peso closes at 19.99 and the IPC falls 1.4%; Banxico sets the FIX at 19.9660 a day before its decision",
    "titular_pt": "O peso fecha em 19,99 e o IPC cai 1,4%; o Banxico fixa o FIX em 19,9660 um dia antes da decisão"
-  },
-  {
-   "id": "2026-12-16-mediodia-global",
-   "fecha": "2026-12-16",
-   "momento": "mediodia",
-   "mercado": "global",
-   "titular_es": "El S&P 500 sube 0.6% con los chips y el petróleo gana 2.7%; el dólar fuerte hace caer al oro 2.5%",
-   "titular_en": "The S&P 500 rises 0.6% on chips and oil gains 2.7%; the strong dollar pushes gold down 2.5%",
-   "titular_pt": "O S&P 500 sobe 0,6% com os chips e o petróleo ganha 2,7%; o dólar forte derruba o ouro em 2,5%"
-  },
-  {
-   "id": "2026-12-16-mediodia-latam",
-   "fecha": "2026-12-16",
-   "momento": "mediodia",
-   "mercado": "latam",
-   "titular_es": "El peso chileno pierde 1.3% con la caída de los metales; el Ibovespa sube y el TSX baja",
-   "titular_en": "The Chilean peso loses 1.3% as metals fall; the Ibovespa rises and the TSX falls",
-   "titular_pt": "O peso chileno perde 1,3% com a queda dos metais; o Ibovespa sobe e o TSX cai"
-  },
-  {
-   "id": "2026-12-16-mediodia-mexico",
-   "fecha": "2026-12-16",
-   "momento": "mediodia",
-   "mercado": "mexico",
-   "titular_es": "El dólar sube a 19.99 pesos y el IPC baja 0.8%; Cemex y Grupo México retroceden",
-   "titular_en": "The dollar rises to 19.99 pesos and the IPC falls 0.8%; Cemex and Grupo México retreat",
-   "titular_pt": "O dólar sobe para 19,99 pesos e o IPC cai 0,8%; Cemex e Grupo México recuam"
   }
  ]
 }
