@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-23-nocturno-global",
+   "fecha": "2026-12-23",
+   "momento": "nocturno",
+   "mercado": "global",
+   "titular_es": "Noche de Nochebuena tranquila; la tregua con China y un posible veto a la ley de chips calman a los mercados",
+   "titular_en": "A quiet Christmas Eve night; the China truce and a possible veto of the chip bill calm markets",
+   "titular_pt": "Noite de véspera de Natal tranquila; a trégua com a China e um possível veto à lei de chips acalmam os mercados"
+  },
+  {
+   "id": "2026-12-23-nocturno-latam",
+   "fecha": "2026-12-23",
+   "momento": "nocturno",
+   "mercado": "latam",
+   "titular_es": "El peso colombiano se fortalece; Brasil no opera mañana por Nochebuena",
+   "titular_en": "The Colombian peso strengthens; Brazil does not trade tomorrow for Christmas Eve",
+   "titular_pt": "O peso colombiano se fortalece; o Brasil não opera amanhã pela véspera de Natal"
+  },
+  {
+   "id": "2026-12-23-nocturno-mexico",
+   "fecha": "2026-12-23",
+   "momento": "nocturno",
+   "mercado": "mexico",
+   "titular_es": "El peso cierra la víspera de Navidad en 19.93, cerca de su mejor nivel de la semana",
+   "titular_en": "The peso ends the day before Christmas Eve at 19.93, near its best level of the week",
+   "titular_pt": "O peso fecha a antevéspera de Natal em 19,93, perto do melhor nível da semana"
+  },
+  {
    "id": "2026-12-23-cierre-global",
    "fecha": "2026-12-23",
    "momento": "cierre",
@@ -782,33 +809,6 @@
    "titular_es": "El peso amanece en 19.91 con el dólar fuerte; hoy rige el FIX de 19.8735 y mañana decide Banxico",
    "titular_en": "The peso opens at 19.91 on a strong dollar; the 19.8735 FIX applies today and Banxico decides tomorrow",
    "titular_pt": "O peso amanhece em 19,91 com o dólar forte; hoje vale o FIX de 19,8735 e amanhã decide o Banxico"
-  },
-  {
-   "id": "2026-12-15-nocturno-global",
-   "fecha": "2026-12-15",
-   "momento": "nocturno",
-   "mercado": "global",
-   "titular_es": "Futuros planos en la noche mientras Trump y Xi cenan en Mar-a-Lago; Nvidia sigue a la baja",
-   "titular_en": "Futures flat overnight as Trump and Xi dine at Mar-a-Lago; Nvidia keeps falling",
-   "titular_pt": "Futuros estáveis à noite enquanto Trump e Xi jantam em Mar-a-Lago; a Nvidia segue em queda"
-  },
-  {
-   "id": "2026-12-15-nocturno-latam",
-   "fecha": "2026-12-15",
-   "momento": "nocturno",
-   "mercado": "latam",
-   "titular_es": "El peso chileno se mantiene cerca de 1,000 por dólar; la región espera la cena Trump–Xi",
-   "titular_en": "The Chilean peso holds near 1,000 per dollar; the region awaits the Trump–Xi dinner",
-   "titular_pt": "O peso chileno se mantém perto de 1.000 por dólar; a região espera o jantar Trump–Xi"
-  },
-  {
-   "id": "2026-12-15-nocturno-mexico",
-   "fecha": "2026-12-15",
-   "momento": "nocturno",
-   "mercado": "mexico",
-   "titular_es": "El peso se mantiene en 19.90 en la noche, a dos días de la decisión de Banxico",
-   "titular_en": "The peso holds at 19.90 overnight, two days before Banxico's decision",
-   "titular_pt": "O peso se mantém em 19,90 à noite, a dois dias da decisão do Banxico"
   }
  ]
 }
