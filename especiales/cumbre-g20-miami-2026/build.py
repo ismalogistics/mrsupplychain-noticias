@@ -478,7 +478,7 @@ def pagina():
   <link rel="apple-touch-icon" href="/noticias/app/apple-touch-icon.png">
   <meta name="apple-mobile-web-app-title" content="MSC México">
   <link rel="stylesheet" href="../../news.css?v=28">
-  <script src="../../fiestas.js?v=2"></script>
+  <script src="../../fiestas.js?v=3"></script>
   <style>{CSS}</style>
   <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
   <script src="../../static.js?v=4" defer></script>
