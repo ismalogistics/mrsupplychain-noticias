@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-24T17:39:14Z",
+ "actualizado": "2026-12-24T21:36:02Z",
  "fecha": "2026-12-24",
  "titular": {
-  "es": "Mediodía de Nochebuena: Wall Street sube 0.7%, el diésel baja 3.2% y el peso se fortalece a 19.85",
-  "en": "Christmas Eve midday: Wall Street rises 0.7%, diesel falls 3.2% and the peso strengthens to 19.85",
-  "pt": "Meio-dia da véspera de Natal: Wall Street sobe 0,7%, o diesel cai 3,2% e o peso se fortalece para 19,85"
+  "es": "Cierre de Nochebuena: Trump firmará la ley de chips, Wall Street sube y el diésel baja 3.8%",
+  "en": "Christmas Eve close: Trump will sign the chip law, Wall Street rises and diesel falls 3.8%",
+  "pt": "Fechamento da véspera de Natal: Trump vai sancionar a lei de chips, Wall Street sobe e o diesel cai 3,8%"
  },
  "items": [
   {
    "id": "comercio",
-   "dir": "up",
+   "dir": "mixed",
    "calor": 3,
    "mx": true,
    "latam": true,
@@ -17,35 +17,35 @@
    "en": "Foreign trade",
    "pt": "Comércio exterior",
    "titular": {
-    "es": "El peso se fortalece a 19.85 con la tregua comercial entre EE. UU. y China",
-    "en": "The peso strengthens to 19.85 with the US-China trade truce",
-    "pt": "O peso se fortalece para 19,85 com a trégua comercial entre EUA e China"
+    "es": "El peso cierra en 19.84; China evalúa responder a la ley de chips con tierras raras",
+    "en": "The peso closes at 19.84; China weighs responding to the chip law with rare earths",
+    "pt": "O peso fecha em 19,84; a China avalia responder à lei de chips com terras raras"
    },
    "x": {
-    "es": "A las 11:37 CDMX el dólar bajaba 0.16% a 19.85 pesos y el índice dólar 0.30%. Hoy rige el FIX de 19.9640, según Maya Comunicación y El Comercio. La tregua entre EE. UU. y China, extendida hasta el 10 de julio, mantiene topados los aranceles, según Reuters.",
-    "en": "At 12:37 p.m. ET the dollar was down 0.16% at 19.85 pesos and the dollar index 0.30%. The 19.9640 FIX applies today, according to Maya Comunicación and El Comercio. The US-China truce, extended to July 10, keeps tariffs capped, according to Reuters.",
-    "pt": "Às 11h37 (Cidade do México) o dólar caía 0,16% para 19,85 pesos e o índice do dólar 0,30%. Hoje vale o FIX de 19,9640, segundo a Maya Comunicación e o El Comercio. A trégua entre EUA e China, estendida até 10 de julho, mantém as tarifas limitadas, segundo a Reuters."
+    "es": "A las 15:34 CDMX el dólar bajaba 0.22% a 19.84 pesos y el índice dólar 0.26%. Hoy rigió el FIX de 19.9640; el del lunes 28 sería de 19.9072, según N+. La tregua entre EE. UU. y China se extendió hasta el 10 de julio, pero no está claro si mantendrá la exención a los controles chinos de minerales críticos, según Reuters.",
+    "en": "At 4:34 p.m. ET the dollar was down 0.22% at 19.84 pesos and the dollar index 0.26%. The 19.9640 FIX applied today; Monday the 28th’s would be 19.9072, according to N+. The US-China truce was extended to July 10, but it is unclear whether it will keep the waiver on Chinese critical-mineral controls, according to Reuters.",
+    "pt": "Às 15h34 (Cidade do México) o dólar caía 0,22% para 19,84 pesos e o índice do dólar 0,26%. Hoje valeu o FIX de 19,9640; o de segunda 28 seria de 19,9072, segundo a N+. A trégua entre EUA e China foi estendida até 10 de julho, mas não está claro se manterá a isenção aos controles chineses de minerais críticos, segundo a Reuters."
    },
    "scm": {
-    "es": "Compara el FIX de hoy (19.9640) con el tipo de cambio de tu banco: el mercado está unos 11 centavos más abajo.",
-    "en": "Compare today’s FIX (19.9640) with your bank’s rate: the market is about 11 centavos lower.",
-    "pt": "Compare o FIX de hoje (19,9640) com o câmbio do seu banco: o mercado está cerca de 11 centavos mais baixo."
+    "es": "Para los pagos del lunes, compara el FIX (19.9072, según N+) con el tipo de cambio de tu banco.",
+    "en": "For Monday’s payments, compare the FIX (19.9072, according to N+) with your bank’s rate.",
+    "pt": "Para os pagamentos de segunda, compare o FIX (19,9072, segundo a N+) com o câmbio do seu banco."
    },
    "fuentes": [
+    {
+     "t": "N+: el peso cerró el miércoles en 19.8771 y el FIX publicado es de 19.9072 (24 dic 2026)",
+     "u": "https://www.nmas.com.mx/economia/dolar/peso-estable-asi-cotiza-el-dolar-estadounidense-este-jueves/"
+    },
     {
      "t": "Maya Comunicación: el FIX determinado el 22 de diciembre es de 19.9640 y rige el 24 (23 dic 2026)",
      "u": "https://mayacomunicacion.com.mx/dolar-fix-cierra-en-19-9640-y-peso-sigue-bajo-20/"
     },
     {
-     "t": "El Comercio: el FIX de Banxico del 22 de diciembre es de 19.9640 (23 dic 2026)",
-     "u": "https://elcomercio.pe/mag/respuestas/mx/precio-del-dolar-en-mexico-hoy-miercoles-23-de-diciembre-de-2026-tipo-de-cambio-usd-a-mxn-cuanto-vale-y-cotizacion-de-banxico-fix-nnda-nnrt-noticia/"
+     "t": "Reuters: Wall Street sube y el dólar baja; Trump firmará la ley contra el acceso de China a los chips (24 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-china-trade-truce-lends-044137650.html"
     },
     {
-     "t": "Reuters: las bolsas europeas cierran en su nivel más alto en cinco semanas en Nochebuena (24 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-gain-us-china-083239958.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (24 dic 2026, 11:17–11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 24 dic 2026, 11:59–15:34 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -60,14 +60,14 @@
    "en": "Energy and fuels",
    "pt": "Energia e combustíveis",
    "titular": {
-    "es": "El diésel baja 3.2% a 3.19 dólares por galón; el Brent pasa a terreno positivo",
-    "en": "Diesel falls 3.2% to $3.19 a gallon; Brent turns positive",
-    "pt": "O diesel cai 3,2% para 3,19 dólares por galão; o Brent passa para o positivo"
+    "es": "El diésel baja 3.8% a 3.17 dólares por galón; el petróleo, casi sin cambio",
+    "en": "Diesel falls 3.8% to $3.17 a gallon; oil almost unchanged",
+    "pt": "O diesel cai 3,8% para 3,17 dólares por galão; o petróleo quase estável"
    },
    "x": {
-    "es": "A las 11:27 CDMX el diésel en futuros bajaba 3.15% a 3.19 dólares por galón, su nivel más bajo de la semana, y el gas natural 1.79%, mientras el Brent subía 0.21% a 90.84 dólares y el WTI bajaba 0.16% a 81.16. Los inventarios de crudo de EE. UU. subieron 828,000 barriles, cuando se esperaba una baja, según Reuters.",
-    "en": "At 12:27 p.m. ET diesel futures were down 3.15% at $3.19 a gallon, their lowest of the week, and natural gas 1.79%, while Brent was up 0.21% at $90.84 and WTI down 0.16% at $81.16. US crude inventories rose 828,000 barrels, against an expected draw, according to Reuters.",
-    "pt": "Às 11h27 (Cidade do México) o diesel em futuros caía 3,15% para 3,19 dólares por galão, o nível mais baixo da semana, e o gás natural 1,79%, enquanto o Brent subia 0,21% para 90,84 dólares e o WTI caía 0,16% para 81,16. Os estoques de petróleo dos EUA subiram 828.000 barris, quando se esperava uma queda, segundo a Reuters."
+    "es": "El diésel en futuros terminó la sesión con −3.77% a 3.17 dólares por galón (12:44 CDMX), su nivel más bajo de la semana. El WTI bajó 0.44% a 80.93 dólares y el Brent subió 0.17% a 90.80. En el año, el Brent va por un alza de 48% y el WTI de 40%, según Reuters. Los contratos no operan mañana.",
+    "en": "Diesel futures ended the session −3.77% at $3.17 a gallon (1:44 p.m. ET), their lowest of the week. WTI fell 0.44% to $80.93 and Brent rose 0.17% to $90.80. For the year, Brent is on track to rise 48% and WTI 40%, according to Reuters. The contracts do not trade tomorrow.",
+    "pt": "O diesel em futuros terminou a sessão com −3,77% em 3,17 dólares por galão (12h44), o nível mais baixo da semana. O WTI caiu 0,44% para 80,93 dólares e o Brent subiu 0,17% para 90,80. No ano, o Brent caminha para uma alta de 48% e o WTI de 40%, segundo a Reuters. Os contratos não operam amanhã."
    },
    "scm": {
     "es": "Pide a tus transportistas que el recargo de combustible de enero refleje la baja del diésel de esta semana.",
@@ -80,7 +80,11 @@
      "u": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (24 dic 2026, 11:17–11:37 CDMX)",
+     "t": "Reuters: Wall Street sube y el dólar baja; Trump firmará la ley contra el acceso de China a los chips (24 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-china-trade-truce-lends-044137650.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 24 dic 2026, 11:59–15:34 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -118,31 +122,35 @@
   },
   {
    "id": "semis",
-   "dir": "mixed",
-   "calor": 2,
+   "dir": "down",
+   "calor": 3,
    "mx": false,
    "latam": false,
    "es": "Semiconductores y electrónica",
    "en": "Semiconductors and electronics",
    "pt": "Semicondutores e eletrônica",
    "titular": {
-    "es": "Nvidia sube 1.1% y AMD baja 0.6%; los chips, casi sin cambio",
-    "en": "Nvidia rises 1.1% and AMD falls 0.6%; chips almost unchanged",
-    "pt": "A Nvidia sobe 1,1% e a AMD cai 0,6%; os chips quase estáveis"
+    "es": "Trump firmará la ley de chips; Micron y AMD bajan más de 1%",
+    "en": "Trump will sign the chip law; Micron and AMD fall more than 1%",
+    "pt": "Trump vai sancionar a lei de chips; Micron e AMD caem mais de 1%"
    },
    "x": {
-    "es": "A las 11:37 CDMX el índice de semiconductores bajaba 0.20%: Nvidia ganaba 1.07%, mientras AMD perdía 0.56% y Micron 0.35%. Trump todavía no firma la ley que endurece los controles de exportación de chips a China.",
-    "en": "At 12:37 p.m. ET the semiconductor index was down 0.20%: Nvidia gained 1.07%, while AMD lost 0.56% and Micron 0.35%. Trump has not yet signed the bill tightening chip export controls on China.",
-    "pt": "Às 11h37 (Cidade do México) o índice de semicondutores caía 0,20%: a Nvidia ganhava 1,07%, enquanto a AMD perdia 0,56% e a Micron 0,35%. Trump ainda não sancionou a lei que endurece os controles de exportação de chips para a China."
+    "es": "Trump dijo a NBC News que firmará la ley que endurece el acceso de China a los chips avanzados de EE. UU., pese al riesgo de represalias, según Reuters. El índice de semiconductores cerró con −0.90%: Micron perdió 1.4% y AMD 1.3%, mientras Nvidia ganó 0.7%. Reuters informó que China evalúa nuevas restricciones a las tierras raras como respuesta.",
+    "en": "Trump told NBC News he will sign the law tightening China’s access to advanced US chips, despite the risk of retaliation, according to Reuters. The semiconductor index closed −0.90%: Micron lost 1.4% and AMD 1.3%, while Nvidia gained 0.7%. Reuters reported that China is weighing new rare-earth restrictions in response.",
+    "pt": "Trump disse à NBC News que vai sancionar a lei que endurece o acesso da China aos chips avançados dos EUA, apesar do risco de retaliação, segundo a Reuters. O índice de semicondutores fechou com −0,90%: a Micron perdeu 1,4% e a AMD 1,3%, enquanto a Nvidia ganhou 0,7%. A Reuters informou que a China avalia novas restrições às terras raras como resposta."
    },
    "scm": {
-    "es": "Mientras Trump decide, pide a tus proveedores de electrónica dos escenarios de entrega para el primer trimestre: con ley y sin ley.",
-    "en": "While Trump decides, ask your electronics suppliers for two first-quarter delivery scenarios: with and without the law.",
-    "pt": "Enquanto Trump decide, peça aos seus fornecedores de eletrônicos dois cenários de entrega para o primeiro trimestre: com e sem a lei."
+    "es": "Con la ley a punto de firmarse, mapea qué componentes de tu cadena dependen de chips avanzados o de tierras raras chinas y pide a tus proveedores su plan para enero.",
+    "en": "With the law about to be signed, map which components in your chain depend on advanced chips or Chinese rare earths and ask your suppliers for their January plan.",
+    "pt": "Com a lei prestes a ser sancionada, mapeie quais componentes da sua cadeia dependem de chips avançados ou de terras raras chinesas e peça aos seus fornecedores o plano para janeiro."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (24 dic 2026, 11:17–11:37 CDMX)",
+     "t": "Reuters: Wall Street sube y el dólar baja; Trump firmará la ley contra el acceso de China a los chips (24 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-china-trade-truce-lends-044137650.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 24 dic 2026, 11:59–15:34 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -157,14 +165,14 @@
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "El cobre sube 0.8% y la plata 2.3%; Grupo México baja 0.3%",
-    "en": "Copper rises 0.8% and silver 2.3%; Grupo México falls 0.3%",
-    "pt": "O cobre sobe 0,8% e a prata 2,3%; o Grupo México cai 0,3%"
+    "es": "El cobre cierra con +0.8% y la plata con +2.3%; Grupo México, sin cambio",
+    "en": "Copper closes +0.8% and silver +2.3%; Grupo México unchanged",
+    "pt": "O cobre fecha com +0,8% e a prata com +2,3%; o Grupo México estável"
    },
    "x": {
-    "es": "A las 11:27 CDMX el cobre subía 0.80% a 5.52 dólares por libra, la plata 2.26% y el oro 0.80% a 3,647.40 dólares. En la BMV, Grupo México bajaba 0.32% (11:17 CDMX).",
-    "en": "At 12:27 p.m. ET copper was up 0.80% at $5.52 per pound, silver 2.26% and gold 0.80% at $3,647.40. On the Mexican exchange, Grupo México was down 0.32% (12:17 p.m. ET).",
-    "pt": "Às 11h27 (Cidade do México) o cobre subia 0,80% para 5,52 dólares por libra, a prata 2,26% e o ouro 0,80% para 3.647,40 dólares. Na bolsa mexicana, o Grupo México caía 0,32% (11h17)."
+    "es": "El cobre terminó la sesión con +0.77% a 5.51 dólares por libra, la plata con +2.26% y el oro con +0.78% a 3,646.70 dólares (12:44 CDMX). En la BMV, Grupo México cerró casi sin cambio (−0.04%).",
+    "en": "Copper ended the session +0.77% at $5.51 per pound, silver +2.26% and gold +0.78% at $3,646.70 (1:44 p.m. ET). On the Mexican exchange, Grupo México closed almost unchanged (−0.04%).",
+    "pt": "O cobre terminou a sessão com +0,77% em 5,51 dólares por libra, a prata com +2,26% e o ouro com +0,78% em 3.646,70 dólares (12h44). Na bolsa mexicana, o Grupo México fechou quase estável (−0,04%)."
    },
    "scm": {
     "es": "El cobre sube por segundo día: cotiza ya el cable y los motores del primer trimestre.",
@@ -173,7 +181,7 @@
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (24 dic 2026, 11:17–11:37 CDMX)",
+     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 24 dic 2026, 11:59–15:34 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]

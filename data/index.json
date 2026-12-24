@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-24-cierre-global",
+   "fecha": "2026-12-24",
+   "momento": "cierre",
+   "mercado": "global",
+   "titular_es": "Trump dice que firmará la ley de controles a los chips; Wall Street cierra con alzas en Nochebuena y suma su segunda semana positiva",
+   "titular_en": "Trump says he will sign the chip-control law; Wall Street closes higher on Christmas Eve and posts a second weekly gain",
+   "titular_pt": "Trump diz que vai sancionar a lei de controles de chips; Wall Street fecha em alta na véspera de Natal e soma a segunda semana positiva"
+  },
+  {
+   "id": "2026-12-24-cierre-latam",
+   "fecha": "2026-12-24",
+   "momento": "cierre",
+   "mercado": "latam",
+   "titular_es": "El TSX cierra con +0.5% y el peso colombiano gana 0.9%; Brasil no operó por Nochebuena",
+   "titular_en": "The TSX closes +0.5% and the Colombian peso gains 0.9%; Brazil was closed for Christmas Eve",
+   "titular_pt": "O TSX fecha com +0,5% e o peso colombiano ganha 0,9%; o Brasil não operou pela véspera de Natal"
+  },
+  {
+   "id": "2026-12-24-cierre-mexico",
+   "fecha": "2026-12-24",
+   "momento": "cierre",
+   "mercado": "mexico",
+   "titular_es": "El IPC cierra casi sin cambio en una sesión corta de Nochebuena; el peso termina en 19.84 por dólar",
+   "titular_en": "The IPC closes almost unchanged in a short Christmas Eve session; the peso ends at 19.84 per dollar",
+   "titular_pt": "O IPC fecha quase estável em uma sessão curta de véspera de Natal; o peso termina em 19,84 por dólar"
+  },
+  {
    "id": "2026-12-24-mediodia-global",
    "fecha": "2026-12-24",
    "momento": "mediodia",
@@ -782,33 +809,6 @@
    "titular_es": "El peso en 19.95 en la víspera de la decisión de Banxico",
    "titular_en": "The peso at 19.95 on the eve of Banxico's decision",
    "titular_pt": "O peso em 19,95 na véspera da decisão do Banxico"
-  },
-  {
-   "id": "2026-12-16-cierre-global",
-   "fecha": "2026-12-16",
-   "momento": "cierre",
-   "mercado": "global",
-   "titular_es": "Los chips suben 6% y el S&P 500 cierra con +1.2%; el petróleo gana 3% por inventarios más bajos y ataques a petroleros",
-   "titular_en": "Chips rise 6% and the S&P 500 closes +1.2%; oil gains 3% on lower inventories and tanker attacks",
-   "titular_pt": "Os chips sobem 6% e o S&P 500 fecha com +1,2%; o petróleo ganha 3% com estoques menores e ataques a petroleiros"
-  },
-  {
-   "id": "2026-12-16-cierre-latam",
-   "fecha": "2026-12-16",
-   "momento": "cierre",
-   "mercado": "latam",
-   "titular_es": "El peso chileno pierde 1.4% con la caída de la plata; el Ibovespa sube 0.7% y el TSX baja",
-   "titular_en": "The Chilean peso loses 1.4% as silver falls; the Ibovespa rises 0.7% and the TSX falls",
-   "titular_pt": "O peso chileno perde 1,4% com a queda da prata; o Ibovespa sobe 0,7% e o TSX cai"
-  },
-  {
-   "id": "2026-12-16-cierre-mexico",
-   "fecha": "2026-12-16",
-   "momento": "cierre",
-   "mercado": "mexico",
-   "titular_es": "El peso cierra en 19.99 y el IPC cae 1.4%; Banxico fija el FIX en 19.9660 un día antes de su decisión",
-   "titular_en": "The peso closes at 19.99 and the IPC falls 1.4%; Banxico sets the FIX at 19.9660 a day before its decision",
-   "titular_pt": "O peso fecha em 19,99 e o IPC cai 1,4%; o Banxico fixa o FIX em 19,9660 um dia antes da decisão"
   }
  ]
 }
