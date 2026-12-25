@@ -200,9 +200,22 @@
     var wrap = el('div', 'nx-sharewrap'); wrap.appendChild(row); wrap.appendChild(p);
     return wrap;
   }
+  /* Aviso de feriado (data/aviso.json): se ve desde 'desde' hasta el día anterior a 'hasta' (reapertura, AAAA-MM-DD, hora CDMX)
+     y se oculta solo en cuanto el portal publica un brief de la fecha de reapertura. */
+  function avisoBox() {
+    var A = state.aviso; if (!A || !A.hasta || !A.es) return null;
+    var hoy = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Mexico_City' });
+    var upd = state.latest && state.latest.actualizado ? new Date(state.latest.actualizado).toLocaleDateString('en-CA', { timeZone: 'America/Mexico_City' }) : '';
+    if ((A.desde && hoy < A.desde) || hoy >= A.hasta || upd >= A.hasta) return null;
+    var L = pick(A), d = el('div', 'nx-aviso'); d.setAttribute('role', 'status');
+    if (L.titulo) d.appendChild(el('b', null, L.titulo));
+    d.appendChild(el('p', null, L.texto || ''));
+    return d;
+  }
   function renderBrief() {
     var box = document.getElementById('nx-brief'); if (!box || !state.latest) return;
     box.replaceChildren();
+    var av = avisoBox(); if (av) box.appendChild(av);
     var b = state.latest.briefs && state.latest.briefs[state.tab]; if (!b) return;
     var L = pick(b);
     if (window.NXArt) {
@@ -855,8 +868,9 @@
       fetchJSON('world-110m.json', true).catch(function () { return null; }),
       fetchJSON('heatmaps.json').catch(function () { return null; }),
       fetchJSON('tendencias.json').catch(function () { return null; }),
-      fetchJSON('redes.json').catch(function () { return null; })
-    ]).then(function (res) { state.latest = res[0]; state.index = res[1]; state.series = res[2]; state.world = res[3]; state.heat = res[4]; state.trends = res[5]; state.redes = res[6]; renderAll(); })
+      fetchJSON('redes.json').catch(function () { return null; }),
+      fetchJSON('aviso.json').catch(function () { return null; })
+    ]).then(function (res) { state.latest = res[0]; state.index = res[1]; state.series = res[2]; state.world = res[3]; state.heat = res[4]; state.trends = res[5]; state.redes = res[6]; state.aviso = res[7]; renderAll(); })
       .catch(function () { var b = document.getElementById('nx-brief'); if (b) b.textContent = t('err'); });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
