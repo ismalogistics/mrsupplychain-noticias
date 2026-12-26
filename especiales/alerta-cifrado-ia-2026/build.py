@@ -423,13 +423,13 @@ def pagina():
   <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/app/sello-180.png">
   <meta name="apple-mobile-web-app-title" content="Mr. Supply Chain México">
-  <link rel="stylesheet" href="../../news.css?v=32">
+  <link rel="stylesheet" href="../../news.css?v=33">
   <script src="../../fiestas.js?v=4"></script>
   <script src="/assets/app-nav.js?v=1" defer></script>
   <style>{CSS}</style>
   <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
   <script src="../../static.js?v=4" defer></script>
-  <script src="../../ui.js?v=3" defer></script>
+  <script src="../../ui.js?v=4" defer></script>
 </head>
 <body class="nx-static ex-page">
   <div class="nx-util"><div class="nx-wrap nx-utilin"><a class="nx-back" href="../../"><span data-lang="es">← Portada de Noticias</span><span data-lang="en">← News front page</span><span data-lang="pt">← Capa de Notícias</span></a><span></span>

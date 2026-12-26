@@ -19,7 +19,7 @@
 
     var home = /\/noticias\/?$/.test(location.pathname.replace(/index\.html$/, '')) || !!document.getElementById('portada');
     var brand = el('a', 'nx-barbrand'); brand.href = home ? '#' : (document.querySelector('.nx-name[href]') ? document.querySelector('.nx-name[href]').getAttribute('href') : '/noticias/');
-    brand.innerHTML = 'MSC <span>México</span><i>·</i>';
+    brand.setAttribute('aria-label', 'Mr. Supply Chain México · ' + txt('Noticias', 'News', 'Notícias'));
     brand.appendChild(trilingual('Noticias', 'News', 'Notícias'));
     if (home) brand.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
     wrap.appendChild(brand);
