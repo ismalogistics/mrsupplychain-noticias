@@ -1,9 +1,9 @@
 /* Mr. Supply Chain México · service worker (alcance: todo el sitio).
    Páginas y datos: primero la red (siempre lo más reciente); si no hay señal, la última copia guardada.
-   Estilos, scripts e imágenes: copia guardada y se actualiza en segundo plano. */
-const V = 'msc-v1';
+   Estilos, scripts e imágenes: copia guardada y se actualiza en segundo plano (revalidando contra el servidor aunque el navegador los tenga como immutable). */
+const V = 'msc-v3';
 const OFFLINE = '/noticias/app/offline.html';
-const PRE = [OFFLINE, '/noticias/app/icon-192.png'];
+const PRE = [OFFLINE, '/assets/app/sello-192.png'];
 const MAX_PAGES = 60;
 
 self.addEventListener('install', e => {
@@ -33,7 +33,7 @@ async function networkFirst(req, name, fallback) {
 async function staleWhileRevalidate(req) {
   const c = await caches.open(V + '-static');
   const hit = await c.match(req);
-  const net = fetch(req).then(r => { if (r && r.ok && r.type === 'basic') c.put(req, r.clone()); return r; }).catch(() => hit);
+  const net = fetch(req, { cache: 'no-cache' }).then(r => { if (r && r.ok && r.type === 'basic') c.put(req, r.clone()); return r; }).catch(() => hit);
   return hit || net;
 }
 

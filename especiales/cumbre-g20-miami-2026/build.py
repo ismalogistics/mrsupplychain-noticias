@@ -475,8 +475,9 @@ def pagina():
   <meta name="twitter:image" content="{URL}og.png?v=3">
   <link rel="manifest" href="/manifest.webmanifest">
   <meta name="theme-color" content="#163e86">
-  <link rel="apple-touch-icon" href="/noticias/app/apple-touch-icon.png">
-  <meta name="apple-mobile-web-app-title" content="MSC México">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/app/sello-180.png">
+  <meta name="apple-mobile-web-app-title" content="Mr. Supply Chain México">
   <link rel="stylesheet" href="../../news.css?v=28">
   <script src="../../fiestas.js?v=3"></script>
   <style>{CSS}</style>
