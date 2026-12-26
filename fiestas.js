@@ -191,7 +191,7 @@
       txt: function (h) { return h.d === 24
         ? [T('¡Feliz Nochebuena!', 'Merry Christmas Eve!', 'Feliz véspera de Natal!'), T('Gracias a quienes hoy siguen en ruta para completar la última entrega.', 'Thank you to those still on the road today, completing the last delivery.', 'Obrigado a quem ainda está na estrada hoje para concluir a última entrega.')]
         : h.d === 25
-          ? [T('¡Feliz Navidad!', 'Merry Christmas!', 'Feliz Natal!'), T('Que hoy lo más importante ya esté en casa.', 'May what matters most already be home today.', 'Que hoje o mais importante já esteja em casa.')]
+          ? [T('¡Feliz Navidad!', 'Merry Christmas!', 'Feliz Natal!'), T('Que pases un gran día con los tuyos.', 'Have a wonderful day with your loved ones.', 'Tenha um ótimo dia com quem você ama.')]
           : [T('¡Felices fiestas!', 'Happy holidays!', 'Boas festas!'), T('Gracias por leernos durante la temporada más intensa del año.', 'Thank you for reading us through the busiest season of the year.', 'Obrigado por nos ler na temporada mais intensa do ano.')]; } },
     ortodoxa: { n: T('la Navidad ortodoxa', 'Orthodox Christmas', 'o Natal ortodoxo'), cuando: function (h) { return entre(h, 1, 7, 1, 7); }, nieve: true,
       v: { osc: '#14294a', main: '#2a5a8f', oro: '#e6b84a', tinta: '#f5f9fc', mar: '#86aec4' }, g: 'luces', gk: ['#f2c14e', '#8fc1e6', '#ffffff', '#3d7fd0'],

@@ -273,8 +273,8 @@ def pagina_brief(b, prev_b, next_b):
   <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/app/sello-180.png">
   <meta name="apple-mobile-web-app-title" content="Mr. Supply Chain México">
-  <link rel="stylesheet" href="../../news.css?v=28">
-  <script src="../../fiestas.js?v=3"></script>
+  <link rel="stylesheet" href="../../news.css?v=32">
+  <script src="../../fiestas.js?v=4"></script>
   <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
   <script src="../../art.js?v=4" defer></script>
   <script src="../../static.js?v=4" defer></script>
@@ -356,8 +356,8 @@ def pagina_archivo(lista):
   <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/app/sello-180.png">
   <meta name="apple-mobile-web-app-title" content="Mr. Supply Chain México">
-  <link rel="stylesheet" href="../news.css?v=28">
-  <script src="../fiestas.js?v=3"></script>
+  <link rel="stylesheet" href="../news.css?v=32">
+  <script src="../fiestas.js?v=4"></script>
   <script src="../static.js?v=4" defer></script>
   <script src="../ui.js?v=3" defer></script>
 </head>
