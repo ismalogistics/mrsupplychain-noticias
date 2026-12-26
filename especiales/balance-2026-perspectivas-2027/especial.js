@@ -34,7 +34,9 @@ const T=[
 ['11 dic','geo','Tras llamadas de Trump con Putin y Zelenski, Rusia y Ucrania pactan treguas de 48 horas para Año Nuevo y la Navidad ortodoxa; el 14 de diciembre se suma la del 24 al 26.'],
 ['15 dic','geo','En el G20 de Miami, Trump y Xi cenan sin anunciar la prórroga de la tregua.'],
 ['15 dic','geo','Rusia y Ucrania inician un canje masivo de prisioneros: regresan más de mil soldados ucranianos en dos días.'],
-['17 dic','fin','Banxico mantiene su tasa en 6.25%; el índice de Drewry sube a 4,609 dólares, e Irán ataca al menos ocho buques petroleros en 24 horas.']
+['17 dic','fin','Banxico mantiene su tasa en 6.25%; el índice de Drewry sube a 4,609 dólares, e Irán ataca al menos ocho buques petroleros en 24 horas.'],
+['23 dic','com','Estados Unidos y China prorrogan seis meses su tregua comercial, hasta el 10 de julio de 2027; Pekín lo confirma al día siguiente.'],
+['23 dic','fin','México: el INEGI reporta exportaciones récord para un noviembre (81,321 millones de dólares, 44.3% más que un año antes) y una inflación de 4.68% anual en la primera quincena de diciembre.']
 ];
 const K=[
 ['Brent, máximo del año (futuros)','~126 USD','▲ por barril, 30 de abril: el doble que antes de la guerra','up'],
@@ -79,7 +81,7 @@ const bdraw=()=>{const w=bsv.clientWidth||700,h=380,l=44,r=16,t=40,b=36,mn=50,mx
 if(bsv){const bro=new ResizeObserver(bdraw);bro.observe(bsv);bdraw();}
 const CE=[['Venezuela',6.5,6.5],['Panamá',4.5,4.5],['Paraguay',4.5,4.0],['Perú',3.0,3.3],['Argentina',1.2,2.6],['Ecuador',2.6,2.4],['México',1.9,2.3],['Colombia',2.1,2.0],['Brasil',2.0,1.9],['Bolivia',0.2,0.6],['Región',1.9,2.4]];
 document.getElementById('cepal').innerHTML=CE.map(([n,a,b])=>`<div class="gb"><span style="${n=='Región'||n=='México'?'font-weight:700':''}">${n}</span><div class="tr"><i style="width:${a/6.5*100}%;background:var(--bar2)"></i><i style="width:${b/6.5*100}%;background:var(--g)"></i></div><em>${a.toFixed(1)}<br>${b.toFixed(1)}</em></div>`).join('');
-const MK=[['Exportaciones ene–oct','713,203 mdd','▲ +30.3% anual','dn'],['Balanza comercial ene–oct','+9,552 mdd','▲ de déficit a superávit','dn'],['PIB, jul–sep','+3.3%','▲ mejor tasa en tres años','dn'],['IED ene–sep','43,090 mdd','▼ inversión nueva −42%','up'],['Inflación de noviembre','3.88%','▲ cuatro meses al alza','up'],['Tasa de Banxico','6.25%','▼ −75 pb en el año','dn'],['Peso por dólar','~20.0','▲ desde 18.0','up'],['Crecimiento 2026 · 2027','1.9% · 2.3%','CEPAL','ne']];
+const MK=[['Exportaciones ene–nov','794,524 mdd','▲ +31.6% anual','dn'],['Balanza comercial ene–nov','+10,810 mdd','▲ de déficit a superávit','dn'],['PIB, jul–sep','+3.3%','▲ mejor tasa en tres años','dn'],['IED ene–sep','43,090 mdd','▼ inversión nueva −42%','up'],['Inflación, 1.ª quincena de diciembre','4.68%','▲ desde 3.88% en noviembre','up'],['Tasa de Banxico','6.25%','▼ −75 pb en el año','dn'],['Peso por dólar','~20.0','▲ desde 18.0','up'],['Crecimiento 2026 · 2027','1.9% · 2.3%','CEPAL','ne']];
 document.getElementById('mxk').innerHTML=MK.map(([l,v,d,c])=>`<div class="tile"><div class="l">${l}</div><b>${v}</b><div class="d ${c}">${d}</div></div>`).join('');
 
 document.getElementById('tl').innerHTML=T.map(([d,k,t])=>`<li data-k="${k}" style="--c:${C[k]}"><time>${d}</time><div><span>${N[k]}</span><p>${t}</p></div></li>`).join('');
