@@ -1,7 +1,7 @@
 """Genera las páginas estáticas del portal para buscadores y redes sociales.
 
 - brief/<id>/index.html : una página por brief (NewsArticle, Open Graph, trilingüe ES/EN/PT; si falta 'pt' usa 'es').
-- brief/<id>/og.png     : imagen para compartir (1200x630).
+- brief/<id>/og.jpg     : imagen para compartir (1200x630).
 - archivo/index.html    : archivo navegable de todos los briefs.
 - feed.xml              : RSS 2.0 con los últimos briefs.
 - sitemap.xml           : sitemap del portal con etiquetas de Google News para lo reciente.
@@ -83,67 +83,48 @@ def cargar_briefs():
 
 
 def og_png(b, path):
+    """Imagen para compartir (1200x630): sello, titular sobre azul marino e ilustración del horario y la región."""
     try:
         from PIL import Image, ImageDraw, ImageFont
     except Exception:
         return False
-    W, H = 1200, 630
-    img = Image.new('RGB', (W, H), '#faf9f6')
-    TOP = 0
-    try:  # portada ilustrada del horario y la región, arriba
+    W, H, RES = 1200, 630, os.path.join(ROOT, 'scripts', 'og')
+    img = Image.new('RGB', (W, H), '#0d1f45')
+    try:
         cv = Image.open(os.path.join(ROOT, 'img', 'portadas', f"{b['momento']}-{b['mercado']}.webp")).convert('RGB')
-        cv = cv.resize((W, round(cv.size[1] * W / cv.size[0])), Image.LANCZOS)
-        TOP = 262
-        off = round((cv.size[1] - TOP) * .42)
-        img.paste(cv.crop((0, off, W, off + TOP)), (0, 0))
+        k = max(760 / cv.size[0], H / cv.size[1])
+        cv = cv.resize((round(cv.size[0] * k), round(cv.size[1] * k)), Image.LANCZOS)
+        x, y = round((cv.size[0] - 760) * .6), round((cv.size[1] - H) * .5)
+        img.paste(cv.crop((x, y, x + 760, y + H)), (W - 760, 0))
     except Exception as exc:
         print('og sin portada', exc, file=sys.stderr)
+    base = Image.open(os.path.join(RES, 'base.png')).convert('RGBA')
+    img.paste(base, (0, 0), base)
     d = ImageDraw.Draw(img)
-    fdir = '/usr/share/fonts/truetype/dejavu/'
-
-    def font(name, size):
-        try:
-            return ImageFont.truetype(fdir + name, size)
-        except Exception:
-            return ImageFont.load_default()
-
-    accent = {'global': '#1e4f9c', 'latam': '#1f8a5b', 'mexico': '#a83246'}.get(b['mercado'], '#1e4f9c')
-    d.rectangle([0, TOP, W, TOP + 10], fill=accent)
-    if not TOP:
-        d.text((64, 52), 'Mr. Supply Chain® México', font=font('DejaVuSerif-Bold.ttf', 34), fill='#15171b')
-    tag = ' NOTICIAS '
-    tf = font('DejaVuSans-Bold.ttf', 22)
-    tw = d.textlength(tag, font=tf)
-    d.rectangle([W - 64 - tw - 8, TOP + (30 if TOP else 54), W - 64, TOP + (66 if TOP else 90)], fill=accent)
-    d.text((W - 64 - tw - 4, TOP + (34 if TOP else 58)), tag, font=tf, fill='#ffffff')
-    kicker = f"{MOM['es'][b['momento']].upper()} · {MKT['es'][b['mercado']].upper()} · {fecha_es(b['fecha'])}"
-    d.text((64, TOP + 34 if TOP else 140), kicker, font=font('DejaVuSans-Bold.ttf', 24), fill=accent)
-    # Titular con ajuste de línea
-    t = b['es']['titular']
-    size = 50 if TOP else 58
-    while size > 30:
-        f = font('DejaVuSerif-Bold.ttf', size)
+    t, size = b['es']['titular'], 60
+    while True:
+        f = ImageFont.truetype(os.path.join(RES, 'NotoSerif-SemiBold.ttf'), size)
         lines, line = [], ''
         for w in t.split():
             test = (line + ' ' + w).strip()
-            if d.textlength(test, font=f) <= W - 128:
+            if d.textlength(test, font=f) <= 700 or not line:
                 line = test
             else:
                 lines.append(line)
                 line = w
         lines.append(line)
-        if len(lines) * size * 1.18 <= (186 if TOP else 300):
+        if size <= 32 or (len(lines) <= 5 and len(lines) * size * 1.16 <= 285):
             break
-        size -= 4
-    y = TOP + 80 if TOP else 190
+        size -= 2
+    paso = round(size * 1.16)
+    y = 158 + (372 - (46 + len(lines) * paso)) // 2
+    ceja = f"Noticias   {MOM['es'][b['momento']]} {MKT['es'][b['mercado']]}   {fecha_es(b['fecha'])}"
+    d.text((56, y), ceja, font=ImageFont.truetype(os.path.join(RES, 'Inter-Bold.ttf'), 25), fill='#f0c45c')
+    y += 46
     for ln in lines:
-        d.text((64, y), ln, font=f, fill='#15171b')
-        y += int(size * 1.18)
-    d.line([64, H - 92, W - 64, H - 92], fill='#e3e0d8', width=2)
-    d.text((64, H - 70), 'Mr. Supply Chain® México' if TOP else 'Mercados leídos para supply chain', font=font('DejaVuSans.ttf', 24), fill='#6a6f77')
-    d.text((W - 64 - d.textlength('mrsupplychain.ai/noticias', font=font('DejaVuSans-Bold.ttf', 24)), H - 70),
-           'mrsupplychain.ai/noticias', font=font('DejaVuSans-Bold.ttf', 24), fill=accent)
-    img.quantize(256, dither=Image.Dither.FLOYDSTEINBERG).save(path, 'PNG', optimize=True)
+        d.text((56, y), ln, font=f, fill='#ffffff')
+        y += paso
+    img.save(path, 'JPEG', quality=82, optimize=True, progressive=True)
     return True
 
 
@@ -225,7 +206,7 @@ def pagina_brief(b, prev_b, next_b):
         '@context': 'https://schema.org', '@type': 'NewsArticle', 'headline': es['titular'][:110],
         'alternativeHeadline': en['titular'][:110], 'description': desc, 'inLanguage': ['es-MX', 'en-US', 'pt-BR'],
         'datePublished': pub.isoformat(), 'dateModified': pub.isoformat(), 'url': url, 'mainEntityOfPage': url,
-        'image': [url + 'og.png'], 'articleSection': f"{MOM['es'][b['momento']]} · {MKT['es'][b['mercado']]}",
+        'image': [url + 'og.jpg'], 'articleSection': f"{MOM['es'][b['momento']]} · {MKT['es'][b['mercado']]}",
         'author': {'@type': 'Organization', 'name': f'Mesa de mercados {MARCA}', 'url': SITE},
         'publisher': {'@type': 'Organization', 'name': MARCA, 'url': 'https://mrsupplychain.ai/'},
         'isPartOf': {'@type': 'CollectionPage', '@id': SITE + '#page'},
@@ -256,7 +237,7 @@ def pagina_brief(b, prev_b, next_b):
   <meta property="og:title" content="{E(es['titular'])}">
   <meta property="og:description" content="{E(desc)}">
   <meta property="og:url" content="{url}">
-  <meta property="og:image" content="{url}og.png">
+  <meta property="og:image" content="{url}og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="es_MX">
@@ -267,7 +248,7 @@ def pagina_brief(b, prev_b, next_b):
   <meta name="twitter:site" content="@MrSupplyChainX">
   <meta name="twitter:title" content="{E(es['titular'])}">
   <meta name="twitter:description" content="{E(desc)}">
-  <meta name="twitter:image" content="{url}og.png">
+  <meta name="twitter:image" content="{url}og.jpg">
   <link rel="manifest" href="/manifest.webmanifest">
   <meta name="theme-color" content="#163e86">
   <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
@@ -348,7 +329,7 @@ def pagina_archivo(lista):
   <meta property="og:type" content="website">
   <meta property="og:title" content="Archivo de briefs · Noticias {E(MARCA)}">
   <meta property="og:url" content="{SITE}archivo/">
-  <meta property="og:image" content="{SITE}og.png">
+  <meta property="og:image" content="{SITE}og.png?v=2">
   <meta property="og:locale" content="es_MX">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="pt_BR">
@@ -393,7 +374,7 @@ def feed(lista, ahora):
     <pubDate>{format_datetime(iso_pub(b))}</pubDate>
     <category>{MOM["es"][b["momento"]]} · {MKT["es"][b["mercado"]]}</category>
     <description>{E(desc)}</description>
-    <enclosure url="{url}og.png" type="image/png" length="0"/>
+    <enclosure url="{url}og.jpg" type="image/jpeg" length="0"/>
   </item>''')
     return f'''<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
@@ -440,7 +421,7 @@ def main():
         next_b = lista[i - 1] if i > 0 else None
         with open(os.path.join(d, 'index.html'), 'w', encoding='utf-8') as fh:
             fh.write(pagina_brief(b, prev_b, next_b))
-        png = os.path.join(d, 'og.png')
+        png = os.path.join(d, 'og.jpg')
         if not os.path.exists(png):
             og_png(b, png)
     os.makedirs(os.path.join(ROOT, 'archivo'), exist_ok=True)
