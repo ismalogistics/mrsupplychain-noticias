@@ -275,6 +275,7 @@ def pagina_brief(b, prev_b, next_b):
   <meta name="apple-mobile-web-app-title" content="Mr. Supply Chain México">
   <link rel="stylesheet" href="../../news.css?v=32">
   <script src="../../fiestas.js?v=4"></script>
+  <script src="/assets/app-nav.js?v=1" defer></script>
   <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
   <script src="../../art.js?v=4" defer></script>
   <script src="../../static.js?v=4" defer></script>
@@ -358,6 +359,7 @@ def pagina_archivo(lista):
   <meta name="apple-mobile-web-app-title" content="Mr. Supply Chain México">
   <link rel="stylesheet" href="../news.css?v=32">
   <script src="../fiestas.js?v=4"></script>
+  <script src="/assets/app-nav.js?v=1" defer></script>
   <script src="../static.js?v=4" defer></script>
   <script src="../ui.js?v=3" defer></script>
 </head>

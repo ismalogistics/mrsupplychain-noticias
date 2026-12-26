@@ -480,6 +480,7 @@ def pagina():
   <meta name="apple-mobile-web-app-title" content="Mr. Supply Chain México">
   <link rel="stylesheet" href="../../news.css?v=32">
   <script src="../../fiestas.js?v=4"></script>
+  <script src="/assets/app-nav.js?v=1" defer></script>
   <style>{CSS}</style>
   <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
   <script src="../../static.js?v=4" defer></script>
