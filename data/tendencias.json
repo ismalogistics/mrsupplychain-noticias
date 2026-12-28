@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-28T18:15:56Z",
+ "actualizado": "2026-12-28T21:36:18Z",
  "fecha": "2026-12-28",
  "titular": {
-  "es": "Mediodía: Cuba y las rutas del Caribe, el gas natural cae 11.9% y los chips siguen a la baja",
-  "en": "Midday: Cuba and Caribbean shipping lanes, natural gas falls 11.9% and chips stay lower",
-  "pt": "Meio-dia: Cuba e as rotas do Caribe, o gás natural cai 11,9% e os chips seguem em queda"
+  "es": "Cierre: los chips se recuperan, el gas natural cae 12.2% y la tensión en el Caribe pega a los cruceros",
+  "en": "Close: chips recover, natural gas falls 12.2% and Caribbean tension hits cruise lines",
+  "pt": "Fechamento: os chips se recuperam, o gás natural cai 12,2% e a tensão no Caribe atinge os cruzeiros"
  },
  "items": [
   {
    "id": "semis",
-   "dir": "down",
+   "dir": "up",
    "calor": 3,
    "mx": true,
    "latam": true,
@@ -17,14 +17,14 @@
    "en": "Semiconductors and electronics",
    "pt": "Semicondutores e eletrônica",
    "titular": {
-    "es": "Micron baja 2.6% y AMD 2.0% por la ley de chips; Lam Research sube 1.0%",
-    "en": "Micron falls 2.6% and AMD 2.0% on the chip bill; Lam Research rises 1.0%",
-    "pt": "A Micron cai 2,6% e a AMD 2,0% pela lei de chips; a Lam Research sobe 1,0%"
+    "es": "Los chips revierten pérdidas: el índice de semiconductores cierra con +0.8% y Lam Research con +3.8%",
+    "en": "Chips reverse losses: the semiconductor index closes +0.8% and Lam Research +3.8%",
+    "pt": "Os chips revertem as perdas: o índice de semicondutores fecha com +0,8% e a Lam Research com +3,8%"
    },
    "x": {
-    "es": "A las 12:12 CDMX Micron bajaba 2.61%, AMD 2.03% y Nvidia 1.09%, mientras Lam Research subía 0.95% y Applied Materials 0.41%; el índice de semiconductores bajaba 0.74%. La ley de controles a la exportación de chips entraría en vigor el 1 de enero sin la firma de Trump, según TIKR, y China y la Unión Europea advirtieron que habrá contramedidas, según AFP.",
-    "en": "At 1:12 p.m. ET Micron was down 2.61%, AMD 2.03% and Nvidia 1.09%, while Lam Research rose 0.95% and Applied Materials 0.41%; the semiconductor index was down 0.74%. The chip export-control law would take effect on January 1 without Trump’s signature, according to TIKR, and China and the European Union warned of countermeasures, according to AFP.",
-    "pt": "Às 12h12 (Cidade do México) a Micron caía 2,61%, a AMD 2,03% e a Nvidia 1,09%, enquanto a Lam Research subia 0,95% e a Applied Materials 0,41%; o índice de semicondutores caía 0,74%. A lei de controles de exportação de chips entraria em vigor em 1º de janeiro sem a sanção de Trump, segundo a TIKR, e a China e a União Europeia alertaram para contramedidas, segundo a AFP."
+    "es": "El índice de semiconductores cerró con +0.84% después de caer en la mañana por la ley de controles a la exportación de chips: Lam Research ganó 3.84%, Applied Materials 2.17% y AMD 0.63%, Nvidia quedó sin cambio y Micron perdió 1.81%. El índice acumula alrededor de 37% en el año, lejos del 106% que llegó a sumar a mediados de junio, según Reuters. La ley entraría en vigor el 1 de enero sin la firma de Trump, según TIKR.",
+    "en": "The semiconductor index closed +0.84% after falling in the morning on the chip export-control bill: Lam Research gained 3.84%, Applied Materials 2.17% and AMD 0.63%, Nvidia was unchanged and Micron lost 1.81%. The index is up about 37% for the year, far from the 106% it reached in mid-June, according to Reuters. The law would take effect on January 1 without Trump’s signature, according to TIKR.",
+    "pt": "O índice de semicondutores fechou com +0,84% depois de cair pela manhã pela lei de controles de exportação de chips: a Lam Research ganhou 3,84%, a Applied Materials 2,17% e a AMD 0,63%, a Nvidia ficou estável e a Micron perdeu 1,81%. O índice acumula cerca de 37% no ano, longe dos 106% que chegou a somar em meados de junho, segundo a Reuters. A lei entraria em vigor em 1º de janeiro sem a sanção de Trump, segundo a TIKR."
    },
    "scm": {
     "es": "Antes del 1 de enero, pide a tus proveedores de electrónica y servidores que confirmen por escrito qué pedidos del primer trimestre podrían verse afectados por la ley.",
@@ -33,15 +33,15 @@
    },
    "fuentes": [
     {
+     "t": "Reuters: el Nasdaq y el S&P 500 cierran a la baja por el ataque a Cuba (28 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+    },
+    {
      "t": "TIKR: Trump deja pasar la ley de chips sin firmarla; entraría en vigor el 1 de enero (28 dic 2026)",
      "u": "https://finance.yahoo.com/technology/articles/trump-lets-chip-bill-pass-103316355.html"
     },
     {
-     "t": "AFP: las bolsas bajan por los ataques de EE. UU. a Cuba y la ley de chips (28 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (28 dic 2026, 11:52–12:12 CDMX)",
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (cierre del 28 dic 2026, 14:59–15:33 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -95,14 +95,14 @@
    "en": "Energy and fuels",
    "pt": "Energia e combustíveis",
    "titular": {
-    "es": "El gas natural de EE. UU. cae 11.9% y el WTI baja a 79.74 dólares pese al ataque a Cuba",
-    "en": "US natural gas falls 11.9% and WTI drops to $79.74 despite the Cuba strike",
-    "pt": "O gás natural dos EUA cai 11,9% e o WTI cai para 79,74 dólares apesar do ataque a Cuba"
+    "es": "El gas natural de EE. UU. cae 12.2% a 2.74 dólares; el WTI cierra en 80.20",
+    "en": "US natural gas falls 12.2% to $2.74; WTI closes at $80.20",
+    "pt": "O gás natural dos EUA cai 12,2% para 2,74 dólares; o WTI fecha em 80,20"
    },
    "x": {
-    "es": "A las 12:02 CDMX el gas natural de EE. UU. bajaba 11.90% a 2.75 dólares por millón de BTU, el WTI 1.47% a 79.74 dólares y el Brent 0.85% a 90.03. Cuba no importa crudo desde marzo, según Kpler, e Irán rechazó negociar si no se levantan las sanciones; las reservas estratégicas de petróleo de EE. UU. están en su nivel más bajo desde 1982, según Reuters. El diésel en futuros estaba casi sin cambio en 3.17 dólares por galón.",
-    "en": "At 1:02 p.m. ET US natural gas was down 11.90% at $2.75 per million BTU, WTI 1.47% at $79.74 and Brent 0.85% at $90.03. Cuba has not imported crude since March, according to Kpler, and Iran refused to negotiate unless sanctions are lifted; the US Strategic Petroleum Reserve is at its lowest since 1982, according to Reuters. Diesel futures were almost unchanged at $3.17 a gallon.",
-    "pt": "Às 12h02 (Cidade do México) o gás natural dos EUA caía 11,90% para 2,75 dólares por milhão de BTU, o WTI 1,47% para 79,74 dólares e o Brent 0,85% para 90,03. Cuba não importa petróleo desde março, segundo a Kpler, e o Irã recusou negociar se as sanções não forem suspensas; a reserva estratégica de petróleo dos EUA está no nível mais baixo desde 1982, segundo a Reuters. O diesel em futuros estava quase estável em 3,17 dólares por galão."
+    "es": "El gas natural de EE. UU. bajó 12.22% a 2.74 dólares por millón de BTU. El WTI terminó con −0.90% en 80.20 dólares y el Brent con −0.43% en 90.41, pese al ataque a Cuba, que no importa crudo desde marzo, según Kpler. El diésel en futuros subió 0.39% a 3.18 dólares por galón. Las acciones de energía son las de mejor desempeño del año en el S&P 500, según Reuters.",
+    "en": "US natural gas fell 12.22% to $2.74 per million BTU. WTI ended −0.90% at $80.20 and Brent −0.43% at $90.41, despite the strike on Cuba, which has not imported crude since March, according to Kpler. Diesel futures rose 0.39% to $3.18 a gallon. Energy stocks are the S&P 500’s best performers of the year, according to Reuters.",
+    "pt": "O gás natural dos EUA caiu 12,22% para 2,74 dólares por milhão de BTU. O WTI terminou com −0,90% em 80,20 dólares e o Brent com −0,43% em 90,41, apesar do ataque a Cuba, que não importa petróleo desde março, segundo a Kpler. O diesel em futuros subiu 0,39% para 3,18 dólares por galão. As ações de energia são as de melhor desempenho do ano no S&P 500, segundo a Reuters."
    },
    "scm": {
     "es": "Si tu planta compra gas indexado a Henry Hub, aprovecha la baja para cotizar una cobertura de parte del consumo de enero y febrero.",
@@ -111,11 +111,15 @@
    },
    "fuentes": [
     {
+     "t": "Reuters: el Nasdaq y el S&P 500 cierran a la baja por el ataque a Cuba (28 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+    },
+    {
      "t": "Reuters: el petróleo baja más de un dólar pese al ataque de EE. UU. a Cuba; México, Brasil, China y Rusia lo condenan (28 dic 2026)",
      "u": "https://finance.yahoo.com/energy/articles/oil-falls-us-push-direct-022348252.html"
     },
     {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (28 dic 2026, 11:52–12:12 CDMX)",
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (cierre del 28 dic 2026, 14:59–15:33 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -157,7 +161,7 @@
   },
   {
    "id": "mineria",
-   "dir": "down",
+   "dir": "mixed",
    "calor": 2,
    "mx": true,
    "latam": true,
@@ -165,23 +169,27 @@
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "El cobre baja 1.1% y la plata 2.2%; Grupo México baja 0.7%",
-    "en": "Copper falls 1.1% and silver 2.2%; Grupo México falls 0.7%",
-    "pt": "O cobre cai 1,1% e a prata 2,2%; o Grupo México cai 0,7%"
+    "es": "El cobre cierra con −0.6%, pero Grupo México sube 1.5%; las acciones de tierras raras suben",
+    "en": "Copper closes −0.6%, but Grupo México rises 1.5%; rare-earth stocks rise",
+    "pt": "O cobre fecha com −0,6%, mas o Grupo México sobe 1,5%; as ações de terras raras sobem"
    },
    "x": {
-    "es": "A las 12:02 CDMX el cobre bajaba 1.08% a 5.45 dólares por libra, la plata 2.21% a 41.81 dólares y el oro 1.25% a 3,601.20 dólares, con el dólar al alza. En la BMV, Grupo México bajaba 0.72% (11:52 CDMX) y en Nueva York Vale perdía 0.62% (12:12 CDMX).",
-    "en": "At 1:02 p.m. ET copper was down 1.08% at $5.45 per pound, silver 2.21% at $41.81 and gold 1.25% at $3,601.20, with the dollar higher. On the Mexican exchange, Grupo México was down 0.72% (12:52 p.m. ET), and in New York Vale lost 0.62% (1:12 p.m. ET).",
-    "pt": "Às 12h02 (Cidade do México) o cobre caía 1,08% para 5,45 dólares por libra, a prata 2,21% para 41,81 dólares e o ouro 1,25% para 3.601,20 dólares, com o dólar em alta. Na bolsa mexicana, o Grupo México caía 0,72% (11h52) e em Nova York a Vale perdia 0,62% (12h12)."
+    "es": "El cobre cerró con −0.63% en 5.48 dólares por libra, la plata con −1.47% y el oro con −1.04% en 3,608.80 dólares. En la BMV, Grupo México ganó 1.45%. En EE. UU., Critical Metals y USA Rare Earth subieron porque China evalúa restringir sus exportaciones de tierras raras en respuesta a la ley de chips, según Reuters.",
+    "en": "Copper closed −0.63% at $5.48 per pound, silver −1.47% and gold −1.04% at $3,608.80. On the Mexican exchange, Grupo México gained 1.45%. In the US, Critical Metals and USA Rare Earth rose as China weighs restricting rare-earth exports in response to the chip law, according to Reuters.",
+    "pt": "O cobre fechou com −0,63% em 5,48 dólares por libra, a prata com −1,47% e o ouro com −1,04% em 3.608,80 dólares. Na bolsa mexicana, o Grupo México ganhou 1,45%. Nos EUA, Critical Metals e USA Rare Earth subiram porque a China avalia restringir suas exportações de terras raras em resposta à lei de chips, segundo a Reuters."
    },
    "scm": {
-    "es": "Con el cobre a la baja, cotiza hoy el cable, los motores y los componentes de cobre del primer trimestre.",
-    "en": "With copper lower, get quotes today for first-quarter cable, motors and copper components.",
-    "pt": "Com o cobre em queda, faça hoje as cotações de cabos, motores e componentes de cobre do primeiro trimestre."
+    "es": "Si usas imanes, motores o baterías con tierras raras de China, pide a tu proveedor su inventario disponible y una fuente alterna antes de enero.",
+    "en": "If you use magnets, motors or batteries with Chinese rare earths, ask your supplier for available inventory and an alternative source before January.",
+    "pt": "Se você usa ímãs, motores ou baterias com terras raras da China, peça ao seu fornecedor o estoque disponível e uma fonte alternativa antes de janeiro."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (28 dic 2026, 11:52–12:12 CDMX)",
+     "t": "Reuters: el Nasdaq y el S&P 500 cierran a la baja por el ataque a Cuba (28 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (cierre del 28 dic 2026, 14:59–15:33 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]

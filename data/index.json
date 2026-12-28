@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-28-cierre-global",
+   "fecha": "2026-12-28",
+   "momento": "cierre",
+   "mercado": "global",
+   "titular_es": "Wall Street cierra con bajas leves tras el ataque a Cuba; los chips se recuperan y el gas natural de EE. UU. cae 12.2%",
+   "titular_en": "Wall Street closes slightly lower after the Cuba strike; chips recover and US natural gas falls 12.2%",
+   "titular_pt": "Wall Street fecha com leves quedas após o ataque a Cuba; os chips se recuperam e o gás natural dos EUA cai 12,2%"
+  },
+  {
+   "id": "2026-12-28-cierre-latam",
+   "fecha": "2026-12-28",
+   "momento": "cierre",
+   "mercado": "latam",
+   "titular_es": "El Ibovespa cierra sin cambio y el peso colombiano pierde 0.9%; Brasil y México condenan el ataque a Cuba",
+   "titular_en": "The Ibovespa closes flat and the Colombian peso loses 0.9%; Brazil and Mexico condemn the strike on Cuba",
+   "titular_pt": "O Ibovespa fecha estável e o peso colombiano perde 0,9%; Brasil e México condenam o ataque a Cuba"
+  },
+  {
+   "id": "2026-12-28-cierre-mexico",
+   "fecha": "2026-12-28",
+   "momento": "cierre",
+   "mercado": "mexico",
+   "titular_es": "El IPC cierra con +0.47% en 71,155 puntos, impulsado por Banorte y Grupo México; el dólar termina en 19.89 pesos",
+   "titular_en": "The IPC closes +0.47% at 71,155 points, lifted by Banorte and Grupo México; the dollar ends at 19.89 pesos",
+   "titular_pt": "O IPC fecha com +0,47% em 71.155 pontos, impulsionado por Banorte e Grupo México; o dólar termina em 19,89 pesos"
+  },
+  {
    "id": "2026-12-28-mediodia-global",
    "fecha": "2026-12-28",
    "momento": "mediodia",
@@ -782,33 +809,6 @@
    "titular_es": "El peso en 19.95 en la noche, un día después de que Banxico mantuviera su tasa",
    "titular_en": "The peso at 19.95 overnight, a day after Banxico held its rate",
    "titular_pt": "O peso em 19,95 à noite, um dia depois de o Banxico manter os juros"
-  },
-  {
-   "id": "2026-12-17-cierre-global",
-   "fecha": "2026-12-17",
-   "momento": "cierre",
-   "mercado": "global",
-   "titular_es": "El Nasdaq sube 4.1% y los chips 8.7% con Nvidia; el petróleo cierra 4% arriba y Micron reporta ventas récord",
-   "titular_en": "The Nasdaq rises 4.1% and chips 8.7% led by Nvidia; oil settles 4% higher and Micron reports record sales",
-   "titular_pt": "O Nasdaq sobe 4,1% e os chips 8,7% com a Nvidia; o petróleo fecha 4% em alta e a Micron informa vendas recordes"
-  },
-  {
-   "id": "2026-12-17-cierre-latam",
-   "fecha": "2026-12-17",
-   "momento": "cierre",
-   "mercado": "latam",
-   "titular_es": "El real gana 1.7% y el Ibovespa sube 0.9%; el cobre sube 3.7% y el petróleo 4%",
-   "titular_en": "The real gains 1.7% and the Ibovespa rises 0.9%; copper rises 3.7% and oil 4%",
-   "titular_pt": "O real ganha 1,7% e o Ibovespa sobe 0,9%; o cobre sobe 3,7% e o petróleo 4%"
-  },
-  {
-   "id": "2026-12-17-cierre-mexico",
-   "fecha": "2026-12-17",
-   "momento": "cierre",
-   "mercado": "mexico",
-   "titular_es": "Banxico mantiene la tasa en 6.25% y prevé dejarla así por un tiempo prolongado; el IPC sube 1.1% y el peso cierra en 19.89",
-   "titular_en": "Banxico holds the rate at 6.25% and expects to keep it there for a prolonged period; the IPC rises 1.1% and the peso closes at 19.89",
-   "titular_pt": "O Banxico mantém a taxa em 6,25% e prevê deixá-la assim por um tempo prolongado; o IPC sobe 1,1% e o peso fecha em 19,89"
   }
  ]
 }

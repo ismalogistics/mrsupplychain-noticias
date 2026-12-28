@@ -1,83 +1,88 @@
 {
- "actualizado": "2026-12-28T18:15:56Z",
- "momento": "mediodia",
+ "actualizado": "2026-12-28T21:36:18Z",
+ "momento": "cierre",
  "briefs": {
   "global": {
-   "id": "2026-12-28-mediodia-global",
+   "id": "2026-12-28-cierre-global",
    "fecha": "2026-12-28",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "global",
-   "hora": "12:24 CDMX",
+   "hora": "15:45 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "Wall Street recorta pérdidas a mediodía y el Dow casi no cambia; Trump dice que \"no ha terminado\" con Cuba y el petróleo baja 1.5%",
+    "titular": "Wall Street cierra con bajas leves tras el ataque a Cuba; los chips se recuperan y el gas natural de EE. UU. cae 12.2%",
     "esencial": [
-     "A las 12:12 CDMX el Dow bajaba sólo 0.10%, el S&P 500 0.36% y el Nasdaq 0.71%; Micron perdía 2.6% y AMD 2.0%.",
-     "Trump dijo que \"no ha terminado\" con Cuba y justificó el ataque por la importancia de las rutas marítimas que rodean la isla; México, Brasil, China y Rusia lo condenaron, según Reuters.",
-     "Para supply chain: el WTI baja 1.47% a 79.74 dólares y el gas natural de EE. UU. 11.9%; Irán dijo que no negociará si no se levantan las sanciones, así que el riesgo en Ormuz sigue."
+     "El S&P 500 cerró con −0.16% en 7,418.97, el Nasdaq con −0.37% en 25,093.78 y el Dow con −0.11% en 50,482.30, según cifras preliminares de Reuters.",
+     "Los fabricantes de chips revirtieron sus pérdidas: el índice de semiconductores cerró con +0.84%, con Lam Research +3.8% y Applied Materials +2.2%, aunque Micron perdió 1.8%.",
+     "Para supply chain: el gas natural de EE. UU. bajó 12.2% a 2.74 dólares por millón de BTU y las navieras de cruceros cayeron por la tensión en el Caribe, según Reuters."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, Wall Street bajaba alrededor de 0.5% por los ataques de EE. UU. a Cuba y la ley de controles a los chips, y el déficit comercial de bienes de noviembre resultó de 162,700 millones de dólares, muy por encima de lo esperado."
+      "t": "Qué pasó",
+      "x": "El S&P 500 cerró con −0.16% en 7,418.97, el Nasdaq con −0.37% en 25,093.78 y el Dow con −0.11% en 50,482.30, según cifras preliminares de Reuters. El índice de semiconductores revirtió las pérdidas de la mañana y cerró con +0.84%: Lam Research ganó 3.84%, Applied Materials 2.17% y AMD 0.63%, Nvidia quedó sin cambio y Micron perdió 1.81%. El VIX subió 4.1% a 15.43. El WTI terminó con −0.90% en 80.20 dólares y el Brent con −0.43% en 90.41 (contrato de febrero)."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 12:12 CDMX el Dow bajaba 0.10% a 50,489.70, el S&P 500 0.36% a 7,404.27 y el Nasdaq 0.71% a 25,008.28, todos por arriba de sus niveles de la apertura. Micron perdía 2.61%, AMD 2.03%, Tesla 2.46% y Nvidia 1.09%, mientras Lam Research subía 0.95%; el índice de semiconductores bajaba 0.74%. El VIX subía 7.0% a 15.86. En Europa, el Euro Stoxx 50 cerró con +0.53% y el DAX con +0.57%."
+      "t": "Por qué",
+      "x": "Los ataques de EE. UU. contra instalaciones militares en La Habana aumentaron la incertidumbre geopolítica, y Trump dijo que \"no ha terminado\" con Cuba. La ley que restringe el acceso de China a chips avanzados, que Trump dejará pasar sin firmarla, pesó sobre la tecnología. Las navieras de cruceros Norwegian, Royal Caribbean y Carnival bajaron por la tensión en el Caribe, y las acciones de tierras raras subieron porque China evalúa restringir sus exportaciones, según Reuters. El volumen fue bajo, como es habitual entre Navidad y Año Nuevo."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "El petróleo dejó atrás el salto por el ataque a Cuba: el WTI bajaba 1.47% a 79.74 dólares y el Brent 0.85% a 90.03 (12:02 CDMX). Cuba no importa crudo desde marzo, según Kpler, e Irán rechazó negociar con EE. UU. si no se levantan las sanciones y el bloqueo naval. Las reservas estratégicas de petróleo de EE. UU. bajaron a 255.7 millones de barriles, su nivel más bajo desde 1982, según Reuters. Trump citó las rutas marítimas alrededor de Cuba, incluido el canal de Yucatán, que separa a Cuba de México, para justificar el ataque."
+      "t": "Qué se espera",
+      "x": "Mañana martes 29 rige en México el FIX de 19.8510. El miércoles 30, a las 13:00 CDMX, la Fed publica las minutas de su reunión de diciembre; el mercado ve 83% de probabilidad de un alza en enero, según Reuters. El viernes 1 de enero no operan los mercados de EE. UU. ni de México, y ese día entraría en vigor la ley de controles a los chips, según TIKR."
      }
     ],
-    "scm": "Si tus embarques usan el canal de Yucatán o el estrecho de Florida, pide a tu naviera o agente que te avise de cualquier cambio de ruta o recargo por riesgo; por ahora no hay reportes de afectaciones al tránsito."
+    "scm": "Con el gas natural de EE. UU. en 2.74 dólares por millón de BTU tras caer 12.2%, si tu planta compra gas indexado, cotiza mañana una cobertura de parte del consumo del primer trimestre."
    },
    "en": {
-    "titular": "Wall Street pares losses at midday and the Dow is almost flat; Trump says he is \"not finished\" with Cuba and oil falls 1.5%",
+    "titular": "Wall Street closes slightly lower after the Cuba strike; chips recover and US natural gas falls 12.2%",
     "esencial": [
-     "At 1:12 p.m. ET the Dow was down just 0.10%, the S&P 500 0.36% and the Nasdaq 0.71%; Micron lost 2.6% and AMD 2.0%.",
-     "Trump said he is \"not finished\" with Cuba and justified the strike by the importance of the shipping lanes around the island; Mexico, Brazil, China and Russia condemned it, according to Reuters.",
-     "For supply chain: WTI falls 1.47% to $79.74 and US natural gas 11.9%; Iran said it will not negotiate unless sanctions are lifted, so the risk in Hormuz remains."
+     "The S&P 500 closed −0.16% at 7,418.97, the Nasdaq −0.37% at 25,093.78 and the Dow −0.11% at 50,482.30, according to preliminary Reuters figures.",
+     "Chipmakers reversed their losses: the semiconductor index closed +0.84%, with Lam Research +3.8% and Applied Materials +2.2%, although Micron lost 1.8%.",
+     "For supply chain: US natural gas fell 12.2% to $2.74 per million BTU, and cruise lines fell on tension in the Caribbean, according to Reuters."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, Wall Street was down about 0.5% on the US strikes on Cuba and the chip export-control bill, and the November goods trade deficit came in at $162.7 billion, far above expectations."
+      "t": "What happened",
+      "x": "The S&P 500 closed −0.16% at 7,418.97, the Nasdaq −0.37% at 25,093.78 and the Dow −0.11% at 50,482.30, according to preliminary Reuters figures. The semiconductor index reversed its morning losses and closed +0.84%: Lam Research gained 3.84%, Applied Materials 2.17% and AMD 0.63%, Nvidia was unchanged and Micron lost 1.81%. The VIX rose 4.1% to 15.43. WTI ended −0.90% at $80.20 and Brent −0.43% at $90.41 (February contract)."
      },
      {
-      "t": "How it is going",
-      "x": "At 1:12 p.m. ET the Dow was down 0.10% at 50,489.70, the S&P 500 0.36% at 7,404.27 and the Nasdaq 0.71% at 25,008.28, all above their opening levels. Micron lost 2.61%, AMD 2.03%, Tesla 2.46% and Nvidia 1.09%, while Lam Research rose 0.95%; the semiconductor index was down 0.74%. The VIX rose 7.0% to 15.86. In Europe, the Euro Stoxx 50 closed +0.53% and the DAX +0.57%."
+      "t": "Why",
+      "x": "The US strikes on military facilities in Havana raised geopolitical uncertainty, and Trump said he is \"not finished\" with Cuba. The bill restricting China’s access to advanced chips, which Trump will let pass without signing, weighed on tech. Cruise operators Norwegian, Royal Caribbean and Carnival fell on tension in the Caribbean, and rare-earth stocks rose as China weighs export curbs, according to Reuters. Volume was light, as usual between Christmas and New Year’s."
      },
      {
-      "t": "What surprised",
-      "x": "Oil left behind its jump on the Cuba strike: WTI was down 1.47% at $79.74 and Brent 0.85% at $90.03 (1:02 p.m. ET). Cuba has not imported crude since March, according to Kpler, and Iran refused to negotiate with the US unless sanctions and the naval blockade are lifted. The US Strategic Petroleum Reserve fell to 255.7 million barrels, its lowest since 1982, according to Reuters. Trump cited the shipping lanes around Cuba, including the Yucatán Channel, which separates Cuba from Mexico, to justify the strike."
+      "t": "What to expect",
+      "x": "Tomorrow, Tuesday the 29th, the 19.8510 FIX applies in Mexico. On Wednesday the 30th, at 2:00 p.m. ET, the Fed releases the minutes of its December meeting; the market sees an 83% probability of a hike in January, according to Reuters. US and Mexican markets are closed on Friday, January 1, the day the chip export-control law would take effect, according to TIKR."
      }
     ],
-    "scm": "If your shipments use the Yucatán Channel or the Straits of Florida, ask your carrier or agent to alert you to any rerouting or risk surcharge; so far there are no reports of disruptions to traffic."
+    "scm": "With US natural gas at $2.74 per million BTU after a 12.2% drop, if your plant buys indexed gas, get a quote tomorrow for hedging part of first-quarter consumption."
    },
    "pt": {
-    "titular": "Wall Street reduz as perdas ao meio-dia e o Dow fica quase estável; Trump diz que \"não terminou\" com Cuba e o petróleo cai 1,5%",
+    "titular": "Wall Street fecha com leves quedas após o ataque a Cuba; os chips se recuperam e o gás natural dos EUA cai 12,2%",
     "esencial": [
-     "Às 12h12 (Cidade do México) o Dow caía apenas 0,10%, o S&P 500 0,36% e o Nasdaq 0,71%; a Micron perdia 2,6% e a AMD 2,0%.",
-     "Trump disse que \"não terminou\" com Cuba e justificou o ataque pela importância das rotas marítimas ao redor da ilha; México, Brasil, China e Rússia o condenaram, segundo a Reuters.",
-     "Para supply chain: o WTI cai 1,47% para 79,74 dólares e o gás natural dos EUA 11,9%; o Irã disse que não vai negociar se as sanções não forem suspensas, então o risco em Ormuz continua."
+     "O S&P 500 fechou com −0,16% em 7.418,97, o Nasdaq com −0,37% em 25.093,78 e o Dow com −0,11% em 50.482,30, segundo dados preliminares da Reuters.",
+     "Os fabricantes de chips reverteram as perdas: o índice de semicondutores fechou com +0,84%, com Lam Research +3,8% e Applied Materials +2,2%, embora a Micron tenha perdido 1,8%.",
+     "Para supply chain: o gás natural dos EUA caiu 12,2% para 2,74 dólares por milhão de BTU e as operadoras de cruzeiros caíram pela tensão no Caribe, segundo a Reuters."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, Wall Street caía cerca de 0,5% pelos ataques dos EUA a Cuba e pela lei de controles de chips, e o déficit comercial de bens de novembro foi de 162,7 bilhões de dólares, bem acima do esperado."
+      "t": "O que aconteceu",
+      "x": "O S&P 500 fechou com −0,16% em 7.418,97, o Nasdaq com −0,37% em 25.093,78 e o Dow com −0,11% em 50.482,30, segundo dados preliminares da Reuters. O índice de semicondutores reverteu as perdas da manhã e fechou com +0,84%: a Lam Research ganhou 3,84%, a Applied Materials 2,17% e a AMD 0,63%, a Nvidia ficou estável e a Micron perdeu 1,81%. O VIX subiu 4,1% para 15,43. O WTI terminou com −0,90% em 80,20 dólares e o Brent com −0,43% em 90,41 (contrato de fevereiro)."
      },
      {
-      "t": "Como está",
-      "x": "Às 12h12 (Cidade do México) o Dow caía 0,10% para 50.489,70, o S&P 500 0,36% para 7.404,27 e o Nasdaq 0,71% para 25.008,28, todos acima dos níveis da abertura. A Micron perdia 2,61%, a AMD 2,03%, a Tesla 2,46% e a Nvidia 1,09%, enquanto a Lam Research subia 0,95%; o índice de semicondutores caía 0,74%. O VIX subia 7,0% para 15,86. Na Europa, o Euro Stoxx 50 fechou com +0,53% e o DAX com +0,57%."
+      "t": "Por quê",
+      "x": "Os ataques dos EUA contra instalações militares em Havana aumentaram a incerteza geopolítica, e Trump disse que \"não terminou\" com Cuba. A lei que restringe o acesso da China a chips avançados, que Trump deixará passar sem sancionar, pesou sobre a tecnologia. As operadoras de cruzeiros Norwegian, Royal Caribbean e Carnival caíram pela tensão no Caribe, e as ações de terras raras subiram porque a China avalia restringir suas exportações, segundo a Reuters. O volume foi baixo, como é habitual entre o Natal e o Ano-Novo."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O petróleo deixou para trás o salto pelo ataque a Cuba: o WTI caía 1,47% para 79,74 dólares e o Brent 0,85% para 90,03 (12h02). Cuba não importa petróleo desde março, segundo a Kpler, e o Irã recusou negociar com os EUA se as sanções e o bloqueio naval não forem suspensos. A reserva estratégica de petróleo dos EUA caiu para 255,7 milhões de barris, o nível mais baixo desde 1982, segundo a Reuters. Trump citou as rotas marítimas ao redor de Cuba, incluindo o canal de Yucatán, que separa Cuba do México, para justificar o ataque."
+      "t": "O que esperar",
+      "x": "Amanhã, terça 29, vale no México o FIX de 19,8510. Na quarta 30, às 13h (Cidade do México), o Fed publica a ata da reunião de dezembro; o mercado vê 83% de probabilidade de alta em janeiro, segundo a Reuters. Na sexta, 1º de janeiro, os mercados dos EUA e do México não operam, e nesse dia entraria em vigor a lei de controles de chips, segundo a TIKR."
      }
     ],
-    "scm": "Se seus embarques usam o canal de Yucatán ou o estreito da Flórida, peça à sua companhia de navegação ou agente que avise sobre qualquer mudança de rota ou sobretaxa de risco; por enquanto não há relatos de impacto no trânsito."
+    "scm": "Com o gás natural dos EUA em 2,74 dólares por milhão de BTU após cair 12,2%, se a sua planta compra gás indexado, faça amanhã a cotação de uma cobertura de parte do consumo do primeiro trimestre."
    },
    "fuentes": [
+    {
+     "t": "Reuters: el Nasdaq y el S&P 500 cierran a la baja por el ataque a Cuba (28 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+    },
     {
      "t": "Reuters: el petróleo baja más de un dólar pese al ataque de EE. UU. a Cuba; México, Brasil, China y Rusia lo condenan (28 dic 2026)",
      "u": "https://finance.yahoo.com/energy/articles/oil-falls-us-push-direct-022348252.html"
@@ -87,102 +92,115 @@
      "u": "https://finance.yahoo.com/markets/article/trump-cites-major-shipping-lanes-around-cuba-in-justification-for-strike-on-havana-164523675.html"
     },
     {
-     "t": "AFP: las bolsas bajan por los ataques de EE. UU. a Cuba y la ley de chips (28 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html"
+     "t": "TIKR: Trump deja pasar la ley de chips sin firmarla; entraría en vigor el 1 de enero (28 dic 2026)",
+     "u": "https://finance.yahoo.com/technology/articles/trump-lets-chip-bill-pass-103316355.html"
     },
     {
-     "t": "Reuters: el dólar sube por la ley de chips y los ataques a Cuba; el yen, en su nivel más débil desde julio (28 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
+     "t": "Reserva Federal: calendario de diciembre de 2026 (minutas del FOMC el 30 de diciembre)",
+     "u": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     },
     {
-     "t": "StockAnalysis: el déficit comercial de bienes de EE. UU. se amplía a 162,700 millones de dólares en noviembre (28 dic 2026)",
-     "u": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/"
-    },
-    {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (28 dic 2026, 11:52–12:12 CDMX)",
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (cierre del 28 dic 2026, 14:59–15:33 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-28-mediodia-latam",
+   "id": "2026-12-28-cierre-latam",
    "fecha": "2026-12-28",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "latam",
-   "hora": "12:24 CDMX",
+   "hora": "15:45 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El Ibovespa baja 0.3% y el peso colombiano pierde 0.9%; Brasil condena el ataque de EE. UU. a Cuba",
+    "titular": "El Ibovespa cierra sin cambio y el peso colombiano pierde 0.9%; Brasil y México condenan el ataque a Cuba",
     "esencial": [
-     "A las 11:57 CDMX el Ibovespa bajaba 0.30% a 166,490.19 puntos; el S&P/TSX de Canadá no ha operado hoy.",
-     "A las 12:12 CDMX el dólar subía 0.85% a 3,410.61 pesos colombianos, 0.67% a 5.68 reales y 0.40% a 1,017.03 pesos chilenos.",
-     "Para supply chain: Brasil y México condenaron el ataque a Cuba, según Reuters; el cobre baja 1.08% a 5.45 dólares por libra."
+     "El Ibovespa cerró casi sin cambio (+0.01%) en 166,996.88 puntos; el S&P/TSX de Canadá no operó hoy.",
+     "El dólar subió 0.94% a 3,413.49 pesos colombianos, 0.65% a 5.68 reales y 0.35% a 1,016.52 pesos chilenos.",
+     "Para supply chain: el cobre cerró con −0.63% en 5.48 dólares por libra y Petrobras subió 1.0% en Nueva York."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, el Ibovespa bajaba 0.42% y el dólar subía alrededor de 0.5% frente al real, el peso chileno y el peso colombiano."
+      "t": "Qué pasó",
+      "x": "El Ibovespa cerró casi sin cambio (+0.01%) en 166,996.88 puntos, después de bajar hasta 0.42% en la mañana. En Nueva York, Petrobras ganó 0.98% y Vale perdió 0.10%. El S&P/TSX de Canadá no operó hoy; su último cierre es el del jueves 24."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:57 CDMX el Ibovespa bajaba 0.30% a 166,490.19 puntos; en Nueva York, Petrobras subía 0.64% y Vale bajaba 0.62% (12:12 CDMX). El S&P/TSX no ha operado hoy. A las 12:12 CDMX el dólar subía 0.85% frente al peso colombiano, 0.67% frente al real y 0.40% frente al peso chileno."
+      "t": "Por qué",
+      "x": "Brasil y México, junto con China y Rusia, condenaron el ataque de EE. UU. a Cuba, según Reuters, y el dólar subió frente a casi todas las monedas. El cobre cerró con −0.63% en 5.48 dólares por libra y la plata con −1.47%, mientras las acciones de energía fueron de las que más subieron en EE. UU."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "Brasil y México, junto con China y Rusia, condenaron el ataque de EE. UU. a Cuba, y Trump dijo que \"no ha terminado\" con la isla, según Reuters. A las 12:02 CDMX el cobre bajaba 1.08% a 5.45 dólares por libra, la plata 2.21% y el Brent 0.85% a 90.03 dólares. Esta semana Brasil publica su tasa de desempleo, según Trading Economics."
+      "t": "Monedas",
+      "x": "El dólar subió 0.94% a 3,413.49 pesos colombianos (15:32 CDMX), 0.65% a 5.68 reales (15:30 CDMX) y 0.35% a 1,016.52 pesos chilenos (15:11 CDMX)."
+     },
+     {
+      "t": "Qué se espera",
+      "x": "Esta semana Brasil publica su tasa de desempleo, según Trading Economics. El miércoles 30 la Fed publica las minutas de su reunión de diciembre y el viernes 1 de enero no operan los mercados."
      }
     ],
-    "scm": "Con el peso colombiano y el real más débiles, tus pagos a proveedores de Colombia y Brasil cuestan menos en dólares hoy; compara el tipo de cambio antes de liquidar facturas de fin de año."
+    "scm": "Con el peso colombiano y el real más débiles, tus pagos a proveedores de Colombia y Brasil cuestan menos en dólares: liquida antes del 31 de diciembre las facturas de fin de año."
    },
    "en": {
-    "titular": "The Ibovespa falls 0.3% and the Colombian peso loses 0.9%; Brazil condemns the US strike on Cuba",
+    "titular": "The Ibovespa closes flat and the Colombian peso loses 0.9%; Brazil and Mexico condemn the strike on Cuba",
     "esencial": [
-     "At 12:57 p.m. ET the Ibovespa was down 0.30% at 166,490.19 points; Canada’s S&P/TSX has not traded today.",
-     "At 1:12 p.m. ET the dollar was up 0.85% at 3,410.61 Colombian pesos, 0.67% at 5.68 reais and 0.40% at 1,017.03 Chilean pesos.",
-     "For supply chain: Brazil and Mexico condemned the strike on Cuba, according to Reuters; copper falls 1.08% to $5.45 per pound."
+     "The Ibovespa closed almost unchanged (+0.01%) at 166,996.88 points; Canada’s S&P/TSX did not trade today.",
+     "The dollar rose 0.94% to 3,413.49 Colombian pesos, 0.65% to 5.68 reais and 0.35% to 1,016.52 Chilean pesos.",
+     "For supply chain: copper closed −0.63% at $5.48 per pound and Petrobras rose 1.0% in New York."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, the Ibovespa was down 0.42% and the dollar was up about 0.5% against the real, the Chilean peso and the Colombian peso."
+      "t": "What happened",
+      "x": "The Ibovespa closed almost unchanged (+0.01%) at 166,996.88 points, after falling as much as 0.42% in the morning. In New York, Petrobras gained 0.98% and Vale lost 0.10%. Canada’s S&P/TSX did not trade today; its last close is Thursday the 24th."
      },
      {
-      "t": "How it is going",
-      "x": "At 12:57 p.m. ET the Ibovespa was down 0.30% at 166,490.19 points; in New York, Petrobras rose 0.64% and Vale fell 0.62% (1:12 p.m. ET). The S&P/TSX has not traded today. At 1:12 p.m. ET the dollar was up 0.85% against the Colombian peso, 0.67% against the real and 0.40% against the Chilean peso."
+      "t": "Why",
+      "x": "Brazil and Mexico, along with China and Russia, condemned the US strike on Cuba, according to Reuters, and the dollar rose against almost all currencies. Copper closed −0.63% at $5.48 per pound and silver −1.47%, while energy stocks were among the top gainers in the US."
      },
      {
-      "t": "What surprised",
-      "x": "Brazil and Mexico, along with China and Russia, condemned the US strike on Cuba, and Trump said he is \"not finished\" with the island, according to Reuters. At 1:02 p.m. ET copper was down 1.08% at $5.45 per pound, silver 2.21% and Brent 0.85% at $90.03. This week Brazil releases its unemployment rate, according to Trading Economics."
+      "t": "Currencies",
+      "x": "The dollar rose 0.94% to 3,413.49 Colombian pesos (4:32 p.m. ET), 0.65% to 5.68 reais (4:30 p.m. ET) and 0.35% to 1,016.52 Chilean pesos (4:11 p.m. ET)."
+     },
+     {
+      "t": "What to expect",
+      "x": "This week Brazil releases its unemployment rate, according to Trading Economics. On Wednesday the 30th the Fed releases the minutes of its December meeting, and markets are closed on Friday, January 1."
      }
     ],
-    "scm": "With the Colombian peso and the real weaker, your payments to suppliers in Colombia and Brazil cost less in dollars today; compare the exchange rate before settling year-end invoices."
+    "scm": "With the Colombian peso and the real weaker, your payments to suppliers in Colombia and Brazil cost less in dollars: settle year-end invoices before December 31."
    },
    "pt": {
-    "titular": "O Ibovespa cai 0,3% e o peso colombiano perde 0,9%; o Brasil condena o ataque dos EUA a Cuba",
+    "titular": "O Ibovespa fecha estável e o peso colombiano perde 0,9%; Brasil e México condenam o ataque a Cuba",
     "esencial": [
-     "Às 11h57 (Cidade do México) o Ibovespa caía 0,30% para 166.490,19 pontos; o S&P/TSX do Canadá não operou hoje.",
-     "Às 12h12 o dólar subia 0,85% para 3.410,61 pesos colombianos, 0,67% para 5,68 reais e 0,40% para 1.017,03 pesos chilenos.",
-     "Para supply chain: o Brasil e o México condenaram o ataque a Cuba, segundo a Reuters; o cobre cai 1,08% para 5,45 dólares por libra."
+     "O Ibovespa fechou quase estável (+0,01%) em 166.996,88 pontos; o S&P/TSX do Canadá não operou hoje.",
+     "O dólar subiu 0,94% para 3.413,49 pesos colombianos, 0,65% para 5,68 reais e 0,35% para 1.016,52 pesos chilenos.",
+     "Para supply chain: o cobre fechou com −0,63% em 5,48 dólares por libra e a Petrobras subiu 1,0% em Nova York."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, o Ibovespa caía 0,42% e o dólar subia cerca de 0,5% frente ao real, ao peso chileno e ao peso colombiano."
+      "t": "O que aconteceu",
+      "x": "O Ibovespa fechou quase estável (+0,01%) em 166.996,88 pontos, depois de cair até 0,42% pela manhã. Em Nova York, a Petrobras ganhou 0,98% e a Vale perdeu 0,10%. O S&P/TSX do Canadá não operou hoje; seu último fechamento é o de quinta 24."
      },
      {
-      "t": "Como está",
-      "x": "Às 11h57 (Cidade do México) o Ibovespa caía 0,30% para 166.490,19 pontos; em Nova York, a Petrobras subia 0,64% e a Vale caía 0,62% (12h12). O S&P/TSX não operou hoje. Às 12h12 o dólar subia 0,85% frente ao peso colombiano, 0,67% frente ao real e 0,40% frente ao peso chileno."
+      "t": "Por quê",
+      "x": "O Brasil e o México, junto com a China e a Rússia, condenaram o ataque dos EUA a Cuba, segundo a Reuters, e o dólar subiu frente a quase todas as moedas. O cobre fechou com −0,63% em 5,48 dólares por libra e a prata com −1,47%, enquanto as ações de energia estiveram entre as que mais subiram nos EUA."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O Brasil e o México, junto com a China e a Rússia, condenaram o ataque dos EUA a Cuba, e Trump disse que \"não terminou\" com a ilha, segundo a Reuters. Às 12h02 o cobre caía 1,08% para 5,45 dólares por libra, a prata 2,21% e o Brent 0,85% para 90,03 dólares. Nesta semana o Brasil divulga sua taxa de desemprego, segundo a Trading Economics."
+      "t": "Moedas",
+      "x": "O dólar subiu 0,94% para 3.413,49 pesos colombianos (15h32, Cidade do México), 0,65% para 5,68 reais (15h30) e 0,35% para 1.016,52 pesos chilenos (15h11)."
+     },
+     {
+      "t": "O que esperar",
+      "x": "Nesta semana o Brasil divulga sua taxa de desemprego, segundo a Trading Economics. Na quarta 30 o Fed publica a ata da reunião de dezembro e na sexta, 1º de janeiro, os mercados não operam."
      }
     ],
-    "scm": "Com o peso colombiano e o real mais fracos, seus pagamentos a fornecedores da Colômbia e do Brasil custam menos em dólares hoje; compare a taxa de câmbio antes de liquidar as faturas de fim de ano."
+    "scm": "Com o peso colombiano e o real mais fracos, seus pagamentos a fornecedores da Colômbia e do Brasil custam menos em dólares: liquide antes de 31 de dezembro as faturas de fim de ano."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (28 dic 2026, 11:52–12:12 CDMX)",
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (cierre del 28 dic 2026, 14:59–15:33 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
+    },
+    {
+     "t": "Reuters: el Nasdaq y el S&P 500 cierran a la baja por el ataque a Cuba (28 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
     },
     {
      "t": "Reuters: el petróleo baja más de un dólar pese al ataque de EE. UU. a Cuba; México, Brasil, China y Rusia lo condenan (28 dic 2026)",
@@ -199,79 +217,80 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-28-mediodia-mexico",
+   "id": "2026-12-28-cierre-mexico",
    "fecha": "2026-12-28",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "mexico",
-   "hora": "12:24 CDMX",
+   "hora": "15:45 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El IPC pasa a terreno negativo y baja 0.27%; el dólar está en 19.89 pesos y México condena el ataque de EE. UU. a Cuba",
+    "titular": "El IPC cierra con +0.47% en 71,155 puntos, impulsado por Banorte y Grupo México; el dólar termina en 19.89 pesos",
     "esencial": [
-     "A las 11:52 CDMX el S&P/BMV IPC bajaba 0.27% a 70,628.11 puntos, con Walmex −1.1% y Grupo México −0.7%; Banorte subía 1.1%.",
-     "A las 12:12 CDMX el dólar subía 0.25% a 19.89 pesos; hoy rige el FIX de 19.9072. Hasta las 12:20 CDMX ninguna fuente confiable había publicado el FIX que Banxico determina hoy.",
-     "Para supply chain: México condenó el ataque de EE. UU. a Cuba, según Reuters; Trump citó el canal de Yucatán, por donde pasan unos 1,500 buques al mes, entre las rutas que busca proteger."
+     "El S&P/BMV IPC cerró con +0.47% en 71,155.01 puntos: Banorte ganó 1.62% y Grupo México 1.45%, mientras Walmex perdió 0.36%.",
+     "El dólar terminó en 19.89 pesos (+0.24%); mañana rige el FIX de 19.8510. Hasta las 15:40 CDMX ninguna fuente confiable había publicado el FIX que Banxico determinó hoy.",
+     "Para supply chain: México condenó el ataque de EE. UU. a Cuba, según Reuters, y Trump citó el canal de Yucatán entre las rutas marítimas que busca proteger."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, el IPC subía 0.25% aunque Wall Street bajaba, y el dólar estaba en 19.90 pesos."
+      "t": "Qué pasó",
+      "x": "El S&P/BMV IPC cerró con +0.47% en 71,155.01 puntos, después de caer hasta −0.27% a mediodía. Banorte ganó 1.62%, Grupo México 1.45%, América Móvil 0.36% y Cemex 0.27%, mientras Walmex perdió 0.36%. El dólar terminó en 19.89 pesos, con un alza de 0.24% (15:33 CDMX)."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:52 CDMX el S&P/BMV IPC bajaba 0.27% a 70,628.11 puntos: Walmex perdía 1.09%, Grupo México 0.72% y Cemex 0.60%, mientras Banorte ganaba 1.06% y América Móvil estaba casi sin cambio. A las 12:12 CDMX el dólar subía 0.25% a 19.89 pesos. Hoy rige para pagos el FIX de 19.9072 y mañana el de 19.8510. Hasta las 12:20 CDMX ninguna fuente confiable había publicado el FIX que Banxico determina hoy; lo incluiremos en el brief de cierre."
+      "t": "Por qué",
+      "x": "La bolsa mexicana subió aunque Wall Street bajó, porque las empresas de tecnología, las más presionadas por la ley de chips, casi no pesan en el IPC. Grupo México subió 1.45% aunque el cobre bajó. El peso se debilitó con el dólar al alza en el mundo tras el ataque a Cuba, que México condenó junto con Brasil, China y Rusia, según Reuters."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "México, junto con Brasil, China y Rusia, condenó el ataque de EE. UU. a Cuba, según Reuters. Trump justificó el ataque por las rutas marítimas que rodean la isla, entre ellas el canal de Yucatán, que separa a Cuba de México y por donde pasan unos 1,500 buques comerciales al mes con energía y productos agrícolas, según datos del FMI citados por Yahoo Finance. El IPC pasó de subir 0.25% en la apertura a bajar 0.27%."
+      "t": "Qué se espera",
+      "x": "Mañana martes 29 rige el FIX de 19.8510, determinado el 24 de diciembre. Hasta las 15:40 CDMX ninguna fuente confiable había publicado el FIX que Banxico determinó hoy; lo incluiremos en el premercado. Mañana es la subasta semanal de Cetes, y el viernes 1 de enero no opera la BMV."
      }
     ],
-    "scm": "Si importas o exportas por puertos del Golfo de México que usan el canal de Yucatán, pregunta hoy a tu naviera si prevé cambios de ruta o recargos; por ahora no hay reportes de afectaciones."
+    "scm": "El FIX de mañana (19.8510) es unos 6 centavos más bajo que el de hoy (19.9072): si tus contratos lo permiten, liquida mañana los pagos en dólares que se calculan al FIX."
    },
    "en": {
-    "titular": "The IPC turns negative and falls 0.27%; the dollar stands at 19.89 pesos and Mexico condemns the US strike on Cuba",
+    "titular": "The IPC closes +0.47% at 71,155 points, lifted by Banorte and Grupo México; the dollar ends at 19.89 pesos",
     "esencial": [
-     "At 12:52 p.m. ET the S&P/BMV IPC was down 0.27% at 70,628.11 points, with Walmex −1.1% and Grupo México −0.7%; Banorte rose 1.1%.",
-     "At 1:12 p.m. ET the dollar was up 0.25% at 19.89 pesos; the 19.9072 FIX applies today. As of 1:20 p.m. ET no reliable source had published the FIX Banxico sets today.",
-     "For supply chain: Mexico condemned the US strike on Cuba, according to Reuters; Trump cited the Yucatán Channel, used by about 1,500 ships a month, among the routes he seeks to protect."
+     "The S&P/BMV IPC closed +0.47% at 71,155.01 points: Banorte gained 1.62% and Grupo México 1.45%, while Walmex lost 0.36%.",
+     "The dollar ended at 19.89 pesos (+0.24%); the 19.8510 FIX applies tomorrow. As of 4:40 p.m. ET no reliable source had published the FIX Banxico set today.",
+     "For supply chain: Mexico condemned the US strike on Cuba, according to Reuters, and Trump cited the Yucatán Channel among the shipping lanes he seeks to protect."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, the IPC was up 0.25% even as Wall Street fell, and the dollar stood at 19.90 pesos."
+      "t": "What happened",
+      "x": "The S&P/BMV IPC closed +0.47% at 71,155.01 points, after falling as low as −0.27% at midday. Banorte gained 1.62%, Grupo México 1.45%, América Móvil 0.36% and Cemex 0.27%, while Walmex lost 0.36%. The dollar ended at 19.89 pesos, up 0.24% (4:33 p.m. ET)."
      },
      {
-      "t": "How it is going",
-      "x": "At 12:52 p.m. ET the S&P/BMV IPC was down 0.27% at 70,628.11 points: Walmex lost 1.09%, Grupo México 0.72% and Cemex 0.60%, while Banorte gained 1.06% and América Móvil was almost unchanged. At 1:12 p.m. ET the dollar was up 0.25% at 19.89 pesos. The 19.9072 FIX applies to payments today and the 19.8510 FIX tomorrow. As of 1:20 p.m. ET no reliable source had published the FIX Banxico sets today; we will include it in the closing brief."
+      "t": "Why",
+      "x": "The Mexican market rose even as Wall Street fell, because tech companies, the ones most pressured by the chip bill, carry little weight in the IPC. Grupo México rose 1.45% even though copper fell. The peso weakened as the dollar rose worldwide after the Cuba strike, which Mexico condemned along with Brazil, China and Russia, according to Reuters."
      },
      {
-      "t": "What surprised",
-      "x": "Mexico, along with Brazil, China and Russia, condemned the US strike on Cuba, according to Reuters. Trump justified the strike by the shipping lanes around the island, including the Yucatán Channel, which separates Cuba from Mexico and carries about 1,500 commercial vessels a month with energy and agricultural products, according to IMF data cited by Yahoo Finance. The IPC went from a 0.25% gain at the open to a 0.27% drop."
+      "t": "What to expect",
+      "x": "Tomorrow, Tuesday the 29th, the 19.8510 FIX applies; it was set on December 24. As of 4:40 p.m. ET no reliable source had published the FIX Banxico set today; we will include it in the pre-market brief. Tomorrow is the weekly Cetes auction, and the BMV is closed on Friday, January 1."
      }
     ],
-    "scm": "If you import or export through Gulf of Mexico ports that use the Yucatán Channel, ask your carrier today whether it expects rerouting or surcharges; so far there are no reports of disruptions."
+    "scm": "Tomorrow’s FIX (19.8510) is about 6 cents lower than today’s (19.9072): if your contracts allow it, settle tomorrow the dollar payments calculated at the FIX."
    },
    "pt": {
-    "titular": "O IPC passa para o negativo e cai 0,27%; o dólar está em 19,89 pesos e o México condena o ataque dos EUA a Cuba",
+    "titular": "O IPC fecha com +0,47% em 71.155 pontos, impulsionado por Banorte e Grupo México; o dólar termina em 19,89 pesos",
     "esencial": [
-     "Às 11h52 (Cidade do México) o S&P/BMV IPC caía 0,27% para 70.628,11 pontos, com Walmex −1,1% e Grupo México −0,7%; o Banorte subia 1,1%.",
-     "Às 12h12 o dólar subia 0,25% para 19,89 pesos; hoje vale o FIX de 19,9072. Até as 12h20 nenhuma fonte confiável havia publicado o FIX que o Banxico determina hoje.",
-     "Para supply chain: o México condenou o ataque dos EUA a Cuba, segundo a Reuters; Trump citou o canal de Yucatán, por onde passam cerca de 1.500 navios por mês, entre as rotas que busca proteger."
+     "O S&P/BMV IPC fechou com +0,47% em 71.155,01 pontos: o Banorte ganhou 1,62% e o Grupo México 1,45%, enquanto o Walmex perdeu 0,36%.",
+     "O dólar terminou em 19,89 pesos (+0,24%); amanhã vale o FIX de 19,8510. Até as 15h40 (Cidade do México) nenhuma fonte confiável havia publicado o FIX que o Banxico determinou hoje.",
+     "Para supply chain: o México condenou o ataque dos EUA a Cuba, segundo a Reuters, e Trump citou o canal de Yucatán entre as rotas marítimas que busca proteger."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, o IPC subia 0,25% mesmo com a queda de Wall Street, e o dólar estava em 19,90 pesos."
+      "t": "O que aconteceu",
+      "x": "O S&P/BMV IPC fechou com +0,47% em 71.155,01 pontos, depois de cair até −0,27% ao meio-dia. O Banorte ganhou 1,62%, o Grupo México 1,45%, a América Móvil 0,36% e a Cemex 0,27%, enquanto o Walmex perdeu 0,36%. O dólar terminou em 19,89 pesos, com alta de 0,24% (15h33)."
      },
      {
-      "t": "Como está",
-      "x": "Às 11h52 (Cidade do México) o S&P/BMV IPC caía 0,27% para 70.628,11 pontos: o Walmex perdia 1,09%, o Grupo México 0,72% e a Cemex 0,60%, enquanto o Banorte ganhava 1,06% e a América Móvil ficava quase estável. Às 12h12 o dólar subia 0,25% para 19,89 pesos. Hoje vale para pagamentos o FIX de 19,9072 e amanhã o de 19,8510. Até as 12h20 nenhuma fonte confiável havia publicado o FIX que o Banxico determina hoje; vamos incluí-lo no brief de fechamento."
+      "t": "Por quê",
+      "x": "A bolsa mexicana subiu mesmo com a queda de Wall Street, porque as empresas de tecnologia, as mais pressionadas pela lei de chips, quase não pesam no IPC. O Grupo México subiu 1,45% mesmo com a queda do cobre. O peso se enfraqueceu com o dólar em alta no mundo após o ataque a Cuba, que o México condenou junto com Brasil, China e Rússia, segundo a Reuters."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O México, junto com Brasil, China e Rússia, condenou o ataque dos EUA a Cuba, segundo a Reuters. Trump justificou o ataque pelas rotas marítimas ao redor da ilha, entre elas o canal de Yucatán, que separa Cuba do México e por onde passam cerca de 1.500 navios comerciais por mês com energia e produtos agrícolas, segundo dados do FMI citados pelo Yahoo Finance. O IPC passou de alta de 0,25% na abertura para queda de 0,27%."
+      "t": "O que esperar",
+      "x": "Amanhã, terça 29, vale o FIX de 19,8510, determinado em 24 de dezembro. Até as 15h40 nenhuma fonte confiável havia publicado o FIX que o Banxico determinou hoje; vamos incluí-lo no pré-mercado. Amanhã é o leilão semanal de Cetes, e na sexta, 1º de janeiro, a BMV não opera."
      }
     ],
-    "scm": "Se você importa ou exporta por portos do Golfo do México que usam o canal de Yucatán, pergunte hoje à sua companhia de navegação se ela prevê mudanças de rota ou sobretaxas; por enquanto não há relatos de impacto."
+    "scm": "O FIX de amanhã (19,8510) é cerca de 6 centavos mais baixo que o de hoje (19,9072): se seus contratos permitirem, liquide amanhã os pagamentos em dólares calculados pelo FIX."
    },
    "fuentes": [
     {
@@ -287,23 +306,19 @@
      "u": "https://finance.yahoo.com/markets/article/trump-cites-major-shipping-lanes-around-cuba-in-justification-for-strike-on-havana-164523675.html"
     },
     {
-     "t": "Diario Oficial de la Federación: tipo de cambio de 19.9072 determinado por Banxico el 23 de diciembre de 2026",
-     "u": "https://sidof.segob.gob.mx/notas/docFuente/5808928"
-    },
-    {
      "t": "Banco de México: tipo de cambio FIX del 24 de diciembre de 2026 (19.8510)",
      "u": "https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html?fecha=22-12-2026"
+    },
+    {
+     "t": "News247plus: el dólar cerró el 24 de diciembre en 19.84 pesos y el FIX fue de 19.8510 (24 dic 2026)",
+     "u": "https://www.news247plus.com/news/Business/the-price-of-the-dollar-today-in-mexico-december-24-so-it-closed-against-the-weight-and-how-much-the-banks-pay-66309"
     },
     {
      "t": "El Comercio: tipo de cambio y FIX de Banxico, 28 dic 2026",
      "u": "https://elcomercio.pe/mag/respuestas/mx/precio-del-dolar-en-mexico-hoy-lunes-28-de-diciembre-de-2026-tipo-de-cambio-usd-a-mxn-cuanto-vale-y-cotizacion-de-banxico-fix-nnda-nnrt-noticia/"
     },
     {
-     "t": "El Informador: el peso retrocede con la tensión entre Cuba y EE. UU. (28 dic 2026)",
-     "u": "https://www.informador.mx/economia/dolar-hoy-peso-mexicano-retrocede-con-la-tension-entre-cuba-y-eu-de-fondo-asi-cotiza-el-dolar-el-28-de-diciembre-de-2026-20261228-0041.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (28 dic 2026, 11:52–12:12 CDMX)",
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (cierre del 28 dic 2026, 14:59–15:33 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -311,8 +326,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "Wall Street recorta pérdidas a mediodía; Trump dice que \"no ha terminado\" con Cuba, México condena el ataque y el petróleo baja 1.5%",
-   "resumen": "A las 12:12 CDMX el Dow bajaba sólo 0.10% y el S&P 500 0.36%, por arriba de sus niveles de la apertura, aunque los fabricantes de chips siguen a la baja por la ley de controles a la exportación. Trump dijo que \"no ha terminado\" con Cuba y citó las rutas marítimas que rodean la isla, incluido el canal de Yucatán; México, Brasil, China y Rusia condenaron el ataque. El WTI baja 1.47% a 79.74 dólares y el gas natural de EE. UU. 11.9%. En México el IPC pasó a terreno negativo (−0.27%) y el dólar está en 19.89; hoy rige el FIX de 19.9072.",
+   "titular": "Wall Street cierra con bajas leves tras el ataque a Cuba y los chips se recuperan; el IPC sube 0.47% y el gas natural de EE. UU. cae 12.2%",
+   "resumen": "El S&P 500 cerró con −0.16% y el Nasdaq con −0.37% tras los ataques de EE. UU. a Cuba, aunque el índice de semiconductores revirtió sus pérdidas y terminó con +0.84%. Las navieras de cruceros bajaron por la tensión en el Caribe y las acciones de tierras raras subieron. El gas natural de EE. UU. cayó 12.2% y el petróleo bajó. En México el IPC cerró con +0.47% en 71,155 puntos y el dólar en 19.89; mañana rige el FIX de 19.8510.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -413,8 +428,8 @@
    ]
   },
   "en": {
-   "titular": "Wall Street pares losses at midday; Trump says he is \"not finished\" with Cuba, Mexico condemns the strike and oil falls 1.5%",
-   "resumen": "At 1:12 p.m. ET the Dow was down just 0.10% and the S&P 500 0.36%, above their opening levels, although chipmakers remain lower on the export-control bill. Trump said he is \"not finished\" with Cuba and cited the shipping lanes around the island, including the Yucatán Channel; Mexico, Brazil, China and Russia condemned the strike. WTI falls 1.47% to $79.74 and US natural gas 11.9%. In Mexico the IPC turned negative (−0.27%) and the dollar stands at 19.89; the 19.9072 FIX applies today.",
+   "titular": "Wall Street closes slightly lower after the Cuba strike and chips recover; the IPC rises 0.47% and US natural gas falls 12.2%",
+   "resumen": "The S&P 500 closed −0.16% and the Nasdaq −0.37% after the US strikes on Cuba, although the semiconductor index reversed its losses and ended +0.84%. Cruise lines fell on tension in the Caribbean and rare-earth stocks rose. US natural gas fell 12.2% and oil slipped. In Mexico the IPC closed +0.47% at 71,155 points and the dollar at 19.89; the 19.8510 FIX applies tomorrow.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -515,8 +530,8 @@
    ]
   },
   "pt": {
-   "titular": "Wall Street reduz as perdas ao meio-dia; Trump diz que \"não terminou\" com Cuba, o México condena o ataque e o petróleo cai 1,5%",
-   "resumen": "Às 12h12 (Cidade do México) o Dow caía apenas 0,10% e o S&P 500 0,36%, acima dos níveis da abertura, embora os fabricantes de chips sigam em queda pela lei de controles de exportação. Trump disse que \"não terminou\" com Cuba e citou as rotas marítimas ao redor da ilha, incluindo o canal de Yucatán; México, Brasil, China e Rússia condenaram o ataque. O WTI cai 1,47% para 79,74 dólares e o gás natural dos EUA 11,9%. No México o IPC passou para o negativo (−0,27%) e o dólar está em 19,89; hoje vale o FIX de 19,9072.",
+   "titular": "Wall Street fecha com leves quedas após o ataque a Cuba e os chips se recuperam; o IPC sobe 0,47% e o gás natural dos EUA cai 12,2%",
+   "resumen": "O S&P 500 fechou com −0,16% e o Nasdaq com −0,37% após os ataques dos EUA a Cuba, embora o índice de semicondutores tenha revertido as perdas e terminado com +0,84%. As operadoras de cruzeiros caíram pela tensão no Caribe e as ações de terras raras subiram. O gás natural dos EUA caiu 12,2% e o petróleo recuou. No México o IPC fechou com +0,47% em 71.155 pontos e o dólar em 19,89; amanhã vale o FIX de 19,8510.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -622,8 +637,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 70628.11,
-   "cambio": -0.27,
+   "valor": 71155.01,
+   "cambio": 0.47,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -631,8 +646,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7404.27,
-   "cambio": -0.36,
+   "valor": 7418.97,
+   "cambio": -0.16,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -640,8 +655,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 25008.28,
-   "cambio": -0.71,
+   "valor": 25093.78,
+   "cambio": -0.37,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -649,8 +664,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 50489.7,
-   "cambio": -0.1,
+   "valor": 50482.3,
+   "cambio": -0.11,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -685,8 +700,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.894,
-   "cambio": 0.25,
+   "valor": 19.892,
+   "cambio": 0.24,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -694,8 +709,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0669,
-   "cambio": -0.33,
+   "valor": 1.0672,
+   "cambio": -0.3,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -703,8 +718,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 162.69,
-   "cambio": 0.55,
+   "valor": 162.72,
+   "cambio": 0.57,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -712,8 +727,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 79.74,
-   "cambio": -1.47,
+   "valor": 80.2,
+   "cambio": -0.9,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -721,8 +736,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 90.03,
-   "cambio": -0.85,
+   "valor": 90.41,
+   "cambio": -0.43,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -739,8 +754,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3601.2,
-   "cambio": -1.25,
+   "valor": 3608.8,
+   "cambio": -1.04,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -748,8 +763,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.454,
-   "cambio": -1.08,
+   "valor": 5.4785,
+   "cambio": -0.63,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -758,7 +773,7 @@
    "name_en": "10-yr Treasury",
    "grupo": "bono",
    "valor": 5.04,
-   "cambio": 1.4,
+   "cambio": 0.8,
    "unidad": "%",
    "name_pt": "Título do Tesouro 10 anos"
   },
@@ -784,19 +799,13 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 48506.32,
-   "cambio": -1.49,
+   "valor": 48739.1,
+   "cambio": -1.02,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
  ],
  "agenda": [
-  {
-   "fecha": "2026-12-28",
-   "es": "Reabren los mercados tras Navidad; rige para pagos el FIX de 19.9072; 7:30 CDMX balanza comercial de bienes de EE. UU.",
-   "en": "Markets reopen after Christmas; the 19.9072 FIX applies to payments; 8:30 a.m. ET US goods trade balance",
-   "pt": "Os mercados reabrem após o Natal; vale para pagamentos o FIX de 19,9072; 7h30 (Cidade do México) balança comercial de bens dos EUA"
-  },
   {
    "fecha": "2026-12-29",
    "es": "Rige el FIX de 19.8510; subasta semanal de Cetes",
