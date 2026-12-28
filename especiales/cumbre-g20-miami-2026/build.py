@@ -17,7 +17,7 @@ E = html.escape
 F = FUENTES
 LANGS = ('es', 'en', 'pt')
 PUBLICADO = '2026-12-16T07:30:00-06:00'
-ACTUALIZADO = '2026-12-24T09:10:00-06:00'
+ACTUALIZADO = '2026-12-28T09:10:00-06:00'
 
 MES = {'es': ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'],
        'en': ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
@@ -518,7 +518,7 @@ def pagina():
 
       <section class="ex-sec" id="recuento">
         <h2 class="nx-h2">{sp(L("Línea de tiempo: de marzo a Doral y lo que sigue", "Timeline: from March to Doral and what comes next", "Linha do tempo: de março a Doral e o que vem a seguir"))}</h2>
-        {blk(L("El año de la presidencia estadounidense, de las investigaciones arancelarias de marzo a la negociación en Washington, y las dos fechas que siguen.", "The year of the US presidency, from the March tariff investigations to the talks in Washington, and the two dates that come next.", "O ano da presidência americana, das investigações tarifárias de março à negociação em Washington, e as duas datas que vêm a seguir."), cls='ex-intro')}
+        {blk(L("El año de la presidencia estadounidense, de las investigaciones arancelarias de marzo a la negociación en Washington, y las tres fechas que siguen.", "The year of the US presidency, from the March tariff investigations to the talks in Washington, and the three dates that come next.", "O ano da presidência americana, das investigações tarifárias de março à negociação em Washington, e as três datas que vêm a seguir."), cls='ex-intro')}
         {cifras_html(KPIS, cls='ex-kpis six')}
         {recuento_html()}
       </section>
