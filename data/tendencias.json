@@ -1,12 +1,51 @@
 {
- "actualizado": "2026-12-24T21:36:02Z",
- "fecha": "2026-12-24",
+ "actualizado": "2026-12-28T15:11:43Z",
+ "fecha": "2026-12-28",
  "titular": {
-  "es": "Cierre de Nochebuena: Trump firmará la ley de chips, Wall Street sube y el diésel baja 3.8%",
-  "en": "Christmas Eve close: Trump will sign the chip law, Wall Street rises and diesel falls 3.8%",
-  "pt": "Fechamento da véspera de Natal: Trump vai sancionar a lei de chips, Wall Street sobe e o diesel cai 3,8%"
+  "es": "Ley de chips, ataques a Cuba y un déficit comercial más amplio: lo que mueve hoy a las industrias",
+  "en": "Chip bill, Cuba strikes and a wider trade deficit: what moves industries today",
+  "pt": "Lei de chips, ataques a Cuba e déficit comercial maior: o que move as indústrias hoje"
  },
  "items": [
+  {
+   "id": "semis",
+   "dir": "down",
+   "calor": 3,
+   "mx": true,
+   "latam": true,
+   "es": "Semiconductores y electrónica",
+   "en": "Semiconductors and electronics",
+   "pt": "Semicondutores e eletrônica",
+   "titular": {
+    "es": "La ley de controles a los chips entrará en vigor sin la firma de Trump; Micron baja 2.3% y Nvidia 1.7%",
+    "en": "The chip export-control bill will become law without Trump’s signature; Micron falls 2.3% and Nvidia 1.7%",
+    "pt": "A lei de controles de chips entrará em vigor sem a sanção de Trump; a Micron cai 2,3% e a Nvidia 1,7%"
+   },
+   "x": {
+    "es": "Trump dijo que dejará avanzar la ley que restringe el acceso de China a chips avanzados de inteligencia artificial, pero que no la firmará; entraría en vigor el 1 de enero, según TIKR y Reuters. China y la Unión Europea advirtieron que habrá contramedidas, según AFP. A las 9:09 CDMX Micron bajaba 2.30%, AMD 1.88% y Nvidia 1.69%, mientras Lam Research subía 2.21% y Applied Materials 0.90%. En Asia, SK hynix y Samsung encabezaron las bajas.",
+    "en": "Trump said he will let the bill restricting China’s access to advanced AI chips move forward but will not sign it; it would take effect on January 1, according to TIKR and Reuters. China and the European Union warned of countermeasures, according to AFP. At 10:09 a.m. ET Micron was down 2.30%, AMD 1.88% and Nvidia 1.69%, while Lam Research rose 2.21% and Applied Materials 0.90%. In Asia, SK hynix and Samsung led the losses.",
+    "pt": "Trump disse que deixará avançar a lei que restringe o acesso da China a chips avançados de inteligência artificial, mas que não vai sancioná-la; entraria em vigor em 1º de janeiro, segundo a TIKR e a Reuters. A China e a União Europeia alertaram para contramedidas, segundo a AFP. Às 9h09 (Cidade do México) a Micron caía 2,30%, a AMD 1,88% e a Nvidia 1,69%, enquanto a Lam Research subia 2,21% e a Applied Materials 0,90%. Na Ásia, SK hynix e Samsung lideraram as quedas."
+   },
+   "scm": {
+    "es": "Antes del 1 de enero, pide a tus proveedores de electrónica y servidores que confirmen por escrito qué pedidos del primer trimestre podrían verse afectados por la ley.",
+    "en": "Before January 1, ask your electronics and server suppliers to confirm in writing which first-quarter orders could be affected by the law.",
+    "pt": "Antes de 1º de janeiro, peça aos seus fornecedores de eletrônicos e servidores que confirmem por escrito quais pedidos do primeiro trimestre podem ser afetados pela lei."
+   },
+   "fuentes": [
+    {
+     "t": "TIKR: Trump deja pasar la ley de chips sin firmarla; entraría en vigor el 1 de enero (28 dic 2026)",
+     "u": "https://finance.yahoo.com/technology/articles/trump-lets-chip-bill-pass-103316355.html"
+    },
+    {
+     "t": "AFP: las bolsas bajan por los ataques de EE. UU. a Cuba y la ley de chips (28 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (28 dic 2026, 08:47–09:09 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
+    }
+   ]
+  },
   {
    "id": "comercio",
    "dir": "mixed",
@@ -17,36 +56,32 @@
    "en": "Foreign trade",
    "pt": "Comércio exterior",
    "titular": {
-    "es": "El peso cierra en 19.84; China evalúa responder a la ley de chips con tierras raras",
-    "en": "The peso closes at 19.84; China weighs responding to the chip law with rare earths",
-    "pt": "O peso fecha em 19,84; a China avalia responder à lei de chips com terras raras"
+    "es": "El déficit comercial de bienes de EE. UU. sube a 162,700 millones de dólares en noviembre; las importaciones de bienes de capital, +5.2%",
+    "en": "The US goods trade deficit rises to $162.7 billion in November; capital-goods imports +5.2%",
+    "pt": "O déficit comercial de bens dos EUA sobe para 162,7 bilhões de dólares em novembro; importações de bens de capital, +5,2%"
    },
    "x": {
-    "es": "A las 15:34 CDMX el dólar bajaba 0.22% a 19.84 pesos y el índice dólar 0.26%. Hoy rigió el FIX de 19.9640; el del lunes 28 sería de 19.9072, según N+. La tregua entre EE. UU. y China se extendió hasta el 10 de julio, pero no está claro si mantendrá la exención a los controles chinos de minerales críticos, según Reuters.",
-    "en": "At 4:34 p.m. ET the dollar was down 0.22% at 19.84 pesos and the dollar index 0.26%. The 19.9640 FIX applied today; Monday the 28th’s would be 19.9072, according to N+. The US-China truce was extended to July 10, but it is unclear whether it will keep the waiver on Chinese critical-mineral controls, according to Reuters.",
-    "pt": "Às 15h34 (Cidade do México) o dólar caía 0,22% para 19,84 pesos e o índice do dólar 0,26%. Hoje valeu o FIX de 19,9640; o de segunda 28 seria de 19,9072, segundo a N+. A trégua entre EUA e China foi estendida até 10 de julho, mas não está claro se manterá a isenção aos controles chineses de minerais críticos, segundo a Reuters."
+    "es": "El déficit comercial de bienes de EE. UU. se amplió 8.7% a 162,700 millones de dólares, desde 149,700 millones en octubre; el consenso esperaba 145,700 millones. Las exportaciones bajaron 6,600 millones a 210,900 millones y las importaciones subieron 6,500 millones a 373,600 millones; las de bienes de capital subieron 5.2% a 181,500 millones, según la Oficina del Censo citada por Trend and Ticker y StockAnalysis.",
+    "en": "The US goods trade deficit widened 8.7% to $162.7 billion from $149.7 billion in October; the consensus expected $145.7 billion. Exports fell $6.6 billion to $210.9 billion and imports rose $6.5 billion to $373.6 billion; capital-goods imports rose 5.2% to $181.5 billion, according to the Census Bureau as cited by Trend and Ticker and StockAnalysis.",
+    "pt": "O déficit comercial de bens dos EUA aumentou 8,7% para 162,7 bilhões de dólares, ante 149,7 bilhões em outubro; o consenso esperava 145,7 bilhões. As exportações caíram 6,6 bilhões para 210,9 bilhões e as importações subiram 6,5 bilhões para 373,6 bilhões; as de bens de capital subiram 5,2% para 181,5 bilhões, segundo o Census Bureau citado pela Trend and Ticker e pela StockAnalysis."
    },
    "scm": {
-    "es": "Para los pagos del lunes, compara el FIX (19.9072, según N+) con el tipo de cambio de tu banco.",
-    "en": "For Monday’s payments, compare the FIX (19.9072, according to N+) with your bank’s rate.",
-    "pt": "Para os pagamentos de segunda, compare o FIX (19,9072, segundo a N+) com o câmbio do seu banco."
+    "es": "Un déficit así de amplio alimenta la presión por más aranceles en 2027: incluye en tu plan de compras un escenario con aranceles más altos para tus importaciones a EE. UU.",
+    "en": "A deficit this wide feeds pressure for more tariffs in 2027: include a higher-tariff scenario for your imports into the US in your purchasing plan.",
+    "pt": "Um déficit tão grande alimenta a pressão por mais tarifas em 2027: inclua no seu plano de compras um cenário com tarifas mais altas para suas importações nos EUA."
    },
    "fuentes": [
     {
-     "t": "N+: el peso cerró el miércoles en 19.8771 y el FIX publicado es de 19.9072 (24 dic 2026)",
-     "u": "https://www.nmas.com.mx/economia/dolar/peso-estable-asi-cotiza-el-dolar-estadounidense-este-jueves/"
+     "t": "Trend and Ticker: el déficit de bienes de EE. UU. sube a 162,700 millones; las importaciones de bienes de capital, +5.2% (28 dic 2026)",
+     "u": "https://trendandticker.com/news/markets/capital-markets/2026-12-28/us-goods-trade-deficit-november-162-billion-capital-goods"
     },
     {
-     "t": "Maya Comunicación: el FIX determinado el 22 de diciembre es de 19.9640 y rige el 24 (23 dic 2026)",
-     "u": "https://mayacomunicacion.com.mx/dolar-fix-cierra-en-19-9640-y-peso-sigue-bajo-20/"
+     "t": "StockAnalysis: el déficit comercial de bienes de EE. UU. se amplía a 162,700 millones de dólares en noviembre (28 dic 2026)",
+     "u": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/"
     },
     {
-     "t": "Reuters: Wall Street sube y el dólar baja; Trump firmará la ley contra el acceso de China a los chips (24 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/us-china-trade-truce-lends-044137650.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 24 dic 2026, 11:59–15:34 CDMX)",
-     "u": "https://finance.yahoo.com/markets/"
+     "t": "PrimeXBT: agenda de EE. UU. del lunes 28 de diciembre (balanza de bienes, inventarios, Fed de Dallas)",
+     "u": "https://primexbt.com/news/us-goods-trade-balance-and-retail-inventories-due-monday-december-28/"
     }
    ]
   },
@@ -60,31 +95,31 @@
    "en": "Energy and fuels",
    "pt": "Energia e combustíveis",
    "titular": {
-    "es": "El diésel baja 3.8% a 3.17 dólares por galón; el petróleo, casi sin cambio",
-    "en": "Diesel falls 3.8% to $3.17 a gallon; oil almost unchanged",
-    "pt": "O diesel cai 3,8% para 3,17 dólares por galão; o petróleo quase estável"
+    "es": "El gas natural de EE. UU. cae 10.9% y el petróleo baja tras el salto por el ataque a Cuba",
+    "en": "US natural gas falls 10.9% and oil slips after the jump on the Cuba strike",
+    "pt": "O gás natural dos EUA cai 10,9% e o petróleo recua depois do salto pelo ataque a Cuba"
    },
    "x": {
-    "es": "El diésel en futuros terminó la sesión con −3.77% a 3.17 dólares por galón (12:44 CDMX), su nivel más bajo de la semana. El WTI bajó 0.44% a 80.93 dólares y el Brent subió 0.17% a 90.80. En el año, el Brent va por un alza de 48% y el WTI de 40%, según Reuters. Los contratos no operan mañana.",
-    "en": "Diesel futures ended the session −3.77% at $3.17 a gallon (1:44 p.m. ET), their lowest of the week. WTI fell 0.44% to $80.93 and Brent rose 0.17% to $90.80. For the year, Brent is on track to rise 48% and WTI 40%, according to Reuters. The contracts do not trade tomorrow.",
-    "pt": "O diesel em futuros terminou a sessão com −3,77% em 3,17 dólares por galão (12h44), o nível mais baixo da semana. O WTI caiu 0,44% para 80,93 dólares e o Brent subiu 0,17% para 90,80. No ano, o Brent caminha para uma alta de 48% e o WTI de 40%, segundo a Reuters. Os contratos não operam amanhã."
+    "es": "A las 8:57 CDMX el gas natural de EE. UU. bajaba 10.91% a 2.78 dólares por millón de BTU, el WTI 0.72% a 80.35 dólares y el Brent 0.54% a 90.31. El petróleo subió alrededor de un dólar tras el ataque a Cuba y luego regresó; Cuba es importadora neta de petróleo, así que el riesgo para el suministro es bajo, según Reuters. El diésel en futuros subía 0.55% a 3.19 dólares por galón (8:59 CDMX).",
+    "en": "At 9:57 a.m. ET US natural gas was down 10.91% at $2.78 per million BTU, WTI 0.72% at $80.35 and Brent 0.54% at $90.31. Oil rose about a dollar after the Cuba strike and then gave it back; Cuba is a net oil importer, so the supply risk is low, according to Reuters. Diesel futures were up 0.55% at $3.19 a gallon (9:59 a.m. ET).",
+    "pt": "Às 8h57 (Cidade do México) o gás natural dos EUA caía 10,91% para 2,78 dólares por milhão de BTU, o WTI 0,72% para 80,35 dólares e o Brent 0,54% para 90,31. O petróleo subiu cerca de um dólar depois do ataque a Cuba e depois voltou; Cuba é importadora líquida de petróleo, então o risco para o fornecimento é baixo, segundo a Reuters. O diesel em futuros subia 0,55% para 3,19 dólares por galão (8h59)."
    },
    "scm": {
-    "es": "Pide a tus transportistas que el recargo de combustible de enero refleje la baja del diésel de esta semana.",
-    "en": "Ask your carriers for January’s fuel surcharge to reflect this week’s drop in diesel.",
-    "pt": "Peça às suas transportadoras que a sobretaxa de combustível de janeiro reflita a queda do diesel desta semana."
+    "es": "Si tu planta compra gas con precio indexado a Henry Hub, aprovecha la baja para cotizar una cobertura de parte del consumo de enero y febrero.",
+    "en": "If your plant buys gas indexed to Henry Hub, use the drop to get a quote for hedging part of January and February consumption.",
+    "pt": "Se a sua planta compra gás indexado ao Henry Hub, aproveite a queda para cotar uma cobertura de parte do consumo de janeiro e fevereiro."
    },
    "fuentes": [
     {
-     "t": "Reuters: el petróleo baja porque Trump calma los temores sobre Irán, aunque va por una gran ganancia anual (24 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
+     "t": "Reuters: el petróleo se estabiliza tras el salto por el ataque de EE. UU. a Cuba (28 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-falls-us-push-direct-022348252.html"
     },
     {
-     "t": "Reuters: Wall Street sube y el dólar baja; Trump firmará la ley contra el acceso de China a los chips (24 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/us-china-trade-truce-lends-044137650.html"
+     "t": "Reuters: el dólar sube por la ley de chips y los ataques a Cuba; el yen, en su nivel más débil desde julio (28 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html"
     },
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 24 dic 2026, 11:59–15:34 CDMX)",
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (28 dic 2026, 08:47–09:09 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -93,71 +128,36 @@
    "id": "maritimo",
    "dir": "down",
    "calor": 3,
-   "mx": true,
-   "latam": true,
+   "mx": false,
+   "latam": false,
    "es": "Marítimo y puertos",
    "en": "Shipping and ports",
    "pt": "Marítimo e portos",
    "titular": {
-    "es": "Dos petroleros son atacados frente a Omán; los hutíes reportan más ataques a Arabia Saudita",
-    "en": "Two tankers are attacked off Oman; the Houthis report more attacks on Saudi Arabia",
-    "pt": "Dois petroleiros são atacados perto de Omã; os houthis relatam mais ataques à Arábia Saudita"
+    "es": "Un petrolero es alcanzado cerca de Khasab y cuatro más se incendian por minas cerca de Ormuz",
+    "en": "A tanker is hit near Khasab and four more catch fire after hitting mines near Hormuz",
+    "pt": "Um petroleiro é atingido perto de Khasab e outros quatro pegam fogo ao bater em minas perto de Ormuz"
    },
    "x": {
-    "es": "Dos petroleros fueron atacados frente a Omán, uno con varias víctimas, según la agencia británica UKMTO. Los hutíes dijeron que atacaron el puerto de Jazán, la planta de gas de Uthmaniyah e instalaciones de Saudi Aramco en Riad. \"Los riesgos de suministro siguen latentes\", dijo Richard Price, de Energy Aspects, según Reuters.",
-    "en": "Two tankers were attacked off Oman, one with multiple casualties, according to the British agency UKMTO. The Houthis said they attacked the port of Jazan, the Uthmaniyah gas plant and Saudi Aramco facilities in Riyadh. \"Latent supply risks remain,\" said Richard Price of Energy Aspects, according to Reuters.",
-    "pt": "Dois petroleiros foram atacados perto de Omã, um deles com várias vítimas, segundo a agência britânica UKMTO. Os houthis disseram ter atacado o porto de Jazan, a usina de gás de Uthmaniyah e instalações da Saudi Aramco em Riad. \"Os riscos de oferta seguem latentes\", disse Richard Price, da Energy Aspects, segundo a Reuters."
+    "es": "Un petrolero fue alcanzado por un proyectil cerca de Khasab, Omán, el domingo, y el sábado cuatro petroleros se incendiaron al chocar con minas cerca del estrecho de Ormuz, según la agencia británica UKMTO y el ejército de Irán, citados por Reuters. EE. UU. propuso conversaciones directas con Irán, que dijo que no negociará si no se cumplen sus condiciones.",
+    "en": "A tanker was hit by a projectile near Khasab, Oman, on Sunday, and on Saturday four tankers caught fire after hitting mines near the Strait of Hormuz, according to the British agency UKMTO and Iran’s military, as cited by Reuters. The US proposed direct talks with Iran, which said it will not negotiate unless its conditions are met.",
+    "pt": "Um petroleiro foi atingido por um projétil perto de Khasab, Omã, no domingo, e no sábado quatro petroleiros pegaram fogo ao bater em minas perto do estreito de Ormuz, segundo a agência britânica UKMTO e o exército do Irã, citados pela Reuters. Os EUA propuseram conversas diretas com o Irã, que disse que não vai negociar se suas condições não forem atendidas."
    },
    "scm": {
-    "es": "Si importas por rutas de Medio Oriente o el océano Índico, confirma con tu naviera los recargos de riesgo de guerra de enero.",
-    "en": "If you import via Middle East or Indian Ocean routes, confirm January war-risk surcharges with your carrier.",
-    "pt": "Se você importa por rotas do Oriente Médio ou do oceano Índico, confirme com sua companhia de navegação as sobretaxas de risco de guerra de janeiro."
+    "es": "Si importas por rutas que cruzan Ormuz o el océano Índico, confirma con tu naviera los recargos de riesgo de guerra de enero y los tiempos de tránsito.",
+    "en": "If you import via routes crossing Hormuz or the Indian Ocean, confirm January war-risk surcharges and transit times with your carrier.",
+    "pt": "Se você importa por rotas que cruzam Ormuz ou o oceano Índico, confirme com sua companhia de navegação as sobretaxas de risco de guerra de janeiro e os prazos de trânsito."
    },
    "fuentes": [
     {
-     "t": "Reuters: el petróleo baja porque Trump calma los temores sobre Irán, aunque va por una gran ganancia anual (24 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
-    }
-   ]
-  },
-  {
-   "id": "semis",
-   "dir": "down",
-   "calor": 3,
-   "mx": false,
-   "latam": false,
-   "es": "Semiconductores y electrónica",
-   "en": "Semiconductors and electronics",
-   "pt": "Semicondutores e eletrônica",
-   "titular": {
-    "es": "Trump firmará la ley de chips; Micron y AMD bajan más de 1%",
-    "en": "Trump will sign the chip law; Micron and AMD fall more than 1%",
-    "pt": "Trump vai sancionar a lei de chips; Micron e AMD caem mais de 1%"
-   },
-   "x": {
-    "es": "Trump dijo a NBC News que firmará la ley que endurece el acceso de China a los chips avanzados de EE. UU., pese al riesgo de represalias, según Reuters. El índice de semiconductores cerró con −0.90%: Micron perdió 1.4% y AMD 1.3%, mientras Nvidia ganó 0.7%. Reuters informó que China evalúa nuevas restricciones a las tierras raras como respuesta.",
-    "en": "Trump told NBC News he will sign the law tightening China’s access to advanced US chips, despite the risk of retaliation, according to Reuters. The semiconductor index closed −0.90%: Micron lost 1.4% and AMD 1.3%, while Nvidia gained 0.7%. Reuters reported that China is weighing new rare-earth restrictions in response.",
-    "pt": "Trump disse à NBC News que vai sancionar a lei que endurece o acesso da China aos chips avançados dos EUA, apesar do risco de retaliação, segundo a Reuters. O índice de semicondutores fechou com −0,90%: a Micron perdeu 1,4% e a AMD 1,3%, enquanto a Nvidia ganhou 0,7%. A Reuters informou que a China avalia novas restrições às terras raras como resposta."
-   },
-   "scm": {
-    "es": "Con la ley a punto de firmarse, mapea qué componentes de tu cadena dependen de chips avanzados o de tierras raras chinas y pide a tus proveedores su plan para enero.",
-    "en": "With the law about to be signed, map which components in your chain depend on advanced chips or Chinese rare earths and ask your suppliers for their January plan.",
-    "pt": "Com a lei prestes a ser sancionada, mapeie quais componentes da sua cadeia dependem de chips avançados ou de terras raras chinesas e peça aos seus fornecedores o plano para janeiro."
-   },
-   "fuentes": [
-    {
-     "t": "Reuters: Wall Street sube y el dólar baja; Trump firmará la ley contra el acceso de China a los chips (24 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/us-china-trade-truce-lends-044137650.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 24 dic 2026, 11:59–15:34 CDMX)",
-     "u": "https://finance.yahoo.com/markets/"
+     "t": "Reuters: el petróleo se estabiliza tras el salto por el ataque de EE. UU. a Cuba (28 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-falls-us-push-direct-022348252.html"
     }
    ]
   },
   {
    "id": "mineria",
-   "dir": "up",
+   "dir": "down",
    "calor": 2,
    "mx": true,
    "latam": true,
@@ -165,23 +165,23 @@
    "en": "Mining and metals",
    "pt": "Mineração e metais",
    "titular": {
-    "es": "El cobre cierra con +0.8% y la plata con +2.3%; Grupo México, sin cambio",
-    "en": "Copper closes +0.8% and silver +2.3%; Grupo México unchanged",
-    "pt": "O cobre fecha com +0,8% e a prata com +2,3%; o Grupo México estável"
+    "es": "El cobre baja 1.2% a 5.45 dólares y la plata 2.1%; Grupo México sube 0.3%",
+    "en": "Copper falls 1.2% to $5.45 and silver 2.1%; Grupo México rises 0.3%",
+    "pt": "O cobre cai 1,2% para 5,45 dólares e a prata 2,1%; o Grupo México sobe 0,3%"
    },
    "x": {
-    "es": "El cobre terminó la sesión con +0.77% a 5.51 dólares por libra, la plata con +2.26% y el oro con +0.78% a 3,646.70 dólares (12:44 CDMX). En la BMV, Grupo México cerró casi sin cambio (−0.04%).",
-    "en": "Copper ended the session +0.77% at $5.51 per pound, silver +2.26% and gold +0.78% at $3,646.70 (1:44 p.m. ET). On the Mexican exchange, Grupo México closed almost unchanged (−0.04%).",
-    "pt": "O cobre terminou a sessão com +0,77% em 5,51 dólares por libra, a prata com +2,26% e o ouro com +0,78% em 3.646,70 dólares (12h44). Na bolsa mexicana, o Grupo México fechou quase estável (−0,04%)."
+    "es": "A las 8:57 CDMX el cobre bajaba 1.24% a 5.45 dólares por libra, la plata 2.05% a 41.88 dólares y el oro 1.32% a 3,598.50 dólares, con el dólar al alza. En la BMV, Grupo México subía 0.30% (8:49 CDMX) y en Nueva York Vale bajaba 0.57% (9:09 CDMX).",
+    "en": "At 9:57 a.m. ET copper was down 1.24% at $5.45 per pound, silver 2.05% at $41.88 and gold 1.32% at $3,598.50, with the dollar higher. On the Mexican exchange, Grupo México was up 0.30% (9:49 a.m. ET), and in New York Vale was down 0.57% (10:09 a.m. ET).",
+    "pt": "Às 8h57 (Cidade do México) o cobre caía 1,24% para 5,45 dólares por libra, a prata 2,05% para 41,88 dólares e o ouro 1,32% para 3.598,50 dólares, com o dólar em alta. Na bolsa mexicana, o Grupo México subia 0,30% (8h49) e em Nova York a Vale caía 0,57% (9h09)."
    },
    "scm": {
-    "es": "El cobre sube por segundo día: cotiza ya el cable y los motores del primer trimestre.",
-    "en": "Copper rises for a second day: get quotes now for first-quarter cable and motors.",
-    "pt": "O cobre sobe pelo segundo dia: faça já as cotações de cabos e motores do primeiro trimestre."
+    "es": "Con el cobre a la baja, cotiza hoy el cable, los motores y los componentes de cobre del primer trimestre.",
+    "en": "With copper lower, get quotes today for first-quarter cable, motors and copper components.",
+    "pt": "Com o cobre em queda, faça hoje as cotações de cabos, motores e componentes de cobre do primeiro trimestre."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (cierre del 24 dic 2026, 11:59–15:34 CDMX)",
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (28 dic 2026, 08:47–09:09 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -189,30 +189,34 @@
   {
    "id": "retail",
    "dir": "mixed",
-   "calor": 2,
-   "mx": true,
+   "calor": 1,
+   "mx": false,
    "latam": false,
    "es": "Retail y última milla",
    "en": "Retail and last mile",
    "pt": "Varejo e última milha",
    "titular": {
-    "es": "Último día de compras antes de Navidad: Amazon sube 0.2% y Walmex, casi sin cambio",
-    "en": "Last shopping day before Christmas: Amazon rises 0.2% and Walmex is almost unchanged",
-    "pt": "Último dia de compras antes do Natal: a Amazon sobe 0,2% e o Walmex fica quase estável"
+    "es": "Los inventarios minoristas de EE. UU. bajan 0.1% en noviembre y los mayoristas suben 0.2%",
+    "en": "US retail inventories fall 0.1% in November and wholesale inventories rise 0.2%",
+    "pt": "Os estoques do varejo dos EUA caem 0,1% em novembro e os do atacado sobem 0,2%"
    },
    "x": {
-    "es": "A las 9:07 CDMX Amazon subía 0.16% y, en la BMV, Walmex bajaba 0.06% (8:47 CDMX), en el último día de compras antes de Navidad. Wall Street cierra hoy a las 12:00 CDMX y mañana no opera.",
-    "en": "At 10:07 a.m. ET Amazon was up 0.16% and, on the Mexican exchange, Walmex was down 0.06% (9:47 a.m. ET), on the last shopping day before Christmas. Wall Street closes today at 1:00 p.m. ET and does not trade tomorrow.",
-    "pt": "Às 9h07 (Cidade do México) a Amazon subia 0,16% e, na bolsa mexicana, o Walmex caía 0,06% (8h47), no último dia de compras antes do Natal. Wall Street fecha hoje às 12h (Cidade do México) e amanhã não opera."
+    "es": "Los inventarios minoristas de EE. UU. bajaron 0.1% en noviembre a 891,600 millones de dólares (−0.3% sin vehículos y autopartes) y los mayoristas subieron 0.2% a 1.03 billones, después de +1.1% en octubre, según la Oficina del Censo citada por StockAnalysis. A las 9:09 CDMX Amazon bajaba 0.33% y Walmart estaba casi sin cambio.",
+    "en": "US retail inventories fell 0.1% in November to $891.6 billion (−0.3% excluding motor vehicles and parts) and wholesale inventories rose 0.2% to $1.03 trillion, after +1.1% in October, according to the Census Bureau as cited by StockAnalysis. At 10:09 a.m. ET Amazon was down 0.33% and Walmart was almost unchanged.",
+    "pt": "Os estoques do varejo dos EUA caíram 0,1% em novembro para 891,6 bilhões de dólares (−0,3% sem veículos e autopeças) e os do atacado subiram 0,2% para 1,03 trilhão, depois de +1,1% em outubro, segundo o Census Bureau citado pela StockAnalysis. Às 9h09 (Cidade do México) a Amazon caía 0,33% e o Walmart ficava quase estável."
    },
    "scm": {
-    "es": "Prepara la logística inversa: las devoluciones de Navidad empiezan el 26 de diciembre.",
-    "en": "Prepare reverse logistics: Christmas returns start on December 26.",
-    "pt": "Prepare a logística reversa: as devoluções de Natal começam em 26 de dezembro."
+    "es": "Si exportas bienes de consumo a EE. UU., los inventarios minoristas a la baja pueden traer pedidos de reposición en enero: revisa tu capacidad.",
+    "en": "If you export consumer goods to the US, lower retail inventories may bring replenishment orders in January: check your capacity.",
+    "pt": "Se você exporta bens de consumo para os EUA, os estoques do varejo em queda podem trazer pedidos de reposição em janeiro: revise sua capacidade."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, divisas y materias primas (24 dic 2026, 08:47–09:07 CDMX)",
+     "t": "StockAnalysis: el déficit comercial de bienes de EE. UU. se amplía a 162,700 millones de dólares en noviembre (28 dic 2026)",
+     "u": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/"
+    },
+    {
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (28 dic 2026, 08:47–09:09 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]

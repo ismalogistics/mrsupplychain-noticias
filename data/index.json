@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-28-apertura-global",
+   "fecha": "2026-12-28",
+   "momento": "apertura",
+   "mercado": "global",
+   "titular_es": "Wall Street abre a la baja por los ataques a Cuba y la ley de chips; el déficit comercial de bienes de EE. UU. sube a 162,700 millones de dólares",
+   "titular_en": "Wall Street opens lower on the Cuba strikes and the chip bill; the US goods trade deficit rises to $162.7 billion",
+   "titular_pt": "Wall Street abre em queda pelos ataques a Cuba e pela lei de chips; o déficit comercial de bens dos EUA sobe para 162,7 bilhões de dólares"
+  },
+  {
+   "id": "2026-12-28-apertura-latam",
+   "fecha": "2026-12-28",
+   "momento": "apertura",
+   "mercado": "latam",
+   "titular_es": "El Ibovespa baja 0.4% y las monedas de la región se debilitan; el S&P/TSX de Canadá no ha operado hoy",
+   "titular_en": "The Ibovespa falls 0.4% and the region’s currencies weaken; Canada’s S&P/TSX has not traded today",
+   "titular_pt": "O Ibovespa cai 0,4% e as moedas da região se enfraquecem; o S&P/TSX do Canadá não operou hoje"
+  },
+  {
+   "id": "2026-12-28-apertura-mexico",
+   "fecha": "2026-12-28",
+   "momento": "apertura",
+   "mercado": "mexico",
+   "titular_es": "El IPC sube 0.25% aunque Wall Street baja; el dólar sube a 19.90 pesos y hoy rige el FIX de 19.9072",
+   "titular_en": "The IPC rises 0.25% even as Wall Street falls; the dollar rises to 19.90 pesos and the 19.9072 FIX applies today",
+   "titular_pt": "O IPC sobe 0,25% mesmo com a queda de Wall Street; o dólar sobe para 19,90 pesos e hoje vale o FIX de 19,9072"
+  },
+  {
    "id": "2026-12-28-premercado-global",
    "fecha": "2026-12-28",
    "momento": "premercado",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC sube 0.3% con Grupo México y el peso se fortalece a 19.92 antes de la decisión de Banxico",
    "titular_en": "The IPC rises 0.3% on Grupo México and the peso strengthens to 19.92 ahead of Banxico’s decision",
    "titular_pt": "O IPC sobe 0,3% com o Grupo México e o peso se fortalece para 19,92 antes da decisão do Banxico"
-  },
-  {
-   "id": "2026-12-17-apertura-global",
-   "fecha": "2026-12-17",
-   "momento": "apertura",
-   "mercado": "global",
-   "titular_es": "El Nasdaq sube 3% con Nvidia (+8.9%) y el petróleo gana 3.2%; el BCE sube su tasa y el Banco de Inglaterra la mantiene",
-   "titular_en": "The Nasdaq rises 3% on Nvidia (+8.9%) and oil gains 3.2%; the ECB raises its rate and the Bank of England holds",
-   "titular_pt": "O Nasdaq sobe 3% com a Nvidia (+8,9%) e o petróleo ganha 3,2%; o BCE sobe os juros e o Banco da Inglaterra os mantém"
-  },
-  {
-   "id": "2026-12-17-apertura-latam",
-   "fecha": "2026-12-17",
-   "momento": "apertura",
-   "mercado": "latam",
-   "titular_es": "El Ibovespa sube 0.9% y el real gana 0.6%; el cobre sube 3% y el petróleo 3.2%",
-   "titular_en": "The Ibovespa rises 0.9% and the real gains 0.6%; copper rises 3% and oil 3.2%",
-   "titular_pt": "O Ibovespa sobe 0,9% e o real ganha 0,6%; o cobre sobe 3% e o petróleo 3,2%"
-  },
-  {
-   "id": "2026-12-17-apertura-mexico",
-   "fecha": "2026-12-17",
-   "momento": "apertura",
-   "mercado": "mexico",
-   "titular_es": "El peso devuelve su ganancia de la madrugada y opera en 19.96 antes de Banxico; el IPC abre casi sin cambio",
-   "titular_en": "The peso gives back its overnight gain and trades at 19.96 ahead of Banxico; the IPC opens almost unchanged",
-   "titular_pt": "O peso devolve o ganho da madrugada e opera em 19,96 antes do Banxico; o IPC abre quase estável"
   }
  ]
 }
