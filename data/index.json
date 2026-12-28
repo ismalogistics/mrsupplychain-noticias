@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-28-mediodia-global",
+   "fecha": "2026-12-28",
+   "momento": "mediodia",
+   "mercado": "global",
+   "titular_es": "Wall Street recorta pérdidas a mediodía y el Dow casi no cambia; Trump dice que \"no ha terminado\" con Cuba y el petróleo baja 1.5%",
+   "titular_en": "Wall Street pares losses at midday and the Dow is almost flat; Trump says he is \"not finished\" with Cuba and oil falls 1.5%",
+   "titular_pt": "Wall Street reduz as perdas ao meio-dia e o Dow fica quase estável; Trump diz que \"não terminou\" com Cuba e o petróleo cai 1,5%"
+  },
+  {
+   "id": "2026-12-28-mediodia-latam",
+   "fecha": "2026-12-28",
+   "momento": "mediodia",
+   "mercado": "latam",
+   "titular_es": "El Ibovespa baja 0.3% y el peso colombiano pierde 0.9%; Brasil condena el ataque de EE. UU. a Cuba",
+   "titular_en": "The Ibovespa falls 0.3% and the Colombian peso loses 0.9%; Brazil condemns the US strike on Cuba",
+   "titular_pt": "O Ibovespa cai 0,3% e o peso colombiano perde 0,9%; o Brasil condena o ataque dos EUA a Cuba"
+  },
+  {
+   "id": "2026-12-28-mediodia-mexico",
+   "fecha": "2026-12-28",
+   "momento": "mediodia",
+   "mercado": "mexico",
+   "titular_es": "El IPC pasa a terreno negativo y baja 0.27%; el dólar está en 19.89 pesos y México condena el ataque de EE. UU. a Cuba",
+   "titular_en": "The IPC turns negative and falls 0.27%; the dollar stands at 19.89 pesos and Mexico condemns the US strike on Cuba",
+   "titular_pt": "O IPC passa para o negativo e cai 0,27%; o dólar está em 19,89 pesos e o México condena o ataque dos EUA a Cuba"
+  },
+  {
    "id": "2026-12-28-apertura-global",
    "fecha": "2026-12-28",
    "momento": "apertura",
@@ -782,33 +809,6 @@
    "titular_es": "Banxico mantiene la tasa en 6.25% y prevé dejarla así por un tiempo prolongado; el IPC sube 1.1% y el peso cierra en 19.89",
    "titular_en": "Banxico holds the rate at 6.25% and expects to keep it there for a prolonged period; the IPC rises 1.1% and the peso closes at 19.89",
    "titular_pt": "O Banxico mantém a taxa em 6,25% e prevê deixá-la assim por um tempo prolongado; o IPC sobe 1,1% e o peso fecha em 19,89"
-  },
-  {
-   "id": "2026-12-17-mediodia-global",
-   "fecha": "2026-12-17",
-   "momento": "mediodia",
-   "mercado": "global",
-   "titular_es": "El Nasdaq sube 3.7% y Nvidia 10%; el petróleo gana 3.8% y el diésel supera los 3.35 dólares",
-   "titular_en": "The Nasdaq rises 3.7% and Nvidia 10%; oil gains 3.8% and diesel tops $3.35",
-   "titular_pt": "O Nasdaq sobe 3,7% e a Nvidia 10%; o petróleo ganha 3,8% e o diesel passa de 3,35 dólares"
-  },
-  {
-   "id": "2026-12-17-mediodia-latam",
-   "fecha": "2026-12-17",
-   "momento": "mediodia",
-   "mercado": "latam",
-   "titular_es": "El real gana 1.1% y el Ibovespa sube 1%; el cobre sube 3.6% y el petróleo 3.8%",
-   "titular_en": "The real gains 1.1% and the Ibovespa rises 1%; copper rises 3.6% and oil 3.8%",
-   "titular_pt": "O real ganha 1,1% e o Ibovespa sobe 1%; o cobre sobe 3,6% e o petróleo 3,8%"
-  },
-  {
-   "id": "2026-12-17-mediodia-mexico",
-   "fecha": "2026-12-17",
-   "momento": "mediodia",
-   "mercado": "mexico",
-   "titular_es": "El IPC sube 0.3% con Grupo México y el peso se fortalece a 19.92 antes de la decisión de Banxico",
-   "titular_en": "The IPC rises 0.3% on Grupo México and the peso strengthens to 19.92 ahead of Banxico’s decision",
-   "titular_pt": "O IPC sobe 0,3% com o Grupo México e o peso se fortalece para 19,92 antes da decisão do Banxico"
   }
  ]
 }
