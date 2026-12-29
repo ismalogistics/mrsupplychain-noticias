@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-29-premercado-global",
+   "fecha": "2026-12-29",
+   "momento": "premercado",
+   "mercado": "global",
+   "titular_es": "Las bolsas dejan atrás el ataque a Cuba y el petróleo sube por nuevos ataques a petroleros en Ormuz; el Treasury a 10 años, en 5.10%",
+   "titular_en": "Stocks shrug off the Cuba strike and oil rises on new tanker attacks in Hormuz; the 10-year Treasury yield hits 5.10%",
+   "titular_pt": "As bolsas deixam para trás o ataque a Cuba e o petróleo sobe por novos ataques a petroleiros em Ormuz; o Treasury de 10 anos vai a 5,10%"
+  },
+  {
+   "id": "2026-12-29-premercado-latam",
+   "fecha": "2026-12-29",
+   "momento": "premercado",
+   "mercado": "latam",
+   "titular_es": "Las monedas de la región se estabilizan; el cobre sube 0.7% y el petróleo avanza por los ataques en Ormuz",
+   "titular_en": "The region’s currencies stabilize; copper rises 0.7% and oil gains on the Hormuz attacks",
+   "titular_pt": "As moedas da região se estabilizam; o cobre sobe 0,7% e o petróleo avança pelos ataques em Ormuz"
+  },
+  {
+   "id": "2026-12-29-premercado-mexico",
+   "fecha": "2026-12-29",
+   "momento": "premercado",
+   "mercado": "mexico",
+   "titular_es": "El peso se recupera a 19.85 en la mañana; hoy rige el FIX de 19.8510 y Banxico fijó ayer uno de 19.9152, que regirá mañana",
+   "titular_en": "The peso recovers to 19.85 in the morning; the 19.8510 FIX applies today, and Banxico set a 19.9152 FIX yesterday that applies tomorrow",
+   "titular_pt": "O peso se recupera para 19,85 pela manhã; hoje vale o FIX de 19,8510 e o Banxico fixou ontem um de 19,9152, que vale amanhã"
+  },
+  {
    "id": "2026-12-28-nocturno-global",
    "fecha": "2026-12-28",
    "momento": "nocturno",
@@ -782,33 +809,6 @@
    "titular_es": "El dólar sube a 20.04 pesos y el IPC abre casi sin cambio; Banxico confirma el FIX de 19.9257 para el lunes",
    "titular_en": "The dollar rises to 20.04 pesos and the IPC opens almost unchanged; Banxico confirms the 19.9257 FIX for Monday",
    "titular_pt": "O dólar sobe para 20,04 pesos e o IPC abre quase estável; o Banxico confirma o FIX de 19,9257 para segunda"
-  },
-  {
-   "id": "2026-12-18-premercado-global",
-   "fecha": "2026-12-18",
-   "momento": "premercado",
-   "mercado": "global",
-   "titular_es": "Micron cae 5% antes de la apertura y los futuros del Nasdaq bajan 0.5%; el Banco de Japón sube su tasa a 1.50%",
-   "titular_en": "Micron falls 5% before the open and Nasdaq futures drop 0.5%; the Bank of Japan raises its rate to 1.50%",
-   "titular_pt": "A Micron cai 5% antes da abertura e os futuros do Nasdaq caem 0,5%; o Banco do Japão sobe os juros para 1,50%"
-  },
-  {
-   "id": "2026-12-18-premercado-latam",
-   "fecha": "2026-12-18",
-   "momento": "premercado",
-   "mercado": "latam",
-   "titular_es": "Los metales ceden tras su fuerte alza y el petróleo baja 0.9%; las monedas de la región, estables",
-   "titular_en": "Metals ease after their strong gains and oil falls 0.9%; the region’s currencies are stable",
-   "titular_pt": "Os metais cedem após a forte alta e o petróleo cai 0,9%; as moedas da região, estáveis"
-  },
-  {
-   "id": "2026-12-18-premercado-mexico",
-   "fecha": "2026-12-18",
-   "momento": "premercado",
-   "mercado": "mexico",
-   "titular_es": "El peso opera en 19.94 y hoy rige el FIX de 19.9660, el más alto de la semana; el lunes rige el de 19.9257",
-   "titular_en": "The peso trades at 19.94 and the 19.9660 FIX applies today, the highest of the week; Monday’s is 19.9257",
-   "titular_pt": "O peso opera em 19,94 e hoje vale o FIX de 19,9660, o mais alto da semana; na segunda vale o de 19,9257"
   }
  ]
 }
