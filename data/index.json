@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-29-apertura-global",
+   "fecha": "2026-12-29",
+   "momento": "apertura",
+   "mercado": "global",
+   "titular_es": "Wall Street abre casi sin cambio mientras evalúa la \"fase uno\" de Trump contra Cuba; Micron baja 2% y la energía sube",
+   "titular_en": "Wall Street opens almost flat as it weighs Trump’s \"phase one\" against Cuba; Micron falls 2% and energy rises",
+   "titular_pt": "Wall Street abre quase estável enquanto avalia a \"fase um\" de Trump contra Cuba; a Micron cai 2% e a energia sobe"
+  },
+  {
+   "id": "2026-12-29-apertura-latam",
+   "fecha": "2026-12-29",
+   "momento": "apertura",
+   "mercado": "latam",
+   "titular_es": "El Ibovespa sube 0.6% y el S&P/TSX 0.2% al reabrir; Petrobras gana 1.6%",
+   "titular_en": "The Ibovespa rises 0.6% and the S&P/TSX 0.2% on reopening; Petrobras gains 1.6%",
+   "titular_pt": "O Ibovespa sobe 0,6% e o S&P/TSX 0,2% na reabertura; a Petrobras ganha 1,6%"
+  },
+  {
+   "id": "2026-12-29-apertura-mexico",
+   "fecha": "2026-12-29",
+   "momento": "apertura",
+   "mercado": "mexico",
+   "titular_es": "El IPC sube 0.15% y el dólar está en 19.88 pesos; hoy rige el FIX de 19.8510 y mañana el de 19.9152",
+   "titular_en": "The IPC rises 0.15% and the dollar stands at 19.88 pesos; the 19.8510 FIX applies today and the 19.9152 FIX tomorrow",
+   "titular_pt": "O IPC sobe 0,15% e o dólar está em 19,88 pesos; hoje vale o FIX de 19,8510 e amanhã o de 19,9152"
+  },
+  {
    "id": "2026-12-29-premercado-global",
    "fecha": "2026-12-29",
    "momento": "premercado",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC sube 1.4% con Grupo México y América Móvil, aunque el dólar sigue arriba de 20 pesos",
    "titular_en": "The IPC rises 1.4% on Grupo México and América Móvil, although the dollar stays above 20 pesos",
    "titular_pt": "O IPC sobe 1,4% com o Grupo México e a América Móvil, embora o dólar siga acima de 20 pesos"
-  },
-  {
-   "id": "2026-12-18-apertura-global",
-   "fecha": "2026-12-18",
-   "momento": "apertura",
-   "mercado": "global",
-   "titular_es": "Micron cae 10% y arrastra a los chips (−3%); el Dow sube 0.6% y el Brent llega a 90 dólares",
-   "titular_en": "Micron falls 10% and drags chips (−3%); the Dow rises 0.6% and Brent reaches $90",
-   "titular_pt": "A Micron cai 10% e arrasta os chips (−3%); o Dow sobe 0,6% e o Brent chega a 90 dólares"
-  },
-  {
-   "id": "2026-12-18-apertura-latam",
-   "fecha": "2026-12-18",
-   "momento": "apertura",
-   "mercado": "latam",
-   "titular_es": "El Ibovespa baja 0.7% y el TSX sube 0.5%; los metales preciosos caen más de 2%",
-   "titular_en": "The Ibovespa falls 0.7% and the TSX rises 0.5%; precious metals fall more than 2%",
-   "titular_pt": "O Ibovespa cai 0,7% e o TSX sobe 0,5%; os metais preciosos caem mais de 2%"
-  },
-  {
-   "id": "2026-12-18-apertura-mexico",
-   "fecha": "2026-12-18",
-   "momento": "apertura",
-   "mercado": "mexico",
-   "titular_es": "El dólar sube a 20.04 pesos y el IPC abre casi sin cambio; Banxico confirma el FIX de 19.9257 para el lunes",
-   "titular_en": "The dollar rises to 20.04 pesos and the IPC opens almost unchanged; Banxico confirms the 19.9257 FIX for Monday",
-   "titular_pt": "O dólar sobe para 20,04 pesos e o IPC abre quase estável; o Banxico confirma o FIX de 19,9257 para segunda"
   }
  ]
 }

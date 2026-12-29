@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-28T21:36:18Z",
- "fecha": "2026-12-28",
+ "actualizado": "2026-12-29T15:10:29Z",
+ "fecha": "2026-12-29",
  "titular": {
-  "es": "Cierre: los chips se recuperan, el gas natural cae 12.2% y la tensión en el Caribe pega a los cruceros",
-  "en": "Close: chips recover, natural gas falls 12.2% and Caribbean tension hits cruise lines",
-  "pt": "Fechamento: os chips se recuperam, o gás natural cai 12,2% e a tensão no Caribe atinge os cruzeiros"
+  "es": "Memorias chinas, tierras raras y la \"fase uno\" contra Cuba: lo que mueve hoy a las industrias",
+  "en": "Chinese memory, rare earths and \"phase one\" against Cuba: what moves industries today",
+  "pt": "Memórias chinesas, terras raras e a \"fase um\" contra Cuba: o que move as indústrias hoje"
  },
  "items": [
   {
    "id": "semis",
-   "dir": "up",
+   "dir": "down",
    "calor": 3,
    "mx": true,
    "latam": true,
@@ -17,77 +17,69 @@
    "en": "Semiconductors and electronics",
    "pt": "Semicondutores e eletrônica",
    "titular": {
-    "es": "Los chips revierten pérdidas: el índice de semiconductores cierra con +0.8% y Lam Research con +3.8%",
-    "en": "Chips reverse losses: the semiconductor index closes +0.8% and Lam Research +3.8%",
-    "pt": "Os chips revertem as perdas: o índice de semicondutores fecha com +0,8% e a Lam Research com +3,8%"
+    "es": "El Pentágono saca a la china CXMT de su lista negra; Micron baja 2% y los chips 1%",
+    "en": "The Pentagon drops China’s CXMT from its blacklist; Micron falls 2% and chips 1%",
+    "pt": "O Pentágono retira a chinesa CXMT da lista negra; a Micron cai 2% e os chips 1%"
    },
    "x": {
-    "es": "El índice de semiconductores cerró con +0.84% después de caer en la mañana por la ley de controles a la exportación de chips: Lam Research ganó 3.84%, Applied Materials 2.17% y AMD 0.63%, Nvidia quedó sin cambio y Micron perdió 1.81%. El índice acumula alrededor de 37% en el año, lejos del 106% que llegó a sumar a mediados de junio, según Reuters. La ley entraría en vigor el 1 de enero sin la firma de Trump, según TIKR.",
-    "en": "The semiconductor index closed +0.84% after falling in the morning on the chip export-control bill: Lam Research gained 3.84%, Applied Materials 2.17% and AMD 0.63%, Nvidia was unchanged and Micron lost 1.81%. The index is up about 37% for the year, far from the 106% it reached in mid-June, according to Reuters. The law would take effect on January 1 without Trump’s signature, according to TIKR.",
-    "pt": "O índice de semicondutores fechou com +0,84% depois de cair pela manhã pela lei de controles de exportação de chips: a Lam Research ganhou 3,84%, a Applied Materials 2,17% e a AMD 0,63%, a Nvidia ficou estável e a Micron perdeu 1,81%. O índice acumula cerca de 37% no ano, longe dos 106% que chegou a somar em meados de junho, segundo a Reuters. A lei entraria em vigor em 1º de janeiro sem a sanção de Trump, segundo a TIKR."
+    "es": "El Pentágono anunció que sacará a CXMT, el mayor fabricante de memorias de China, de su lista de empresas militares chinas, en cumplimiento de un fallo judicial de agosto, y dejó abierta la puerta para volver a incluirla. La decisión facilita que Apple y los fabricantes de computadoras compren sus memorias para teléfonos y PC, según TIKR. A las 9:07 CDMX Micron bajaba 2.02%, Lam Research 1.62% y el índice de semiconductores 1.00%.",
+    "en": "The Pentagon said it will remove CXMT, China’s largest memory maker, from its list of Chinese military companies, in compliance with an August court ruling, and left the door open to relisting it. The decision makes it easier for Apple and PC makers to buy its phone and PC memory, according to TIKR. At 10:07 a.m. ET Micron was down 2.02%, Lam Research 1.62% and the semiconductor index 1.00%.",
+    "pt": "O Pentágono anunciou que retirará a CXMT, a maior fabricante de memórias da China, da sua lista de empresas militares chinesas, em cumprimento de uma decisão judicial de agosto, e deixou a porta aberta para incluí-la de novo. A decisão facilita que a Apple e os fabricantes de computadores comprem suas memórias para celulares e PCs, segundo a TIKR. Às 9h07 (Cidade do México) a Micron caía 2,02%, a Lam Research 1,62% e o índice de semicondutores 1,00%."
    },
    "scm": {
-    "es": "Antes del 1 de enero, pide a tus proveedores de electrónica y servidores que confirmen por escrito qué pedidos del primer trimestre podrían verse afectados por la ley.",
-    "en": "Before January 1, ask your electronics and server suppliers to confirm in writing which first-quarter orders could be affected by the law.",
-    "pt": "Antes de 1º de janeiro, peça aos seus fornecedores de eletrônicos e servidores que confirmem por escrito quais pedidos do primeiro trimestre podem ser afetados pela lei."
+    "es": "Si compras memorias para teléfonos o computadoras, cotiza con más de un proveedor y revisa con tu área legal qué permite la nueva ley de chips.",
+    "en": "If you buy memory for phones or computers, get quotes from more than one supplier and check with your legal team what the new chip law allows.",
+    "pt": "Se você compra memórias para celulares ou computadores, cote com mais de um fornecedor e verifique com o jurídico o que a nova lei de chips permite."
    },
    "fuentes": [
     {
-     "t": "Reuters: el Nasdaq y el S&P 500 cierran a la baja por el ataque a Cuba (28 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+     "t": "TIKR: el Pentágono saca a la china CXMT de su lista negra y Micron baja (29 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/plot-twist-trump-pentagon-drops-135114414.html"
     },
     {
-     "t": "TIKR: Trump deja pasar la ley de chips sin firmarla; entraría en vigor el 1 de enero (28 dic 2026)",
-     "u": "https://finance.yahoo.com/technology/articles/trump-lets-chip-bill-pass-103316355.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (cierre del 28 dic 2026, 14:59–15:33 CDMX)",
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (29 dic 2026, 08:47–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
-   "id": "comercio",
+   "id": "mineria",
    "dir": "mixed",
    "calor": 3,
    "mx": true,
    "latam": true,
-   "es": "Comercio exterior",
-   "en": "Foreign trade",
-   "pt": "Comércio exterior",
+   "es": "Minería y metales",
+   "en": "Mining and metals",
+   "pt": "Mineração e metais",
    "titular": {
-    "es": "El déficit comercial de bienes de EE. UU. sube a 162,700 millones de dólares en noviembre; las importaciones de bienes de capital, +5.2%",
-    "en": "The US goods trade deficit rises to $162.7 billion in November; capital-goods imports +5.2%",
-    "pt": "O déficit comercial de bens dos EUA sobe para 162,7 bilhões de dólares em novembro; importações de bens de capital, +5,2%"
+    "es": "China amaga con contramedidas a la ley de chips y estudia ampliar sus restricciones a las tierras raras",
+    "en": "China threatens countermeasures to the chip law and weighs broader rare-earth curbs",
+    "pt": "A China ameaça contramedidas à lei de chips e estuda ampliar as restrições às terras raras"
    },
    "x": {
-    "es": "El déficit comercial de bienes de EE. UU. se amplió 8.7% a 162,700 millones de dólares, desde 149,700 millones en octubre; el consenso esperaba 145,700 millones. Las exportaciones bajaron 6,600 millones a 210,900 millones y las importaciones subieron 6,500 millones a 373,600 millones; las de bienes de capital subieron 5.2% a 181,500 millones, según la Oficina del Censo citada por Trend and Ticker y StockAnalysis.",
-    "en": "The US goods trade deficit widened 8.7% to $162.7 billion from $149.7 billion in October; the consensus expected $145.7 billion. Exports fell $6.6 billion to $210.9 billion and imports rose $6.5 billion to $373.6 billion; capital-goods imports rose 5.2% to $181.5 billion, according to the Census Bureau as cited by Trend and Ticker and StockAnalysis.",
-    "pt": "O déficit comercial de bens dos EUA aumentou 8,7% para 162,7 bilhões de dólares, ante 149,7 bilhões em outubro; o consenso esperava 145,7 bilhões. As exportações caíram 6,6 bilhões para 210,9 bilhões e as importações subiram 6,5 bilhões para 373,6 bilhões; as de bens de capital subiram 5,2% para 181,5 bilhões, segundo o Census Bureau citado pela Trend and Ticker e pela StockAnalysis."
+    "es": "El Ministerio de Relaciones Exteriores de China reiteró el 28 de diciembre que tomará \"contramedidas resueltas\" si EE. UU. aplica la ley de chips, y Pekín estudia ampliar sus restricciones a la exportación de tierras raras, según Reuters. Analistas citados por Asia Times ven más probables medidas indirectas, porque una prohibición total rompería la tregua vigente hasta el 10 de julio. A las 8:57 CDMX el cobre subía 0.51% a 5.48 dólares por libra; en la BMV, Grupo México ganaba 0.79%.",
+    "en": "China’s Foreign Ministry reiterated on December 28 that it will take \"resolute countermeasures\" if the US applies the chip law, and Beijing is considering broader rare-earth export curbs, according to Reuters. Analysts cited by Asia Times see indirect measures as more likely, because a total ban would break the truce in force until July 10. At 9:57 a.m. ET copper was up 0.51% at $5.48 per pound; on the Mexican exchange, Grupo México gained 0.79%.",
+    "pt": "O Ministério das Relações Exteriores da China reiterou em 28 de dezembro que tomará \"contramedidas resolutas\" se os EUA aplicarem a lei de chips, e Pequim estuda ampliar as restrições à exportação de terras raras, segundo a Reuters. Analistas citados pelo Asia Times veem mais prováveis medidas indiretas, porque uma proibição total romperia a trégua vigente até 10 de julho. Às 8h57 o cobre subia 0,51% para 5,48 dólares por libra; na bolsa mexicana, o Grupo México ganhava 0,79%."
    },
    "scm": {
-    "es": "Un déficit así de amplio alimenta la presión por más aranceles en 2027: incluye en tu plan de compras un escenario con aranceles más altos para tus importaciones a EE. UU.",
-    "en": "A deficit this wide feeds pressure for more tariffs in 2027: include a higher-tariff scenario for your imports into the US in your purchasing plan.",
-    "pt": "Um déficit tão grande alimenta a pressão por mais tarifas em 2027: inclua no seu plano de compras um cenário com tarifas mais altas para suas importações nos EUA."
+    "es": "Si usas imanes permanentes, motores eléctricos o baterías con insumos chinos, confirma ya con tus proveedores su inventario y sus licencias de exportación del primer trimestre.",
+    "en": "If you use permanent magnets, electric motors or batteries with Chinese inputs, confirm now with your suppliers their first-quarter inventory and export licenses.",
+    "pt": "Se você usa ímãs permanentes, motores elétricos ou baterias com insumos chineses, confirme já com seus fornecedores o estoque e as licenças de exportação do primeiro trimestre."
    },
    "fuentes": [
     {
-     "t": "Trend and Ticker: el déficit de bienes de EE. UU. sube a 162,700 millones; las importaciones de bienes de capital, +5.2% (28 dic 2026)",
-     "u": "https://trendandticker.com/news/markets/capital-markets/2026-12-28/us-goods-trade-deficit-november-162-billion-capital-goods"
+     "t": "Mr. Supply Chain México: especial G20, actualización del 29 dic (China amaga con restringir tierras raras)",
+     "u": "https://mrsupplychain.ai/noticias/especiales/cumbre-g20-miami-2026/"
     },
     {
-     "t": "StockAnalysis: el déficit comercial de bienes de EE. UU. se amplía a 162,700 millones de dólares en noviembre (28 dic 2026)",
-     "u": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/"
-    },
-    {
-     "t": "PrimeXBT: agenda de EE. UU. del lunes 28 de diciembre (balanza de bienes, inventarios, Fed de Dallas)",
-     "u": "https://primexbt.com/news/us-goods-trade-balance-and-retail-inventories-due-monday-december-28/"
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (29 dic 2026, 08:47–09:07 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
    "id": "energia",
-   "dir": "down",
+   "dir": "up",
    "calor": 2,
    "mx": true,
    "latam": true,
@@ -95,31 +87,31 @@
    "en": "Energy and fuels",
    "pt": "Energia e combustíveis",
    "titular": {
-    "es": "El gas natural de EE. UU. cae 12.2% a 2.74 dólares; el WTI cierra en 80.20",
-    "en": "US natural gas falls 12.2% to $2.74; WTI closes at $80.20",
-    "pt": "O gás natural dos EUA cai 12,2% para 2,74 dólares; o WTI fecha em 80,20"
+    "es": "Las energéticas suben con Exxon +1.3%; el secretario de Energía prevé gasolina por debajo de 3 dólares si bajan los conflictos",
+    "en": "Energy stocks rise with Exxon +1.3%; the Energy Secretary sees gasoline below $3 if conflicts ease",
+    "pt": "As empresas de energia sobem com Exxon +1,3%; o secretário de Energia prevê gasolina abaixo de 3 dólares se os conflitos diminuírem"
    },
    "x": {
-    "es": "El gas natural de EE. UU. bajó 12.22% a 2.74 dólares por millón de BTU. El WTI terminó con −0.90% en 80.20 dólares y el Brent con −0.43% en 90.41, pese al ataque a Cuba, que no importa crudo desde marzo, según Kpler. El diésel en futuros subió 0.39% a 3.18 dólares por galón. Las acciones de energía son las de mejor desempeño del año en el S&P 500, según Reuters.",
-    "en": "US natural gas fell 12.22% to $2.74 per million BTU. WTI ended −0.90% at $80.20 and Brent −0.43% at $90.41, despite the strike on Cuba, which has not imported crude since March, according to Kpler. Diesel futures rose 0.39% to $3.18 a gallon. Energy stocks are the S&P 500’s best performers of the year, according to Reuters.",
-    "pt": "O gás natural dos EUA caiu 12,22% para 2,74 dólares por milhão de BTU. O WTI terminou com −0,90% em 80,20 dólares e o Brent com −0,43% em 90,41, apesar do ataque a Cuba, que não importa petróleo desde março, segundo a Kpler. O diesel em futuros subiu 0,39% para 3,18 dólares por galão. As ações de energia são as de melhor desempenho do ano no S&P 500, segundo a Reuters."
+    "es": "A las 9:07 CDMX Exxon Mobil subía 1.29% y Petrobras 1.64%, mientras el WTI estaba casi sin cambio en 79.98 dólares y el Brent en 90.39 (8:57 CDMX). El secretario de Energía, Chris Wright, dijo que EE. UU. ampliará su capacidad de refinación y que, con menos conflictos, la gasolina bajaría \"muy por debajo de 3 dólares por galón\", según TIKR. El diésel en futuros subía 0.21% a 3.18 dólares por galón.",
+    "en": "At 10:07 a.m. ET Exxon Mobil was up 1.29% and Petrobras 1.64%, while WTI was almost unchanged at $79.98 and Brent at $90.39 (9:57 a.m. ET). Energy Secretary Chris Wright said the US will expand refining capacity and that, with fewer conflicts, gasoline would fall \"well below $3 a gallon,\" according to TIKR. Diesel futures were up 0.21% at $3.18 a gallon.",
+    "pt": "Às 9h07 (Cidade do México) a Exxon Mobil subia 1,29% e a Petrobras 1,64%, enquanto o WTI estava quase estável em 79,98 dólares e o Brent em 90,39 (8h57). O secretário de Energia, Chris Wright, disse que os EUA ampliarão sua capacidade de refino e que, com menos conflitos, a gasolina cairia \"muito abaixo de 3 dólares por galão\", segundo a TIKR. O diesel em futuros subia 0,21% para 3,18 dólares por galão."
    },
    "scm": {
-    "es": "Si tu planta compra gas indexado a Henry Hub, aprovecha la baja para cotizar una cobertura de parte del consumo de enero y febrero.",
-    "en": "If your plant buys gas indexed to Henry Hub, use the drop to get a quote for hedging part of January and February consumption.",
-    "pt": "Se a sua planta compra gás indexado ao Henry Hub, aproveite a queda para cotar uma cobertura de parte do consumo de janeiro e fevereiro."
+    "es": "Negocia el recargo de combustible de enero con tus transportistas con el diésel en 3.18 dólares por galón y una cláusula de revisión mensual.",
+    "en": "Negotiate January’s fuel surcharge with your carriers with diesel at $3.18 a gallon and a monthly review clause.",
+    "pt": "Negocie a sobretaxa de combustível de janeiro com suas transportadoras com o diesel em 3,18 dólares por galão e uma cláusula de revisão mensal."
    },
    "fuentes": [
     {
-     "t": "Reuters: el Nasdaq y el S&P 500 cierran a la baja por el ataque a Cuba (28 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+     "t": "TIKR: el secretario de Energía prevé gasolina por debajo de 3 dólares; Trump firmó la ley agrícola que permite el E15 todo el año (29 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/trump-energy-secretary-sees-gas-133724960.html"
     },
     {
-     "t": "Reuters: el petróleo baja más de un dólar pese al ataque de EE. UU. a Cuba; México, Brasil, China y Rusia lo condenan (28 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-falls-us-push-direct-022348252.html"
+     "t": "Reuters: el petróleo sube por nuevos ataques a petroleros en Ormuz (29 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html"
     },
     {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (cierre del 28 dic 2026, 14:59–15:33 CDMX)",
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (29 dic 2026, 08:47–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -128,104 +120,96 @@
    "id": "maritimo",
    "dir": "mixed",
    "calor": 3,
-   "mx": false,
-   "latam": false,
+   "mx": true,
+   "latam": true,
    "es": "Marítimo y puertos",
    "en": "Shipping and ports",
    "pt": "Marítimo e portos",
    "titular": {
-    "es": "Trump cita el canal de Yucatán y el estrecho de Florida para justificar el ataque a Cuba; siguen los ataques a petroleros en Ormuz",
-    "en": "Trump cites the Yucatán Channel and the Straits of Florida to justify the Cuba strike; tanker attacks continue in Hormuz",
-    "pt": "Trump cita o canal de Yucatán e o estreito da Flórida para justificar o ataque a Cuba; seguem os ataques a petroleiros em Ormuz"
+    "es": "Dos petroleros más son alcanzados en Ormuz y Trump llama \"fase uno\" al ataque contra Cuba",
+    "en": "Two more tankers are hit in Hormuz and Trump calls the Cuba strike \"phase one\"",
+    "pt": "Mais dois petroleiros são atingidos em Ormuz e Trump chama o ataque a Cuba de \"fase um\""
    },
    "x": {
-    "es": "Trump justificó el ataque a La Habana por las rutas marítimas que rodean Cuba: por el estrecho de Florida pasan de 2,000 a 2,500 buques comerciales al mes, según el gobierno de EE. UU., y por el canal de Yucatán, que separa a Cuba de México, unos 1,500, según datos del FMI citados por Yahoo Finance. Expertos del CSIS consideran que Cuba no tiene capacidad para cerrar esas rutas. En Ormuz, un petrolero fue alcanzado cerca de Khasab el domingo, según la UKMTO citada por Reuters.",
-    "en": "Trump justified the Havana strike by the shipping lanes around Cuba: 2,000 to 2,500 commercial vessels a month cross the Straits of Florida, according to the US government, and about 1,500 cross the Yucatán Channel, which separates Cuba from Mexico, according to IMF data cited by Yahoo Finance. CSIS experts consider that Cuba lacks the capacity to close those routes. In Hormuz, a tanker was hit near Khasab on Sunday, according to UKMTO as cited by Reuters.",
-    "pt": "Trump justificou o ataque a Havana pelas rotas marítimas ao redor de Cuba: pelo estreito da Flórida passam de 2.000 a 2.500 navios comerciais por mês, segundo o governo dos EUA, e pelo canal de Yucatán, que separa Cuba do México, cerca de 1.500, segundo dados do FMI citados pelo Yahoo Finance. Especialistas do CSIS consideram que Cuba não tem capacidade para fechar essas rotas. Em Ormuz, um petroleiro foi atingido perto de Khasab no domingo, segundo a UKMTO citada pela Reuters."
+    "es": "Dos petroleros fueron alcanzados el lunes cerca de Omán al cruzar el estrecho de Ormuz, según la UKMTO, y el ejército de EE. UU. destruyó un dron marítimo iraní que intentaba colocar minas, según Reuters. Trump llamó al ataque contra La Habana la \"fase uno\" de una campaña para cambiar a Cuba; analistas citados por Yahoo Finance consideran que Cuba no tiene la capacidad de Irán para afectar las rutas que la rodean, como el canal de Yucatán.",
+    "en": "Two tankers were hit on Monday near Oman while crossing the Strait of Hormuz, according to UKMTO, and the US military destroyed an Iranian sea drone attempting to lay mines, according to Reuters. Trump called the Havana strike \"phase one\" of a campaign to change Cuba; analysts cited by Yahoo Finance consider that Cuba lacks Iran’s capacity to disrupt the routes around it, such as the Yucatán Channel.",
+    "pt": "Dois petroleiros foram atingidos na segunda perto de Omã ao cruzar o estreito de Ormuz, segundo a UKMTO, e as forças armadas dos EUA destruíram um drone marítimo iraniano que tentava colocar minas, segundo a Reuters. Trump chamou o ataque a Havana de \"fase um\" de uma campanha para mudar Cuba; analistas citados pelo Yahoo Finance consideram que Cuba não tem a capacidade do Irã para afetar as rotas ao seu redor, como o canal de Yucatán."
    },
    "scm": {
-    "es": "Si tus embarques cruzan el canal de Yucatán o el estrecho de Florida, pide a tu naviera que te avise de cualquier recargo por riesgo o cambio de ruta.",
-    "en": "If your shipments cross the Yucatán Channel or the Straits of Florida, ask your carrier to alert you to any risk surcharge or rerouting.",
-    "pt": "Se seus embarques cruzam o canal de Yucatán ou o estreito da Flórida, peça à sua companhia de navegação que avise sobre qualquer sobretaxa de risco ou mudança de rota."
+    "es": "Pide a tu naviera los recargos por riesgo de guerra de enero para Ormuz y una alerta de cualquier cambio de ruta en el Caribe.",
+    "en": "Ask your carrier for January war-risk surcharges for Hormuz and an alert on any rerouting in the Caribbean.",
+    "pt": "Peça à sua companhia de navegação as sobretaxas de risco de guerra de janeiro para Ormuz e um alerta sobre qualquer mudança de rota no Caribe."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: Trump cita las rutas marítimas alrededor de Cuba para justificar el ataque a La Habana (28 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/article/trump-cites-major-shipping-lanes-around-cuba-in-justification-for-strike-on-havana-164523675.html"
+     "t": "Reuters: el petróleo sube por nuevos ataques a petroleros en Ormuz (29 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html"
     },
     {
-     "t": "Reuters: el petróleo baja más de un dólar pese al ataque de EE. UU. a Cuba; México, Brasil, China y Rusia lo condenan (28 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-falls-us-push-direct-022348252.html"
+     "t": "Yahoo Finance: Wall Street casi sin cambio mientras evalúa los próximos pasos de Trump con Cuba (29 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
     }
    ]
   },
   {
-   "id": "mineria",
-   "dir": "mixed",
-   "calor": 2,
+   "id": "agro",
+   "dir": "up",
+   "calor": 1,
    "mx": true,
-   "latam": true,
-   "es": "Minería y metales",
-   "en": "Mining and metals",
-   "pt": "Mineração e metais",
+   "latam": false,
+   "es": "Agroalimentos",
+   "en": "Agrifood",
+   "pt": "Agroalimentos",
    "titular": {
-    "es": "El cobre cierra con −0.6%, pero Grupo México sube 1.1%; las acciones de tierras raras suben",
-    "en": "Copper closes −0.6%, but Grupo México rises 1.1%; rare-earth stocks rise",
-    "pt": "O cobre fecha com −0,6%, mas o Grupo México sobe 1,1%; as ações de terras raras sobem"
+    "es": "Trump firma la ley agrícola que permite vender gasolina E15 todo el año en EE. UU.",
+    "en": "Trump signs the farm bill allowing year-round E15 gasoline sales in the US",
+    "pt": "Trump sanciona a lei agrícola que permite vender gasolina E15 o ano todo nos EUA"
    },
    "x": {
-    "es": "El cobre cerró con −0.63% en 5.48 dólares por libra, la plata con −1.47% y el oro con −1.04% en 3,608.80 dólares. En la BMV, Grupo México ganó 1.13%. En EE. UU., Critical Metals y USA Rare Earth subieron porque China evalúa restringir sus exportaciones de tierras raras en respuesta a la ley de chips, según Reuters.",
-    "en": "Copper closed −0.63% at $5.48 per pound, silver −1.47% and gold −1.04% at $3,608.80. On the Mexican exchange, Grupo México gained 1.13%. In the US, Critical Metals and USA Rare Earth rose as China weighs restricting rare-earth exports in response to the chip law, according to Reuters.",
-    "pt": "O cobre fechou com −0,63% em 5,48 dólares por libra, a prata com −1,47% e o ouro com −1,04% em 3.608,80 dólares. Na bolsa mexicana, o Grupo México ganhou 1,13%. Nos EUA, Critical Metals e USA Rare Earth subiram porque a China avalia restringir suas exportações de terras raras em resposta à lei de chips, segundo a Reuters."
+    "es": "El 23 de diciembre Trump firmó una ley agrícola que permite vender en todo EE. UU. y todo el año la gasolina E15, mezclada con hasta 15% de etanol, según TIKR, que cita a Bloomberg. La medida aumenta la demanda de etanol de maíz y presiona los márgenes de las refinadoras.",
+    "en": "On December 23 Trump signed a farm bill that allows E15 gasoline, blended with up to 15% ethanol, to be sold nationwide year-round, according to TIKR, citing Bloomberg. The measure raises demand for corn ethanol and pressures refiners’ margins.",
+    "pt": "Em 23 de dezembro Trump sancionou uma lei agrícola que permite vender em todo os EUA e o ano todo a gasolina E15, misturada com até 15% de etanol, segundo a TIKR, que cita a Bloomberg. A medida aumenta a demanda por etanol de milho e pressiona as margens das refinarias."
    },
    "scm": {
-    "es": "Si usas imanes, motores o baterías con tierras raras de China, pide a tu proveedor su inventario disponible y una fuente alterna antes de enero.",
-    "en": "If you use magnets, motors or batteries with Chinese rare earths, ask your supplier for available inventory and an alternative source before January.",
-    "pt": "Se você usa ímãs, motores ou baterias com terras raras da China, peça ao seu fornecedor o estoque disponível e uma fonte alternativa antes de janeiro."
+    "es": "Si importas maíz de EE. UU., incluye en tu plan de compras de 2027 una mayor demanda de maíz para etanol y su posible efecto en el precio.",
+    "en": "If you import US corn, include in your 2027 purchasing plan higher corn demand for ethanol and its possible price effect.",
+    "pt": "Se você importa milho dos EUA, inclua no plano de compras de 2027 uma maior demanda de milho para etanol e seu possível efeito no preço."
    },
    "fuentes": [
     {
-     "t": "Reuters: el Nasdaq y el S&P 500 cierran a la baja por el ataque a Cuba (28 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (cierre del 28 dic 2026, 14:59–15:33 CDMX)",
-     "u": "https://finance.yahoo.com/markets/"
+     "t": "TIKR: el secretario de Energía prevé gasolina por debajo de 3 dólares; Trump firmó la ley agrícola que permite el E15 todo el año (29 dic 2026)",
+     "u": "https://finance.yahoo.com/energy/articles/trump-energy-secretary-sees-gas-133724960.html"
     }
    ]
   },
   {
    "id": "retail",
-   "dir": "mixed",
-   "calor": 1,
+   "dir": "down",
+   "calor": 2,
    "mx": false,
    "latam": false,
    "es": "Retail y última milla",
    "en": "Retail and last mile",
    "pt": "Varejo e última milha",
    "titular": {
-    "es": "Los inventarios minoristas de EE. UU. bajan 0.1% en noviembre y los mayoristas suben 0.2%",
-    "en": "US retail inventories fall 0.1% in November and wholesale inventories rise 0.2%",
-    "pt": "Os estoques do varejo dos EUA caem 0,1% em novembro e os do atacado sobem 0,2%"
+    "es": "La demanda de memoria para IA encarece los teléfonos y las computadoras de consumo",
+    "en": "AI memory demand drives up the price of consumer phones and computers",
+    "pt": "A demanda de memória para IA encarece os celulares e computadores de consumo"
    },
    "x": {
-    "es": "Los inventarios minoristas de EE. UU. bajaron 0.1% en noviembre a 891,600 millones de dólares (−0.3% sin vehículos y autopartes) y los mayoristas subieron 0.2% a 1.03 billones, después de +1.1% en octubre, según la Oficina del Censo citada por StockAnalysis. A las 9:09 CDMX Amazon bajaba 0.33% y Walmart estaba casi sin cambio.",
-    "en": "US retail inventories fell 0.1% in November to $891.6 billion (−0.3% excluding motor vehicles and parts) and wholesale inventories rose 0.2% to $1.03 trillion, after +1.1% in October, according to the Census Bureau as cited by StockAnalysis. At 10:09 a.m. ET Amazon was down 0.33% and Walmart was almost unchanged.",
-    "pt": "Os estoques do varejo dos EUA caíram 0,1% em novembro para 891,6 bilhões de dólares (−0,3% sem veículos e autopeças) e os do atacado subiram 0,2% para 1,03 trilhão, depois de +1,1% em outubro, segundo o Census Bureau citado pela StockAnalysis. Às 9h09 (Cidade do México) a Amazon caía 0,33% e o Walmart ficava quase estável."
+    "es": "Los fabricantes de memoria destinan cada vez más capacidad a los clientes de inteligencia artificial, que pagan más, y eso eleva el precio de los teléfonos y las computadoras de consumo, según TheStreet. SK hynix inició el 27 de diciembre la producción temprana en volumen de su memoria HBM4E para sistemas de IA.",
+    "en": "Memory makers are allocating more capacity to artificial intelligence customers, who pay more, and that is raising the price of consumer phones and computers, according to TheStreet. SK hynix began early mass production of its HBM4E memory for AI systems on December 27.",
+    "pt": "Os fabricantes de memória destinam cada vez mais capacidade aos clientes de inteligência artificial, que pagam mais, e isso eleva o preço dos celulares e computadores de consumo, segundo a TheStreet. A SK hynix iniciou em 27 de dezembro a produção antecipada em volume de sua memória HBM4E para sistemas de IA."
    },
    "scm": {
-    "es": "Si exportas bienes de consumo a EE. UU., los inventarios minoristas a la baja pueden traer pedidos de reposición en enero: revisa tu capacidad.",
-    "en": "If you export consumer goods to the US, lower retail inventories may bring replenishment orders in January: check your capacity.",
-    "pt": "Se você exporta bens de consumo para os EUA, os estoques do varejo em queda podem trazer pedidos de reposição em janeiro: revise sua capacidade."
+    "es": "Si vendes o distribuyes electrónica de consumo, revisa precios y niveles de inventario del primer trimestre con tus proveedores antes de cerrar pedidos.",
+    "en": "If you sell or distribute consumer electronics, review first-quarter prices and inventory levels with your suppliers before closing orders.",
+    "pt": "Se você vende ou distribui eletrônicos de consumo, revise preços e níveis de estoque do primeiro trimestre com seus fornecedores antes de fechar pedidos."
    },
    "fuentes": [
     {
-     "t": "StockAnalysis: el déficit comercial de bienes de EE. UU. se amplía a 162,700 millones de dólares en noviembre (28 dic 2026)",
-     "u": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/"
-    },
-    {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (28 dic 2026, 08:47–09:09 CDMX)",
-     "u": "https://finance.yahoo.com/markets/"
+     "t": "TheStreet: el auge de la memoria para IA encarece la electrónica de consumo (29 dic 2026)",
+     "u": "https://finance.yahoo.com/technology/ai/articles/microns-ai-boom-carries-costly-140300260.html"
     }
    ]
   }
