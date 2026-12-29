@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-28-nocturno-global",
+   "fecha": "2026-12-28",
+   "momento": "nocturno",
+   "mercado": "global",
+   "titular_es": "Noche tranquila en Wall Street; el petróleo sube 1% por nuevos ataques a petroleros en Ormuz",
+   "titular_en": "A quiet night on Wall Street; oil rises 1% on new tanker attacks in Hormuz",
+   "titular_pt": "Noite tranquila em Wall Street; o petróleo sobe 1% por novos ataques a petroleiros em Ormuz"
+  },
+  {
+   "id": "2026-12-28-nocturno-latam",
+   "fecha": "2026-12-28",
+   "momento": "nocturno",
+   "mercado": "latam",
+   "titular_es": "Las monedas de la región, débiles tras el ataque a Cuba; el petróleo sube en la noche",
+   "titular_en": "Regional currencies weak after the Cuba strike; oil rises overnight",
+   "titular_pt": "As moedas da região, fracas após o ataque a Cuba; o petróleo sobe à noite"
+  },
+  {
+   "id": "2026-12-28-nocturno-mexico",
+   "fecha": "2026-12-28",
+   "momento": "nocturno",
+   "mercado": "mexico",
+   "titular_es": "El peso en 19.88 en la noche, tras debilitarse por el ataque de EE. UU. a Cuba",
+   "titular_en": "The peso at 19.88 overnight, after weakening on the US strike on Cuba",
+   "titular_pt": "O peso em 19,88 à noite, após se enfraquecer pelo ataque dos EUA a Cuba"
+  },
+  {
    "id": "2026-12-28-cierre-global",
    "fecha": "2026-12-28",
    "momento": "cierre",
@@ -782,33 +809,6 @@
    "titular_es": "El peso opera en 19.94 y hoy rige el FIX de 19.9660, el más alto de la semana; el lunes rige el de 19.9257",
    "titular_en": "The peso trades at 19.94 and the 19.9660 FIX applies today, the highest of the week; Monday’s is 19.9257",
    "titular_pt": "O peso opera em 19,94 e hoje vale o FIX de 19,9660, o mais alto da semana; na segunda vale o de 19,9257"
-  },
-  {
-   "id": "2026-12-17-nocturno-global",
-   "fecha": "2026-12-17",
-   "momento": "nocturno",
-   "mercado": "global",
-   "titular_es": "Micron cae hasta 9% fuera de horario y frena el rebote de los chips; los futuros del Nasdaq bajan 1%",
-   "titular_en": "Micron falls as much as 9% after hours and halts the chip rebound; Nasdaq futures drop 1%",
-   "titular_pt": "A Micron cai até 9% fora do horário e freia a recuperação dos chips; os futuros do Nasdaq caem 1%"
-  },
-  {
-   "id": "2026-12-17-nocturno-latam",
-   "fecha": "2026-12-17",
-   "momento": "nocturno",
-   "mercado": "latam",
-   "titular_es": "Las monedas de la región, estables en la noche; el petróleo cede poco tras subir 4%",
-   "titular_en": "Regional currencies steady overnight; oil eases slightly after rising 4%",
-   "titular_pt": "As moedas da região, estáveis à noite; o petróleo cede pouco após subir 4%"
-  },
-  {
-   "id": "2026-12-17-nocturno-mexico",
-   "fecha": "2026-12-17",
-   "momento": "nocturno",
-   "mercado": "mexico",
-   "titular_es": "El peso en 19.95 en la noche, un día después de que Banxico mantuviera su tasa",
-   "titular_en": "The peso at 19.95 overnight, a day after Banxico held its rate",
-   "titular_pt": "O peso em 19,95 à noite, um dia depois de o Banxico manter os juros"
   }
  ]
 }
