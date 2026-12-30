@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-30-mediodia-global",
+   "fecha": "2026-12-30",
+   "momento": "mediodia",
+   "mercado": "global",
+   "titular_es": "Wall Street baja casi 1% a mediodía por las dudas sobre la IA; el petróleo cae 2.6% tras el reporte de inventarios",
+   "titular_en": "Wall Street falls almost 1% at midday on AI doubts; oil drops 2.6% after the inventory report",
+   "titular_pt": "Wall Street cai quase 1% ao meio-dia pelas dúvidas sobre a IA; o petróleo recua 2,6% após o relatório de estoques"
+  },
+  {
+   "id": "2026-12-30-mediodia-latam",
+   "fecha": "2026-12-30",
+   "momento": "mediodia",
+   "mercado": "latam",
+   "titular_es": "El peso colombiano pierde 1.6% y el real 0.9%; el Ibovespa casi no cambia",
+   "titular_en": "The Colombian peso loses 1.6% and the real 0.9%; the Ibovespa is almost flat",
+   "titular_pt": "O peso colombiano perde 1,6% e o real 0,9%; o Ibovespa quase não muda"
+  },
+  {
+   "id": "2026-12-30-mediodia-mexico",
+   "fecha": "2026-12-30",
+   "momento": "mediodia",
+   "mercado": "mexico",
+   "titular_es": "El dólar sube a 20.02 pesos y el IPC gana 0.3%; hoy rige el FIX de 19.9152 y mañana el de 19.8885",
+   "titular_en": "The dollar rises to 20.02 pesos and the IPC gains 0.3%; the 19.9152 FIX applies today and the 19.8885 FIX tomorrow",
+   "titular_pt": "O dólar sobe para 20,02 pesos e o IPC ganha 0,3%; hoje vale o FIX de 19,9152 e amanhã o de 19,8885"
+  },
+  {
    "id": "2026-12-30-apertura-global",
    "fecha": "2026-12-30",
    "momento": "apertura",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC recorta su caída y cierra con −0.2%; el peso se fortalece a 19.93 por dólar",
    "titular_en": "The IPC trims its loss and closes −0.2%; the peso strengthens to 19.93 per dollar",
    "titular_pt": "O IPC reduz a queda e fecha com −0,2%; o peso se fortalece para 19,93 por dólar"
-  },
-  {
-   "id": "2026-12-21-mediodia-global",
-   "fecha": "2026-12-21",
-   "momento": "mediodia",
-   "mercado": "global",
-   "titular_es": "Wall Street sube 0.5% con Microsoft y Alphabet, pero los fabricantes de equipo para chips caen hasta 5% por la nueva ley de exportaciones",
-   "titular_en": "Wall Street rises 0.5% on Microsoft and Alphabet, but chip-equipment makers fall up to 5% on the new export bill",
-   "titular_pt": "Wall Street sobe 0,5% com Microsoft e Alphabet, mas os fabricantes de equipamentos para chips caem até 5% pela nova lei de exportações"
-  },
-  {
-   "id": "2026-12-21-mediodia-latam",
-   "fecha": "2026-12-21",
-   "momento": "mediodia",
-   "mercado": "latam",
-   "titular_es": "El Ibovespa sube 1.0% y el peso chileno gana 0.5%; el TSX, casi sin cambio",
-   "titular_en": "The Ibovespa rises 1.0% and the Chilean peso gains 0.5%; the TSX is almost unchanged",
-   "titular_pt": "O Ibovespa sobe 1,0% e o peso chileno ganha 0,5%; o TSX, quase estável"
-  },
-  {
-   "id": "2026-12-21-mediodia-mexico",
-   "fecha": "2026-12-21",
-   "momento": "mediodia",
-   "mercado": "mexico",
-   "titular_es": "El IPC baja 1.1% con Banorte y Grupo México, aunque el peso se fortalece a 19.95 por dólar",
-   "titular_en": "The IPC falls 1.1% on Banorte and Grupo México, although the peso strengthens to 19.95 per dollar",
-   "titular_pt": "O IPC cai 1,1% com Banorte e Grupo México, embora o peso se fortaleça para 19,95 por dólar"
   }
  ]
 }
