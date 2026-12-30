@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-29-nocturno-global",
+   "fecha": "2026-12-29",
+   "momento": "nocturno",
+   "mercado": "global",
+   "titular_es": "El petróleo sigue a la baja en la noche por el aumento de inventarios en EE. UU.; el KOSPI cae 1.5% con los fabricantes de memoria",
+   "titular_en": "Oil keeps falling overnight on higher US inventories; the KOSPI drops 1.5% with memory makers",
+   "titular_pt": "O petróleo segue em queda à noite pelo aumento dos estoques nos EUA; o KOSPI cai 1,5% com os fabricantes de memória"
+  },
+  {
+   "id": "2026-12-29-nocturno-latam",
+   "fecha": "2026-12-29",
+   "momento": "nocturno",
+   "mercado": "latam",
+   "titular_es": "El peso chileno, el más débil de la región; el petróleo baja en la noche",
+   "titular_en": "The Chilean peso, the weakest in the region; oil falls overnight",
+   "titular_pt": "O peso chileno, o mais fraco da região; o petróleo cai à noite"
+  },
+  {
+   "id": "2026-12-29-nocturno-mexico",
+   "fecha": "2026-12-29",
+   "momento": "nocturno",
+   "mercado": "mexico",
+   "titular_es": "El peso en 19.95 en la noche, presionado por el alza de los rendimientos en EE. UU.",
+   "titular_en": "The peso at 19.95 overnight, pressured by rising US yields",
+   "titular_pt": "O peso em 19,95 à noite, pressionado pela alta dos rendimentos nos EUA"
+  },
+  {
    "id": "2026-12-29-cierre-global",
    "fecha": "2026-12-29",
    "momento": "cierre",
@@ -782,33 +809,6 @@
    "titular_es": "El peso se recupera a 20.05 y hoy rige el FIX de 19.9257, el más bajo de la semana; mañana rige el de 20.0927",
    "titular_en": "The peso recovers to 20.05 and the 19.9257 FIX applies today, the lowest of the week; tomorrow the 20.0927 one applies",
    "titular_pt": "O peso se recupera para 20,05 e hoje vale o FIX de 19,9257, o mais baixo da semana; amanhã vale o de 20,0927"
-  },
-  {
-   "id": "2026-12-20-nocturno-global",
-   "fecha": "2026-12-20",
-   "momento": "nocturno",
-   "mercado": "global",
-   "titular_es": "Arranque de semana: el petróleo sube por los ataques en Medio Oriente y los futuros abren casi sin cambios",
-   "titular_en": "Week start: oil rises on Middle East attacks and futures open almost unchanged",
-   "titular_pt": "Início de semana: o petróleo sobe pelos ataques no Oriente Médio e os futuros abrem quase estáveis"
-  },
-  {
-   "id": "2026-12-20-nocturno-latam",
-   "fecha": "2026-12-20",
-   "momento": "nocturno",
-   "mercado": "latam",
-   "titular_es": "Arranque de semana: el real y el peso colombiano se fortalecen; el petróleo cerca de 91 dólares",
-   "titular_en": "Week start: the real and the Colombian peso strengthen; oil near $91",
-   "titular_pt": "Início de semana: o real e o peso colombiano se fortalecem; o petróleo perto de US$ 91"
-  },
-  {
-   "id": "2026-12-20-nocturno-mexico",
-   "fecha": "2026-12-20",
-   "momento": "nocturno",
-   "mercado": "mexico",
-   "titular_es": "Arranque de semana: el peso en 20.10, sin cambios relevantes en la primera hora",
-   "titular_en": "Week start: the peso at 20.10, with no significant changes in the first hour",
-   "titular_pt": "Início de semana: o peso em 20,10, sem mudanças relevantes na primeira hora"
   }
  ]
 }
