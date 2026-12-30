@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-30-cierre-global",
+   "fecha": "2026-12-30",
+   "momento": "cierre",
+   "mercado": "global",
+   "titular_es": "Wall Street cierra a la baja por tercer día; las minutas de la Fed ven estancado el avance contra la inflación y el petróleo cae 3.3%",
+   "titular_en": "Wall Street closes lower for a third day; the Fed minutes see stalled progress on inflation and oil falls 3.3%",
+   "titular_pt": "Wall Street fecha em queda pelo terceiro dia; a ata do Fed vê estagnado o avanço contra a inflação e o petróleo cai 3,3%"
+  },
+  {
+   "id": "2026-12-30-cierre-latam",
+   "fecha": "2026-12-30",
+   "momento": "cierre",
+   "mercado": "latam",
+   "titular_es": "El peso colombiano pierde 1.7% y el real 0.6%; el Ibovespa y el S&P/TSX cierran a la baja",
+   "titular_en": "The Colombian peso loses 1.7% and the real 0.6%; the Ibovespa and S&P/TSX close lower",
+   "titular_pt": "O peso colombiano perde 1,7% e o real 0,6%; o Ibovespa e o S&P/TSX fecham em queda"
+  },
+  {
+   "id": "2026-12-30-cierre-mexico",
+   "fecha": "2026-12-30",
+   "momento": "cierre",
+   "mercado": "mexico",
+   "titular_es": "El IPC cierra con −0.24% y el dólar termina en 20.02; Banxico fija el FIX en 20.0067, por arriba de 20 pesos",
+   "titular_en": "The IPC closes −0.24% and the dollar ends at 20.02; Banxico sets the FIX at 20.0067, above 20 pesos",
+   "titular_pt": "O IPC fecha com −0,24% e o dólar termina em 20,02; o Banxico fixa o FIX em 20,0067, acima de 20 pesos"
+  },
+  {
    "id": "2026-12-30-mediodia-global",
    "fecha": "2026-12-30",
    "momento": "mediodia",
@@ -782,33 +809,6 @@
    "titular_es": "El peso en 19.96 en la noche, después de ganar 0.9% el lunes",
    "titular_en": "The peso at 19.96 overnight, after gaining 0.9% on Monday",
    "titular_pt": "O peso em 19,96 à noite, após ganhar 0,9% na segunda"
-  },
-  {
-   "id": "2026-12-21-cierre-global",
-   "fecha": "2026-12-21",
-   "momento": "cierre",
-   "mercado": "global",
-   "titular_es": "Wall Street sube por cuarto día: el S&P 500 gana 0.7% pese a la caída del equipo para chips; el Brent cierra en 90.61 dólares",
-   "titular_en": "Wall Street rises for a fourth day: the S&P 500 gains 0.7% despite the drop in chip equipment; Brent settles at $90.61",
-   "titular_pt": "Wall Street sobe pelo quarto dia: o S&P 500 ganha 0,7% apesar da queda dos equipamentos para chips; o Brent fecha em 90,61 dólares"
-  },
-  {
-   "id": "2026-12-21-cierre-latam",
-   "fecha": "2026-12-21",
-   "momento": "cierre",
-   "mercado": "latam",
-   "titular_es": "El Ibovespa sube 1.4% y el real gana 0.5%; el TSX cierra con +0.5%",
-   "titular_en": "The Ibovespa rises 1.4% and the real gains 0.5%; the TSX closes +0.5%",
-   "titular_pt": "O Ibovespa sobe 1,4% e o real ganha 0,5%; o TSX fecha com +0,5%"
-  },
-  {
-   "id": "2026-12-21-cierre-mexico",
-   "fecha": "2026-12-21",
-   "momento": "cierre",
-   "mercado": "mexico",
-   "titular_es": "El IPC recorta su caída y cierra con −0.2%; el peso se fortalece a 19.93 por dólar",
-   "titular_en": "The IPC trims its loss and closes −0.2%; the peso strengthens to 19.93 per dollar",
-   "titular_pt": "O IPC reduz a queda e fecha com −0,2%; o peso se fortalece para 19,93 por dólar"
   }
  ]
 }

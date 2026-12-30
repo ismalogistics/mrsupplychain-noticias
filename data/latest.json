@@ -1,192 +1,214 @@
 {
- "actualizado": "2026-12-30T18:15:51Z",
- "momento": "mediodia",
+ "actualizado": "2026-12-30T21:48:27Z",
+ "momento": "cierre",
  "briefs": {
   "global": {
-   "id": "2026-12-30-mediodia-global",
+   "id": "2026-12-30-cierre-global",
    "fecha": "2026-12-30",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "global",
-   "hora": "12:22 CDMX",
+   "hora": "15:50 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "Wall Street baja casi 1% a mediodía por las dudas sobre la IA; el petróleo cae 2.6% tras el reporte de inventarios",
+    "titular": "Wall Street cierra a la baja por tercer día; las minutas de la Fed ven estancado el avance contra la inflación y el petróleo cae 3.3%",
     "esencial": [
-     "A las 12:12 CDMX el S&P 500 bajaba 0.88%, el Nasdaq 1.08% y el Dow 0.84%; Nvidia perdía 2.7%, mientras CrowdStrike y Palo Alto Networks ganaban alrededor de 4%.",
-     "La Administración de Información Energética (EIA) reportó que los inventarios de crudo de EE. UU. subieron 5 millones de barriles, cuando se esperaba una baja de 2.1 millones; el WTI caía 2.58% a 76.89 dólares.",
-     "Para supply chain: los inventarios de diésel subieron 4.4 millones de barriles y el diésel en futuros bajaba 2.2% a 3.03 dólares por galón."
+     "El S&P 500 cerró con −0.84% en 7,331.44, el Dow con −0.98% en 49,962.51 y el Nasdaq con −0.83% en 24,729.82, su tercera baja seguida, según AFP.",
+     "Según las minutas, casi todos los miembros de la Fed ven necesarias más alzas de tasas y la mayoría considera estancado el avance contra la inflación, según Expansión.",
+     "Para supply chain: el WTI cerró en 76.36 dólares (−3.3%) y el diésel de febrero en 3.00 dólares por galón (−2.9%), tras un aumento inesperado de inventarios en EE. UU."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, Wall Street estaba casi sin cambio a la espera de las minutas de la Reserva Federal (13:00 CDMX), el petróleo bajaba 2.3% por el aumento de inventarios que estimó el API y los fabricantes de equipo para chips caían."
+      "t": "Qué pasó",
+      "x": "El S&P 500 cerró con −0.84% en 7,331.44, el Dow con −0.98% en 49,962.51 y el Nasdaq con −0.83% en 24,729.82, su tercera sesión a la baja, lo que aleja el rally de fin de año, según AFP. Lam Research cayó 2.97%, Nvidia 2.46% y Applied Materials 2.32%; el índice de semiconductores bajó 1.49%. CrowdStrike subió 3.41% y Palo Alto Networks 3.00%. El WTI cerró en 76.36 dólares (−3.26%) y el Brent en 87.03 (−2.6%). En Europa, el Euro Stoxx 50 cerró con +0.23% y el DAX con +0.35%."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 12:12 CDMX el S&P 500 bajaba 0.88% a 7,328.23, el Nasdaq 1.08% a 24,667.91 y el Dow 0.84% a 50,031.66. Nvidia perdía 2.65%, Meta 2.64%, Lam Research 3.11% y Applied Materials 2.90%; el índice de semiconductores bajaba 1.65%. En cambio, CrowdStrike ganaba 4.75% y Palo Alto Networks 3.88%. La recuperación de la mañana en las empresas de inteligencia artificial perdió fuerza por las dudas sobre la rentabilidad de su gasto, según Reuters. El VIX, índice de volatilidad, subía 8% a 16.79. En Europa, el Euro Stoxx 50 cerró con +0.23% y el DAX con +0.35%."
+      "t": "Por qué",
+      "x": "Las minutas de la reunión del 8 y 9 de diciembre muestran que casi todos los participantes de la Fed ven necesarias más alzas de tasas, que dos preferían subir 0.50 puntos y que la mayoría considera estancado el avance contra la inflación por los precios de la energía, los aranceles y la demanda ligada a los centros de datos para IA, según Expansión. Además pesaron las dudas sobre la rentabilidad del gasto en IA y la ley que restringe el acceso de China a chips avanzados, según Reuters. El petróleo bajó después de que la EIA reportó 5 millones de barriles más de crudo en inventario, cuando se esperaba una baja."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "La EIA reportó que los inventarios de crudo de EE. UU. subieron 5 millones de barriles, a 428.3 millones, en la semana al 25 de diciembre, cuando los analistas esperaban una baja de 2.1 millones; los de destilados (diésel y combustóleo de calefacción) subieron 4.4 millones y los de gasolina bajaron 463,000, según Investing.com. Las empresas de ciberseguridad subieron tras el robo de código de Gemini que informó Google el martes, según Reuters. Los mercados ven 85% de probabilidad de que la Fed suba su tasa 0.25 puntos en enero, según la herramienta FedWatch de CME."
+      "t": "Qué se espera",
+      "x": "Mañana jueves 31 es el último día bursátil del año; Japón y Corea no operan. El viernes 1 de enero no operan los mercados de EE. UU. ni de México y entraría en vigor la ley de controles a los chips. La siguiente reunión de la Fed es el 26 y 27 de enero de 2027."
      }
     ],
-    "scm": "Con más diésel almacenado en EE. UU. y el combustible a la baja, es buen momento para cerrar el recargo de combustible de enero con tus transportistas."
+    "scm": "Con la Fed inclinada a más alzas, el crédito en dólares seguirá caro en 2027: revisa el costo de financiar inventario y aprovecha la baja del diésel para cerrar fletes de enero."
    },
    "en": {
-    "titular": "Wall Street falls almost 1% at midday on AI doubts; oil drops 2.6% after the inventory report",
+    "titular": "Wall Street closes lower for a third day; the Fed minutes see stalled progress on inflation and oil falls 3.3%",
     "esencial": [
-     "At 1:12 p.m. ET the S&P 500 was down 0.88%, the Nasdaq 1.08% and the Dow 0.84%; Nvidia lost 2.7%, while CrowdStrike and Palo Alto Networks gained about 4%.",
-     "The Energy Information Administration (EIA) reported that US crude inventories rose 5 million barrels, when a 2.1 million barrel draw was expected; WTI was down 2.58% at $76.89.",
-     "For supply chain: diesel inventories rose 4.4 million barrels and diesel futures were down 2.2% at $3.03 a gallon."
+     "The S&P 500 closed −0.84% at 7,331.44, the Dow −0.98% at 49,962.51 and the Nasdaq −0.83% at 24,729.82, their third straight decline, according to AFP.",
+     "According to the minutes, nearly all Fed members see further rate hikes as necessary and most consider progress on inflation stalled, according to Expansión.",
+     "For supply chain: WTI settled at $76.36 (−3.3%) and February diesel at $3.00 a gallon (−2.9%) after an unexpected rise in US inventories."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, Wall Street was almost flat ahead of the Federal Reserve minutes (2:00 p.m. ET), oil was down 2.3% on the inventory build estimated by the API, and chip-equipment makers were falling."
+      "t": "What happened",
+      "x": "The S&P 500 closed −0.84% at 7,331.44, the Dow −0.98% at 49,962.51 and the Nasdaq −0.83% at 24,729.82, their third losing session, dimming hopes of a year-end rally, according to AFP. Lam Research fell 2.97%, Nvidia 2.46% and Applied Materials 2.32%; the semiconductor index fell 1.49%. CrowdStrike rose 3.41% and Palo Alto Networks 3.00%. WTI settled at $76.36 (−3.26%) and Brent at $87.03 (−2.6%). In Europe, the Euro Stoxx 50 closed +0.23% and the DAX +0.35%."
      },
      {
-      "t": "How it is going",
-      "x": "At 1:12 p.m. ET the S&P 500 was down 0.88% at 7,328.23, the Nasdaq 1.08% at 24,667.91 and the Dow 0.84% at 50,031.66. Nvidia lost 2.65%, Meta 2.64%, Lam Research 3.11% and Applied Materials 2.90%; the semiconductor index was down 1.65%. By contrast, CrowdStrike gained 4.75% and Palo Alto Networks 3.88%. The morning recovery in artificial intelligence stocks lost steam on doubts about the returns on their spending, according to Reuters. The VIX volatility index rose 8% to 16.79. In Europe, the Euro Stoxx 50 closed +0.23% and the DAX +0.35%."
+      "t": "Why",
+      "x": "The minutes of the December 8–9 meeting show that nearly all Fed participants see further hikes as necessary, that two preferred a 0.50-point increase and that most consider progress on inflation stalled due to energy prices, tariffs and demand tied to AI data centers, according to Expansión. Doubts about the returns on AI spending and the law restricting China’s access to advanced chips also weighed, according to Reuters. Oil fell after the EIA reported 5 million more barrels of crude in storage, when a draw was expected."
      },
      {
-      "t": "What surprised",
-      "x": "The EIA reported that US crude inventories rose 5 million barrels to 428.3 million in the week to December 25, when analysts expected a 2.1 million barrel draw; distillates (diesel and heating oil) rose 4.4 million and gasoline fell 463,000, according to Investing.com. Cybersecurity companies rose after the Gemini code theft Google reported on Tuesday, according to Reuters. Markets see an 85% chance that the Fed raises its rate by 0.25 points in January, according to CME’s FedWatch tool."
+      "t": "What to expect",
+      "x": "Tomorrow, Thursday the 31st, is the last trading day of the year; Japan and Korea are closed. On Friday, January 1, US and Mexican markets are closed and the chip export-control law would take effect. The Fed’s next meeting is January 26–27, 2027."
      }
     ],
-    "scm": "With more diesel in US storage and fuel prices falling, this is a good time to lock in January’s fuel surcharge with your carriers."
+    "scm": "With the Fed leaning toward more hikes, dollar credit will stay expensive in 2027: review the cost of financing inventory and use the drop in diesel to lock in January freight."
    },
    "pt": {
-    "titular": "Wall Street cai quase 1% ao meio-dia pelas dúvidas sobre a IA; o petróleo recua 2,6% após o relatório de estoques",
+    "titular": "Wall Street fecha em queda pelo terceiro dia; a ata do Fed vê estagnado o avanço contra a inflação e o petróleo cai 3,3%",
     "esencial": [
-     "Às 12h12 (Cidade do México) o S&P 500 caía 0,88%, o Nasdaq 1,08% e o Dow 0,84%; a Nvidia perdia 2,7%, enquanto a CrowdStrike e a Palo Alto Networks ganhavam cerca de 4%.",
-     "A Administração de Informação de Energia (EIA) informou que os estoques de petróleo dos EUA subiram 5 milhões de barris, quando se esperava uma queda de 2,1 milhões; o WTI caía 2,58% para 76,89 dólares.",
-     "Para supply chain: os estoques de diesel subiram 4,4 milhões de barris e o diesel em futuros caía 2,2% para 3,03 dólares por galão."
+     "O S&P 500 fechou com −0,84% em 7.331,44, o Dow com −0,98% em 49.962,51 e o Nasdaq com −0,83% em 24.729,82, a terceira queda seguida, segundo a AFP.",
+     "Segundo a ata, quase todos os membros do Fed veem como necessárias novas altas de juros e a maioria considera estagnado o avanço contra a inflação, segundo a Expansión.",
+     "Para supply chain: o WTI fechou em 76,36 dólares (−3,3%) e o diesel de fevereiro em 3,00 dólares por galão (−2,9%), após um aumento inesperado dos estoques nos EUA."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, Wall Street estava quase estável à espera da ata do Federal Reserve (13h, Cidade do México), o petróleo caía 2,3% pelo aumento de estoques estimado pelo API e os fabricantes de equipamentos para chips recuavam."
+      "t": "O que aconteceu",
+      "x": "O S&P 500 fechou com −0,84% em 7.331,44, o Dow com −0,98% em 49.962,51 e o Nasdaq com −0,83% em 24.729,82, a terceira sessão em queda, o que afasta o rali de fim de ano, segundo a AFP. A Lam Research caiu 2,97%, a Nvidia 2,46% e a Applied Materials 2,32%; o índice de semicondutores caiu 1,49%. A CrowdStrike subiu 3,41% e a Palo Alto Networks 3,00%. O WTI fechou em 76,36 dólares (−3,26%) e o Brent em 87,03 (−2,6%). Na Europa, o Euro Stoxx 50 fechou com +0,23% e o DAX com +0,35%."
      },
      {
-      "t": "Como está",
-      "x": "Às 12h12 (Cidade do México) o S&P 500 caía 0,88% para 7.328,23, o Nasdaq 1,08% para 24.667,91 e o Dow 0,84% para 50.031,66. A Nvidia perdia 2,65%, a Meta 2,64%, a Lam Research 3,11% e a Applied Materials 2,90%; o índice de semicondutores caía 1,65%. Já a CrowdStrike ganhava 4,75% e a Palo Alto Networks 3,88%. A recuperação da manhã nas empresas de inteligência artificial perdeu força pelas dúvidas sobre o retorno dos seus gastos, segundo a Reuters. O VIX, índice de volatilidade, subia 8% para 16,79. Na Europa, o Euro Stoxx 50 fechou com +0,23% e o DAX com +0,35%."
+      "t": "Por quê",
+      "x": "A ata da reunião de 8 e 9 de dezembro mostra que quase todos os participantes do Fed veem como necessárias novas altas, que dois preferiam subir 0,50 ponto e que a maioria considera estagnado o avanço contra a inflação pelos preços da energia, pelas tarifas e pela demanda ligada aos data centers de IA, segundo a Expansión. Também pesaram as dúvidas sobre o retorno dos gastos em IA e a lei que restringe o acesso da China a chips avançados, segundo a Reuters. O petróleo caiu depois que a EIA informou 5 milhões de barris a mais de petróleo em estoque, quando se esperava uma queda."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "A EIA informou que os estoques de petróleo dos EUA subiram 5 milhões de barris, para 428,3 milhões, na semana até 25 de dezembro, quando os analistas esperavam uma queda de 2,1 milhões; os de destilados (diesel e óleo de aquecimento) subiram 4,4 milhões e os de gasolina caíram 463.000, segundo a Investing.com. As empresas de cibersegurança subiram após o roubo de código do Gemini informado pelo Google na terça, segundo a Reuters. Os mercados veem 85% de probabilidade de que o Fed suba a taxa em 0,25 ponto em janeiro, segundo a ferramenta FedWatch da CME."
+      "t": "O que esperar",
+      "x": "Amanhã, quinta 31, é o último pregão do ano; Japão e Coreia não operam. Na sexta, 1º de janeiro, os mercados dos EUA e do México não operam e entraria em vigor a lei de controles de chips. A próxima reunião do Fed é em 26 e 27 de janeiro de 2027."
      }
     ],
-    "scm": "Com mais diesel estocado nos EUA e o combustível em queda, é um bom momento para fechar a sobretaxa de combustível de janeiro com suas transportadoras."
+    "scm": "Com o Fed inclinado a novas altas, o crédito em dólares seguirá caro em 2027: revise o custo de financiar estoques e aproveite a queda do diesel para fechar os fretes de janeiro."
    },
    "fuentes": [
     {
-     "t": "Reuters: Wall Street se tambalea al desvanecerse la recuperación de la IA antes de las minutas de la Fed (30 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
+     "t": "AFP: una nueva baja en Wall Street aleja el rally de fin de año; las minutas de la Fed ven \"estancado\" el avance contra la inflación (30 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html"
     },
     {
-     "t": "Reuters: las bolsas del mundo y Wall Street bajan antes de las minutas de la Fed (30 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/world-indices/articles/asia-shares-stumble-dollar-steady-013311436.html"
+     "t": "Expansión: las minutas de la Fed apuntan a nuevas alzas de tasas en 2027 (30 dic 2026)",
+     "u": "https://expansion.mx/economia/2026/12/30/fed-tasa-interes-nuevas-alzas-2027-minutas"
+    },
+    {
+     "t": "Reuters: Wall Street se tambalea al desvanecerse la recuperación de la IA antes de las minutas de la Fed (30 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
     },
     {
      "t": "Investing.com: según la EIA, los inventarios de crudo de EE. UU. suben 5 millones de barriles y los de gasolina bajan (30 dic 2026)",
      "u": "https://finance.yahoo.com/energy/articles/eia-u-crude-stocks-rise-162819458.html"
     },
     {
-     "t": "Stocktwits: el rally de fin de año se complica antes de las minutas de la Fed; el petróleo cae por el aumento de inventarios (30 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-santa-rally-160808223.html"
+     "t": "Associated Press: precios de liquidación de los futuros de energía en Nueva York (30 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200019625.html"
     },
     {
      "t": "Reserva Federal: calendario de diciembre de 2026 (minutas del FOMC el 30 de diciembre)",
      "u": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     },
     {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (30 dic 2026, 11:04–12:13 CDMX)",
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (cierre del 30 dic 2026, 13:42–15:45 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-30-mediodia-latam",
+   "id": "2026-12-30-cierre-latam",
    "fecha": "2026-12-30",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "latam",
-   "hora": "12:22 CDMX",
+   "hora": "15:50 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El peso colombiano pierde 1.6% y el real 0.9%; el Ibovespa casi no cambia",
+    "titular": "El peso colombiano pierde 1.7% y el real 0.6%; el Ibovespa y el S&P/TSX cierran a la baja",
     "esencial": [
-     "A las 11:57 CDMX el Ibovespa bajaba 0.03% a 168,170.48 puntos y a las 12:12 CDMX el S&P/TSX 0.32% a 35,419.96.",
-     "A las 12:12 CDMX el dólar subía 0.94% a 5.73 reales y 1.65% a 3,464.70 pesos colombianos (12:03 CDMX), y bajaba 0.27% a 1,022.81 pesos chilenos (12:00 CDMX).",
-     "Para supply chain: el cobre subía 0.74% a 5.48 dólares por libra y el Brent bajaba 2.71% a 86.95 dólares."
+     "El Ibovespa cerró con −0.07% en 168,104.05 puntos y el S&P/TSX con −0.60% en 35,318.87, con los metales básicos a la baja, según MT Newswires.",
+     "El dólar subió 1.73% a 3,467.49 pesos colombianos y 0.56% a 5.71 reales, y bajó 0.29% a 1,022.55 pesos chilenos.",
+     "Para supply chain: el cobre subió 0.86% a 5.48 dólares por libra y el Brent bajó 2.6% a 87.03 dólares."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, el Ibovespa subía 0.09%, el S&P/TSX 0.19% y el dólar ya subía 1.3% frente al peso colombiano."
+      "t": "Qué pasó",
+      "x": "El Ibovespa cerró con −0.07% en 168,104.05 puntos y el S&P/TSX con −0.60% en 35,318.87. En Nueva York, Vale cayó 1.76% y Petrobras 1.08%."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:57 CDMX el Ibovespa bajaba 0.03% a 168,170.48 puntos y a las 12:12 CDMX el S&P/TSX 0.32% a 35,419.96. En Nueva York, Vale perdía 1.40% y Petrobras 1.08% (12:12 CDMX). El dólar subía 0.94% frente al real y 1.65% frente al peso colombiano, y bajaba 0.27% frente al peso chileno."
+      "t": "Por qué",
+      "x": "La caída del petróleo (Brent: −2.6%) pesó en las energéticas y Canadá devolvió las ganancias de la sesión previa con los metales básicos a la baja, según MT Newswires. Las minutas de la Fed, que apuntan a más alzas de tasas, fortalecieron al dólar en el mundo."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "El peso colombiano fue la moneda más débil de la región, mientras el chileno se fortalecía con el cobre al alza (+0.74% a 5.48 dólares por libra, 11:04 CDMX). El petróleo bajaba más de 2.5% tras el reporte de inventarios de EE. UU., lo que pesaba en Petrobras."
+      "t": "Monedas",
+      "x": "El dólar subió 1.73% a 3,467.49 pesos colombianos (15:26 CDMX) y 0.56% a 5.71 reales (15:30 CDMX), y bajó 0.29% a 1,022.55 pesos chilenos (13:42 CDMX). El peso colombiano fue la moneda más débil de la región."
+     },
+     {
+      "t": "Qué se espera",
+      "x": "Mañana jueves 31 es el último día bursátil del año en EE. UU. y México; el viernes 1 de enero no operan. Esta semana Brasil publica su tasa de desempleo, según Trading Economics."
      }
     ],
-    "scm": "Si pagas a proveedores en Colombia o Brasil, compara hoy el tipo de cambio: el peso colombiano y el real se debilitan y tus pagos en moneda local cuestan menos en dólares."
+    "scm": "Con el peso colombiano 1.7% más débil, tus pagos en pesos colombianos cuestan menos en dólares: compara el tipo de cambio antes de liquidar facturas de fin de año."
    },
    "en": {
-    "titular": "The Colombian peso loses 1.6% and the real 0.9%; the Ibovespa is almost flat",
+    "titular": "The Colombian peso loses 1.7% and the real 0.6%; the Ibovespa and S&P/TSX close lower",
     "esencial": [
-     "At 12:57 p.m. ET the Ibovespa was down 0.03% at 168,170.48 points, and at 1:12 p.m. ET the S&P/TSX was down 0.32% at 35,419.96.",
-     "At 1:12 p.m. ET the dollar was up 0.94% at 5.73 reais and 1.65% at 3,464.70 Colombian pesos (1:03 p.m. ET), and down 0.27% at 1,022.81 Chilean pesos (1:00 p.m. ET).",
-     "For supply chain: copper was up 0.74% at $5.48 per pound and Brent down 2.71% at $86.95."
+     "The Ibovespa closed −0.07% at 168,104.05 points and the S&P/TSX −0.60% at 35,318.87, with base metals lower, according to MT Newswires.",
+     "The dollar rose 1.73% to 3,467.49 Colombian pesos and 0.56% to 5.71 reais, and fell 0.29% to 1,022.55 Chilean pesos.",
+     "For supply chain: copper rose 0.86% to $5.48 per pound and Brent fell 2.6% to $87.03."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, the Ibovespa was up 0.09%, the S&P/TSX 0.19%, and the dollar was already up 1.3% against the Colombian peso."
+      "t": "What happened",
+      "x": "The Ibovespa closed −0.07% at 168,104.05 points and the S&P/TSX −0.60% at 35,318.87. In New York, Vale fell 1.76% and Petrobras 1.08%."
      },
      {
-      "t": "How it is going",
-      "x": "At 12:57 p.m. ET the Ibovespa was down 0.03% at 168,170.48 points, and at 1:12 p.m. ET the S&P/TSX was down 0.32% at 35,419.96. In New York, Vale lost 1.40% and Petrobras 1.08% (1:12 p.m. ET). The dollar was up 0.94% against the real and 1.65% against the Colombian peso, and down 0.27% against the Chilean peso."
+      "t": "Why",
+      "x": "The drop in oil (Brent: −2.6%) weighed on energy stocks, and Canada gave back the previous session’s gains as base metals fell, according to MT Newswires. The Fed minutes, which point to more rate hikes, strengthened the dollar worldwide."
      },
      {
-      "t": "What surprised",
-      "x": "The Colombian peso was the region’s weakest currency, while the Chilean peso strengthened with copper higher (+0.74% at $5.48 per pound, 12:04 p.m. ET). Oil was down more than 2.5% after the US inventory report, weighing on Petrobras."
+      "t": "Currencies",
+      "x": "The dollar rose 1.73% to 3,467.49 Colombian pesos (4:26 p.m. ET) and 0.56% to 5.71 reais (4:30 p.m. ET), and fell 0.29% to 1,022.55 Chilean pesos (2:42 p.m. ET). The Colombian peso was the region’s weakest currency."
+     },
+     {
+      "t": "What to expect",
+      "x": "Tomorrow, Thursday the 31st, is the last trading day of the year in the US and Mexico; on Friday, January 1, they are closed. This week Brazil releases its unemployment rate, according to Trading Economics."
      }
     ],
-    "scm": "If you pay suppliers in Colombia or Brazil, compare the exchange rate today: the Colombian peso and the real are weakening, so your local-currency payments cost less in dollars."
+    "scm": "With the Colombian peso 1.7% weaker, your payments in Colombian pesos cost less in dollars: compare the exchange rate before settling year-end invoices."
    },
    "pt": {
-    "titular": "O peso colombiano perde 1,6% e o real 0,9%; o Ibovespa quase não muda",
+    "titular": "O peso colombiano perde 1,7% e o real 0,6%; o Ibovespa e o S&P/TSX fecham em queda",
     "esencial": [
-     "Às 11h57 (Cidade do México) o Ibovespa caía 0,03% para 168.170,48 pontos e às 12h12 o S&P/TSX 0,32% para 35.419,96.",
-     "Às 12h12 o dólar subia 0,94% para 5,73 reais e 1,65% para 3.464,70 pesos colombianos (12h03), e caía 0,27% para 1.022,81 pesos chilenos (12h).",
-     "Para supply chain: o cobre subia 0,74% para 5,48 dólares por libra e o Brent caía 2,71% para 86,95 dólares."
+     "O Ibovespa fechou com −0,07% em 168.104,05 pontos e o S&P/TSX com −0,60% em 35.318,87, com os metais básicos em queda, segundo a MT Newswires.",
+     "O dólar subiu 1,73% para 3.467,49 pesos colombianos e 0,56% para 5,71 reais, e caiu 0,29% para 1.022,55 pesos chilenos.",
+     "Para supply chain: o cobre subiu 0,86% para 5,48 dólares por libra e o Brent caiu 2,6% para 87,03 dólares."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, o Ibovespa subia 0,09%, o S&P/TSX 0,19% e o dólar já subia 1,3% frente ao peso colombiano."
+      "t": "O que aconteceu",
+      "x": "O Ibovespa fechou com −0,07% em 168.104,05 pontos e o S&P/TSX com −0,60% em 35.318,87. Em Nova York, a Vale caiu 1,76% e a Petrobras 1,08%."
      },
      {
-      "t": "Como está",
-      "x": "Às 11h57 (Cidade do México) o Ibovespa caía 0,03% para 168.170,48 pontos e às 12h12 o S&P/TSX 0,32% para 35.419,96. Em Nova York, a Vale perdia 1,40% e a Petrobras 1,08% (12h12). O dólar subia 0,94% frente ao real e 1,65% frente ao peso colombiano, e caía 0,27% frente ao peso chileno."
+      "t": "Por quê",
+      "x": "A queda do petróleo (Brent: −2,6%) pesou sobre as empresas de energia e o Canadá devolveu os ganhos da sessão anterior com os metais básicos em queda, segundo a MT Newswires. A ata do Fed, que aponta para novas altas de juros, fortaleceu o dólar no mundo."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O peso colombiano foi a moeda mais fraca da região, enquanto o chileno se fortalecia com o cobre em alta (+0,74% para 5,48 dólares por libra, 11h04). O petróleo caía mais de 2,5% após o relatório de estoques dos EUA, o que pesava sobre a Petrobras."
+      "t": "Moedas",
+      "x": "O dólar subiu 1,73% para 3.467,49 pesos colombianos (15h26, Cidade do México) e 0,56% para 5,71 reais (15h30), e caiu 0,29% para 1.022,55 pesos chilenos (13h42). O peso colombiano foi a moeda mais fraca da região."
+     },
+     {
+      "t": "O que esperar",
+      "x": "Amanhã, quinta 31, é o último pregão do ano nos EUA e no México; na sexta, 1º de janeiro, não operam. Nesta semana o Brasil divulga sua taxa de desemprego, segundo a Trading Economics."
      }
     ],
-    "scm": "Se você paga fornecedores na Colômbia ou no Brasil, compare hoje a taxa de câmbio: o peso colombiano e o real se enfraquecem e seus pagamentos em moeda local custam menos em dólares."
+    "scm": "Com o peso colombiano 1,7% mais fraco, seus pagamentos em pesos colombianos custam menos em dólares: compare a taxa de câmbio antes de liquidar as faturas de fim de ano."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (30 dic 2026, 11:04–12:13 CDMX)",
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (cierre del 30 dic 2026, 13:42–15:45 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     },
     {
-     "t": "Investing.com: según la EIA, los inventarios de crudo de EE. UU. suben 5 millones de barriles y los de gasolina bajan (30 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/eia-u-crude-stocks-rise-162819458.html"
+     "t": "MT Newswires: el S&P/TSX devuelve las ganancias de la sesión previa, con los metales básicos a la baja (30 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-gives-back-212752341.html"
+    },
+    {
+     "t": "AFP: una nueva baja en Wall Street aleja el rally de fin de año; las minutas de la Fed ven \"estancado\" el avance contra la inflación (30 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html"
     },
     {
      "t": "Trading Economics: la semana del 28 de diciembre (PMI de China, desempleo de Brasil)",
@@ -199,79 +221,80 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-30-mediodia-mexico",
+   "id": "2026-12-30-cierre-mexico",
    "fecha": "2026-12-30",
-   "momento": "mediodia",
+   "momento": "cierre",
    "mercado": "mexico",
-   "hora": "12:22 CDMX",
+   "hora": "15:50 CDMX",
+   "fin_de_semana": false,
    "es": {
-    "titular": "El dólar sube a 20.02 pesos y el IPC gana 0.3%; hoy rige el FIX de 19.9152 y mañana el de 19.8885",
+    "titular": "El IPC cierra con −0.24% y el dólar termina en 20.02; Banxico fija el FIX en 20.0067, por arriba de 20 pesos",
     "esencial": [
-     "A las 12:13 CDMX el dólar subía 0.58% a 20.02 pesos mexicanos; a las 11:53 CDMX el S&P/BMV IPC subía 0.26% a 70,984.35 puntos, con Banorte +1.0% y Cemex −0.9%.",
-     "Hoy rige para pagos el FIX de 19.9152 y mañana el de 19.8885. Hasta las 12:20 CDMX ninguna fuente confiable había publicado el FIX que Banxico determina hoy.",
-     "Para supply chain: el dólar vuelve a superar los 20 pesos; si tienes pagos en dólares al FIX, el de mañana (19.8885) es casi 3 centavos más bajo que el de hoy."
+     "El S&P/BMV IPC cerró con −0.24% en 70,631.05 puntos; Cemex cayó 1.27% y Walmex 0.71%, mientras Banorte subió 0.36%.",
+     "El dólar terminó en 20.02 pesos (+0.56%, 15:45 CDMX) y Banxico fijó hoy el FIX en 20.0067, según Mi Bolsillo y El Universal.",
+     "Para supply chain: mañana jueves 31 rige el FIX de 19.8885; el de hoy, arriba de 20, se usará para pagos a partir del siguiente día hábil bancario."
     ],
     "bloques": [
      {
-      "t": "Lo que se esperaba",
-      "x": "En la apertura, el IPC subía 0.17% y el dólar estaba en 19.95 pesos."
+      "t": "Qué pasó",
+      "x": "El S&P/BMV IPC cerró con −0.24% en 70,631.05 puntos (dato de las 15:23 CDMX, confirmado a las 15:25): Cemex cayó 1.27% y Walmex 0.71%, mientras Banorte subió 0.36%, América Móvil 0.28% y Grupo México 0.12%. El dólar terminó en 20.02 pesos (+0.56%, 15:45 CDMX). Banxico fijó hoy el FIX en 20.0067 pesos por dólar, según Mi Bolsillo y El Universal."
      },
      {
-      "t": "Cómo va",
-      "x": "A las 11:53 CDMX el S&P/BMV IPC subía 0.26% a 70,984.35 puntos: Banorte ganaba 1.04%, Grupo México 0.86% y América Móvil 0.71%, mientras Cemex perdía 0.94% y Walmex 0.36% (11:52 CDMX). A las 12:13 CDMX el dólar subía 0.58% a 20.02 pesos. Hoy rige para pagos el FIX de 19.9152 y mañana el de 19.8885. Hasta las 12:20 CDMX ninguna fuente confiable había publicado el FIX que Banxico determina hoy."
+      "t": "Por qué",
+      "x": "La bolsa mexicana siguió a Wall Street, que cerró a la baja por tercer día. El peso se debilitó con el dólar al alza en el mundo (índice dólar: +0.17%) después de que las minutas de la Fed mostraron que casi todos sus miembros ven necesarias más alzas de tasas, según Expansión. Los inversionistas siguen la tensión entre EE. UU. y Cuba, aunque la falta de represalias da cierta tranquilidad, según Reuters."
      },
      {
-      "t": "Lo que sorprendió",
-      "x": "El peso se debilitó en la mañana y el dólar volvió a superar los 20 pesos, con las bolsas de EE. UU. a la baja y en la víspera del último día del año. El índice dólar subía 0.12%. Los inversionistas siguen la tensión entre EE. UU. y Cuba tras el ataque de Washington a instalaciones militares en La Habana el lunes, aunque la falta de represalias da cierta tranquilidad, según Reuters."
+      "t": "Qué se espera",
+      "x": "Mañana jueves 31 rige para pagos el FIX de 19.8885, determinado el 29 de diciembre, y es la última sesión del año en la BMV. El viernes 1 de enero no opera la bolsa. El FIX de hoy (20.0067) se publica mañana en el Diario Oficial."
      }
     ],
-    "scm": "Si tienes pagos en dólares que se calculan al FIX, déjalos para mañana: rige el de 19.8885, casi 3 centavos menos que el de hoy (19.9152)."
+    "scm": "Si tienes pagos en dólares al FIX, liquídalos mañana con el de 19.8885: el siguiente (20.0067) es casi 12 centavos más alto."
    },
    "en": {
-    "titular": "The dollar rises to 20.02 pesos and the IPC gains 0.3%; the 19.9152 FIX applies today and the 19.8885 FIX tomorrow",
+    "titular": "The IPC closes −0.24% and the dollar ends at 20.02; Banxico sets the FIX at 20.0067, above 20 pesos",
     "esencial": [
-     "At 1:13 p.m. ET the dollar was up 0.58% at 20.02 Mexican pesos; at 12:53 p.m. ET the S&P/BMV IPC was up 0.26% at 70,984.35 points, with Banorte +1.0% and Cemex −0.9%.",
-     "The 19.9152 FIX applies to payments today and the 19.8885 FIX tomorrow. As of 1:20 p.m. ET no reliable source had published the FIX Banxico sets today.",
-     "For supply chain: the dollar is back above 20 pesos; if you have dollar payments at the FIX, tomorrow’s (19.8885) is almost 3 cents lower than today’s."
+     "The S&P/BMV IPC closed −0.24% at 70,631.05 points; Cemex fell 1.27% and Walmex 0.71%, while Banorte rose 0.36%.",
+     "The dollar ended at 20.02 pesos (+0.56%, 4:45 p.m. ET) and Banxico set today’s FIX at 20.0067, according to Mi Bolsillo and El Universal.",
+     "For supply chain: tomorrow, Thursday the 31st, the 19.8885 FIX applies; today’s, above 20, will be used for payments from the next banking day."
     ],
     "bloques": [
      {
-      "t": "What was expected",
-      "x": "At the open, the IPC was up 0.17% and the dollar stood at 19.95 pesos."
+      "t": "What happened",
+      "x": "The S&P/BMV IPC closed −0.24% at 70,631.05 points (4:23 p.m. ET reading, confirmed at 4:25): Cemex fell 1.27% and Walmex 0.71%, while Banorte rose 0.36%, América Móvil 0.28% and Grupo México 0.12%. The dollar ended at 20.02 pesos (+0.56%, 4:45 p.m. ET). Banxico set today’s FIX at 20.0067 pesos per dollar, according to Mi Bolsillo and El Universal."
      },
      {
-      "t": "How it is going",
-      "x": "At 12:53 p.m. ET the S&P/BMV IPC was up 0.26% at 70,984.35 points: Banorte gained 1.04%, Grupo México 0.86% and América Móvil 0.71%, while Cemex lost 0.94% and Walmex 0.36% (12:52 p.m. ET). At 1:13 p.m. ET the dollar was up 0.58% at 20.02 pesos. The 19.9152 FIX applies to payments today and the 19.8885 FIX tomorrow. As of 1:20 p.m. ET no reliable source had published the FIX Banxico sets today."
+      "t": "Why",
+      "x": "The Mexican market followed Wall Street, which closed lower for a third day. The peso weakened as the dollar rose worldwide (dollar index: +0.17%) after the Fed minutes showed that nearly all its members see further hikes as necessary, according to Expansión. Investors are watching US-Cuba tensions, although the absence of retaliation offers some reassurance, according to Reuters."
      },
      {
-      "t": "What surprised",
-      "x": "The peso weakened during the morning and the dollar rose back above 20 pesos, with US stocks falling on the eve of the last day of the year. The dollar index was up 0.12%. Investors are watching US-Cuba tensions after Washington struck military facilities in Havana on Monday, although the absence of retaliation offers some reassurance, according to Reuters."
+      "t": "What to expect",
+      "x": "Tomorrow, Thursday the 31st, the 19.8885 FIX, set on December 29, applies to payments, and it is the BMV’s last session of the year. On Friday, January 1, the exchange is closed. Today’s FIX (20.0067) is published tomorrow in the Official Gazette."
      }
     ],
-    "scm": "If you have dollar payments calculated at the FIX, leave them for tomorrow: the 19.8885 FIX applies, almost 3 cents less than today’s (19.9152)."
+    "scm": "If you have dollar payments at the FIX, settle them tomorrow at 19.8885: the next one (20.0067) is almost 12 cents higher."
    },
    "pt": {
-    "titular": "O dólar sobe para 20,02 pesos e o IPC ganha 0,3%; hoje vale o FIX de 19,9152 e amanhã o de 19,8885",
+    "titular": "O IPC fecha com −0,24% e o dólar termina em 20,02; o Banxico fixa o FIX em 20,0067, acima de 20 pesos",
     "esencial": [
-     "Às 12h13 (Cidade do México) o dólar subia 0,58% para 20,02 pesos mexicanos; às 11h53 o S&P/BMV IPC subia 0,26% para 70.984,35 pontos, com Banorte +1,0% e Cemex −0,9%.",
-     "Hoje vale para pagamentos o FIX de 19,9152 e amanhã o de 19,8885. Até as 12h20 nenhuma fonte confiável havia publicado o FIX que o Banxico determina hoje.",
-     "Para supply chain: o dólar volta a superar os 20 pesos; se você tem pagamentos em dólares pelo FIX, o de amanhã (19,8885) é quase 3 centavos mais baixo que o de hoje."
+     "O S&P/BMV IPC fechou com −0,24% em 70.631,05 pontos; a Cemex caiu 1,27% e o Walmex 0,71%, enquanto o Banorte subiu 0,36%.",
+     "O dólar terminou em 20,02 pesos (+0,56%, 15h45, Cidade do México) e o Banxico fixou hoje o FIX em 20,0067, segundo a Mi Bolsillo e o El Universal.",
+     "Para supply chain: amanhã, quinta 31, vale o FIX de 19,8885; o de hoje, acima de 20, será usado para pagamentos a partir do próximo dia útil bancário."
     ],
     "bloques": [
      {
-      "t": "O que se esperava",
-      "x": "Na abertura, o IPC subia 0,17% e o dólar estava em 19,95 pesos."
+      "t": "O que aconteceu",
+      "x": "O S&P/BMV IPC fechou com −0,24% em 70.631,05 pontos (dado das 15h23, confirmado às 15h25): a Cemex caiu 1,27% e o Walmex 0,71%, enquanto o Banorte subiu 0,36%, a América Móvil 0,28% e o Grupo México 0,12%. O dólar terminou em 20,02 pesos (+0,56%, 15h45). O Banxico fixou hoje o FIX em 20,0067 pesos por dólar, segundo a Mi Bolsillo e o El Universal."
      },
      {
-      "t": "Como está",
-      "x": "Às 11h53 (Cidade do México) o S&P/BMV IPC subia 0,26% para 70.984,35 pontos: o Banorte ganhava 1,04%, o Grupo México 0,86% e a América Móvil 0,71%, enquanto a Cemex perdia 0,94% e o Walmex 0,36% (11h52). Às 12h13 o dólar subia 0,58% para 20,02 pesos. Hoje vale para pagamentos o FIX de 19,9152 e amanhã o de 19,8885. Até as 12h20 nenhuma fonte confiável havia publicado o FIX que o Banxico determina hoje."
+      "t": "Por quê",
+      "x": "A bolsa mexicana acompanhou Wall Street, que fechou em queda pelo terceiro dia. O peso se enfraqueceu com o dólar em alta no mundo (índice do dólar: +0,17%) depois que a ata do Fed mostrou que quase todos os seus membros veem como necessárias novas altas, segundo a Expansión. Os investidores acompanham a tensão entre os EUA e Cuba, embora a falta de represálias traga certa tranquilidade, segundo a Reuters."
      },
      {
-      "t": "O que surpreendeu",
-      "x": "O peso se enfraqueceu pela manhã e o dólar voltou a superar os 20 pesos, com as bolsas dos EUA em queda na véspera do último dia do ano. O índice do dólar subia 0,12%. Os investidores acompanham a tensão entre os EUA e Cuba após o ataque de Washington a instalações militares em Havana na segunda, embora a falta de represálias traga certa tranquilidade, segundo a Reuters."
+      "t": "O que esperar",
+      "x": "Amanhã, quinta 31, vale para pagamentos o FIX de 19,8885, determinado em 29 de dezembro, e é o último pregão do ano na BMV. Na sexta, 1º de janeiro, a bolsa não opera. O FIX de hoje (20,0067) é publicado amanhã no Diário Oficial."
      }
     ],
-    "scm": "Se você tem pagamentos em dólares calculados pelo FIX, deixe-os para amanhã: vale o de 19,8885, quase 3 centavos a menos que o de hoje (19,9152)."
+    "scm": "Se você tem pagamentos em dólares pelo FIX, liquide-os amanhã com o de 19,8885: o seguinte (20,0067) é quase 12 centavos mais alto."
    },
    "fuentes": [
     {
@@ -279,23 +302,27 @@
      "u": "https://finance.yahoo.com/quote/%5EMXX/"
     },
     {
-     "t": "Reuters: las bolsas del mundo y Wall Street bajan antes de las minutas de la Fed (30 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/world-indices/articles/asia-shares-stumble-dollar-steady-013311436.html"
+     "t": "Mi Bolsillo: Banxico fija el FIX en 20.0067 pesos por dólar (30 dic 2026)",
+     "u": "https://www.mibolsillo.com/noticias/dolar-rompe-la-barrera-de-los-20-pesos-banxico-fija-el-tipo-de-cambio-fix-en-20.0067-20261230-0011.html"
+    },
+    {
+     "t": "El Universal: dólar hoy miércoles 30 de diciembre, FIX en 20.01 pesos (30 dic 2026)",
+     "u": "https://www.eluniversal.com.mx/consultas/blog/finanzas-personales/dolar-hoy-2026-12-30/"
+    },
+    {
+     "t": "Expansión: las minutas de la Fed apuntan a nuevas alzas de tasas en 2027 (30 dic 2026)",
+     "u": "https://expansion.mx/economia/2026/12/30/fed-tasa-interes-nuevas-alzas-2027-minutas"
+    },
+    {
+     "t": "Reuters: Wall Street se tambalea al desvanecerse la recuperación de la IA antes de las minutas de la Fed (30 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
     },
     {
      "t": "Banco de México: tipo de cambio para solventar obligaciones en dólares (FIX)",
      "u": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp"
     },
     {
-     "t": "Heraldo Binario: el peso cierra en 19.89 y el FIX del 29 de diciembre es de 19.8885, según Banxico (29 dic 2026)",
-     "u": "https://www.heraldobinario.com.mx/tendencias/2026/12/29/precio-dolar-peso-cierra-manteniendose-estable-este-martes-29-de-diciembre-44790.html"
-    },
-    {
-     "t": "Maya Comunicación: el dólar cierra el martes con un FIX de 19.8885 pesos (29 dic 2026)",
-     "u": "https://mayacomunicacion.com.mx/dolar-cierra-el-martes-con-fix-de-19-8885-pesos/"
-    },
-    {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (30 dic 2026, 11:04–12:13 CDMX)",
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (cierre del 30 dic 2026, 13:42–15:45 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -303,8 +330,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "Wall Street baja casi 1% por las dudas sobre la IA y el petróleo cae 2.6% tras el reporte de inventarios; el dólar vuelve a 20 pesos",
-   "resumen": "A las 12:12 CDMX el S&P 500 bajaba 0.88% y el Nasdaq 1.08%; Nvidia perdía 2.7% y los fabricantes de equipo para chips alrededor de 3%, mientras las empresas de ciberseguridad subían cerca de 4%. La EIA reportó un aumento de 5 millones de barriles en los inventarios de crudo de EE. UU., cuando se esperaba una baja, y el WTI caía a 76.89 dólares. En México el IPC subía 0.26% y el dólar estaba en 20.02; hoy rige el FIX de 19.9152 y mañana el de 19.8885. A las 13:00 CDMX salen las minutas de la Fed.",
+   "titular": "Wall Street cierra a la baja por tercer día; las minutas de la Fed apuntan a más alzas, el petróleo cae 3.3% y el FIX sube a 20.0067",
+   "resumen": "El S&P 500 cerró con −0.84% y el Nasdaq con −0.83%, su tercera baja seguida. Las minutas de la Fed muestran que casi todos sus miembros ven necesarias más alzas de tasas y que la mayoría considera estancado el avance contra la inflación. El petróleo cayó 3.3% y el diésel 2.9% tras un aumento inesperado de inventarios en EE. UU. En México el IPC cerró con −0.24% en 70,631 puntos, el dólar en 20.02 y Banxico fijó el FIX en 20.0067; mañana rige el de 19.8885.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -405,8 +432,8 @@
    ]
   },
   "en": {
-   "titular": "Wall Street falls almost 1% on AI doubts and oil drops 2.6% after the inventory report; the dollar is back at 20 pesos",
-   "resumen": "At 1:12 p.m. ET the S&P 500 was down 0.88% and the Nasdaq 1.08%; Nvidia lost 2.7% and chip-equipment makers about 3%, while cybersecurity companies rose around 4%. The EIA reported a 5 million barrel rise in US crude inventories, when a draw was expected, and WTI fell to $76.89. In Mexico the IPC was up 0.26% and the dollar stood at 20.02; the 19.9152 FIX applies today and the 19.8885 FIX tomorrow. The Fed minutes come out at 2:00 p.m. ET.",
+   "titular": "Wall Street closes lower for a third day; the Fed minutes point to more hikes, oil falls 3.3% and the FIX rises to 20.0067",
+   "resumen": "The S&P 500 closed −0.84% and the Nasdaq −0.83%, their third straight decline. The Fed minutes show that nearly all its members see further rate hikes as necessary and that most consider progress on inflation stalled. Oil fell 3.3% and diesel 2.9% after an unexpected rise in US inventories. In Mexico the IPC closed −0.24% at 70,631 points, the dollar at 20.02, and Banxico set the FIX at 20.0067; the 19.8885 FIX applies tomorrow.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -507,8 +534,8 @@
    ]
   },
   "pt": {
-   "titular": "Wall Street cai quase 1% pelas dúvidas sobre a IA e o petróleo recua 2,6% após o relatório de estoques; o dólar volta a 20 pesos",
-   "resumen": "Às 12h12 (Cidade do México) o S&P 500 caía 0,88% e o Nasdaq 1,08%; a Nvidia perdia 2,7% e os fabricantes de equipamentos para chips cerca de 3%, enquanto as empresas de cibersegurança subiam perto de 4%. A EIA informou um aumento de 5 milhões de barris nos estoques de petróleo dos EUA, quando se esperava uma queda, e o WTI caía para 76,89 dólares. No México o IPC subia 0,26% e o dólar estava em 20,02; hoje vale o FIX de 19,9152 e amanhã o de 19,8885. Às 13h saem as atas do Fed.",
+   "titular": "Wall Street fecha em queda pelo terceiro dia; a ata do Fed aponta para novas altas, o petróleo cai 3,3% e o FIX sobe para 20,0067",
+   "resumen": "O S&P 500 fechou com −0,84% e o Nasdaq com −0,83%, a terceira queda seguida. A ata do Fed mostra que quase todos os seus membros veem como necessárias novas altas de juros e que a maioria considera estagnado o avanço contra a inflação. O petróleo caiu 3,3% e o diesel 2,9% após um aumento inesperado dos estoques nos EUA. No México o IPC fechou com −0,24% em 70.631 pontos, o dólar em 20,02 e o Banxico fixou o FIX em 20,0067; amanhã vale o de 19,8885.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -614,8 +641,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 70984.35,
-   "cambio": 0.26,
+   "valor": 70631.05,
+   "cambio": -0.24,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -623,8 +650,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7328.23,
-   "cambio": -0.88,
+   "valor": 7331.44,
+   "cambio": -0.84,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -632,8 +659,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 24667.91,
-   "cambio": -1.08,
+   "valor": 24729.82,
+   "cambio": -0.83,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -641,8 +668,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 50031.66,
-   "cambio": -0.84,
+   "valor": 49962.51,
+   "cambio": -0.98,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -677,8 +704,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 20.021,
-   "cambio": 0.58,
+   "valor": 20.016,
+   "cambio": 0.56,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -686,8 +713,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0607,
-   "cambio": -0.22,
+   "valor": 1.0601,
+   "cambio": -0.27,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -695,8 +722,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 162.37,
-   "cambio": -0.19,
+   "valor": 162.4,
+   "cambio": -0.17,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -704,8 +731,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 76.89,
-   "cambio": -2.58,
+   "valor": 76.36,
+   "cambio": -3.26,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -713,8 +740,8 @@
    "nombre": "Petróleo Brent",
    "name_en": "Brent crude",
    "grupo": "materia_prima",
-   "valor": 86.95,
-   "cambio": -2.71,
+   "valor": 87.03,
+   "cambio": -2.6,
    "unidad": "USD/barril",
    "name_pt": "Petróleo Brent"
   },
@@ -731,8 +758,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3529.5,
-   "cambio": -0.97,
+   "valor": 3532.4,
+   "cambio": -0.89,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -740,8 +767,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 5.4755,
-   "cambio": 0.74,
+   "valor": 5.482,
+   "cambio": 0.86,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -750,7 +777,7 @@
    "name_en": "10-yr Treasury",
    "grupo": "bono",
    "valor": 5.06,
-   "cambio": -0.2,
+   "cambio": -0.8,
    "unidad": "%",
    "name_pt": "Título do Tesouro 10 anos"
   },
@@ -776,19 +803,13 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 48183.4,
-   "cambio": 0.31,
+   "valor": 49000.13,
+   "cambio": 2.01,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
  ],
  "agenda": [
-  {
-   "fecha": "2026-12-30",
-   "es": "Rige el FIX de 19.9152; 9:30 CDMX inventarios de petróleo de la EIA; 13:00 CDMX minutas de la Fed",
-   "en": "The 19.9152 FIX applies; 10:30 a.m. ET EIA oil inventories; 2:00 p.m. ET Fed minutes",
-   "pt": "Vale o FIX de 19,9152; 9h30 (Cidade do México) estoques de petróleo da EIA; 13h ata do Fed"
-  },
   {
    "fecha": "2026-12-31",
    "es": "Rige el FIX de 19.8885; último día bursátil del año; Japón y Corea no operan",
