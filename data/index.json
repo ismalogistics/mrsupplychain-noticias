@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-30-apertura-global",
+   "fecha": "2026-12-30",
+   "momento": "apertura",
+   "mercado": "global",
+   "titular_es": "Wall Street abre casi sin cambio a la espera de las minutas de la Fed; el petróleo cae 2.3% y el cobre sube 1.7%",
+   "titular_en": "Wall Street opens almost flat ahead of the Fed minutes; oil falls 2.3% and copper rises 1.7%",
+   "titular_pt": "Wall Street abre quase estável à espera da ata do Fed; o petróleo cai 2,3% e o cobre sobe 1,7%"
+  },
+  {
+   "id": "2026-12-30-apertura-latam",
+   "fecha": "2026-12-30",
+   "momento": "apertura",
+   "mercado": "latam",
+   "titular_es": "El peso colombiano pierde 1.3% en la apertura; el Ibovespa y el S&P/TSX suben poco y el cobre gana 1.7%",
+   "titular_en": "The Colombian peso loses 1.3% at the open; the Ibovespa and the S&P/TSX edge up and copper gains 1.7%",
+   "titular_pt": "O peso colombiano perde 1,3% na abertura; o Ibovespa e o S&P/TSX sobem pouco e o cobre ganha 1,7%"
+  },
+  {
+   "id": "2026-12-30-apertura-mexico",
+   "fecha": "2026-12-30",
+   "momento": "apertura",
+   "mercado": "mexico",
+   "titular_es": "El IPC sube 0.17% y el dólar está en 19.95 pesos; hoy rige el FIX de 19.9152 y mañana el de 19.8885",
+   "titular_en": "The IPC rises 0.17% and the dollar stands at 19.95 pesos; the 19.9152 FIX applies today and the 19.8885 FIX tomorrow",
+   "titular_pt": "O IPC sobe 0,17% e o dólar está em 19,95 pesos; hoje vale o FIX de 19,9152 e amanhã o de 19,8885"
+  },
+  {
    "id": "2026-12-30-premercado-global",
    "fecha": "2026-12-30",
    "momento": "premercado",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC baja 1.1% con Banorte y Grupo México, aunque el peso se fortalece a 19.95 por dólar",
    "titular_en": "The IPC falls 1.1% on Banorte and Grupo México, although the peso strengthens to 19.95 per dollar",
    "titular_pt": "O IPC cai 1,1% com Banorte e Grupo México, embora o peso se fortaleça para 19,95 por dólar"
-  },
-  {
-   "id": "2026-12-21-apertura-global",
-   "fecha": "2026-12-21",
-   "momento": "apertura",
-   "mercado": "global",
-   "titular_es": "Wall Street abre con alzas moderadas, pero los chips bajan 2.6%; el Treasury a 10 años supera 5% y el petróleo sube 1.2%",
-   "titular_en": "Wall Street opens with modest gains, but chips fall 2.6%; the 10-year Treasury tops 5% and oil rises 1.2%",
-   "titular_pt": "Wall Street abre com altas moderadas, mas os chips caem 2,6%; o Treasury de 10 anos passa de 5% e o petróleo sobe 1,2%"
-  },
-  {
-   "id": "2026-12-21-apertura-latam",
-   "fecha": "2026-12-21",
-   "momento": "apertura",
-   "mercado": "latam",
-   "titular_es": "El Ibovespa sube 0.6% y el peso colombiano gana 1%; el petróleo sube 1.2%",
-   "titular_en": "The Ibovespa rises 0.6% and the Colombian peso gains 1%; oil rises 1.2%",
-   "titular_pt": "O Ibovespa sobe 0,6% e o peso colombiano ganha 1%; o petróleo sobe 1,2%"
-  },
-  {
-   "id": "2026-12-21-apertura-mexico",
-   "fecha": "2026-12-21",
-   "momento": "apertura",
-   "mercado": "mexico",
-   "titular_es": "El peso se fortalece a 19.96 y hoy rige el FIX de 19.9257; el IPC baja 0.4% con Grupo México",
-   "titular_en": "The peso strengthens to 19.96 and the 19.9257 FIX applies today; the IPC falls 0.4% on Grupo México",
-   "titular_pt": "O peso se fortalece para 19,96 e hoje vale o FIX de 19,9257; o IPC cai 0,4% com o Grupo México"
   }
  ]
 }
