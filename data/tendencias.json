@@ -1,15 +1,58 @@
 {
- "actualizado": "2026-12-30T21:48:27Z",
- "fecha": "2026-12-30",
+ "actualizado": "2026-12-31T15:10:27Z",
+ "fecha": "2026-12-31",
  "titular": {
-  "es": "Cierre: el diésel baja 2.9%, los chips caen y la Fed anticipa más alzas en 2027",
-  "en": "Close: diesel falls 2.9%, chips drop and the Fed signals more hikes in 2027",
-  "pt": "Fechamento: o diesel cai 2,9%, os chips recuam e o Fed sinaliza novas altas em 2027"
+  "es": "Cobre con arancel, petróleo al alza y aerolíneas a la baja: lo que mueve hoy a las industrias",
+  "en": "Copper with a tariff, oil up and airlines down: what moves industries today",
+  "pt": "Cobre com tarifa, petróleo em alta e companhias aéreas em queda: o que move as indústrias hoje"
  },
  "items": [
   {
+   "id": "mineria",
+   "dir": "up",
+   "calor": 3,
+   "mx": true,
+   "latam": true,
+   "es": "Minería y metales",
+   "en": "Mining and metals",
+   "pt": "Mineração e metais",
+   "titular": {
+    "es": "EE. UU. impone un arancel de 15% al cobre refinado desde el 1 de enero; Freeport sube 14% y Grupo México 5%",
+    "en": "The US imposes a 15% tariff on refined copper from January 1; Freeport rises 14% and Grupo México 5%",
+    "pt": "Os EUA impõem tarifa de 15% ao cobre refinado a partir de 1º de janeiro; a Freeport sobe 14% e o Grupo México 5%"
+   },
+   "x": {
+    "es": "Trump impuso un arancel de 15% a las importaciones de cobre refinado y sus aleaciones desde el 1 de enero de 2027, que sube a 30% en 2028; el mineral, los concentrados y la chatarra quedan fuera, según Reuters y Euronews. Chile aporta 46% de esas importaciones, seguido de Canadá, Congo, Perú y México. A las 8:04 CDMX el cobre en Nueva York subía 9.58% a 6.00 dólares por libra; a las 9:07 CDMX Freeport-McMoRan ganaba 14.15% y Southern Copper 5.90%, y Grupo México 5.11% en la BMV (8:47 CDMX).",
+    "en": "Trump imposed a 15% tariff on imports of refined copper and its alloys from January 1, 2027, rising to 30% in 2028; ore, concentrates and scrap are excluded, according to Reuters and Euronews. Chile supplies 46% of those imports, followed by Canada, Congo, Peru and Mexico. At 9:04 a.m. ET copper in New York was up 9.58% at $6.00 per pound; at 10:07 a.m. ET Freeport-McMoRan gained 14.15% and Southern Copper 5.90%, and Grupo México 5.11% on the Mexican exchange (9:47 a.m. ET).",
+    "pt": "Trump impôs tarifa de 15% às importações de cobre refinado e suas ligas a partir de 1º de janeiro de 2027, que sobe para 30% em 2028; o minério, os concentrados e a sucata ficam de fora, segundo a Reuters e a Euronews. O Chile fornece 46% dessas importações, seguido de Canadá, Congo, Peru e México. Às 8h04 (Cidade do México) o cobre em Nova York subia 9,58% para 6,00 dólares por libra; às 9h07 a Freeport-McMoRan ganhava 14,15% e a Southern Copper 5,90%, e o Grupo México 5,11% na bolsa mexicana (8h47)."
+   },
+   "scm": {
+    "es": "Pide hoy a tus proveedores de cable, motores y componentes de cobre que respeten por escrito las cotizaciones vigentes del primer trimestre.",
+    "en": "Ask your cable, motor and copper component suppliers today to honor current first-quarter quotes in writing.",
+    "pt": "Peça hoje aos seus fornecedores de cabos, motores e componentes de cobre que mantenham por escrito as cotações vigentes do primeiro trimestre."
+   },
+   "fuentes": [
+    {
+     "t": "Reuters: Trump impone un arancel de 15% a las importaciones de cobre refinado (31 dic 2026)",
+     "u": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
+    },
+    {
+     "t": "Euronews: el cobre se dispara en el mundo por el arancel de 15% de Trump (31 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/commodities/articles/copper-prices-surge-worldwide-trump-103036201.html"
+    },
+    {
+     "t": "Reuters: reacciones al arancel de EE. UU. al cobre refinado (31 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/commodities/articles/reaction-us-imposing-import-tariffs-060401802.html"
+    },
+    {
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (31 dic 2026, 08:04–09:07 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
+    }
+   ]
+  },
+  {
    "id": "energia",
-   "dir": "down",
+   "dir": "up",
    "calor": 3,
    "mx": true,
    "latam": true,
@@ -17,42 +60,34 @@
    "en": "Energy and fuels",
    "pt": "Energia e combustíveis",
    "titular": {
-    "es": "El WTI cierra en 76.36 dólares (−3.3%) tras el aumento inesperado de inventarios en EE. UU.",
-    "en": "WTI settles at $76.36 (−3.3%) after the unexpected rise in US inventories",
-    "pt": "O WTI fecha em 76,36 dólares (−3,3%) após o aumento inesperado dos estoques nos EUA"
+    "es": "El petróleo sube más de 5% por un reporte de que Trump evalúa nuevos ataques contra Irán",
+    "en": "Oil jumps more than 5% on a report that Trump is weighing new strikes on Iran",
+    "pt": "O petróleo sobe mais de 5% com um relato de que Trump avalia novos ataques contra o Irã"
    },
    "x": {
-    "es": "El WTI de febrero cerró en 76.36 dólares, 2.57 menos (−3.26%), según los precios de liquidación de Nueva York publicados por AP, y el Brent en 87.03 (−2.6%), según AFP. La EIA reportó que los inventarios de crudo de EE. UU. subieron 5 millones de barriles, a 428.3 millones, cuando se esperaba una baja de 2.1 millones, según Investing.com. Aun así, el petróleo se encamina a su mayor alza anual desde 2021, según Reuters.",
-    "en": "February WTI settled at $76.36, down $2.57 (−3.26%), according to New York settlement prices published by AP, and Brent at $87.03 (−2.6%), according to AFP. The EIA reported that US crude inventories rose 5 million barrels to 428.3 million, when a 2.1 million barrel draw was expected, according to Investing.com. Even so, oil is heading for its biggest annual gain since 2021, according to Reuters.",
-    "pt": "O WTI de fevereiro fechou em 76,36 dólares, 2,57 a menos (−3,26%), segundo os preços de liquidação de Nova York publicados pela AP, e o Brent em 87,03 (−2,6%), segundo a AFP. A EIA informou que os estoques de petróleo dos EUA subiram 5 milhões de barris, para 428,3 milhões, quando se esperava uma queda de 2,1 milhões, segundo a Investing.com. Ainda assim, o petróleo caminha para a maior alta anual desde 2021, segundo a Reuters."
+    "es": "El Brent subía 5.83% a 89.24 dólares y el WTI 5.57% a 80.61 a las 8:27 CDMX, después de que The New York Times informó que Trump evalúa nuevos ataques militares contra Irán, aunque no ha tomado una decisión. Además, Arabia Saudita derribó un misil hutí lanzado contra una torre comercial en Riad. El Brent sube alrededor de 46% en el año, su mayor alza desde 2021, según Reuters.",
+    "en": "Brent was up 5.83% at $89.24 and WTI 5.57% at $80.61 at 9:27 a.m. ET, after The New York Times reported that Trump is weighing new military strikes on Iran, although he has not made a decision. In addition, Saudi Arabia shot down a Houthi missile fired at a commercial tower in Riyadh. Brent is up about 46% this year, its biggest gain since 2021, according to Reuters.",
+    "pt": "O Brent subia 5,83% para 89,24 dólares e o WTI 5,57% para 80,61 às 8h27 (Cidade do México), depois que o The New York Times informou que Trump avalia novos ataques militares contra o Irã, embora não tenha tomado uma decisão. Além disso, a Arábia Saudita derrubou um míssil houthi lançado contra uma torre comercial em Riad. O Brent sobe cerca de 46% no ano, a maior alta desde 2021, segundo a Reuters."
    },
    "scm": {
-    "es": "Aprovecha la baja para negociar los precios de combustible y lubricantes del primer trimestre con una cláusula de revisión mensual.",
-    "en": "Use the drop to negotiate first-quarter fuel and lubricant prices with a monthly review clause.",
-    "pt": "Aproveite a queda para negociar os preços de combustível e lubrificantes do primeiro trimestre com uma cláusula de revisão mensal."
+    "es": "Si aún no cierras tus precios de combustible del primer trimestre, incluye una cláusula de revisión mensual ligada al precio de referencia.",
+    "en": "If you have not yet set your first-quarter fuel prices, include a monthly review clause tied to the benchmark price.",
+    "pt": "Se você ainda não fechou os preços de combustível do primeiro trimestre, inclua uma cláusula de revisão mensal ligada ao preço de referência."
    },
    "fuentes": [
     {
-     "t": "Associated Press: precios de liquidación de los futuros de energía en Nueva York (30 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200019625.html"
+     "t": "Reuters: el petróleo sube 6% tras un reporte de que EE. UU. evalúa nuevos ataques contra Irán (31 dic 2026)",
+     "u": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html"
     },
     {
-     "t": "AFP: una nueva baja en Wall Street aleja el rally de fin de año; las minutas de la Fed ven \"estancado\" el avance contra la inflación (30 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html"
-    },
-    {
-     "t": "Investing.com: según la EIA, los inventarios de crudo de EE. UU. suben 5 millones de barriles y los de gasolina bajan (30 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/eia-u-crude-stocks-rise-162819458.html"
-    },
-    {
-     "t": "Reuters: el petróleo cae más de 2% por el aumento de inventarios en EE. UU. (30 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/commodities/articles/oil-falls-more-1-us-044059177.html"
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (31 dic 2026, 08:04–09:07 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
    "id": "autotransporte",
-   "dir": "down",
+   "dir": "up",
    "calor": 2,
    "mx": true,
    "latam": true,
@@ -60,176 +95,129 @@
    "en": "Trucking",
    "pt": "Transporte rodoviário",
    "titular": {
-    "es": "El diésel de febrero cierra en 3.00 dólares por galón (−2.9%); los inventarios de destilados suben 4.4 millones de barriles",
-    "en": "February diesel settles at $3.00 a gallon (−2.9%); distillate inventories rise 4.4 million barrels",
-    "pt": "O diesel de fevereiro fecha em 3,00 dólares por galão (−2,9%); os estoques de destilados sobem 4,4 milhões de barris"
+    "es": "El diésel en futuros sube 4.1% a 3.13 dólares por galón",
+    "en": "Diesel futures rise 4.1% to $3.13 a gallon",
+    "pt": "O diesel em futuros sobe 4,1% para 3,13 dólares por galão"
    },
    "x": {
-    "es": "El diésel de febrero en Nueva York cerró en 3.00 dólares por galón, 9.14 centavos menos (−2.9%), según AP. Los inventarios de destilados de EE. UU. (diésel y combustóleo de calefacción) subieron 4.4 millones de barriles, a 119.4 millones, más de lo esperado, según Investing.com con datos de la EIA.",
-    "en": "February diesel in New York settled at $3.00 a gallon, down 9.14 cents (−2.9%), according to AP. US distillate inventories (diesel and heating oil) rose 4.4 million barrels to 119.4 million, more than expected, according to Investing.com with EIA data.",
-    "pt": "O diesel de fevereiro em Nova York fechou em 3,00 dólares por galão, 9,14 centavos a menos (−2,9%), segundo a AP. Os estoques de destilados dos EUA (diesel e óleo de aquecimento) subiram 4,4 milhões de barris, para 119,4 milhões, mais do que o esperado, segundo a Investing.com com dados da EIA."
+    "es": "A las 8:04 CDMX el diésel en futuros subía 4.05% a 3.13 dólares por galón, con el alza del petróleo. Ayer el diésel de febrero había cerrado en 3.00 dólares (−2.9%) tras el aumento de inventarios en EE. UU.",
+    "en": "At 9:04 a.m. ET diesel futures were up 4.05% at $3.13 a gallon, with oil higher. Yesterday February diesel had settled at $3.00 (−2.9%) after the US inventory build.",
+    "pt": "Às 8h04 (Cidade do México) o diesel em futuros subia 4,05% para 3,13 dólares por galão, com a alta do petróleo. Ontem o diesel de fevereiro havia fechado em 3,00 dólares (−2,9%) após o aumento de estoques nos EUA."
    },
    "scm": {
-    "es": "Cierra el recargo de combustible de enero con tus transportistas tomando como referencia el diésel en 3.00 dólares por galón.",
-    "en": "Lock in January’s fuel surcharge with your carriers using diesel at $3.00 a gallon as the reference.",
-    "pt": "Feche a sobretaxa de combustível de janeiro com suas transportadoras tomando como referência o diesel em 3,00 dólares por galão."
+    "es": "Negocia hoy el recargo de combustible de enero con referencia al diésel de 3.13 dólares por galón y una cláusula de revisión.",
+    "en": "Negotiate January’s fuel surcharge today using diesel at $3.13 a gallon as the reference, with a review clause.",
+    "pt": "Negocie hoje a sobretaxa de combustível de janeiro com referência ao diesel de 3,13 dólares por galão e uma cláusula de revisão."
    },
    "fuentes": [
     {
-     "t": "Associated Press: precios de liquidación de los futuros de energía en Nueva York (30 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200019625.html"
-    },
-    {
-     "t": "Investing.com: según la EIA, los inventarios de crudo de EE. UU. suben 5 millones de barriles y los de gasolina bajan (30 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/eia-u-crude-stocks-rise-162819458.html"
-    }
-   ]
-  },
-  {
-   "id": "mineria",
-   "dir": "up",
-   "calor": 2,
-   "mx": true,
-   "latam": true,
-   "es": "Minería y metales",
-   "en": "Mining and metals",
-   "pt": "Mineração e metais",
-   "titular": {
-    "es": "El cobre sube 0.9% a 5.48 dólares por libra; el oro y la plata bajan",
-    "en": "Copper rises 0.9% to $5.48 per pound; gold and silver fall",
-    "pt": "O cobre sobe 0,9% para 5,48 dólares por libra; o ouro e a prata caem"
-   },
-   "x": {
-    "es": "El cobre subió 0.86% a 5.48 dólares por libra, mientras el oro bajó 0.89% y la plata 2.17% (15:04 CDMX). En la BMV, Grupo México cerró con +0.12% y en Nueva York Vale con −1.76%; en Canadá, los metales básicos encabezaron las bajas del S&P/TSX, según MT Newswires.",
-    "en": "Copper rose 0.86% to $5.48 per pound, while gold fell 0.89% and silver 2.17% (4:04 p.m. ET). On the Mexican exchange, Grupo México closed +0.12%, and in New York Vale closed −1.76%; in Canada, base metals led the S&P/TSX lower, according to MT Newswires.",
-    "pt": "O cobre subiu 0,86% para 5,48 dólares por libra, enquanto o ouro caiu 0,89% e a prata 2,17% (15h04, Cidade do México). Na bolsa mexicana, o Grupo México fechou com +0,12% e em Nova York a Vale com −1,76%; no Canadá, os metais básicos lideraram as quedas do S&P/TSX, segundo a MT Newswires."
-   },
-   "scm": {
-    "es": "Si compras cable, motores o componentes de cobre, cierra pronto los precios del primer trimestre.",
-    "en": "If you buy cable, motors or copper components, lock in first-quarter prices soon.",
-    "pt": "Se você compra cabos, motores ou componentes de cobre, feche logo os preços do primeiro trimestre."
-   },
-   "fuentes": [
-    {
-     "t": "MT Newswires: el S&P/TSX devuelve las ganancias de la sesión previa, con los metales básicos a la baja (30 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-gives-back-212752341.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (cierre del 30 dic 2026, 13:42–15:45 CDMX)",
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (31 dic 2026, 08:04–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
-   "id": "maritimo",
-   "dir": "mixed",
-   "calor": 3,
+   "id": "carga-aerea",
+   "dir": "down",
+   "calor": 2,
    "mx": false,
    "latam": false,
-   "es": "Marítimo y puertos",
-   "en": "Shipping and ports",
-   "pt": "Marítimo e portos",
+   "es": "Carga aérea y aerolíneas",
+   "en": "Air cargo and airlines",
+   "pt": "Carga aérea e companhias aéreas",
    "titular": {
-    "es": "Los hutíes dicen haber atacado una estación de bombeo de Aramco cerca de Yanbu, el puerto saudí del mar Rojo",
-    "en": "The Houthis say they attacked an Aramco pumping station near Yanbu, the Saudi Red Sea port",
-    "pt": "Os houthis dizem ter atacado uma estação de bombeamento da Aramco perto de Yanbu, o porto saudita do mar Vermelho"
+    "es": "United Airlines cae 4% y Delta 3% por el alza del combustible",
+    "en": "United Airlines falls 4% and Delta 3% on higher fuel prices",
+    "pt": "A United Airlines cai 4% e a Delta 3% pela alta do combustível"
    },
    "x": {
-    "es": "Los hutíes de Yemen dijeron que atacaron instalaciones energéticas en Najran y Jazan y una estación de bombeo de Aramco al este de Yanbu, el principal puerto de exportación saudí en el mar Rojo; Arabia Saudita no lo había confirmado, según Reuters. Windward advirtió que la inseguridad marítima lleva las tarifas de flete a niveles \"nunca vistos\", según Oilprice.com.",
-    "en": "Yemen’s Houthis said they attacked energy facilities in Najran and Jazan and an Aramco pumping station east of Yanbu, Saudi Arabia’s main Red Sea export port; Saudi Arabia had not confirmed it, according to Reuters. Windward warned that maritime insecurity is pushing freight rates to \"unseen levels,\" according to Oilprice.com.",
-    "pt": "Os houthis do Iêmen disseram que atacaram instalações de energia em Najran e Jazan e uma estação de bombeamento da Aramco a leste de Yanbu, o principal porto de exportação saudita no mar Vermelho; a Arábia Saudita não havia confirmado, segundo a Reuters. A Windward alertou que a insegurança marítima leva os fretes a níveis \"nunca vistos\", segundo a Oilprice.com."
+    "es": "A las 9:07 CDMX United Airlines perdía 4.00% y Delta 3.00%, con el petróleo arriba de 5%. En Europa, las acciones de viajes y ocio, sensibles al combustible, eran el sector con la mayor baja (−0.8%) a las 3:25 CDMX, según Reuters.",
+    "en": "At 10:07 a.m. ET United Airlines lost 4.00% and Delta 3.00%, with oil up more than 5%. In Europe, fuel-sensitive travel and leisure stocks were the worst-performing sector (−0.8%) at 4:25 a.m. ET, according to Reuters.",
+    "pt": "Às 9h07 (Cidade do México) a United Airlines perdia 4,00% e a Delta 3,00%, com o petróleo acima de 5%. Na Europa, as ações de viagens e lazer, sensíveis ao combustível, eram o setor com a maior queda (−0,8%) às 3h25, segundo a Reuters."
    },
    "scm": {
-    "es": "Si importas por el mar Rojo o el golfo Pérsico, pide a tu naviera las tarifas y recargos de enero por escrito y una ruta alterna.",
-    "en": "If you import via the Red Sea or the Persian Gulf, ask your carrier for January rates and surcharges in writing and an alternate route.",
-    "pt": "Se você importa pelo mar Vermelho ou pelo golfo Pérsico, peça à sua companhia de navegação as tarifas e sobretaxas de janeiro por escrito e uma rota alternativa."
+    "es": "Si envías carga aérea en enero, pide a tu agente de carga que confirme por escrito el recargo de combustible de la primera quincena.",
+    "en": "If you ship air cargo in January, ask your forwarder to confirm in writing the fuel surcharge for the first half of the month.",
+    "pt": "Se você envia carga aérea em janeiro, peça ao seu agente de carga que confirme por escrito a sobretaxa de combustível da primeira quinzena."
    },
    "fuentes": [
     {
-     "t": "Reuters: el petróleo cae más de 2% por el aumento de inventarios en EE. UU. (30 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/commodities/articles/oil-falls-more-1-us-044059177.html"
+     "t": "Reuters: las bolsas europeas, rumbo a su cuarta ganancia anual seguida (31 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-set-fourth-straight-094949633.html"
     },
     {
-     "t": "Oilprice.com: un fuerte aumento de inventarios de crudo en EE. UU. pesa más que los ataques de los hutíes (30 dic 2026)",
-     "u": "https://finance.yahoo.com/energy/articles/oil-prices-slip-massive-u-060000259.html"
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (31 dic 2026, 08:04–09:07 CDMX)",
+     "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
    "id": "semis",
    "dir": "down",
-   "calor": 3,
+   "calor": 2,
    "mx": true,
    "latam": true,
    "es": "Semiconductores y electrónica",
    "en": "Semiconductors and electronics",
    "pt": "Semicondutores e eletrônica",
    "titular": {
-    "es": "Los chips cierran a la baja: Lam Research cae 3.0%, Nvidia 2.5% y el índice de semiconductores 1.5%",
-    "en": "Chips close lower: Lam Research falls 3.0%, Nvidia 2.5% and the semiconductor index 1.5%",
-    "pt": "Os chips fecham em queda: a Lam Research cai 3,0%, a Nvidia 2,5% e o índice de semicondutores 1,5%"
+    "es": "Los chips bajan en el último día del año, a un día de que entre en vigor la ley de controles a China",
+    "en": "Chips fall on the last day of the year, a day before the China control law takes effect",
+    "pt": "Os chips caem no último dia do ano, a um dia da entrada em vigor da lei de controles à China"
    },
    "x": {
-    "es": "Lam Research cerró con −2.97%, Nvidia con −2.46%, Applied Materials con −2.32% y Micron con −1.98%; el índice de semiconductores bajó 1.49%. Pesaron las dudas sobre la rentabilidad del gasto en inteligencia artificial y la ley que restringe el acceso de China a chips avanzados, que entraría en vigor el viernes 1 de enero, según Reuters y AFP.",
-    "en": "Lam Research closed −2.97%, Nvidia −2.46%, Applied Materials −2.32% and Micron −1.98%; the semiconductor index fell 1.49%. Doubts about the returns on artificial intelligence spending and the law restricting China’s access to advanced chips, which would take effect on Friday, January 1, weighed, according to Reuters and AFP.",
-    "pt": "A Lam Research fechou com −2,97%, a Nvidia com −2,46%, a Applied Materials com −2,32% e a Micron com −1,98%; o índice de semicondutores caiu 1,49%. Pesaram as dúvidas sobre o retorno dos gastos em inteligência artificial e a lei que restringe o acesso da China a chips avançados, que entraria em vigor na sexta, 1º de janeiro, segundo a Reuters e a AFP."
+    "es": "A las 9:07 CDMX el índice de semiconductores bajaba 0.69%, Applied Materials 0.91%, Lam Research 0.84% y Micron 0.67%. Mañana entraría en vigor la ley que restringe el acceso de China a chips avanzados, que Trump dijo que dejaría convertirse en ley sin su firma, según Reuters. Aun así, el índice de semiconductores sube alrededor de 34% en 2026.",
+    "en": "At 10:07 a.m. ET the semiconductor index was down 0.69%, Applied Materials 0.91%, Lam Research 0.84% and Micron 0.67%. Tomorrow the law restricting China’s access to advanced chips would take effect; Trump said he would let it become law without his signature, according to Reuters. Even so, the semiconductor index is up about 34% in 2026.",
+    "pt": "Às 9h07 (Cidade do México) o índice de semicondutores caía 0,69%, a Applied Materials 0,91%, a Lam Research 0,84% e a Micron 0,67%. Amanhã entraria em vigor a lei que restringe o acesso da China a chips avançados, que Trump disse que deixaria virar lei sem sua assinatura, segundo a Reuters. Ainda assim, o índice de semicondutores sobe cerca de 34% em 2026."
    },
    "scm": {
-    "es": "Antes del viernes, confirma por escrito con tus proveedores de electrónica qué pedidos del primer trimestre podrían verse afectados por la ley.",
-    "en": "Before Friday, confirm in writing with your electronics suppliers which first-quarter orders could be affected by the law.",
-    "pt": "Antes de sexta, confirme por escrito com seus fornecedores de eletrônicos quais pedidos do primeiro trimestre podem ser afetados pela lei."
+    "es": "Confirma hoy por escrito con tus proveedores de electrónica qué pedidos del primer trimestre podrían verse afectados por la ley.",
+    "en": "Confirm in writing today with your electronics suppliers which first-quarter orders could be affected by the law.",
+    "pt": "Confirme hoje por escrito com seus fornecedores de eletrônicos quais pedidos do primeiro trimestre podem ser afetados pela lei."
    },
    "fuentes": [
     {
-     "t": "Reuters: Wall Street se tambalea al desvanecerse la recuperación de la IA antes de las minutas de la Fed (30 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
+     "t": "Reuters: Wall Street se encamina a su año más débil desde 2022 por las dudas sobre la IA y las alzas de tasas (31 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-headed-weakest-since-144555348.html"
     },
     {
-     "t": "AFP: una nueva baja en Wall Street aleja el rally de fin de año; las minutas de la Fed ven \"estancado\" el avance contra la inflación (30 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (cierre del 30 dic 2026, 13:42–15:45 CDMX)",
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (31 dic 2026, 08:04–09:07 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   {
-   "id": "software-ia",
-   "dir": "mixed",
+   "id": "manufactura",
+   "dir": "down",
    "calor": 2,
-   "mx": false,
+   "mx": true,
    "latam": false,
-   "es": "Software e IA para supply chain",
-   "en": "Software and AI for supply chain",
-   "pt": "Software e IA para supply chain",
+   "es": "Manufactura",
+   "en": "Manufacturing",
+   "pt": "Manufatura",
    "titular": {
-    "es": "CrowdStrike cierra con +3.4% y Palo Alto Networks con +3.0% ante la ola de ciberataques",
-    "en": "CrowdStrike closes +3.4% and Palo Alto Networks +3.0% amid the wave of cyberattacks",
-    "pt": "A CrowdStrike fecha com +3,4% e a Palo Alto Networks com +3,0% diante da onda de ciberataques"
+    "es": "El arancel al cobre encarecería equipo eléctrico, autos y bienes industriales en EE. UU.",
+    "en": "The copper tariff would make electrical equipment, cars and industrial goods more expensive in the US",
+    "pt": "A tarifa ao cobre encareceria equipamentos elétricos, carros e bens industriais nos EUA"
    },
    "x": {
-    "es": "Los inversionistas compraron acciones de ciberseguridad tras el robo de código de dos modelos de Gemini que informó Google, según Reuters. CrowdStrike cerró con +3.41% y Palo Alto Networks con +3.00%, mientras Alphabet cayó 1.23%.",
-    "en": "Investors bought cybersecurity stocks after the theft of code from two Gemini models that Google reported, according to Reuters. CrowdStrike closed +3.41% and Palo Alto Networks +3.00%, while Alphabet fell 1.23%.",
-    "pt": "Os investidores compraram ações de cibersegurança após o roubo de código de dois modelos do Gemini informado pelo Google, segundo a Reuters. A CrowdStrike fechou com +3,41% e a Palo Alto Networks com +3,00%, enquanto a Alphabet caiu 1,23%."
+    "es": "El arancel podría elevar los costos de los fabricantes que usan cobre, como los de equipo eléctrico, autos y otros bienes industriales, según Reuters. El Departamento de Comercio propondrá en las próximas semanas extenderlo a más productos derivados del cobre, según Euronews. EE. UU. tiene inventarios de cobre refinado de 1.7 millones de toneladas, equivalentes a un año de consumo, según CRU.",
+    "en": "The tariff could raise costs for manufacturers that use copper, such as makers of electrical equipment, cars and other industrial goods, according to Reuters. The Commerce Department will propose extending it to more copper-derived products in the coming weeks, according to Euronews. The US holds 1.7 million metric tons of refined copper, equivalent to one year of consumption, according to CRU.",
+    "pt": "A tarifa pode elevar os custos dos fabricantes que usam cobre, como os de equipamentos elétricos, carros e outros bens industriais, segundo a Reuters. O Departamento de Comércio proporá nas próximas semanas estendê-la a mais produtos derivados do cobre, segundo a Euronews. Os EUA têm estoques de cobre refinado de 1,7 milhão de toneladas, equivalentes a um ano de consumo, segundo a CRU."
    },
    "scm": {
-    "es": "Antes del cierre de año, revisa con tu área de TI los accesos de proveedores y transportistas a tus sistemas de planeación y almacén.",
-    "en": "Before year-end, review with your IT team supplier and carrier access to your planning and warehouse systems.",
-    "pt": "Antes do fim do ano, revise com a TI os acessos de fornecedores e transportadoras aos seus sistemas de planejamento e armazém."
+    "es": "Si exportas a EE. UU. productos con cobre, revisa con tu agente aduanal si quedarían dentro de la lista de derivados que propondrá Comercio.",
+    "en": "If you export copper-containing products to the US, review with your customs broker whether they could fall on the list of derivatives Commerce will propose.",
+    "pt": "Se você exporta para os EUA produtos com cobre, revise com seu despachante aduaneiro se eles poderiam entrar na lista de derivados que o Comércio proporá."
    },
    "fuentes": [
     {
-     "t": "Reuters: Wall Street se tambalea al desvanecerse la recuperación de la IA antes de las minutas de la Fed (30 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
+     "t": "Reuters: Trump impone un arancel de 15% a las importaciones de cobre refinado (31 dic 2026)",
+     "u": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
     },
     {
-     "t": "AFP: una nueva baja en Wall Street aleja el rally de fin de año; las minutas de la Fed ven \"estancado\" el avance contra la inflación (30 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (cierre del 30 dic 2026, 13:42–15:45 CDMX)",
-     "u": "https://finance.yahoo.com/markets/"
+     "t": "Euronews: el cobre se dispara en el mundo por el arancel de 15% de Trump (31 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/commodities/articles/copper-prices-surge-worldwide-trump-103036201.html"
     }
    ]
   }
