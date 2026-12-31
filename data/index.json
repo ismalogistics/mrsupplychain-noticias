@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-31-mediodia-global",
+   "fecha": "2026-12-31",
+   "momento": "mediodia",
+   "mercado": "global",
+   "titular_es": "Wall Street cae más de 1% en el último día del año; el petróleo sube 6% y el cobre 10% por el arancel",
+   "titular_en": "Wall Street falls more than 1% on the last day of the year; oil jumps 6% and copper 10% on the tariff",
+   "titular_pt": "Wall Street cai mais de 1% no último dia do ano; o petróleo sobe 6% e o cobre 10% com a tarifa"
+  },
+  {
+   "id": "2026-12-31-mediodia-latam",
+   "fecha": "2026-12-31",
+   "momento": "mediodia",
+   "mercado": "latam",
+   "titular_es": "El S&P/TSX baja 0.6% con Wall Street; las mineras de cobre siguen al alza y el peso colombiano casi no cambia",
+   "titular_en": "The S&P/TSX falls 0.6% with Wall Street; copper miners stay higher and the Colombian peso is almost flat",
+   "titular_pt": "O S&P/TSX cai 0,6% com Wall Street; as mineradoras de cobre seguem em alta e o peso colombiano quase não muda"
+  },
+  {
+   "id": "2026-12-31-mediodia-mexico",
+   "fecha": "2026-12-31",
+   "momento": "mediodia",
+   "mercado": "mexico",
+   "titular_es": "El IPC casi no cambia y el dólar vuelve a 20.03; Grupo México sube 4.8% y hoy rige el FIX de 19.8885",
+   "titular_en": "The IPC is almost flat and the dollar returns to 20.03; Grupo México rises 4.8% and the 19.8885 FIX applies today",
+   "titular_pt": "O IPC quase não muda e o dólar volta a 20,03; o Grupo México sobe 4,8% e hoje vale o FIX de 19,8885"
+  },
+  {
    "id": "2026-12-31-apertura-global",
    "fecha": "2026-12-31",
    "momento": "apertura",
@@ -782,33 +809,6 @@
    "titular_es": "El IPC sube 1.2% y cierra arriba de 70,000 puntos; el peso, estable en 19.95, y mañana rige el FIX de 19.9452",
    "titular_en": "The IPC rises 1.2% and closes above 70,000 points; the peso holds at 19.95, and the 19.9452 FIX applies tomorrow",
    "titular_pt": "O IPC sobe 1,2% e fecha acima de 70.000 pontos; o peso fica estável em 19,95, e amanhã vale o FIX de 19,9452"
-  },
-  {
-   "id": "2026-12-22-mediodia-global",
-   "fecha": "2026-12-22",
-   "momento": "mediodia",
-   "mercado": "global",
-   "titular_es": "La confianza del consumidor de EE. UU. cae 10 puntos y los chips bajan 5.8%; el Nasdaq pierde 1.7% y el Brent sube a 93.52 dólares",
-   "titular_en": "US consumer confidence drops 10 points and chips fall 5.8%; the Nasdaq loses 1.7% and Brent rises to $93.52",
-   "titular_pt": "A confiança do consumidor dos EUA cai 10 pontos e os chips recuam 5,8%; o Nasdaq perde 1,7% e o Brent sobe para 93,52 dólares"
-  },
-  {
-   "id": "2026-12-22-mediodia-latam",
-   "fecha": "2026-12-22",
-   "momento": "mediodia",
-   "mercado": "latam",
-   "titular_es": "El Ibovespa baja 1.6% y los pesos colombiano y chileno pierden más de 1%; el petróleo sube 3%",
-   "titular_en": "The Ibovespa falls 1.6% and the Colombian and Chilean pesos lose more than 1%; oil rises 3%",
-   "titular_pt": "O Ibovespa cai 1,6% e os pesos colombiano e chileno perdem mais de 1%; o petróleo sobe 3%"
-  },
-  {
-   "id": "2026-12-22-mediodia-mexico",
-   "fecha": "2026-12-22",
-   "momento": "mediodia",
-   "mercado": "mexico",
-   "titular_es": "El IPC sube 1.1% con Banorte, Grupo México y América Móvil; el dólar, en 19.96 pesos",
-   "titular_en": "The IPC rises 1.1% on Banorte, Grupo México and América Móvil; the dollar stands at 19.96 pesos",
-   "titular_pt": "O IPC sobe 1,1% com Banorte, Grupo México e América Móvil; o dólar está em 19,96 pesos"
   }
  ]
 }

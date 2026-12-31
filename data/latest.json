@@ -1,83 +1,91 @@
 {
- "actualizado": "2026-12-31T15:10:27Z",
- "momento": "apertura",
+ "actualizado": "2026-12-31T18:15:15Z",
+ "momento": "mediodia",
  "briefs": {
   "global": {
-   "id": "2026-12-31-apertura-global",
+   "id": "2026-12-31-mediodia-global",
    "fecha": "2026-12-31",
-   "momento": "apertura",
+   "momento": "mediodia",
    "mercado": "global",
-   "hora": "09:20 CDMX",
+   "hora": "12:25 CDMX",
    "es": {
-    "titular": "Wall Street abre a la baja en el último día del año; el petróleo sube más de 5% y Freeport gana 14% por el arancel al cobre",
+    "titular": "Wall Street cae más de 1% en el último día del año; el petróleo sube 6% y el cobre 10% por el arancel",
     "esencial": [
-     "A las 9:07 CDMX el S&P 500 bajaba 0.40%, el Dow 0.46% y el Nasdaq 0.56%; Freeport-McMoRan ganaba 14.2% y Southern Copper 5.9% tras el arancel de 15% al cobre refinado.",
-     "El Brent subía 5.83% a 89.24 dólares y el WTI 5.57% a 80.61 (8:27 CDMX) por un reporte de que Trump evalúa nuevos ataques contra Irán, según Reuters.",
-     "Para supply chain: el diésel en futuros subía 4.1% a 3.13 dólares por galón y el cobre 9.6% a 6.00 dólares por libra (8:04 CDMX)."
+     "A las 12:12 CDMX el S&P 500 bajaba 1.42%, el Nasdaq 1.65% y el Dow 1.32%; el índice de semiconductores perdía 2.3% y el VIX subía 14% a 19.21.",
+     "El WTI subía 6.00% a 80.94 dólares (11:04 CDMX) por el reporte de que Trump evalúa nuevos ataques contra Irán, y el cobre 10.4% a 6.05 dólares por libra por el arancel de 15%.",
+     "Para supply chain: el diésel en futuros subía 4.7% a 3.14 dólares por galón; la construcción, el mayor usuario de cobre en EE. UU., sentiría el arancel, según AP."
     ],
     "bloques": [
      {
       "t": "Lo que se esperaba",
-      "x": "En el premercado, los futuros de Wall Street bajaban, el petróleo subía 6% por un reporte de The New York Times sobre posibles nuevos ataques contra Irán y el cobre se disparaba por el arancel de 15% al cobre refinado que entra en vigor el 1 de enero."
+      "x": "En la apertura, el S&P 500 bajaba 0.40%, el petróleo subía más de 5% por el reporte de The New York Times sobre posibles nuevos ataques contra Irán y las mineras de cobre se disparaban por el arancel de 15% al cobre refinado."
      },
      {
-      "t": "Cómo abrió",
-      "x": "A las 9:07 CDMX el S&P 500 bajaba 0.40% a 7,302.00, el Dow 0.46% a 49,732.25 y el Nasdaq 0.56% a 24,592.14. Freeport-McMoRan ganaba 14.15%, Southern Copper 5.90% y Teck 5.48%; Exxon subía 0.77% y Chevron 0.85%. United Airlines perdía 4.00% y Delta 3.00% por el alza del combustible. El índice de semiconductores bajaba 0.69%. El S&P 500 va rumbo a cuatro meses seguidos de bajas, algo que no ocurría desde su creación en 1957, y a su menor ganancia anual en cuatro años, según Reuters. El VIX subía 7% a 18."
+      "t": "Cómo va",
+      "x": "A las 12:12 CDMX el S&P 500 bajaba 1.42% a 7,227.56, el Nasdaq 1.65% a 24,321.70 y el Dow 1.32% a 49,303.97. Micron perdía 2.80%, Lam Research 2.77%, Applied Materials 2.50% y Nvidia 1.77%; el índice de semiconductores caía 2.31%. United Airlines bajaba 4.98% y Delta 3.94%. Freeport-McMoRan ganaba 12.49% y Southern Copper 5.14%. El VIX, índice de volatilidad, subía 14.21% a 19.21 y el Treasury a 10 años estaba en 5.20% (11:57 CDMX). El mercado de bonos de EE. UU. cierra a las 13:00 CDMX."
      },
      {
-      "t": "Lo que importa",
-      "x": "El Treasury a 10 años estaba en 5.18% (8:52 CDMX) y va rumbo a su primer cierre de año arriba de 5% desde 2001, según Investing.com. El mercado de bonos de EE. UU. cierra hoy temprano, a las 13:00 CDMX, y mañana viernes 1 de enero no operan los mercados de EE. UU. ni de México. El Brent sube alrededor de 46% en el año, su mayor alza desde 2021, según Reuters."
+      "t": "Lo que sorprendió",
+      "x": "La caída se profundizó durante la mañana: el S&P 500 va rumbo a su cuarta sesión seguida a la baja. Según AP, el arancel alcanza láminas, alambre y tubos de cobre, que se usan en tuberías, cableado eléctrico, baterías e iluminación LED; la construcción usó 42% del cobre y sus aleaciones en EE. UU. en 2025, según el Servicio Geológico de EE. UU. Una analista de ING advierte que los altos inventarios en EE. UU. podrían limitar el alza inmediata de precios."
      }
     ],
-    "scm": "El combustible sube de nuevo: si no cerraste ayer el recargo de combustible de enero, negócialo hoy con referencia al diésel de 3.13 dólares por galón y una cláusula de revisión."
+    "scm": "Con el combustible y el cobre al alza, revisa hoy los contratos de fletes y de compra de componentes eléctricos que vencen en enero y pide cotizaciones con vigencia por escrito."
    },
    "en": {
-    "titular": "Wall Street opens lower on the last day of the year; oil jumps more than 5% and Freeport gains 14% on the copper tariff",
+    "titular": "Wall Street falls more than 1% on the last day of the year; oil jumps 6% and copper 10% on the tariff",
     "esencial": [
-     "At 10:07 a.m. ET the S&P 500 was down 0.40%, the Dow 0.46% and the Nasdaq 0.56%; Freeport-McMoRan gained 14.2% and Southern Copper 5.9% after the 15% tariff on refined copper.",
-     "Brent was up 5.83% at $89.24 and WTI 5.57% at $80.61 (9:27 a.m. ET) on a report that Trump is weighing new strikes on Iran, according to Reuters.",
-     "For supply chain: diesel futures were up 4.1% at $3.13 a gallon and copper 9.6% at $6.00 per pound (9:04 a.m. ET)."
+     "At 1:12 p.m. ET the S&P 500 was down 1.42%, the Nasdaq 1.65% and the Dow 1.32%; the semiconductor index lost 2.3% and the VIX rose 14% to 19.21.",
+     "WTI was up 6.00% at $80.94 (12:04 p.m. ET) on the report that Trump is weighing new strikes on Iran, and copper 10.4% at $6.05 per pound on the 15% tariff.",
+     "For supply chain: diesel futures were up 4.7% at $3.14 a gallon; construction, the largest US copper user, would feel the tariff, according to AP."
     ],
     "bloques": [
      {
       "t": "What was expected",
-      "x": "Before the open, Wall Street futures were lower, oil was up 6% on a New York Times report about possible new strikes on Iran, and copper was soaring on the 15% tariff on refined copper that takes effect January 1."
+      "x": "At the open, the S&P 500 was down 0.40%, oil was up more than 5% on The New York Times report about possible new strikes on Iran, and copper miners were soaring on the 15% tariff on refined copper."
      },
      {
-      "t": "How it opened",
-      "x": "At 10:07 a.m. ET the S&P 500 was down 0.40% at 7,302.00, the Dow 0.46% at 49,732.25 and the Nasdaq 0.56% at 24,592.14. Freeport-McMoRan gained 14.15%, Southern Copper 5.90% and Teck 5.48%; Exxon rose 0.77% and Chevron 0.85%. United Airlines lost 4.00% and Delta 3.00% on higher fuel prices. The semiconductor index was down 0.69%. The S&P 500 is headed for four straight monthly declines, a first since its launch in 1957, and its smallest annual gain in four years, according to Reuters. The VIX rose 7% to 18."
+      "t": "How it is going",
+      "x": "At 1:12 p.m. ET the S&P 500 was down 1.42% at 7,227.56, the Nasdaq 1.65% at 24,321.70 and the Dow 1.32% at 49,303.97. Micron lost 2.80%, Lam Research 2.77%, Applied Materials 2.50% and Nvidia 1.77%; the semiconductor index fell 2.31%. United Airlines was down 4.98% and Delta 3.94%. Freeport-McMoRan gained 12.49% and Southern Copper 5.14%. The VIX volatility index rose 14.21% to 19.21 and the 10-year Treasury yield stood at 5.20% (12:57 p.m. ET). The US bond market closes at 2:00 p.m. ET."
      },
      {
-      "t": "What matters",
-      "x": "The 10-year Treasury yield stood at 5.18% (9:52 a.m. ET) and is headed for its first year-end above 5% since 2001, according to Investing.com. The US bond market closes early today, at 2:00 p.m. ET, and tomorrow, Friday, January 1, US and Mexican markets are closed. Brent is up about 46% this year, its biggest gain since 2021, according to Reuters."
+      "t": "What surprised",
+      "x": "The decline deepened during the morning: the S&P 500 is heading for its fourth straight losing session. According to AP, the tariff covers copper sheets, wire and tubes, used in pipes, electrical wiring, batteries and LED lighting; construction used 42% of copper and copper alloys in the US in 2025, according to the US Geological Survey. An ING analyst warns that high US inventories could limit the immediate price increase."
      }
     ],
-    "scm": "Fuel is rising again: if you did not lock in January’s fuel surcharge yesterday, negotiate it today using diesel at $3.13 a gallon as the reference, with a review clause."
+    "scm": "With fuel and copper rising, review today the freight and electrical component purchase contracts that expire in January and ask for quotes with a written validity period."
    },
    "pt": {
-    "titular": "Wall Street abre em queda no último dia do ano; o petróleo sobe mais de 5% e a Freeport ganha 14% com a tarifa ao cobre",
+    "titular": "Wall Street cai mais de 1% no último dia do ano; o petróleo sobe 6% e o cobre 10% com a tarifa",
     "esencial": [
-     "Às 9h07 (Cidade do México) o S&P 500 caía 0,40%, o Dow 0,46% e o Nasdaq 0,56%; a Freeport-McMoRan ganhava 14,2% e a Southern Copper 5,9% após a tarifa de 15% ao cobre refinado.",
-     "O Brent subia 5,83% para 89,24 dólares e o WTI 5,57% para 80,61 (8h27) com um relato de que Trump avalia novos ataques contra o Irã, segundo a Reuters.",
-     "Para supply chain: o diesel em futuros subia 4,1% para 3,13 dólares por galão e o cobre 9,6% para 6,00 dólares por libra (8h04)."
+     "Às 12h12 (Cidade do México) o S&P 500 caía 1,42%, o Nasdaq 1,65% e o Dow 1,32%; o índice de semicondutores perdia 2,3% e o VIX subia 14% para 19,21.",
+     "O WTI subia 6,00% para 80,94 dólares (11h04) com o relato de que Trump avalia novos ataques contra o Irã, e o cobre 10,4% para 6,05 dólares por libra com a tarifa de 15%.",
+     "Para supply chain: o diesel em futuros subia 4,7% para 3,14 dólares por galão; a construção, maior usuária de cobre nos EUA, sentiria a tarifa, segundo a AP."
     ],
     "bloques": [
      {
       "t": "O que se esperava",
-      "x": "No pré-mercado, os futuros de Wall Street caíam, o petróleo subia 6% com um relato do The New York Times sobre possíveis novos ataques contra o Irã e o cobre disparava com a tarifa de 15% ao cobre refinado que entra em vigor em 1º de janeiro."
+      "x": "Na abertura, o S&P 500 caía 0,40%, o petróleo subia mais de 5% com o relato do The New York Times sobre possíveis novos ataques contra o Irã e as mineradoras de cobre disparavam com a tarifa de 15% ao cobre refinado."
      },
      {
-      "t": "Como abriu",
-      "x": "Às 9h07 (Cidade do México) o S&P 500 caía 0,40% para 7.302,00, o Dow 0,46% para 49.732,25 e o Nasdaq 0,56% para 24.592,14. A Freeport-McMoRan ganhava 14,15%, a Southern Copper 5,90% e a Teck 5,48%; a Exxon subia 0,77% e a Chevron 0,85%. A United Airlines perdia 4,00% e a Delta 3,00% pela alta do combustível. O índice de semicondutores caía 0,69%. O S&P 500 caminha para quatro meses seguidos de queda, algo inédito desde sua criação em 1957, e para o menor ganho anual em quatro anos, segundo a Reuters. O VIX subia 7% para 18."
+      "t": "Como está",
+      "x": "Às 12h12 (Cidade do México) o S&P 500 caía 1,42% para 7.227,56, o Nasdaq 1,65% para 24.321,70 e o Dow 1,32% para 49.303,97. A Micron perdia 2,80%, a Lam Research 2,77%, a Applied Materials 2,50% e a Nvidia 1,77%; o índice de semicondutores caía 2,31%. A United Airlines caía 4,98% e a Delta 3,94%. A Freeport-McMoRan ganhava 12,49% e a Southern Copper 5,14%. O VIX, índice de volatilidade, subia 14,21% para 19,21 e o Treasury de 10 anos estava em 5,20% (11h57). O mercado de títulos dos EUA fecha às 13h (Cidade do México)."
      },
      {
-      "t": "O que importa",
-      "x": "O Treasury de 10 anos estava em 5,18% (8h52) e caminha para o primeiro fechamento de ano acima de 5% desde 2001, segundo a Investing.com. O mercado de títulos dos EUA fecha mais cedo hoje, às 13h (Cidade do México), e amanhã, sexta, 1º de janeiro, os mercados dos EUA e do México não operam. O Brent sobe cerca de 46% no ano, a maior alta desde 2021, segundo a Reuters."
+      "t": "O que surpreendeu",
+      "x": "A queda se aprofundou durante a manhã: o S&P 500 caminha para a quarta sessão seguida em baixa. Segundo a AP, a tarifa alcança chapas, fios e tubos de cobre, usados em tubulações, fiação elétrica, baterias e iluminação LED; a construção usou 42% do cobre e suas ligas nos EUA em 2025, segundo o Serviço Geológico dos EUA. Uma analista do ING alerta que os altos estoques nos EUA podem limitar a alta imediata dos preços."
      }
     ],
-    "scm": "O combustível volta a subir: se você não fechou ontem a sobretaxa de combustível de janeiro, negocie-a hoje com referência ao diesel de 3,13 dólares por galão e uma cláusula de revisão."
+    "scm": "Com o combustível e o cobre em alta, revise hoje os contratos de frete e de compra de componentes elétricos que vencem em janeiro e peça cotações com validade por escrito."
    },
    "fuentes": [
+    {
+     "t": "Yahoo Finance: Wall Street cae y el petróleo sube en el último día bursátil de 2026 (31 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
+     "t": "Associated Press: el arancel de 15% al cobre podría presionar los costos de vivienda y tecnología (31 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/commodities/articles/trump-hits-copper-15-tariff-171451902.html"
+    },
     {
      "t": "Reuters: Wall Street se encamina a su año más débil desde 2022 por las dudas sobre la IA y las alzas de tasas (31 dic 2026)",
      "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-headed-weakest-since-144555348.html"
@@ -87,114 +95,102 @@
      "u": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html"
     },
     {
-     "t": "Reuters: Trump impone un arancel de 15% a las importaciones de cobre refinado (31 dic 2026)",
-     "u": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
-    },
-    {
      "t": "Investing.com: el Treasury a 10 años, rumbo a su primer cierre de año arriba de 5% desde 2001 (31 dic 2026)",
      "u": "https://finance.yahoo.com/markets/currencies/articles/u-10-yield-heads-1st-143707282.html"
     },
     {
-     "t": "MT Newswires: las mineras de cobre suben antes de la apertura tras el arancel (31 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/commodities/articles/copper-stocks-rise-pre-bell-110105937.html"
-    },
-    {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (31 dic 2026, 08:04–09:07 CDMX)",
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (31 dic 2026, 11:04–12:13 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
   },
   "latam": {
-   "id": "2026-12-31-apertura-latam",
+   "id": "2026-12-31-mediodia-latam",
    "fecha": "2026-12-31",
-   "momento": "apertura",
+   "momento": "mediodia",
    "mercado": "latam",
-   "hora": "09:20 CDMX",
+   "hora": "12:25 CDMX",
    "es": {
-    "titular": "Las mineras de América suben por el arancel al cobre: Teck gana 5.5% y Vale 1.6%; el S&P/TSX sube 0.2%",
+    "titular": "El S&P/TSX baja 0.6% con Wall Street; las mineras de cobre siguen al alza y el peso colombiano casi no cambia",
     "esencial": [
-     "A las 9:07 CDMX el S&P/TSX subía 0.17% a 35,378.38 puntos, con Teck +5.48%; en Nueva York, Vale ganaba 1.58% y Petrobras 0.91%.",
-     "El dólar subía 0.26% a 3,476.36 pesos colombianos (9:01 CDMX) y 0.19% a 5.72 reales (8:54 CDMX).",
-     "Para supply chain: Chile y Perú, grandes proveedores de cobre refinado de EE. UU., quedan expuestos al arancel; analistas de CRU esperan que pidan exenciones, según Reuters."
+     "A las 12:12 CDMX el S&P/TSX bajaba 0.59% a 35,110.69 puntos, aunque Teck ganaba 4.60%; en Nueva York, Vale subía 0.61% y Petrobras casi no cambiaba.",
+     "A las 12:01 CDMX el dólar subía 0.12% a 3,471.69 pesos colombianos.",
+     "Para supply chain: Chile, Congo y Canadá son las principales fuentes del cobre refinado que importa EE. UU., según AP; el arancel de 15% entra en vigor mañana."
     ],
     "bloques": [
      {
       "t": "Lo que se esperaba",
-      "x": "En el premercado, el arancel de EE. UU. de 15% al cobre refinado apuntaba a Chile, que aporta 46% de esas importaciones, y a Perú, y el cobre se disparaba en el mundo."
+      "x": "En la apertura, el S&P/TSX subía 0.17%, Teck ganaba 5.5% por el arancel al cobre y el dólar subía 0.26% frente al peso colombiano."
      },
      {
-      "t": "Cómo abrió",
-      "x": "A las 9:07 CDMX el S&P/TSX subía 0.17% a 35,378.38 puntos. En Nueva York, Teck ganaba 5.48%, Vale 1.58% y Petrobras 0.91%, con el petróleo al alza. El dólar subía 0.26% a 3,476.36 pesos colombianos (9:01 CDMX) y 0.19% a 5.72 reales (8:54 CDMX)."
+      "t": "Cómo va",
+      "x": "A las 12:12 CDMX el S&P/TSX bajaba 0.59% a 35,110.69 puntos, arrastrado por la caída de Wall Street, aunque Teck ganaba 4.60%. En Nueva York, Vale subía 0.61% y Petrobras 0.03%. A las 12:01 CDMX el dólar subía 0.12% a 3,471.69 pesos colombianos."
      },
      {
-      "t": "Lo que importa",
-      "x": "El arancel sube a 30% en 2028, lo que seguiría atrayendo cobre refinado a EE. UU. en 2027 y mantendría escaso el metal en el resto del mundo, según CRU citado por Reuters. Mañana viernes 1 de enero no operan los mercados de EE. UU. ni de México."
+      "t": "Lo que sorprendió",
+      "x": "El alza de 6% del petróleo casi no movió a Petrobras. La B3 de Brasil no tuvo cotizaciones nuevas hoy: el último dato del Ibovespa es el cierre del miércoles (−0.07%). Una analista de ING advierte que los altos inventarios en EE. UU. podrían frenar sus importaciones de cobre en el corto plazo, según AP."
      }
     ],
-    "scm": "Si compras componentes eléctricos en la región para el primer trimestre, pide hoy a tus proveedores que confirmen precios: el cobre más caro llegará a sus cotizaciones de enero."
+    "scm": "Si compras o vendes cobre refinado en Chile o Perú, revisa los contratos de enero: con el arancel, los flujos de metal hacia EE. UU. podrían cambiar en las próximas semanas."
    },
    "en": {
-    "titular": "American miners rise on the copper tariff: Teck gains 5.5% and Vale 1.6%; the S&P/TSX rises 0.2%",
+    "titular": "The S&P/TSX falls 0.6% with Wall Street; copper miners stay higher and the Colombian peso is almost flat",
     "esencial": [
-     "At 10:07 a.m. ET the S&P/TSX was up 0.17% at 35,378.38 points, with Teck +5.48%; in New York, Vale gained 1.58% and Petrobras 0.91%.",
-     "The dollar was up 0.26% at 3,476.36 Colombian pesos (10:01 a.m. ET) and 0.19% at 5.72 reais (9:54 a.m. ET).",
-     "For supply chain: Chile and Peru, major US suppliers of refined copper, are exposed to the tariff; CRU analysts expect them to seek exemptions, according to Reuters."
+     "At 1:12 p.m. ET the S&P/TSX was down 0.59% at 35,110.69 points, although Teck gained 4.60%; in New York, Vale rose 0.61% and Petrobras was almost unchanged.",
+     "At 1:01 p.m. ET the dollar was up 0.12% at 3,471.69 Colombian pesos.",
+     "For supply chain: Chile, Congo and Canada are the main sources of the refined copper the US imports, according to AP; the 15% tariff takes effect tomorrow."
     ],
     "bloques": [
      {
       "t": "What was expected",
-      "x": "Before the open, the 15% US tariff on refined copper pointed at Chile, which supplies 46% of those imports, and at Peru, and copper was soaring worldwide."
+      "x": "At the open, the S&P/TSX was up 0.17%, Teck gained 5.5% on the copper tariff and the dollar was up 0.26% against the Colombian peso."
      },
      {
-      "t": "How it opened",
-      "x": "At 10:07 a.m. ET the S&P/TSX was up 0.17% at 35,378.38 points. In New York, Teck gained 5.48%, Vale 1.58% and Petrobras 0.91%, with oil higher. The dollar was up 0.26% at 3,476.36 Colombian pesos (10:01 a.m. ET) and 0.19% at 5.72 reais (9:54 a.m. ET)."
+      "t": "How it is going",
+      "x": "At 1:12 p.m. ET the S&P/TSX was down 0.59% at 35,110.69 points, dragged by Wall Street’s decline, although Teck gained 4.60%. In New York, Vale rose 0.61% and Petrobras 0.03%. At 1:01 p.m. ET the dollar was up 0.12% at 3,471.69 Colombian pesos."
      },
      {
-      "t": "What matters",
-      "x": "The tariff rises to 30% in 2028, which would keep drawing refined copper into the US in 2027 and keep the metal scarce in the rest of the world, according to CRU as cited by Reuters. Tomorrow, Friday, January 1, US and Mexican markets are closed."
+      "t": "What surprised",
+      "x": "The 6% jump in oil barely moved Petrobras. Brazil’s B3 had no new quotes today: the latest Ibovespa reading is Wednesday’s close (−0.07%). An ING analyst warns that high US inventories could slow its copper imports in the short term, according to AP."
      }
     ],
-    "scm": "If you buy electrical components in the region for the first quarter, ask your suppliers today to confirm prices: more expensive copper will reach their January quotes."
+    "scm": "If you buy or sell refined copper in Chile or Peru, review your January contracts: with the tariff, metal flows to the US could shift in the coming weeks."
    },
    "pt": {
-    "titular": "As mineradoras das Américas sobem com a tarifa ao cobre: a Teck ganha 5,5% e a Vale 1,6%; o S&P/TSX sobe 0,2%",
+    "titular": "O S&P/TSX cai 0,6% com Wall Street; as mineradoras de cobre seguem em alta e o peso colombiano quase não muda",
     "esencial": [
-     "Às 9h07 (Cidade do México) o S&P/TSX subia 0,17% para 35.378,38 pontos, com a Teck +5,48%; em Nova York, a Vale ganhava 1,58% e a Petrobras 0,91%.",
-     "O dólar subia 0,26% para 3.476,36 pesos colombianos (9h01) e 0,19% para 5,72 reais (8h54).",
-     "Para supply chain: o Chile e o Peru, grandes fornecedores de cobre refinado dos EUA, ficam expostos à tarifa; analistas da CRU esperam que peçam isenções, segundo a Reuters."
+     "Às 12h12 (Cidade do México) o S&P/TSX caía 0,59% para 35.110,69 pontos, embora a Teck ganhasse 4,60%; em Nova York, a Vale subia 0,61% e a Petrobras quase não mudava.",
+     "Às 12h01 o dólar subia 0,12% para 3.471,69 pesos colombianos.",
+     "Para supply chain: Chile, Congo e Canadá são as principais fontes do cobre refinado que os EUA importam, segundo a AP; a tarifa de 15% entra em vigor amanhã."
     ],
     "bloques": [
      {
       "t": "O que se esperava",
-      "x": "No pré-mercado, a tarifa de 15% dos EUA ao cobre refinado apontava para o Chile, que fornece 46% dessas importações, e para o Peru, e o cobre disparava no mundo."
+      "x": "Na abertura, o S&P/TSX subia 0,17%, a Teck ganhava 5,5% com a tarifa ao cobre e o dólar subia 0,26% frente ao peso colombiano."
      },
      {
-      "t": "Como abriu",
-      "x": "Às 9h07 (Cidade do México) o S&P/TSX subia 0,17% para 35.378,38 pontos. Em Nova York, a Teck ganhava 5,48%, a Vale 1,58% e a Petrobras 0,91%, com o petróleo em alta. O dólar subia 0,26% para 3.476,36 pesos colombianos (9h01) e 0,19% para 5,72 reais (8h54)."
+      "t": "Como está",
+      "x": "Às 12h12 (Cidade do México) o S&P/TSX caía 0,59% para 35.110,69 pontos, puxado pela queda de Wall Street, embora a Teck ganhasse 4,60%. Em Nova York, a Vale subia 0,61% e a Petrobras 0,03%. Às 12h01 o dólar subia 0,12% para 3.471,69 pesos colombianos."
      },
      {
-      "t": "O que importa",
-      "x": "A tarifa sobe para 30% em 2028, o que continuaria atraindo cobre refinado para os EUA em 2027 e manteria o metal escasso no resto do mundo, segundo a CRU citada pela Reuters. Amanhã, sexta, 1º de janeiro, os mercados dos EUA e do México não operam."
+      "t": "O que surpreendeu",
+      "x": "A alta de 6% do petróleo quase não mexeu com a Petrobras. A B3 não teve cotações novas hoje: o último dado do Ibovespa é o fechamento de quarta (−0,07%). Uma analista do ING alerta que os altos estoques nos EUA podem frear suas importações de cobre no curto prazo, segundo a AP."
      }
     ],
-    "scm": "Se você compra componentes elétricos na região para o primeiro trimestre, peça hoje aos fornecedores que confirmem os preços: o cobre mais caro chegará às cotações de janeiro."
+    "scm": "Se você compra ou vende cobre refinado no Chile ou no Peru, revise os contratos de janeiro: com a tarifa, os fluxos de metal para os EUA podem mudar nas próximas semanas."
    },
    "fuentes": [
     {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (31 dic 2026, 08:04–09:07 CDMX)",
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (31 dic 2026, 11:04–12:13 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
+    },
+    {
+     "t": "Associated Press: el arancel de 15% al cobre podría presionar los costos de vivienda y tecnología (31 dic 2026)",
+     "u": "https://finance.yahoo.com/markets/commodities/articles/trump-hits-copper-15-tariff-171451902.html"
     },
     {
      "t": "Reuters: Trump impone un arancel de 15% a las importaciones de cobre refinado (31 dic 2026)",
      "u": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
-    },
-    {
-     "t": "Reuters: reacciones al arancel de EE. UU. al cobre refinado (31 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/commodities/articles/reaction-us-imposing-import-tariffs-060401802.html"
-    },
-    {
-     "t": "MT Newswires: las mineras de cobre suben antes de la apertura tras el arancel (31 dic 2026)",
-     "u": "https://finance.yahoo.com/markets/commodities/articles/copper-stocks-rise-pre-bell-110105937.html"
     },
     {
      "t": "Mr. Supply Chain México: mapa de calor de América",
@@ -203,88 +199,84 @@
    ]
   },
   "mexico": {
-   "id": "2026-12-31-apertura-mexico",
+   "id": "2026-12-31-mediodia-mexico",
    "fecha": "2026-12-31",
-   "momento": "apertura",
+   "momento": "mediodia",
    "mercado": "mexico",
-   "hora": "09:20 CDMX",
+   "hora": "12:25 CDMX",
    "es": {
-    "titular": "Grupo México sube 5.1% por el arancel al cobre y el IPC gana 0.5%; el dólar baja a 19.99 y hoy rige el FIX de 19.8885",
+    "titular": "El IPC casi no cambia y el dólar vuelve a 20.03; Grupo México sube 4.8% y hoy rige el FIX de 19.8885",
     "esencial": [
-     "A las 8:47 CDMX el S&P/BMV IPC subía 0.53% a 71,002.48 puntos, impulsado por Grupo México (+5.11%), mientras Walmex bajaba 0.47% y Cemex 0.45%.",
-     "A las 9:07 CDMX el dólar bajaba 0.08% a 19.99 pesos mexicanos; hoy rige para pagos el FIX de 19.8885 y el siguiente, ya publicado, es de 20.0067.",
-     "Para supply chain: si exportas cobre refinado, cable o aleaciones a EE. UU., define hoy con tu cliente quién absorbe el arancel de 15% desde mañana."
+     "A las 11:53 CDMX el S&P/BMV IPC subía 0.07% a 70,677.40 puntos; Grupo México ganaba 4.83%, mientras Cemex perdía 1.51% y Banorte 0.88%.",
+     "A las 12:13 CDMX el dólar subía 0.13% a 20.03 pesos mexicanos; hoy rige el FIX de 19.8885 y el siguiente es de 20.0067. Hasta las 12:25 CDMX ninguna fuente confiable había publicado el FIX que Banxico determina hoy.",
+     "Para supply chain: liquida hoy tus pagos en dólares al FIX de 19.8885; el próximo día hábil bancario regirá uno arriba de 20 pesos."
     ],
     "bloques": [
      {
       "t": "Lo que se esperaba",
-      "x": "En el premercado, el dólar estaba en 20.02 pesos y el arancel de EE. UU. de 15% al cobre refinado, que alcanza a México como uno de sus cinco principales proveedores, apuntaba a mover a las mineras."
+      "x": "En la apertura, el IPC subía 0.53% impulsado por Grupo México (+5.1%) tras el arancel de EE. UU. al cobre refinado, y el dólar estaba en 19.99 pesos."
      },
      {
-      "t": "Cómo abrió",
-      "x": "A las 8:47 CDMX el S&P/BMV IPC subía 0.53% a 71,002.48 puntos. Grupo México ganaba 5.11%, mientras Walmex perdía 0.47% (8:46 CDMX), Cemex 0.45% y América Móvil 0.08%, y Banorte casi no cambiaba. A las 9:07 CDMX el dólar bajaba 0.08% a 19.99 pesos."
+      "t": "Cómo va",
+      "x": "A las 11:53 CDMX el S&P/BMV IPC subía 0.07% a 70,677.40 puntos: Grupo México ganaba 4.83%, mientras Cemex perdía 1.51%, Banorte 0.88%, América Móvil 0.39% y Walmex 0.26% (11:52 CDMX). A las 12:13 CDMX el dólar subía 0.13% a 20.03 pesos. Hoy rige para pagos el FIX de 19.8885 y el siguiente es de 20.0067, según Mi Bolsillo, El Universal y UnoTV. Hasta las 12:25 CDMX ninguna fuente confiable había publicado el FIX que Banxico determina hoy."
      },
      {
-      "t": "Lo que importa",
-      "x": "Hoy rige para pagos el FIX de 19.8885 y el siguiente, determinado ayer, es de 20.0067, según Mi Bolsillo y El Universal. Hoy es la última sesión del año en la BMV; mañana viernes 1 de enero no opera y la siguiente sesión es el lunes 4 de enero."
+      "t": "Lo que sorprendió",
+      "x": "La bolsa mexicana perdió casi toda la ganancia de la apertura con la caída de Wall Street, y el peso volvió a debilitarse con el dólar al alza en el mundo (índice dólar: +0.38%). Hoy es la última sesión del año en la BMV; mañana viernes 1 de enero no opera y la siguiente sesión es el lunes 4 de enero."
      }
     ],
-    "scm": "Liquida hoy tus pagos en dólares al FIX de 19.8885: el siguiente FIX (20.0067) es casi 12 centavos más alto."
+    "scm": "Si exportas a EE. UU. productos con cobre (cable, tubo, lámina), revisa con tu agente aduanal si el arancel de 15% aplica a tus fracciones desde mañana."
    },
    "en": {
-    "titular": "Grupo México rises 5.1% on the copper tariff and the IPC gains 0.5%; the dollar slips to 19.99 and the 19.8885 FIX applies today",
+    "titular": "The IPC is almost flat and the dollar returns to 20.03; Grupo México rises 4.8% and the 19.8885 FIX applies today",
     "esencial": [
-     "At 9:47 a.m. ET the S&P/BMV IPC was up 0.53% at 71,002.48 points, driven by Grupo México (+5.11%), while Walmex fell 0.47% and Cemex 0.45%.",
-     "At 10:07 a.m. ET the dollar was down 0.08% at 19.99 Mexican pesos; the 19.8885 FIX applies to payments today and the next one, already published, is 20.0067.",
-     "For supply chain: if you export refined copper, cable or alloys to the US, agree with your customer today on who absorbs the 15% tariff from tomorrow."
+     "At 12:53 p.m. ET the S&P/BMV IPC was up 0.07% at 70,677.40 points; Grupo México gained 4.83%, while Cemex lost 1.51% and Banorte 0.88%.",
+     "At 1:13 p.m. ET the dollar was up 0.13% at 20.03 Mexican pesos; the 19.8885 FIX applies today and the next one is 20.0067. As of 1:25 p.m. ET no reliable source had published the FIX Banxico sets today.",
+     "For supply chain: settle your dollar payments today at the 19.8885 FIX; on the next banking day a FIX above 20 pesos will apply."
     ],
     "bloques": [
      {
       "t": "What was expected",
-      "x": "Before the open, the dollar stood at 20.02 pesos and the 15% US tariff on refined copper, which hits Mexico as one of its five main suppliers, was set to move miners."
+      "x": "At the open, the IPC was up 0.53%, driven by Grupo México (+5.1%) after the US tariff on refined copper, and the dollar stood at 19.99 pesos."
      },
      {
-      "t": "How it opened",
-      "x": "At 9:47 a.m. ET the S&P/BMV IPC was up 0.53% at 71,002.48 points. Grupo México gained 5.11%, while Walmex lost 0.47% (9:46 a.m. ET), Cemex 0.45% and América Móvil 0.08%, and Banorte was almost unchanged. At 10:07 a.m. ET the dollar was down 0.08% at 19.99 pesos."
+      "t": "How it is going",
+      "x": "At 12:53 p.m. ET the S&P/BMV IPC was up 0.07% at 70,677.40 points: Grupo México gained 4.83%, while Cemex lost 1.51%, Banorte 0.88%, América Móvil 0.39% and Walmex 0.26% (12:52 p.m. ET). At 1:13 p.m. ET the dollar was up 0.13% at 20.03 pesos. The 19.8885 FIX applies to payments today and the next one is 20.0067, according to Mi Bolsillo, El Universal and UnoTV. As of 1:25 p.m. ET no reliable source had published the FIX Banxico sets today."
      },
      {
-      "t": "What matters",
-      "x": "The 19.8885 FIX applies to payments today and the next one, set yesterday, is 20.0067, according to Mi Bolsillo and El Universal. Today is the BMV’s last session of the year; tomorrow, Friday, January 1, it is closed and the next session is Monday, January 4."
+      "t": "What surprised",
+      "x": "The Mexican market gave back almost all of its opening gain as Wall Street fell, and the peso weakened again as the dollar rose worldwide (dollar index: +0.38%). Today is the BMV’s last session of the year; tomorrow, Friday, January 1, it is closed and the next session is Monday, January 4."
      }
     ],
-    "scm": "Settle your dollar payments today at the 19.8885 FIX: the next FIX (20.0067) is almost 12 cents higher."
+    "scm": "If you export copper products (cable, tube, sheet) to the US, review with your customs broker whether the 15% tariff applies to your tariff codes from tomorrow."
    },
    "pt": {
-    "titular": "O Grupo México sobe 5,1% com a tarifa ao cobre e o IPC ganha 0,5%; o dólar cai para 19,99 e hoje vale o FIX de 19,8885",
+    "titular": "O IPC quase não muda e o dólar volta a 20,03; o Grupo México sobe 4,8% e hoje vale o FIX de 19,8885",
     "esencial": [
-     "Às 8h47 (Cidade do México) o S&P/BMV IPC subia 0,53% para 71.002,48 pontos, impulsionado pelo Grupo México (+5,11%), enquanto o Walmex caía 0,47% e a Cemex 0,45%.",
-     "Às 9h07 o dólar caía 0,08% para 19,99 pesos mexicanos; hoje vale para pagamentos o FIX de 19,8885 e o seguinte, já publicado, é de 20,0067.",
-     "Para supply chain: se você exporta cobre refinado, cabos ou ligas para os EUA, defina hoje com seu cliente quem absorve a tarifa de 15% a partir de amanhã."
+     "Às 11h53 (Cidade do México) o S&P/BMV IPC subia 0,07% para 70.677,40 pontos; o Grupo México ganhava 4,83%, enquanto a Cemex perdia 1,51% e o Banorte 0,88%.",
+     "Às 12h13 o dólar subia 0,13% para 20,03 pesos mexicanos; hoje vale o FIX de 19,8885 e o seguinte é de 20,0067. Até as 12h25 nenhuma fonte confiável havia publicado o FIX que o Banxico determina hoje.",
+     "Para supply chain: liquide hoje seus pagamentos em dólares pelo FIX de 19,8885; no próximo dia útil bancário valerá um acima de 20 pesos."
     ],
     "bloques": [
      {
       "t": "O que se esperava",
-      "x": "No pré-mercado, o dólar estava em 20,02 pesos e a tarifa de 15% dos EUA ao cobre refinado, que atinge o México como um dos cinco principais fornecedores, apontava para mexer com as mineradoras."
+      "x": "Na abertura, o IPC subia 0,53% impulsionado pelo Grupo México (+5,1%) após a tarifa dos EUA ao cobre refinado, e o dólar estava em 19,99 pesos."
      },
      {
-      "t": "Como abriu",
-      "x": "Às 8h47 (Cidade do México) o S&P/BMV IPC subia 0,53% para 71.002,48 pontos. O Grupo México ganhava 5,11%, enquanto o Walmex perdia 0,47% (8h46), a Cemex 0,45% e a América Móvil 0,08%, e o Banorte quase não mudava. Às 9h07 o dólar caía 0,08% para 19,99 pesos."
+      "t": "Como está",
+      "x": "Às 11h53 (Cidade do México) o S&P/BMV IPC subia 0,07% para 70.677,40 pontos: o Grupo México ganhava 4,83%, enquanto a Cemex perdia 1,51%, o Banorte 0,88%, a América Móvil 0,39% e o Walmex 0,26% (11h52). Às 12h13 o dólar subia 0,13% para 20,03 pesos. Hoje vale para pagamentos o FIX de 19,8885 e o seguinte é de 20,0067, segundo a Mi Bolsillo, o El Universal e a UnoTV. Até as 12h25 nenhuma fonte confiável havia publicado o FIX que o Banxico determina hoje."
      },
      {
-      "t": "O que importa",
-      "x": "Hoje vale para pagamentos o FIX de 19,8885 e o seguinte, determinado ontem, é de 20,0067, segundo a Mi Bolsillo e o El Universal. Hoje é o último pregão do ano na BMV; amanhã, sexta, 1º de janeiro, não opera e a próxima sessão é na segunda, 4 de janeiro."
+      "t": "O que surpreendeu",
+      "x": "A bolsa mexicana devolveu quase todo o ganho da abertura com a queda de Wall Street, e o peso voltou a se enfraquecer com o dólar em alta no mundo (índice do dólar: +0,38%). Hoje é o último pregão do ano na BMV; amanhã, sexta, 1º de janeiro, não opera e a próxima sessão é na segunda, 4 de janeiro."
      }
     ],
-    "scm": "Liquide hoje seus pagamentos em dólares pelo FIX de 19,8885: o próximo FIX (20,0067) é quase 12 centavos mais alto."
+    "scm": "Se você exporta para os EUA produtos de cobre (cabos, tubos, chapas), revise com seu despachante aduaneiro se a tarifa de 15% se aplica às suas classificações a partir de amanhã."
    },
    "fuentes": [
     {
      "t": "Yahoo Finance: IPC México (^MXX), 31 dic 2026",
      "u": "https://finance.yahoo.com/quote/%5EMXX/"
-    },
-    {
-     "t": "Reuters: Trump impone un arancel de 15% a las importaciones de cobre refinado (31 dic 2026)",
-     "u": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
     },
     {
      "t": "Mi Bolsillo: Banxico fija el FIX en 20.0067 pesos por dólar (30 dic 2026)",
@@ -295,7 +287,15 @@
      "u": "https://www.eluniversal.com.mx/consultas/blog/finanzas-personales/dolar-hoy-2026-12-30/"
     },
     {
-     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (31 dic 2026, 08:04–09:07 CDMX)",
+     "t": "UnoTV: tipo de cambio de Banxico de 20.0067 pesos por dólar (31 dic 2026)",
+     "u": "https://www.unotv.com/dolar-hoy/dolar-cierra-2026-cotizando-en-20-00-pesos-por-unidad/"
+    },
+    {
+     "t": "Banco de México: tipo de cambio para solventar obligaciones en dólares (FIX)",
+     "u": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp"
+    },
+    {
+     "t": "Yahoo Finance: índices, acciones, divisas y materias primas (31 dic 2026, 11:04–12:13 CDMX)",
      "u": "https://finance.yahoo.com/markets/"
     }
    ]
@@ -303,8 +303,8 @@
  },
  "lectura": {
   "es": {
-   "titular": "Wall Street abre a la baja en el último día del año; el petróleo sube más de 5%, el cobre se dispara por el arancel y hoy rige el FIX de 19.8885",
-   "resumen": "El S&P 500 bajaba 0.40% en la apertura del último día bursátil del año, mientras Freeport-McMoRan ganaba 14% tras el arancel de 15% de EE. UU. al cobre refinado que entra en vigor mañana. El petróleo subía más de 5% por un reporte de que Trump evalúa nuevos ataques contra Irán, y el diésel 4.1%. El Treasury a 10 años estaba en 5.18%. En México el IPC subía 0.53% con Grupo México +5.1% y el dólar en 19.99; hoy rige el FIX de 19.8885 y el siguiente es de 20.0067.",
+   "titular": "Wall Street cae más de 1% en el último día del año; el petróleo sube 6%, el cobre 10% y el dólar vuelve a 20.03",
+   "resumen": "A las 12:12 CDMX el S&P 500 bajaba 1.42% y el Nasdaq 1.65%, con los chips −2.3% y las aerolíneas hasta −5%, mientras Freeport-McMoRan ganaba 12.5% por el arancel de 15% al cobre refinado que entra en vigor mañana. El WTI subía 6% a 80.94 dólares por el reporte de posibles nuevos ataques de EE. UU. contra Irán y el diésel 4.7%. En México el IPC casi no cambiaba (+0.07%), Grupo México ganaba 4.8% y el dólar estaba en 20.03; hoy rige el FIX de 19.8885.",
    "temas": [
     {
      "tema": "Peso y tasas",
@@ -405,8 +405,8 @@
    ]
   },
   "en": {
-   "titular": "Wall Street opens lower on the last day of the year; oil jumps more than 5%, copper soars on the tariff and the 19.8885 FIX applies today",
-   "resumen": "The S&P 500 was down 0.40% at the open of the last trading day of the year, while Freeport-McMoRan gained 14% after the 15% US tariff on refined copper that takes effect tomorrow. Oil was up more than 5% on a report that Trump is weighing new strikes on Iran, and diesel 4.1%. The 10-year Treasury yield stood at 5.18%. In Mexico the IPC was up 0.53% with Grupo México +5.1% and the dollar at 19.99; the 19.8885 FIX applies today and the next one is 20.0067.",
+   "titular": "Wall Street falls more than 1% on the last day of the year; oil jumps 6%, copper 10% and the dollar returns to 20.03",
+   "resumen": "At 1:12 p.m. ET the S&P 500 was down 1.42% and the Nasdaq 1.65%, with chips −2.3% and airlines down as much as 5%, while Freeport-McMoRan gained 12.5% on the 15% tariff on refined copper that takes effect tomorrow. WTI was up 6% at $80.94 on the report of possible new US strikes on Iran, and diesel 4.7%. In Mexico the IPC was almost flat (+0.07%), Grupo México gained 4.8% and the dollar stood at 20.03; the 19.8885 FIX applies today.",
    "temas": [
     {
      "tema": "Peso and rates",
@@ -507,8 +507,8 @@
    ]
   },
   "pt": {
-   "titular": "Wall Street abre em queda no último dia do ano; o petróleo sobe mais de 5%, o cobre dispara com a tarifa e hoje vale o FIX de 19,8885",
-   "resumen": "O S&P 500 caía 0,40% na abertura do último pregão do ano, enquanto a Freeport-McMoRan ganhava 14% após a tarifa de 15% dos EUA ao cobre refinado que entra em vigor amanhã. O petróleo subia mais de 5% com um relato de que Trump avalia novos ataques contra o Irã, e o diesel 4,1%. O Treasury de 10 anos estava em 5,18%. No México o IPC subia 0,53% com o Grupo México +5,1% e o dólar em 19,99; hoje vale o FIX de 19,8885 e o seguinte é de 20,0067.",
+   "titular": "Wall Street cai mais de 1% no último dia do ano; o petróleo sobe 6%, o cobre 10% e o dólar volta a 20,03",
+   "resumen": "Às 12h12 (Cidade do México) o S&P 500 caía 1,42% e o Nasdaq 1,65%, com os chips −2,3% e as companhias aéreas até −5%, enquanto a Freeport-McMoRan ganhava 12,5% com a tarifa de 15% ao cobre refinado que entra em vigor amanhã. O WTI subia 6% para 80,94 dólares com o relato de possíveis novos ataques dos EUA contra o Irã, e o diesel 4,7%. No México o IPC quase não mudava (+0,07%), o Grupo México ganhava 4,8% e o dólar estava em 20,03; hoje vale o FIX de 19,8885.",
    "temas": [
     {
      "tema": "Peso e juros",
@@ -614,8 +614,8 @@
    "nombre": "IPC BMV",
    "name_en": "IPC BMV",
    "grupo": "bolsa",
-   "valor": 71002.48,
-   "cambio": 0.53,
+   "valor": 70677.4,
+   "cambio": 0.07,
    "unidad": "puntos",
    "name_pt": "IPC BMV"
   },
@@ -623,8 +623,8 @@
    "nombre": "S&P 500",
    "name_en": "S&P 500",
    "grupo": "bolsa",
-   "valor": 7302.0,
-   "cambio": -0.4,
+   "valor": 7227.56,
+   "cambio": -1.42,
    "unidad": "puntos",
    "name_pt": "S&P 500"
   },
@@ -632,8 +632,8 @@
    "nombre": "Nasdaq",
    "name_en": "Nasdaq",
    "grupo": "bolsa",
-   "valor": 24592.14,
-   "cambio": -0.56,
+   "valor": 24321.7,
+   "cambio": -1.65,
    "unidad": "puntos",
    "name_pt": "Nasdaq"
   },
@@ -641,8 +641,8 @@
    "nombre": "Dow Jones",
    "name_en": "Dow Jones",
    "grupo": "bolsa",
-   "valor": 49732.25,
-   "cambio": -0.46,
+   "valor": 49303.97,
+   "cambio": -1.32,
    "unidad": "puntos",
    "name_pt": "Dow Jones"
   },
@@ -677,8 +677,8 @@
    "nombre": "USD/MXN",
    "name_en": "USD/MXN",
    "grupo": "divisa",
-   "valor": 19.988,
-   "cambio": -0.08,
+   "valor": 20.029,
+   "cambio": 0.13,
    "unidad": "",
    "name_pt": "USD/MXN"
   },
@@ -686,8 +686,8 @@
    "nombre": "EUR/USD",
    "name_en": "EUR/USD",
    "grupo": "divisa",
-   "valor": 1.0585,
-   "cambio": -0.17,
+   "valor": 1.0549,
+   "cambio": -0.51,
    "unidad": "",
    "name_pt": "EUR/USD"
   },
@@ -695,8 +695,8 @@
    "nombre": "USD/JPY",
    "name_en": "USD/JPY",
    "grupo": "divisa",
-   "valor": 162.75,
-   "cambio": 0.23,
+   "valor": 162.87,
+   "cambio": 0.3,
    "unidad": "",
    "name_pt": "USD/JPY"
   },
@@ -704,8 +704,8 @@
    "nombre": "Petróleo WTI",
    "name_en": "WTI crude",
    "grupo": "materia_prima",
-   "valor": 80.61,
-   "cambio": 5.57,
+   "valor": 80.94,
+   "cambio": 6.0,
    "unidad": "USD/barril",
    "name_pt": "Petróleo WTI"
   },
@@ -731,8 +731,8 @@
    "nombre": "Oro",
    "name_en": "Gold",
    "grupo": "materia_prima",
-   "valor": 3583.6,
-   "cambio": 1.41,
+   "valor": 3593.7,
+   "cambio": 1.7,
    "unidad": "USD/onza",
    "name_pt": "Ouro"
   },
@@ -740,8 +740,8 @@
    "nombre": "Cobre",
    "name_en": "Copper",
    "grupo": "materia_prima",
-   "valor": 6.0045,
-   "cambio": 9.58,
+   "valor": 6.048,
+   "cambio": 10.38,
    "unidad": "USD/libra",
    "name_pt": "Cobre"
   },
@@ -749,8 +749,8 @@
    "nombre": "Treasury 10 años",
    "name_en": "10-yr Treasury",
    "grupo": "bono",
-   "valor": 5.18,
-   "cambio": 11.9,
+   "valor": 5.2,
+   "cambio": 14.4,
    "unidad": "%",
    "name_pt": "Título do Tesouro 10 anos"
   },
@@ -776,8 +776,8 @@
    "nombre": "Bitcoin",
    "name_en": "Bitcoin",
    "grupo": "cripto",
-   "valor": 50633.73,
-   "cambio": 1.39,
+   "valor": 49079.07,
+   "cambio": -1.73,
    "unidad": "USD",
    "name_pt": "Bitcoin"
   }
