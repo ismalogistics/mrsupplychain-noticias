@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-31-cierre-global",
+   "fecha": "2026-12-31",
+   "momento": "cierre",
+   "mercado": "global",
+   "titular_es": "Wall Street cierra 2026 con su cuarta baja seguida; el S&P 500 gana 6.1% en el año, su menor alza desde 2022",
+   "titular_en": "Wall Street ends 2026 with a fourth straight decline; the S&P 500 gains 6.1% for the year, its smallest rise since 2022",
+   "titular_pt": "Wall Street fecha 2026 com a quarta queda seguida; o S&P 500 ganha 6,1% no ano, a menor alta desde 2022"
+  },
+  {
+   "id": "2026-12-31-cierre-latam",
+   "fecha": "2026-12-31",
+   "momento": "cierre",
+   "mercado": "latam",
+   "titular_es": "El S&P/TSX cierra el año con −0.41%; Teck sube 4.4% por el arancel al cobre y el peso colombiano cede 0.2%",
+   "titular_en": "The S&P/TSX ends the year −0.41%; Teck rises 4.4% on the copper tariff and the Colombian peso slips 0.2%",
+   "titular_pt": "O S&P/TSX fecha o ano com −0,41%; a Teck sobe 4,4% com a tarifa ao cobre e o peso colombiano cede 0,2%"
+  },
+  {
+   "id": "2026-12-31-cierre-mexico",
+   "fecha": "2026-12-31",
+   "momento": "cierre",
+   "mercado": "mexico",
+   "titular_es": "El IPC cierra el año con −0.10% en 70,557.97 puntos; Grupo México sube 3.3% y el dólar termina en 20.02",
+   "titular_en": "The IPC ends the year −0.10% at 70,557.97 points; Grupo México rises 3.3% and the dollar ends at 20.02",
+   "titular_pt": "O IPC fecha o ano com −0,10% em 70.557,97 pontos; o Grupo México sobe 3,3% e o dólar termina em 20,02"
+  },
+  {
    "id": "2026-12-31-mediodia-global",
    "fecha": "2026-12-31",
    "momento": "mediodia",
@@ -782,33 +809,6 @@
    "titular_es": "El peso en 19.95 antes del PCE de EE. UU., el dato de la semana",
    "titular_en": "The peso at 19.95 ahead of the US PCE, the data point of the week",
    "titular_pt": "O peso em 19,95 antes do PCE dos EUA, o dado da semana"
-  },
-  {
-   "id": "2026-12-22-cierre-global",
-   "fecha": "2026-12-22",
-   "momento": "cierre",
-   "mercado": "global",
-   "titular_es": "Wall Street corta cuatro días de alzas por la caída de los chips; el Brent cierra en 93.90 dólares, su nivel más alto en casi tres semanas",
-   "titular_en": "Wall Street snaps four days of gains on the drop in chips; Brent settles at $93.90, its highest in almost three weeks",
-   "titular_pt": "Wall Street interrompe quatro dias de altas pela queda dos chips; o Brent fecha em 93,90 dólares, o nível mais alto em quase três semanas"
-  },
-  {
-   "id": "2026-12-22-cierre-latam",
-   "fecha": "2026-12-22",
-   "momento": "cierre",
-   "mercado": "latam",
-   "titular_es": "El Ibovespa baja 0.9% y el peso chileno pierde 1.2%; el TSX sube 0.5% con el petróleo",
-   "titular_en": "The Ibovespa falls 0.9% and the Chilean peso loses 1.2%; the TSX rises 0.5% with oil",
-   "titular_pt": "O Ibovespa cai 0,9% e o peso chileno perde 1,2%; o TSX sobe 0,5% com o petróleo"
-  },
-  {
-   "id": "2026-12-22-cierre-mexico",
-   "fecha": "2026-12-22",
-   "momento": "cierre",
-   "mercado": "mexico",
-   "titular_es": "El IPC sube 1.2% y cierra arriba de 70,000 puntos; el peso, estable en 19.95, y mañana rige el FIX de 19.9452",
-   "titular_en": "The IPC rises 1.2% and closes above 70,000 points; the peso holds at 19.95, and the 19.9452 FIX applies tomorrow",
-   "titular_pt": "O IPC sobe 1,2% e fecha acima de 70.000 pontos; o peso fica estável em 19,95, e amanhã vale o FIX de 19,9452"
   }
  ]
 }
