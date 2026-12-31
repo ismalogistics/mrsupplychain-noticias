@@ -35,8 +35,12 @@ const T=[
 ['15 dic','geo','En el G20 de Miami, Trump y Xi cenan sin anunciar la prórroga de la tregua.'],
 ['15 dic','geo','Rusia y Ucrania inician un canje masivo de prisioneros: regresan más de mil soldados ucranianos en dos días.'],
 ['17 dic','fin','Banxico mantiene su tasa en 6.25%; el índice de Drewry sube a 4,609 dólares, e Irán ataca al menos ocho buques petroleros en 24 horas.'],
+['22 dic','geo','Los hutíes afirman haber atacado el puerto de Jazán e instalaciones de Saudi Aramco, y la Guardia Revolucionaria de Irán informa que cuatro petroleros arden en el estrecho de Ormuz; el Brent cierra en 93.90 dólares.'],
 ['23 dic','com','Estados Unidos y China prorrogan seis meses su tregua comercial, hasta el 10 de julio de 2027; Pekín lo confirma al día siguiente.'],
-['23 dic','fin','México: el INEGI reporta exportaciones récord para un noviembre (81,321 millones de dólares, 44.3% más que un año antes) y una inflación de 4.68% anual en la primera quincena de diciembre.']
+['23 dic','fin','México: el INEGI reporta exportaciones récord para un noviembre (81,321 millones de dólares, 44.3% más que un año antes) y una inflación de 4.68% anual en la primera quincena de diciembre.'],
+['24 dic','geo','La primera tregua de fin de año entre Rusia y Ucrania transcurre sin ataques a gran escala, aunque ambas partes se acusan de violarla; el 31 de diciembre comienza la de Año Nuevo, también con denuncias cruzadas.'],
+['27–28 dic','geo','Estados Unidos bombardea instalaciones militares y el astillero naval del puerto de La Habana para destruir el programa cubano de drones y misiles.'],
+['31 dic','fin','El Brent cierra el año en 90.33 dólares por barril (contrato de marzo), 48% más que al cierre de 2025, después de que The New York Times informó que Trump evalúa nuevos ataques contra Irán; Banxico fija el FIX en 20.0343 pesos por dólar.']
 ];
 const K=[
 ['Brent, máximo del año (futuros)','~126 USD','▲ por barril, 30 de abril: el doble que antes de la guerra','up'],
@@ -46,7 +50,7 @@ const K=[
 ['IED en México, ene–sep','43,090 mdd','▲ récord del periodo','dn'],
 ['Tasa de la Fed','4.00–4.25%','▲ +50 pb en el año','up'],
 ['Tasa de Banxico','6.25%','▼ −75 pb en el año','dn'],
-['Peso por dólar','~20.0','▲ desde 18.0 al cierre de 2025','up'],
+['Peso por dólar (FIX, 31 de diciembre)','20.03','▲ desde 18.0 al cierre de 2025','up'],
 ['Inflación mundial','4.7%','▲ desde 4.1% en 2025','up'],
 ['Memoria DRAM, precio de contrato','×2','▲ solo en el primer trimestre','up']];
 document.getElementById('tiles').innerHTML=K.map(([l,v,d,c])=>`<div class="tile"><div class="l">${l}</div><b>${v}</b><div class="d ${c}">${d}</div></div>`).join('');
@@ -81,7 +85,7 @@ const bdraw=()=>{const w=bsv.clientWidth||700,h=380,l=44,r=16,t=40,b=36,mn=50,mx
 if(bsv){const bro=new ResizeObserver(bdraw);bro.observe(bsv);bdraw();}
 const CE=[['Venezuela',6.5,6.5],['Panamá',4.5,4.5],['Paraguay',4.5,4.0],['Perú',3.0,3.3],['Argentina',1.2,2.6],['Ecuador',2.6,2.4],['México',1.9,2.3],['Colombia',2.1,2.0],['Brasil',2.0,1.9],['Bolivia',0.2,0.6],['Región',1.9,2.4]];
 document.getElementById('cepal').innerHTML=CE.map(([n,a,b])=>`<div class="gb"><span style="${n=='Región'||n=='México'?'font-weight:700':''}">${n}</span><div class="tr"><i style="width:${a/6.5*100}%;background:var(--bar2)"></i><i style="width:${b/6.5*100}%;background:var(--g)"></i></div><em>${a.toFixed(1)}<br>${b.toFixed(1)}</em></div>`).join('');
-const MK=[['Exportaciones ene–nov','794,524 mdd','▲ +31.6% anual','dn'],['Balanza comercial ene–nov','+10,810 mdd','▲ de déficit a superávit','dn'],['PIB, jul–sep','+3.3%','▲ mejor tasa en tres años','dn'],['IED ene–sep','43,090 mdd','▼ inversión nueva −42%','up'],['Inflación, 1.ª quincena de diciembre','4.68%','▲ desde 3.88% en noviembre','up'],['Tasa de Banxico','6.25%','▼ −75 pb en el año','dn'],['Peso por dólar','~20.0','▲ desde 18.0','up'],['Crecimiento 2026 · 2027','1.9% · 2.3%','CEPAL','ne']];
+const MK=[['Exportaciones ene–nov','794,524 mdd','▲ +31.6% anual','dn'],['Balanza comercial ene–nov','+10,810 mdd','▲ de déficit a superávit','dn'],['PIB, jul–sep','+3.3%','▲ mejor tasa en tres años','dn'],['IED ene–sep','43,090 mdd','▼ inversión nueva −42%','up'],['Inflación, 1.ª quincena de diciembre','4.68%','▲ desde 3.88% en noviembre','up'],['Tasa de Banxico','6.25%','▼ −75 pb en el año','dn'],['Peso por dólar (FIX, 31 de diciembre)','20.03','▲ desde 18.0','up'],['Crecimiento 2026 · 2027','1.9% · 2.3%','CEPAL','ne']];
 document.getElementById('mxk').innerHTML=MK.map(([l,v,d,c])=>`<div class="tile"><div class="l">${l}</div><b>${v}</b><div class="d ${c}">${d}</div></div>`).join('');
 
 document.getElementById('tl').innerHTML=T.map(([d,k,t])=>`<li data-k="${k}" style="--c:${C[k]}"><time>${d}</time><div><span>${N[k]}</span><p>${t}</p></div></li>`).join('');
@@ -169,7 +173,11 @@ const S=[
 ['INEGI, PIB del tercer trimestre de 2026 (vía Excélsior)','https://www.excelsior.com.mx/finanzas/pib-crece-3-3-anual-con-0-9-tercer-trimestre-inegi'],
 ['INEGI, INPC de noviembre de 2026 (vía México, ¿cómo vamos?)','https://mexicocomovamos.mx/wp-content/uploads/2026/12/20261209_PublicacionMCV_inflacion_Nov26.docx-1.pdf'],
 ['Expansión, Récord de IED en el primer trimestre de 2026','https://expansion.mx/economia/2026/05/25/datos-clave-record-de-ied-logro-mexico-primer-trimestre-2026'],
-['OilPrice, HSBC eleva su pronóstico del Brent','https://oilprice.com/Latest-Energy-News/World-News/HSBC-Raises-2026-Brent-Forecast-to-90-as-Hormuz-Crisis-Drags-On.amp.html']
+['OilPrice, HSBC eleva su pronóstico del Brent','https://oilprice.com/Latest-Energy-News/World-News/HSBC-Raises-2026-Brent-Forecast-to-90-as-Hormuz-Crisis-Drags-On.amp.html'],
+['El Nacional, Dólar FIX de cierre de 2026: Banxico lo fija en 20.0343 pesos','https://www.elnacionaldiario.com/principal/dolar-fix-cierre-2026-banxico/'],
+['Global Oil Shock, Brent Crude Price: $90.33 Close as Trump Weighs Iran Strikes','https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/'],
+['Infobae / EFE, Tregua de Año Nuevo entre Rusia y Ucrania: sin misiles pero con denuncias de violaciones','https://www.infobae.com/america/agencias/2026/12/31/tregua-de-ano-nuevo-entre-rusia-y-ucrania-sin-misiles-pero-con-denuncias-de-violaciones/'],
+['Infobae, Estados Unidos lanzó una operación en La Habana contra objetivos militares','https://www.infobae.com/estados-unidos/2026/12/28/estados-unidos-lanzo-una-operacion-militar-en-la-habana-contra-objetivos-militares-del-regimen-cubano/']
 ];
 document.getElementById('src').innerHTML=S.map(([t,u])=>`<li><a href="${u}">${t.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</a></li>`).join('');
 
