@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "2026-12-30-nocturno-global",
+   "fecha": "2026-12-30",
+   "momento": "nocturno",
+   "mercado": "global",
+   "titular_es": "Última noche bursátil del año: los futuros siguen abajo tras las minutas de la Fed; Japón y Corea no abren",
+   "titular_en": "Last trading night of the year: futures stay lower after the Fed minutes; Japan and Korea do not open",
+   "titular_pt": "Última noite de negociação do ano: os futuros seguem em queda após a ata do Fed; Japão e Coreia não abrem"
+  },
+  {
+   "id": "2026-12-30-nocturno-latam",
+   "fecha": "2026-12-30",
+   "momento": "nocturno",
+   "mercado": "latam",
+   "titular_es": "El peso colombiano, el más golpeado por las minutas de la Fed; el real en 5.72",
+   "titular_en": "The Colombian peso, the hardest hit by the Fed minutes; the real at 5.72",
+   "titular_pt": "O peso colombiano, o mais atingido pela ata do Fed; o real em 5,72"
+  },
+  {
+   "id": "2026-12-30-nocturno-mexico",
+   "fecha": "2026-12-30",
+   "momento": "nocturno",
+   "mercado": "mexico",
+   "titular_es": "El peso mexicano termina la penúltima noche del año en 20.00 por dólar",
+   "titular_en": "The Mexican peso ends the second-to-last night of the year at 20.00 per dollar",
+   "titular_pt": "O peso mexicano termina a penúltima noite do ano em 20,00 por dólar"
+  },
+  {
    "id": "2026-12-30-cierre-global",
    "fecha": "2026-12-30",
    "momento": "cierre",
@@ -782,33 +809,6 @@
    "titular_es": "El peso amanece en 19.98 y hoy rige el FIX de 20.0927; mañana baja a 19.9452",
    "titular_en": "The peso starts the day at 19.98 and the 20.0927 FIX applies today; tomorrow it drops to 19.9452",
    "titular_pt": "O peso amanhece em 19,98 e hoje vale o FIX de 20,0927; amanhã cai para 19,9452"
-  },
-  {
-   "id": "2026-12-21-nocturno-global",
-   "fecha": "2026-12-21",
-   "momento": "nocturno",
-   "mercado": "global",
-   "titular_es": "Noche tranquila en Wall Street; el KOSPI cae 1.8% y el petróleo se mantiene cerca de 90 dólares",
-   "titular_en": "A quiet night on Wall Street; the KOSPI falls 1.8% and oil holds near $90",
-   "titular_pt": "Noite tranquila em Wall Street; o KOSPI cai 1,8% e o petróleo se mantém perto de US$ 90"
-  },
-  {
-   "id": "2026-12-21-nocturno-latam",
-   "fecha": "2026-12-21",
-   "momento": "nocturno",
-   "mercado": "latam",
-   "titular_es": "El real y el peso chileno cierran fuertes; el petróleo sostiene al peso colombiano",
-   "titular_en": "The real and the Chilean peso close strong; oil supports the Colombian peso",
-   "titular_pt": "O real e o peso chileno fecham fortes; o petróleo sustenta o peso colombiano"
-  },
-  {
-   "id": "2026-12-21-nocturno-mexico",
-   "fecha": "2026-12-21",
-   "momento": "nocturno",
-   "mercado": "mexico",
-   "titular_es": "El peso en 19.96 en la noche, después de ganar 0.9% el lunes",
-   "titular_en": "The peso at 19.96 overnight, after gaining 0.9% on Monday",
-   "titular_pt": "O peso em 19,96 à noite, após ganhar 0,9% na segunda"
   }
  ]
 }
